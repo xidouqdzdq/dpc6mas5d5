@@ -1,0 +1,523 @@
+{
+ "note": "按人群的 AI 全家桶：应用、插件、Skills、开源项目、常做的事",
+ "roles": [
+  {
+   "id": "student",
+   "name": "大学生",
+   "seal": "学",
+   "who": "论文 · 答辩 · 找工作",
+   "hook": "论文、答辩、简历，免费版就够用",
+   "apps": [
+    [
+     "chatgpt",
+     "学习模式，讲题"
+    ],
+    [
+     "gemini",
+     "引导学习，免费额度大"
+    ],
+    [
+     "kimi",
+     "读长论文"
+    ],
+    [
+     "perplexity",
+     "查资料带出处"
+    ]
+   ],
+   "plugins": [
+    "zotero",
+    "consensus",
+    "notion",
+    "google-drive",
+    "readwise"
+   ],
+   "skills": [
+    "ganzhi-black/humanities-thesis-skill",
+    "labarba/sciwrite",
+    "xiao24bei/xiaobei-skill",
+    "Paramchoudhary/ResumeSkills",
+    "ZeKaiNie/universal-examprep-skill",
+    "alchaincyf/feynman-skill"
+   ],
+   "repos": [
+    "mengxi-ream/read-frog",
+    "wdcpclover/ai4paper"
+   ],
+   "tasks": [
+    [
+     "learn",
+     "解题答疑"
+    ],
+    [
+     "write",
+     "论文学术"
+    ],
+    [
+     "ppt",
+     "论文答辩"
+    ],
+    [
+     "learn",
+     "背单词"
+    ],
+    [
+     "write",
+     "去 AI 味"
+    ]
+   ]
+  },
+  {
+   "id": "dev",
+   "name": "程序员",
+   "seal": "码",
+   "who": "写代码 · 建站 · 上线",
+   "hook": "一个人就是一个开发团队",
+   "apps": [
+    [
+     "claude",
+     "Claude Code 写代码"
+    ],
+    [
+     "chatgpt",
+     "Codex 改代码"
+    ],
+    [
+     "github-copilot",
+     "编辑器里补全"
+    ],
+    [
+     "lovable",
+     "一句话出网站"
+    ]
+   ],
+   "plugins": [
+    "github",
+    "superpowers",
+    "vercel",
+    "cloudflare",
+    "supabase",
+    "sentry",
+    "coderabbit",
+    "build-web-apps"
+   ],
+   "skills": [
+    "obra/superpowers",
+    "jnMetaCode/superpowers-zh",
+    "multica-ai/andrej-karpathy-skills",
+    "thedotmack/claude-mem",
+    "garrytan/gstack",
+    "JuliusBrussee/caveman"
+   ],
+   "repos": [
+    "anomalyco/opencode",
+    "n8n-io/n8n"
+   ],
+   "tasks": [
+    [
+     "code",
+     "写代码"
+    ],
+    [
+     "code",
+     "建站做 App"
+    ],
+    [
+     "code",
+     "MCP 插件"
+    ],
+    [
+     "code",
+     "代码审查"
+    ],
+    [
+     "code",
+     "自动化"
+    ]
+   ]
+  },
+  {
+   "id": "creator",
+   "name": "自媒体",
+   "seal": "媒",
+   "who": "公众号 · 小红书 · 短视频",
+   "hook": "选题、写稿、配图、出片一条龙",
+   "apps": [
+    [
+     "claude",
+     "写稿改稿"
+    ],
+    [
+     "kling-ai",
+     "文生视频"
+    ],
+    [
+     "dreamina",
+     "出图出视频"
+    ],
+    [
+     "captions",
+     "字幕口播"
+    ],
+    [
+     "suno",
+     "配乐"
+    ]
+   ],
+   "plugins": [
+    "canva",
+    "heygen",
+    "remotion",
+    "hyperframes",
+    "picsart"
+   ],
+   "skills": [
+    "geekjourneyx/md2wechat-skill",
+    "comeonzhj/Auto-Redbook-Skills",
+    "Xiangyu-CAS/xiaohongshu-ops-skill",
+    "KKKKhazix/human-writing",
+    "konlu/story-studio",
+    "liuhaisi2026212-maker/taishang-laojun"
+   ],
+   "repos": [
+    "harry0703/MoneyPrinterTurbo",
+    "zhouxiaoka/autoclip"
+   ],
+   "tasks": [
+    [
+     "write",
+     "公众号"
+    ],
+    [
+     "write",
+     "小红书"
+    ],
+    [
+     "video",
+     "一键成片"
+    ],
+    [
+     "video",
+     "爆款拆解"
+    ],
+    [
+     "write",
+     "去 AI 味"
+    ]
+   ]
+  },
+  {
+   "id": "office",
+   "name": "打工人",
+   "seal": "班",
+   "who": "周报 · 会议 · PPT",
+   "hook": "周报、纪要、PPT，下班前搞定",
+   "apps": [
+    [
+     "copilot",
+     "Office 里直接用"
+    ],
+    [
+     "kimi",
+     "长文档、PPT 助手"
+    ],
+    [
+     "manus",
+     "自动办事"
+    ],
+    [
+     "glm",
+     "中文写作"
+    ]
+   ],
+   "plugins": [
+    "outlook-email",
+    "teams",
+    "gmail",
+    "granola",
+    "otter-ai",
+    "notion",
+    "google-drive"
+   ],
+   "skills": [
+    "op7418/guizang-ppt-skill",
+    "GordenSun/GordenPPTSkill",
+    "LearnPrompt/humanize-ppt",
+    "haris-musa/excel-mcp-server",
+    "tfriedel/claude-office-skills",
+    "silverstein/minutes"
+   ],
+   "repos": [
+    "Zackriya-Solutions/meetily",
+    "immersive-translate/immersive-translate"
+   ],
+   "tasks": [
+    [
+     "office",
+     "会议纪要"
+    ],
+    [
+     "office",
+     "表格数据"
+    ],
+    [
+     "ppt",
+     "一键生成"
+    ],
+    [
+     "office",
+     "写邮件"
+    ],
+    [
+     "office",
+     "翻译"
+    ]
+   ]
+  },
+  {
+   "id": "investor",
+   "name": "股民",
+   "seal": "股",
+   "who": "选股 · 盯盘 · 读财报",
+   "hook": "研报、财报、盯盘，交给 AI 先看一遍",
+   "note": "只整理工具，不构成投资建议",
+   "apps": [
+    [
+     "perplexity",
+     "财经搜索"
+    ],
+    [
+     "grok",
+     "X 实时舆情"
+    ],
+    [
+     "kimi",
+     "读长财报"
+    ],
+    [
+     "claude",
+     "研报分析"
+    ]
+   ],
+   "plugins": [
+    "morningstar",
+    "quartr",
+    "fiscal-ai",
+    "alpaca"
+   ],
+   "skills": [
+    "wbh604/UZI-Skill",
+    "jwangkun/claude-for-financial-services-cn",
+    "BitSoulTech/BitSoulStockSkill",
+    "elsejj/mcp-cn-a-stock",
+    "FunnyKun/stock-value-analyzer"
+   ],
+   "repos": [],
+   "tasks": [
+    [
+     "stock",
+     "选股分析"
+    ],
+    [
+     "stock",
+     "盯盘复盘"
+    ],
+    [
+     "stock",
+     "研报估值"
+    ],
+    [
+     "stock",
+     "量化回测"
+    ],
+    [
+     "stock",
+     "行情数据"
+    ]
+   ]
+  },
+  {
+   "id": "designer",
+   "name": "设计师",
+   "seal": "画",
+   "who": "海报 · 封面 · 原型",
+   "hook": "出图、改图、做原型，一晚上出十版",
+   "apps": [
+    [
+     "dreamina",
+     "中文出图"
+    ],
+    [
+     "leonardo-ai",
+     "风格统一出图"
+    ],
+    [
+     "runwayml",
+     "图转视频"
+    ],
+    [
+     "gemini",
+     "改图"
+    ]
+   ],
+   "plugins": [
+    "figma",
+    "canva",
+    "adobe",
+    "product-design",
+    "creative-production",
+    "higgsfield",
+    "fal"
+   ],
+   "skills": [
+    "pyang5166/gbro-cover-design",
+    "op7418/guizang-social-card-skill",
+    "ziguishian/xhs-visual-director-skill",
+    "op7418/dsh-guizang-design"
+   ],
+   "repos": [],
+   "tasks": [
+    [
+     "ppt",
+     "设计排版"
+    ],
+    [
+     "write",
+     "小红书"
+    ],
+    [
+     "video",
+     "解说动画"
+    ],
+    [
+     "ppt",
+     "图转可编辑"
+    ]
+   ]
+  },
+  {
+   "id": "boss",
+   "name": "小老板",
+   "seal": "商",
+   "who": "开店 · 获客 · 记账",
+   "hook": "一人公司：建站、获客、收款、记账",
+   "apps": [
+    [
+     "manus",
+     "自动办事"
+    ],
+    [
+     "lovable",
+     "一句话建站"
+    ],
+    [
+     "base44",
+     "做内部工具"
+    ],
+    [
+     "chatgpt",
+     "万能助手"
+    ]
+   ],
+   "plugins": [
+    "shopify",
+    "stripe",
+    "hubspot",
+    "quickbooks",
+    "similarweb",
+    "semrush",
+    "apollo"
+   ],
+   "skills": [
+    "czlonkowski/n8n-skills",
+    "JCodesMore/ai-website-cloner-template"
+   ],
+   "repos": [
+    "n8n-io/n8n",
+    "dyad-sh/dyad",
+    "harry0703/MoneyPrinterTurbo"
+   ],
+   "tasks": [
+    [
+     "code",
+     "建站做 App"
+    ],
+    [
+     "office",
+     "写邮件"
+    ],
+    [
+     "video",
+     "一键成片"
+    ],
+    [
+     "write",
+     "小红书"
+    ]
+   ]
+  },
+  {
+   "id": "research",
+   "name": "研究者",
+   "seal": "研",
+   "who": "读论文 · 做实验 · 写基金",
+   "hook": "文献、作图、写稿，一个人顶一个组",
+   "apps": [
+    [
+     "claude",
+     "长文写作"
+    ],
+    [
+     "gemini",
+     "读 PDF 论文"
+    ],
+    [
+     "perplexity",
+     "查文献"
+    ],
+    [
+     "kimi",
+     "中文长文档"
+    ]
+   ],
+   "plugins": [
+    "zotero",
+    "scite",
+    "consensus",
+    "biorender",
+    "life-science-research",
+    "hugging-face",
+    "deepnote"
+   ],
+   "skills": [
+    "labarba/sciwrite",
+    "hanlulong/econ-writing-skill",
+    "xiao24bei/xiaobei-skill",
+    "zsyggg/paper-craft-skills",
+    "blazickjp/arxiv-mcp-server"
+   ],
+   "repos": [
+    "wdcpclover/ai4paper",
+    "PDFMathTranslate/PDFMathTranslate"
+   ],
+   "tasks": [
+    [
+     "learn",
+     "读论文"
+    ],
+    [
+     "write",
+     "论文学术"
+    ],
+    [
+     "ppt",
+     "论文答辩"
+    ],
+    [
+     "learn",
+     "做笔记"
+    ]
+   ]
+  }
+ ]
+}

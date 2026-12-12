@@ -1,0 +1,8187 @@
+{
+ "apps": {
+  "chatgpt": {
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "$399.00"
+     ],
+     [
+      "ChatGPT Go",
+      "$129.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "$1,989.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "$3,999.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "$3,999.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "$9,899.00"
+     ],
+     [
+      "125 Credits",
+      "$105.00"
+     ],
+     [
+      "100 Credits",
+      "$84.00"
+     ],
+     [
+      "500 Credits",
+      "$419.00"
+     ],
+     [
+      "1250 Credits",
+      "$1,049.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "R$ 99,90"
+     ],
+     [
+      "ChatGPT Go",
+      "R$ 39,90"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "R$ 524,90"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "R$ 999,90"
+     ],
+     [
+      "125 Credits",
+      "R$ 27,50"
+     ],
+     [
+      "ChatGPT Plus",
+      "R$ 999,90"
+     ],
+     [
+      "100 Credits",
+      "R$ 22,00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "R$ 2.599,90"
+     ],
+     [
+      "500 Credits",
+      "R$ 110,90"
+     ],
+     [
+      "1250 Credits",
+      "R$ 279,00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "£19.99"
+     ],
+     [
+      "ChatGPT Go",
+      "£6.99"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "£88.90"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "£200.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "£200.00"
+     ],
+     [
+      "125 Credits",
+      "£5.00"
+     ],
+     [
+      "100 Credits",
+      "£4.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "£444.99"
+     ],
+     [
+      "500 Credits",
+      "£20.00"
+     ],
+     [
+      "1250 Credits",
+      "£50.00"
+     ]
+    ]
+   },
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "$19.99"
+     ],
+     [
+      "ChatGPT Go",
+      "$8.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "$100.00"
+     ],
+     [
+      "100 Credits",
+      "$4.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "$200.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "$200.00"
+     ],
+     [
+      "125 Credits",
+      "$5.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "$500.00"
+     ],
+     [
+      "500 Credits",
+      "$20.00"
+     ],
+     [
+      "2500 Credits",
+      "$90.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "22,99 €"
+     ],
+     [
+      "ChatGPT Go",
+      "7,99 €"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "102,99 €"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "229,00 €"
+     ],
+     [
+      "ChatGPT Plus",
+      "229,00 €"
+     ],
+     [
+      "125 Credits",
+      "5,00 €"
+     ],
+     [
+      "100 Credits",
+      "4,00 €"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "509,99 €"
+     ],
+     [
+      "500 Credits",
+      "20,00 €"
+     ],
+     [
+      "2500 Credits",
+      "90,00 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "22,99 €"
+     ],
+     [
+      "ChatGPT Go",
+      "7,99 €"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "102,99 €"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "229,00 €"
+     ],
+     [
+      "ChatGPT Plus",
+      "229,00 €"
+     ],
+     [
+      "125 Credits",
+      "5,00 €"
+     ],
+     [
+      "100 Credits",
+      "4,00 €"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "509,99 €"
+     ],
+     [
+      "500 Credits",
+      "20,00 €"
+     ],
+     [
+      "2500 Credits",
+      "90,00 €"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "₺999,99"
+     ],
+     [
+      "ChatGPT Go",
+      "₺249,99"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "₺5.299,99"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "₺9.999,99"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "₺26.499,00"
+     ],
+     [
+      "125 Credits",
+      "₺309,00"
+     ],
+     [
+      "ChatGPT Plus",
+      "₺9.999,99"
+     ],
+     [
+      "100 Credits",
+      "₺244,99"
+     ],
+     [
+      "500 Credits",
+      "₺1.229,99"
+     ],
+     [
+      "1250 Credits",
+      "₺3.099,00"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "CHF 20.00"
+     ],
+     [
+      "ChatGPT Go",
+      "CHF 7.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "CHF 83.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "CHF 200.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "CHF 200.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "CHF 415.00"
+     ],
+     [
+      "100 Credits",
+      "CHF 4.00"
+     ],
+     [
+      "500 Credits",
+      "CHF 20.00"
+     ],
+     [
+      "1250 Credits",
+      "CHF 50.00"
+     ],
+     [
+      "125 Credits",
+      "CHF 5.00"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Go",
+      "EGP 249.99"
+     ],
+     [
+      "ChatGPT Plus",
+      "EGP 999.99"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "EGP 5,399.99"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "EGP 9,999.99"
+     ],
+     [
+      "ChatGPT Plus",
+      "EGP 9,999.99"
+     ],
+     [
+      "125 Credits",
+      "EGP 274.99"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "EGP 26,999.99"
+     ],
+     [
+      "100 Credits",
+      "EGP 219.00"
+     ],
+     [
+      "1250 Credits",
+      "EGP 2,749.99"
+     ],
+     [
+      "375 Credits",
+      "EGP 819.00"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "USD 19.99"
+     ],
+     [
+      "ChatGPT Go",
+      "USD 5.99"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "USD 100.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "USD 200.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "USD 200.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "USD 500.00"
+     ],
+     [
+      "125 Credits",
+      "USD 5.00"
+     ],
+     [
+      "100 Credits",
+      "USD 4.00"
+     ],
+     [
+      "500 Credits",
+      "USD 20.00"
+     ],
+     [
+      "1250 Credits",
+      "USD 50.00"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "179,00 kr"
+     ],
+     [
+      "ChatGPT Go",
+      "64,00 kr"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "789,00 kr"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "1.799,00 kr"
+     ],
+     [
+      "ChatGPT Plus",
+      "1.799,00 kr"
+     ],
+     [
+      "100 Credits",
+      "33,00 kr"
+     ],
+     [
+      "500 Credits",
+      "165,00 kr"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "3.899,00 kr"
+     ],
+     [
+      "125 Credits",
+      "41,00 kr"
+     ],
+     [
+      "1250 Credits",
+      "409,00 kr"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "$24.99"
+     ],
+     [
+      "ChatGPT Go",
+      "$12.99"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "$152.99"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "$249.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "$249.00"
+     ],
+     [
+      "125 Credits",
+      "$7.00"
+     ],
+     [
+      "100 Credits",
+      "$5.69"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "$759.99"
+     ],
+     [
+      "500 Credits",
+      "$28.00"
+     ],
+     [
+      "1250 Credits",
+      "$70.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Go",
+      "Rs 1,400.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "Rs 4,900.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "Rs 27,999.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "Rs 49,900.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "Rs 49,900.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "Rs 139,999.00"
+     ],
+     [
+      "1250 Credits",
+      "Rs 14,000.00"
+     ],
+     [
+      "375 Credits",
+      "Rs 4,200.00"
+     ],
+     [
+      "125 Credits",
+      "Rs 1,400.00"
+     ],
+     [
+      "2500 Credits",
+      "Rs 25,500.00"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "₦ 31,500.00"
+     ],
+     [
+      "ChatGPT Go",
+      "₦ 6,900.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "₦ 144,900.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "₦ 299,900.00"
+     ],
+     [
+      "100 Credits",
+      "₦ 6,500.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "₦ 299,900.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "₦ 699,900.00"
+     ],
+     [
+      "1250 Credits",
+      "₦ 80,900.00"
+     ],
+     [
+      "375 Credits",
+      "₦ 24,200.00"
+     ],
+     [
+      "125 Credits",
+      "₦ 8,100.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "¥3,000"
+     ],
+     [
+      "ChatGPT Go",
+      "¥1,400"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "¥16,800"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "¥30,000"
+     ],
+     [
+      "ChatGPT Plus",
+      "¥30,000"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "¥84,000"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Go",
+      "₱ 300.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "₱ 999.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "₱ 6,490.00"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "₱ 9,990.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "₱ 9,990.00"
+     ],
+     [
+      "125 Credits",
+      "₱ 319.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "₱ 32,490.00"
+     ],
+     [
+      "100 Credits",
+      "₱ 255.00"
+     ],
+     [
+      "500 Credits",
+      "₱ 1,270.00"
+     ],
+     [
+      "1250 Credits",
+      "₱ 3,190.00"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Go",
+      "Rp 75ribu"
+     ],
+     [
+      "ChatGPT Plus",
+      "Rp 349ribu"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "Rp 1,889juta"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "Rp 3,499juta"
+     ],
+     [
+      "ChatGPT Plus",
+      "Rp 3,499juta"
+     ],
+     [
+      "100 Credits",
+      "Rp 74ribu"
+     ],
+     [
+      "125 Credits",
+      "Rp 92ribu"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "Rp 9,399juta"
+     ],
+     [
+      "500 Credits",
+      "Rp 369ribu"
+     ],
+     [
+      "1250 Credits",
+      "Rp 919ribu"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "￦29,000"
+     ],
+     [
+      "ChatGPT Go",
+      "￦13,000"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "￦159,000"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "￦299,000"
+     ],
+     [
+      "ChatGPT Plus",
+      "￦299,000"
+     ],
+     [
+      "125 Credits",
+      "￦8,000"
+     ],
+     [
+      "100 Credits",
+      "￦6,400"
+     ],
+     [
+      "500 Credits",
+      "￦31,900"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "￦790,000"
+     ],
+     [
+      "1250 Credits",
+      "￦79,900"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Go",
+      "₹ 399"
+     ],
+     [
+      "ChatGPT Plus",
+      "₹ 1,999"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "₹ 10,699"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "₹ 19,900"
+     ],
+     [
+      "ChatGPT Plus",
+      "₹ 19,900"
+     ],
+     [
+      "125 Credits",
+      "₹ 509"
+     ],
+     [
+      "100 Credits",
+      "₹ 405"
+     ],
+     [
+      "500 Credits",
+      "₹ 2,049"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "₹ 52,900"
+     ],
+     [
+      "1250 Credits",
+      "₹ 5,099"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "ChatGPT Plus",
+      "$29.99"
+     ],
+     [
+      "ChatGPT Go",
+      "$13.00"
+     ],
+     [
+      "ChatGPT Pro 100",
+      "$154.99"
+     ],
+     [
+      "ChatGPT Pro 200",
+      "$300.00"
+     ],
+     [
+      "ChatGPT Plus",
+      "$300.00"
+     ],
+     [
+      "ChatGPT Pro 500",
+      "$769.99"
+     ],
+     [
+      "125 Credits",
+      "$8.29"
+     ],
+     [
+      "100 Credits",
+      "$6.69"
+     ],
+     [
+      "500 Credits",
+      "$33.00"
+     ],
+     [
+      "2500 Credits",
+      "$149.00"
+     ]
+    ]
+   }
+  },
+  "claude": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "$20.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "$124.99"
+     ],
+     [
+      "Usage Credits (20)",
+      "$20.00"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "$249.99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "$214.99"
+     ],
+     [
+      "Usage Credits (100)",
+      "$90.00"
+     ],
+     [
+      "Usage Credits (250)",
+      "$200.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "$45.00"
+     ],
+     [
+      "Usage Credits (1000)",
+      "$700.00"
+     ],
+     [
+      "Usage Credits (500)",
+      "$350.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "R$ 129,90"
+     ],
+     [
+      "Claude Max - Monthly",
+      "R$ 799,90"
+     ],
+     [
+      "Claude Pro - Annual",
+      "R$ 1.299,90"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "R$ 1.499,90"
+     ],
+     [
+      "Usage Credits (20)",
+      "R$ 129,90"
+     ],
+     [
+      "Usage Credits (250)",
+      "R$ 1.299,90"
+     ],
+     [
+      "Usage Credits (50)",
+      "R$ 299,90"
+     ],
+     [
+      "1000 Credits",
+      "R$ 4.999,90"
+     ],
+     [
+      "250 Credits",
+      "R$ 1.299,90"
+     ],
+     [
+      "100 Credits",
+      "R$ 599,90"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "$28.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "$179.99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "$299.99"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "$349.99"
+     ],
+     [
+      "Usage Credits (20)",
+      "$25.00"
+     ],
+     [
+      "Usage Credits (100)",
+      "$119.00"
+     ],
+     [
+      "Usage Credits (250)",
+      "$249.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "$59.00"
+     ],
+     [
+      "1000 Credits",
+      "$1,000.00"
+     ],
+     [
+      "250 Credits",
+      "$249.00"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "USD 20.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "USD 124.99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "USD 214.99"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "USD 249.99"
+     ],
+     [
+      "Usage Credits (20)",
+      "USD 20.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "USD 45.00"
+     ],
+     [
+      "1000 Credits",
+      "USD 700.00"
+     ],
+     [
+      "250 Credits",
+      "USD 200.00"
+     ],
+     [
+      "100 Credits",
+      "USD 90.00"
+     ],
+     [
+      "20 Credits",
+      "USD 20.00"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "$399.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "$2,499.00"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "$4,999.00"
+     ],
+     [
+      "Claude Pro - Annual",
+      "$4,999.00"
+     ],
+     [
+      "Usage Credits (20)",
+      "$399.00"
+     ],
+     [
+      "Usage Credits (100)",
+      "$1,999.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "$999.00"
+     ],
+     [
+      "Usage Credits (250)",
+      "$3,999.00"
+     ],
+     [
+      "1000 Credits",
+      "$14,999.00"
+     ],
+     [
+      "250 Credits",
+      "$3,999.00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "£20.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "£119.99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "£199.99"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "£249.99"
+     ],
+     [
+      "Usage Credits (20)",
+      "£20.00"
+     ],
+     [
+      "Usage Credits (100)",
+      "£90.00"
+     ],
+     [
+      "Usage Credits (250)",
+      "£200.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "£45.00"
+     ],
+     [
+      "1000 Credits",
+      "£700.00"
+     ],
+     [
+      "250 Credits",
+      "£200.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "22,00 €"
+     ],
+     [
+      "Claude Max - Monthly",
+      "149,99 €"
+     ],
+     [
+      "Claude Pro - Annual",
+      "249,99 €"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "299,99 €"
+     ],
+     [
+      "Usage Credits (20)",
+      "22,00 €"
+     ],
+     [
+      "Usage Credits (250)",
+      "229,00 €"
+     ],
+     [
+      "Usage Credits (100)",
+      "100,00 €"
+     ],
+     [
+      "Usage Credits (50)",
+      "49,00 €"
+     ],
+     [
+      "1000 Credits",
+      "800,00 €"
+     ],
+     [
+      "250 Credits",
+      "229,00 €"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "₺999,99"
+     ],
+     [
+      "Claude Max - Monthly",
+      "₺6.999,99"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "₺12.999,99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "₺11.999,99"
+     ],
+     [
+      "Usage Credits (20)",
+      "₺1.299,99"
+     ],
+     [
+      "Usage Credits (250)",
+      "₺12.999,99"
+     ],
+     [
+      "Usage Credits (100)",
+      "₺5.999,99"
+     ],
+     [
+      "Usage Credits (50)",
+      "₺2.999,99"
+     ],
+     [
+      "1000 Credits",
+      "₺39.999,99"
+     ],
+     [
+      "250 Credits",
+      "₺12.999,99"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "22,00 €"
+     ],
+     [
+      "Claude Max - Monthly",
+      "149,99 €"
+     ],
+     [
+      "Claude Pro - Annual",
+      "249,99 €"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "299,99 €"
+     ],
+     [
+      "Usage Credits (20)",
+      "22,00 €"
+     ],
+     [
+      "Usage Credits (250)",
+      "229,00 €"
+     ],
+     [
+      "Usage Credits (100)",
+      "100,00 €"
+     ],
+     [
+      "Usage Credits (50)",
+      "49,00 €"
+     ],
+     [
+      "1000 Credits",
+      "800,00 €"
+     ],
+     [
+      "250 Credits",
+      "229,00 €"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "EGP 999.99"
+     ],
+     [
+      "Claude Max - Monthly",
+      "EGP 6,999.99"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "EGP 12,999.99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "EGP 9,999.99"
+     ],
+     [
+      "Usage Credits (100)",
+      "EGP 5,999.99"
+     ],
+     [
+      "Usage Credits (20)",
+      "EGP 1,199.99"
+     ],
+     [
+      "1000 Credits",
+      "EGP 39,999.99"
+     ],
+     [
+      "250 Credits",
+      "EGP 11,999.99"
+     ],
+     [
+      "100 Credits",
+      "EGP 5,999.99"
+     ],
+     [
+      "20 Credits",
+      "EGP 1,199.99"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "179,00 kr"
+     ],
+     [
+      "Claude Max - Monthly",
+      "999,00 kr"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "1.999,00 kr"
+     ],
+     [
+      "Claude Pro - Annual",
+      "1.999,00 kr"
+     ],
+     [
+      "Usage Credits (20)",
+      "179,00 kr"
+     ],
+     [
+      "1000 Credits",
+      "5.999,00 kr"
+     ],
+     [
+      "250 Credits",
+      "1.799,00 kr"
+     ],
+     [
+      "100 Credits",
+      "799,00 kr"
+     ],
+     [
+      "20 Credits",
+      "179,00 kr"
+     ],
+     [
+      "Usage Credits (500)",
+      "2.999,00 kr"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "CHF 18.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "CHF 100.00"
+     ],
+     [
+      "Claude Pro - Annual",
+      "CHF 200.00"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "CHF 200.00"
+     ],
+     [
+      "Usage Credits (100)",
+      "CHF 80.00"
+     ],
+     [
+      "Usage Credits (20)",
+      "CHF 18.00"
+     ],
+     [
+      "Usage Credits (1000)",
+      "CHF 600.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "CHF 40.00"
+     ],
+     [
+      "1000 Credits",
+      "CHF 600.00"
+     ],
+     [
+      "250 Credits",
+      "CHF 180.00"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "₦ 29,900.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "₦ 199,900.00"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "₦ 399,900.00"
+     ],
+     [
+      "Claude Pro - Annual",
+      "₦ 349,900.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "₦ 69,900.00"
+     ],
+     [
+      "1000 Credits",
+      "₦ 1,099,000.00"
+     ],
+     [
+      "250 Credits",
+      "₦ 299,900.00"
+     ],
+     [
+      "100 Credits",
+      "₦ 149,900.00"
+     ],
+     [
+      "20 Credits",
+      "₦ 29,900.00"
+     ],
+     [
+      "Usage Credits (500)",
+      "₦ 599,900.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "Rs 4,900.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "Rs 34,900.00"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "Rs 69,900.00"
+     ],
+     [
+      "Claude Pro - Annual",
+      "Rs 59,900.00"
+     ],
+     [
+      "1000 Credits",
+      "Rs 199,900.00"
+     ],
+     [
+      "250 Credits",
+      "Rs 49,900.00"
+     ],
+     [
+      "100 Credits",
+      "Rs 24,900.00"
+     ],
+     [
+      "20 Credits",
+      "Rs 4,900.00"
+     ],
+     [
+      "Usage Credits (500)",
+      "Rs 99,900.00"
+     ],
+     [
+      "Usage Credits (100)",
+      "Rs 24,900.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "¥3,000"
+     ],
+     [
+      "Claude Max - Monthly",
+      "¥20,000"
+     ],
+     [
+      "Claude Pro - Annual",
+      "¥35,000"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "¥40,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "￦33,000"
+     ],
+     [
+      "Claude Max - Monthly",
+      "￦199,000"
+     ],
+     [
+      "Claude Pro - Annual",
+      "￦349,000"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "￦449,000"
+     ],
+     [
+      "Usage Credits (20)",
+      "￦33,000"
+     ],
+     [
+      "Usage Credits (100)",
+      "￦149,000"
+     ],
+     [
+      "Usage Credits (250)",
+      "￦349,000"
+     ],
+     [
+      "Usage Credits (50)",
+      "￦77,000"
+     ],
+     [
+      "1000 Credits",
+      "￦999,000"
+     ],
+     [
+      "250 Credits",
+      "￦349,000"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "Rp 349ribu"
+     ],
+     [
+      "Claude Max - Monthly",
+      "Rp 1,999juta"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "Rp 3,999juta"
+     ],
+     [
+      "Claude Pro - Annual",
+      "Rp 3,999juta"
+     ],
+     [
+      "Usage Credits (20)",
+      "Rp 399ribu"
+     ],
+     [
+      "1000 Credits",
+      "Rp 12,999juta"
+     ],
+     [
+      "250 Credits",
+      "Rp 3,999juta"
+     ],
+     [
+      "100 Credits",
+      "Rp 1,799juta"
+     ],
+     [
+      "20 Credits",
+      "Rp 399ribu"
+     ],
+     [
+      "Usage Credits (500)",
+      "Rp 6,999juta"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "₹ 1,999"
+     ],
+     [
+      "Claude Max - Monthly",
+      "₹ 12,900"
+     ],
+     [
+      "Claude Pro - Annual",
+      "₹ 19,900"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "₹ 24,900"
+     ],
+     [
+      "Usage Credits (20)",
+      "₹ 1,999"
+     ],
+     [
+      "Usage Credits (50)",
+      "₹ 4,999"
+     ],
+     [
+      "Usage Credits (250)",
+      "₹ 19,900"
+     ],
+     [
+      "1000 Credits",
+      "₹ 69,900"
+     ],
+     [
+      "250 Credits",
+      "₹ 19,900"
+     ],
+     [
+      "100 Credits",
+      "₹ 9,900"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "₱ 1,290.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "₱ 7,990.00"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "₱ 14,990.00"
+     ],
+     [
+      "Claude Pro - Annual",
+      "₱ 12,990.00"
+     ],
+     [
+      "Usage Credits (20)",
+      "₱ 1,290.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "₱ 2,990.00"
+     ],
+     [
+      "1000 Credits",
+      "₱ 44,990.00"
+     ],
+     [
+      "250 Credits",
+      "₱ 12,990.00"
+     ],
+     [
+      "100 Credits",
+      "₱ 5,990.00"
+     ],
+     [
+      "20 Credits",
+      "₱ 1,290.00"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Claude Pro - Monthly",
+      "$30.00"
+     ],
+     [
+      "Claude Max - Monthly",
+      "$199.99"
+     ],
+     [
+      "Claude Ultra - Monthly",
+      "$399.99"
+     ],
+     [
+      "Claude Pro - Annual",
+      "$349.99"
+     ],
+     [
+      "Usage Credits (20)",
+      "$30.00"
+     ],
+     [
+      "Usage Credits (100)",
+      "$150.00"
+     ],
+     [
+      "Usage Credits (250)",
+      "$300.00"
+     ],
+     [
+      "Usage Credits (50)",
+      "$69.00"
+     ],
+     [
+      "Usage Credits (1000)",
+      "$1,000.00"
+     ],
+     [
+      "1000 Credits",
+      "$1,000.00"
+     ]
+    ]
+   }
+  },
+  "gemini": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "$19.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$4.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$19.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$19.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$19.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$4.99"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "$199.99"
+     ],
+     [
+      "100 GB",
+      "$1.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$19.99"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "$199.99"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "R$ 96,90"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "R$ 24,99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "R$ 24,99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "R$ 24,99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "R$ 96,90"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "R$ 96,90"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "R$ 96,90"
+     ],
+     [
+      "100 GB",
+      "R$ 9,99"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "R$ 49,99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "R$ 24,99"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "$26.99"
+     ],
+     [
+      "Google AI Plus (200GB)",
+      "$6.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$26.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$26.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$26.99"
+     ],
+     [
+      "Google AI Plus (200GB)",
+      "$6.99"
+     ],
+     [
+      "100 GB",
+      "$2.79"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "$279.99"
+     ],
+     [
+      "Google AI Plus (200GB)",
+      "$6.99"
+     ],
+     [
+      "Google AI Plus (200GB)",
+      "$69.99"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "£18.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "£4.49"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "£18.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "£18.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "£18.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "£4.49"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "£189.99"
+     ],
+     [
+      "100 GB",
+      "£1.79"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "£18.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "£4.49"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "219,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "9,99 €"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Plus (400 GB)",
+      "USD 4.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "USD 19.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "USD 4.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "USD 4.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "USD 19.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "USD 19.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "USD 19.99"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "USD 9.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "USD 4.99"
+     ],
+     [
+      "100 GB",
+      "USD 1.99"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "CHF 17.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "CHF 5.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "CHF 17.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "CHF 17.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "CHF 17.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "CHF 5.00"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "CHF 170.00"
+     ],
+     [
+      "100 GB",
+      "CHF 2.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "CHF 50.00"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "CHF 170.00"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Plus (400 GB)",
+      "$99.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$395.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$99.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$99.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$395.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$395.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$395.00"
+     ],
+     [
+      "100 GB",
+      "$39.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$99.00"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "$3,949.00"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "169,00 kr"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "40,00 kr"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "40,00 kr"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "40,00 kr"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "169,00 kr"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "169,00 kr"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "169,00 kr"
+     ],
+     [
+      "100 GB",
+      "17,00 kr"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "40,00 kr"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "400,00 kr"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "EGP 1,099.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "EGP 279.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "EGP 279.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "EGP 279.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "EGP 1,099.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "EGP 1,099.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "EGP 1,099.99"
+     ],
+     [
+      "100 GB",
+      "EGP 94.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "EGP 279.99"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "EGP 559.99"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "9,99 €"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "21,99 €"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "4,99 €"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "Rs 5,600.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rs 1,400.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rs 1,400.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rs 1,400.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "Rs 5,600.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "Rs 5,600.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "Rs 5,600.00"
+     ],
+     [
+      "100 GB",
+      "Rs 550.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rs 1,400.00"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "Rs 2,800.00"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Plus (400 GB)",
+      "₺249,99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₺999,99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₺249,99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₺249,99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₺999,99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₺999,99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₺999,99"
+     ],
+     [
+      "Google AI Plus (2 TB)",
+      "₺499,99"
+     ],
+     [
+      "Google AI Ultra (20 TB)",
+      "₺4.999,99"
+     ],
+     [
+      "100 GB",
+      "₺84,99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "₦ 28,500.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₦ 7,700.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₦ 7,700.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₦ 7,700.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₦ 28,500.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₦ 28,500.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₦ 28,500.00"
+     ],
+     [
+      "100 GB",
+      "₦ 2,950.00"
+     ],
+     [
+      "200 GB",
+      "₦ 4,400.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₦ 7,700.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "¥2,900"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "¥720"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "¥2,900"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "¥2,900"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "¥2,900"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "¥720"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "¥720"
+     ],
+     [
+      "100 GB",
+      "¥290"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "¥32,000"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "¥7,200"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "Rp 359ribu"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rp 91ribu"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rp 91ribu"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rp 91ribu"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "Rp 359ribu"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "Rp 359ribu"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "Rp 359ribu"
+     ],
+     [
+      "100 GB",
+      "Rp 32ribu"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "Rp 91ribu"
+     ],
+     [
+      "30 GB",
+      "Rp 14.500"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "￦29,000"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "￦7,500"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "￦29,000"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "￦29,000"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "￦7,500"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "￦29,000"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "￦75,000"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "￦290,000"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "￦29,000"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "￦300,000"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "₱ 1,300.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₱ 320.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₱ 320.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₱ 320.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₱ 1,300.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₱ 1,300.00"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₱ 1,300.00"
+     ],
+     [
+      "100 GB",
+      "₱ 119.00"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₱ 320.00"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "₱ 11,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "₹ 1,950"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₹ 479"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₹ 1,950"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₹ 479"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₹ 1,950"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "₹ 1,950"
+     ],
+     [
+      "30 GB",
+      "₹ 59"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₹ 479"
+     ],
+     [
+      "100 GB",
+      "₹ 149"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "₹ 4,800"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Google AI Pro (5 TB)",
+      "$32.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$7.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$32.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$32.99"
+     ],
+     [
+      "Google AI Pro (5 TB)",
+      "$32.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$7.99"
+     ],
+     [
+      "100 GB",
+      "$2.99"
+     ],
+     [
+      "Google AI Ultra (30 TB)",
+      "$329.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$79.99"
+     ],
+     [
+      "Google AI Plus (400 GB)",
+      "$7.99"
+     ]
+    ]
+   }
+  },
+  "grok": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "$30.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "$5.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "$20.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "$10.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "$300.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "$100.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "$50.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "$100.00"
+     ],
+     [
+      "SuperGrok",
+      "$30.00"
+     ],
+     [
+      "SuperGrok",
+      "$300.00"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "$40.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "$7.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "$25.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "$14.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "$70.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "$129.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "$400.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "$129.00"
+     ],
+     [
+      "SuperGrok",
+      "$40.00"
+     ],
+     [
+      "SuperGrok",
+      "$400.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "R$ 149,90"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "R$ 29,90"
+     ],
+     [
+      "SuperGrok Lite",
+      "R$ 59,90"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "R$ 129,90"
+     ],
+     [
+      "SuperGrok",
+      "R$ 149,90"
+     ],
+     [
+      "SuperGrok Heavy",
+      "R$ 1.999,90"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "R$ 299,90"
+     ],
+     [
+      "SuperGrok Plus",
+      "R$ 599,90"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "R$ 599,90"
+     ],
+     [
+      "SuperGrok",
+      "R$ 1.499,90"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "$599.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "$99.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "$399.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "$199.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "$999.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "$5,999.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "$1,999.00"
+     ],
+     [
+      "SuperGrok",
+      "$599.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "$1,999.00"
+     ],
+     [
+      "SuperGrok",
+      "$5,999.00"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "USD 30.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "USD 5.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "USD 20.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "USD 10.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "USD 50.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "USD 300.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "USD 100.00"
+     ],
+     [
+      "SuperGrok",
+      "USD 30.00"
+     ],
+     [
+      "SuperGrok",
+      "USD 300.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "USD 100.00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "£30.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "£5.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "£20.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "£10.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "£50.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "£100.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "£300.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "£100.00"
+     ],
+     [
+      "SuperGrok",
+      "£30.00"
+     ],
+     [
+      "SuperGrok",
+      "£300.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "35,00 €"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "6,00 €"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "22,00 €"
+     ],
+     [
+      "SuperGrok Lite",
+      "10,00 €"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "60,00 €"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "100,00 €"
+     ],
+     [
+      "SuperGrok Heavy",
+      "349,00 €"
+     ],
+     [
+      "SuperGrok Plus",
+      "100,00 €"
+     ],
+     [
+      "SuperGrok",
+      "35,00 €"
+     ],
+     [
+      "SuperGrok",
+      "349,00 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "35,00 €"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "6,00 €"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "22,00 €"
+     ],
+     [
+      "SuperGrok Lite",
+      "10,00 €"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "60,00 €"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "100,00 €"
+     ],
+     [
+      "SuperGrok Heavy",
+      "349,00 €"
+     ],
+     [
+      "SuperGrok Plus",
+      "100,00 €"
+     ],
+     [
+      "SuperGrok",
+      "35,00 €"
+     ],
+     [
+      "SuperGrok",
+      "349,00 €"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "CHF 30.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "CHF 4.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "CHF 18.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "CHF 9.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "CHF 40.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "CHF 90.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "CHF 300.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "CHF 90.00"
+     ],
+     [
+      "SuperGrok",
+      "CHF 30.00"
+     ],
+     [
+      "SuperGrok",
+      "CHF 300.00"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "₺1.299,99"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "₺299,99"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "₺1.299,99"
+     ],
+     [
+      "SuperGrok Lite",
+      "₺499,99"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "₺2.999,99"
+     ],
+     [
+      "SuperGrok Heavy",
+      "₺12.999,99"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "₺5.999,99"
+     ],
+     [
+      "SuperGrok",
+      "₺1.299,99"
+     ],
+     [
+      "SuperGrok Plus",
+      "₺4.999,99"
+     ],
+     [
+      "SuperGrok",
+      "₺12.999,99"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "249,00 kr"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "39,00 kr"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "179,00 kr"
+     ],
+     [
+      "SuperGrok Lite",
+      "89,00 kr"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "399,00 kr"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "899,00 kr"
+     ],
+     [
+      "SuperGrok Heavy",
+      "2.499,00 kr"
+     ],
+     [
+      "SuperGrok Plus",
+      "899,00 kr"
+     ],
+     [
+      "SuperGrok",
+      "249,00 kr"
+     ],
+     [
+      "SuperGrok",
+      "2.499,00 kr"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "EGP 1,499.99"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "EGP 299.99"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "EGP 1,199.99"
+     ],
+     [
+      "SuperGrok Lite",
+      "EGP 499.99"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "EGP 2,999.99"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "EGP 5,999.99"
+     ],
+     [
+      "SuperGrok Heavy",
+      "EGP 14,999.99"
+     ],
+     [
+      "SuperGrok Plus",
+      "EGP 4,999.99"
+     ],
+     [
+      "SuperGrok",
+      "EGP 1,499.99"
+     ],
+     [
+      "SuperGrok Lite",
+      "EGP 4,999.99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "₦ 49,900.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "₦ 7,900.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "₦ 14,900.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "₦ 29,900.00"
+     ],
+     [
+      "SuperGrok",
+      "₦ 49,900.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "₦ 149,900.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "₦ 499,900.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "₦ 79,900.00"
+     ],
+     [
+      "SuperGrok",
+      "₦ 499,900.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "₦ 149,900.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "Rs 7,900.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "Rs 1,300.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "Rs 4,900.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "Rs 2,900.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "Rs 12,900.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "Rs 24,900.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "Rs 79,900.00"
+     ],
+     [
+      "SuperGrok",
+      "Rs 7,900.00"
+     ],
+     [
+      "SuperGrok",
+      "Rs 79,900.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "Rs 24,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "₹ 2,900"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "₹ 499"
+     ],
+     [
+      "SuperGrok",
+      "₹ 2,900"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "₹ 1,999"
+     ],
+     [
+      "SuperGrok",
+      "₹ 29,000"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "₹ 4,999"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "₹ 9,900"
+     ],
+     [
+      "SuperGrok Plus",
+      "₹ 9,900"
+     ],
+     [
+      "SuperGrok Heavy",
+      "₹ 29,900"
+     ],
+     [
+      "SuperGrok Plus",
+      "₹ 99,900"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "Rp 499ribu"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "Rp 99ribu"
+     ],
+     [
+      "SuperGrok Lite",
+      "Rp 169ribu"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "Rp 399ribu"
+     ],
+     [
+      "SuperGrok Heavy",
+      "Rp 4,999juta"
+     ],
+     [
+      "SuperGrok Plus",
+      "Rp 1,699juta"
+     ],
+     [
+      "SuperGrok",
+      "Rp 499ribu"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "Rp 999ribu"
+     ],
+     [
+      "SuperGrok",
+      "Rp 4,999juta"
+     ],
+     [
+      "SuperGrok Lite",
+      "Rp 1,699juta"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "₱ 1,790.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "₱ 299.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "₱ 599.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "₱ 1,290.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "₱ 14,990.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "₱ 5,990.00"
+     ],
+     [
+      "SuperGrok",
+      "₱ 1,790.00"
+     ],
+     [
+      "SuperGrok",
+      "₱ 14,990.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "₱ 2,990.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "₱ 5,990.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Extra Usage Credits 5 USD",
+      "¥800"
+     ],
+     [
+      "SuperGrok",
+      "¥5,000"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "¥3,000"
+     ],
+     [
+      "SuperGrok Lite",
+      "¥1,500"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "¥8,000"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "¥15,000"
+     ],
+     [
+      "SuperGrok Plus",
+      "¥15,000"
+     ],
+     [
+      "SuperGrok Heavy",
+      "¥50,000"
+     ],
+     [
+      "SuperGrok",
+      "¥5,000"
+     ],
+     [
+      "SuperGrok",
+      "¥50,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "￦44,000"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "￦7,700"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "￦33,000"
+     ],
+     [
+      "SuperGrok Lite",
+      "￦14,000"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "￦77,000"
+     ],
+     [
+      "SuperGrok Heavy",
+      "￦449,000"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "￦149,000"
+     ],
+     [
+      "SuperGrok Plus",
+      "￦149,000"
+     ],
+     [
+      "SuperGrok",
+      "￦44,000"
+     ],
+     [
+      "SuperGrok",
+      "￦449,000"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "SuperGrok",
+      "$50.00"
+     ],
+     [
+      "Extra Usage Credits 5 USD",
+      "$8.00"
+     ],
+     [
+      "Extra Usage Credits 20 USD",
+      "$30.00"
+     ],
+     [
+      "SuperGrok Lite",
+      "$15.00"
+     ],
+     [
+      "Extra Usage Credits 50 USD",
+      "$80.00"
+     ],
+     [
+      "Extra Usage Credits 100 USD",
+      "$150.00"
+     ],
+     [
+      "SuperGrok Heavy",
+      "$500.00"
+     ],
+     [
+      "SuperGrok Plus",
+      "$150.00"
+     ],
+     [
+      "SuperGrok",
+      "$50.00"
+     ],
+     [
+      "SuperGrok",
+      "$500.00"
+     ]
+    ]
+   }
+  },
+  "github-copilot": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "$3.99"
+     ],
+     [
+      "Copilot Pro",
+      "$10.00"
+     ],
+     [
+      "Copilot Pro+",
+      "$39.99"
+     ],
+     [
+      "Copilot Max",
+      "$99.00"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "$5.49"
+     ],
+     [
+      "Copilot Pro",
+      "$14.00"
+     ],
+     [
+      "Copilot Pro+",
+      "$49.99"
+     ],
+     [
+      "Copilot Max",
+      "$129.00"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "$79.00"
+     ],
+     [
+      "Copilot Pro",
+      "$199.00"
+     ],
+     [
+      "Copilot Pro+",
+      "$899.00"
+     ],
+     [
+      "Copilot Max",
+      "$1,999.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "R$ 16,90"
+     ],
+     [
+      "Copilot Pro",
+      "R$ 49,90"
+     ],
+     [
+      "Copilot Pro+",
+      "R$ 199,90"
+     ],
+     [
+      "Copilot Max",
+      "R$ 599,90"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "USD 3.99"
+     ],
+     [
+      "Copilot Pro",
+      "USD 10.00"
+     ],
+     [
+      "Copilot Pro+",
+      "USD 39.99"
+     ],
+     [
+      "Copilot Max",
+      "USD 99.00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "£3.99"
+     ],
+     [
+      "Copilot Pro",
+      "£10.00"
+     ],
+     [
+      "Copilot Pro+",
+      "£39.99"
+     ],
+     [
+      "Copilot Max",
+      "£99.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "4,49 €"
+     ],
+     [
+      "Copilot Pro",
+      "10,00 €"
+     ],
+     [
+      "Copilot Pro+",
+      "44,99 €"
+     ],
+     [
+      "Copilot Max",
+      "99,00 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "4,49 €"
+     ],
+     [
+      "Copilot Pro",
+      "10,00 €"
+     ],
+     [
+      "Copilot Pro+",
+      "44,99 €"
+     ],
+     [
+      "Copilot Max",
+      "99,00 €"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "CHF 4.50"
+     ],
+     [
+      "Copilot Pro",
+      "CHF 10.00"
+     ],
+     [
+      "Copilot Pro+",
+      "CHF 40.00"
+     ],
+     [
+      "Copilot Max",
+      "CHF 100.00"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "35,00 kr"
+     ],
+     [
+      "Copilot Pro",
+      "89,00 kr"
+     ],
+     [
+      "Copilot Pro+",
+      "349,00 kr"
+     ],
+     [
+      "Copilot Max",
+      "899,00 kr"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "₺26,99"
+     ],
+     [
+      "Copilot Pro",
+      "₺299,99"
+     ],
+     [
+      "Copilot Pro+",
+      "₺1.799,99"
+     ],
+     [
+      "Copilot Max",
+      "₺3.999,99"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Copilot Pro",
+      "EGP 349.99"
+     ],
+     [
+      "GitHub Pro",
+      "EGP 64.99"
+     ],
+     [
+      "Copilot Pro+",
+      "EGP 1,999.99"
+     ],
+     [
+      "Copilot Max",
+      "EGP 4,999.99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Copilot Pro",
+      "₦ 7,900.00"
+     ],
+     [
+      "GitHub Pro",
+      "₦ 1,400.00"
+     ],
+     [
+      "Copilot Pro+",
+      "₦ 69,900.00"
+     ],
+     [
+      "Copilot Max",
+      "₦ 149,900.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "Rs 620.00"
+     ],
+     [
+      "Copilot Pro",
+      "Rs 2,900.00"
+     ],
+     [
+      "Copilot Pro+",
+      "Rs 9,900.00"
+     ],
+     [
+      "Copilot Max",
+      "Rs 24,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Copilot Pro",
+      "₹ 999"
+     ],
+     [
+      "GitHub Pro",
+      "₹ 349"
+     ],
+     [
+      "Copilot Pro+",
+      "₹ 3,999"
+     ],
+     [
+      "Copilot Max",
+      "₹ 9,900"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Copilot Pro",
+      "Rp 169ribu"
+     ],
+     [
+      "GitHub Pro",
+      "Rp 55ribu"
+     ],
+     [
+      "Copilot Pro+",
+      "Rp 699ribu"
+     ],
+     [
+      "Copilot Max",
+      "Rp 1,699juta"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Copilot Pro",
+      "₱ 499.00"
+     ],
+     [
+      "GitHub Pro",
+      "₱ 209.00"
+     ],
+     [
+      "Copilot Pro+",
+      "₱ 2,290.00"
+     ],
+     [
+      "Copilot Max",
+      "₱ 5,990.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "¥450"
+     ],
+     [
+      "Copilot Pro",
+      "¥1,500"
+     ],
+     [
+      "Copilot Pro+",
+      "¥6,000"
+     ],
+     [
+      "Copilot Max",
+      "¥15,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "￦5,500"
+     ],
+     [
+      "Copilot Pro",
+      "￦14,000"
+     ],
+     [
+      "Copilot Pro+",
+      "￦55,000"
+     ],
+     [
+      "Copilot Max",
+      "￦129,000"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "GitHub Pro",
+      "$6.49"
+     ],
+     [
+      "Copilot Pro",
+      "$15.00"
+     ],
+     [
+      "Copilot Pro+",
+      "$59.99"
+     ],
+     [
+      "Copilot Max",
+      "$149.00"
+     ]
+    ]
+   }
+  },
+  "perplexity": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "$20.00"
+     ],
+     [
+      "500 Credits",
+      "$5.00"
+     ],
+     [
+      "1,000 Credits",
+      "$10.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$20.00"
+     ],
+     [
+      "2,500 Credits",
+      "$25.00"
+     ],
+     [
+      "Perplexity Max",
+      "$200.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$200.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$20.00"
+     ],
+     [
+      "5,000 Credits",
+      "$50.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$200.00"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "$25.00"
+     ],
+     [
+      "500 Credits",
+      "$7.00"
+     ],
+     [
+      "1,000 Credits",
+      "$14.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$25.00"
+     ],
+     [
+      "2,500 Credits",
+      "$35.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$249.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$25.00"
+     ],
+     [
+      "Perplexity Max",
+      "$249.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$249.00"
+     ],
+     [
+      "10,000 Credits",
+      "$129.00"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "$399.00"
+     ],
+     [
+      "500 Credits",
+      "$99.00"
+     ],
+     [
+      "1,000 Credits",
+      "$199.00"
+     ],
+     [
+      "2,500 Credits",
+      "$499.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$3,999.00"
+     ],
+     [
+      "Perplexity Max",
+      "$3,999.00"
+     ],
+     [
+      "5,000 Credits",
+      "$999.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$399.00"
+     ],
+     [
+      "10,000 Credits",
+      "$1,999.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$399.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "R$ 129,90"
+     ],
+     [
+      "500 Credits",
+      "R$ 29,90"
+     ],
+     [
+      "1,000 Credits",
+      "R$ 59,90"
+     ],
+     [
+      "2,500 Credits",
+      "R$ 149,90"
+     ],
+     [
+      "Perplexity Max",
+      "R$ 1.299,90"
+     ],
+     [
+      "Perplexity Pro",
+      "R$ 1.299,90"
+     ],
+     [
+      "5,000 Credits",
+      "R$ 299,90"
+     ],
+     [
+      "25,000 Credits",
+      "R$ 1.499,90"
+     ],
+     [
+      "10,000 Credits",
+      "R$ 599,90"
+     ],
+     [
+      "Perplexity Pro",
+      "R$ 99,90"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "£20.00"
+     ],
+     [
+      "500 Credits",
+      "£5.00"
+     ],
+     [
+      "1,000 Credits",
+      "£10.00"
+     ],
+     [
+      "2,500 Credits",
+      "£25.00"
+     ],
+     [
+      "Perplexity Pro",
+      "£20.00"
+     ],
+     [
+      "Perplexity Max",
+      "£200.00"
+     ],
+     [
+      "5,000 Credits",
+      "£50.00"
+     ],
+     [
+      "Perplexity Pro",
+      "£200.00"
+     ],
+     [
+      "Perplexity Pro",
+      "£200.00"
+     ],
+     [
+      "10,000 Credits",
+      "£100.00"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "USD 20.00"
+     ],
+     [
+      "500 Credits",
+      "USD 5.00"
+     ],
+     [
+      "1,000 Credits",
+      "USD 10.00"
+     ],
+     [
+      "Perplexity Max",
+      "USD 200.00"
+     ],
+     [
+      "Perplexity Pro",
+      "USD 200.00"
+     ],
+     [
+      "2,500 Credits",
+      "USD 25.00"
+     ],
+     [
+      "5,000 Credits",
+      "USD 50.00"
+     ],
+     [
+      "Perplexity Pro",
+      "USD 20.00"
+     ],
+     [
+      "Perplexity Pro",
+      "USD 200.00"
+     ],
+     [
+      "Perplexity Pro",
+      "USD 20.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "22,00 €"
+     ],
+     [
+      "1,000 Credits",
+      "10,00 €"
+     ],
+     [
+      "500 Credits",
+      "6,00 €"
+     ],
+     [
+      "2,500 Credits",
+      "29,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "229,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "22,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "22,00 €"
+     ],
+     [
+      "Perplexity Max",
+      "229,00 €"
+     ],
+     [
+      "10,000 Credits",
+      "100,00 €"
+     ],
+     [
+      "5,000 Credits",
+      "60,00 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "22,00 €"
+     ],
+     [
+      "1,000 Credits",
+      "10,00 €"
+     ],
+     [
+      "500 Credits",
+      "6,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "229,00 €"
+     ],
+     [
+      "2,500 Credits",
+      "29,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "22,00 €"
+     ],
+     [
+      "10,000 Credits",
+      "100,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "22,00 €"
+     ],
+     [
+      "Perplexity Max",
+      "229,00 €"
+     ],
+     [
+      "Perplexity Pro",
+      "229,00 €"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "179,00 kr"
+     ],
+     [
+      "500 Credits",
+      "39,00 kr"
+     ],
+     [
+      "1,000 Credits",
+      "89,00 kr"
+     ],
+     [
+      "Perplexity Pro",
+      "179,00 kr"
+     ],
+     [
+      "2,500 Credits",
+      "199,00 kr"
+     ],
+     [
+      "Perplexity Pro",
+      "179,00 kr"
+     ],
+     [
+      "Perplexity Max",
+      "1.799,00 kr"
+     ],
+     [
+      "Perplexity Pro",
+      "1.799,00 kr"
+     ],
+     [
+      "Perplexity Pro",
+      "1.799,00 kr"
+     ],
+     [
+      "5,000 Credits",
+      "399,00 kr"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "EGP 999.99"
+     ],
+     [
+      "500 Credits",
+      "EGP 299.99"
+     ],
+     [
+      "1,000 Credits",
+      "EGP 599.99"
+     ],
+     [
+      "Perplexity Max",
+      "EGP 9,999.99"
+     ],
+     [
+      "10,000 Credits",
+      "EGP 5,999.99"
+     ],
+     [
+      "Perplexity Pro",
+      "EGP 9,999.99"
+     ],
+     [
+      "2,500 Credits",
+      "EGP 1,499.99"
+     ],
+     [
+      "Perplexity Pro",
+      "EGP 999.99"
+     ],
+     [
+      "5,000 Credits",
+      "EGP 2,999.99"
+     ],
+     [
+      "Perplexity Pro",
+      "EGP 999.99"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "CHF 18.00"
+     ],
+     [
+      "500 Credits",
+      "CHF 4.00"
+     ],
+     [
+      "Perplexity Pro",
+      "CHF 180.00"
+     ],
+     [
+      "2,500 Credits",
+      "CHF 20.00"
+     ],
+     [
+      "1,000 Credits",
+      "CHF 9.00"
+     ],
+     [
+      "Perplexity Max",
+      "CHF 180.00"
+     ],
+     [
+      "5,000 Credits",
+      "CHF 40.00"
+     ],
+     [
+      "Perplexity Pro",
+      "CHF 20.00"
+     ],
+     [
+      "10,000 Credits",
+      "CHF 90.00"
+     ],
+     [
+      "Perplexity Pro",
+      "CHF 20.00"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "₺999,99"
+     ],
+     [
+      "500 Credits",
+      "₺299,99"
+     ],
+     [
+      "1,000 Credits",
+      "₺599,99"
+     ],
+     [
+      "Perplexity Pro",
+      "₺999,99"
+     ],
+     [
+      "2,500 Credits",
+      "₺1.499,99"
+     ],
+     [
+      "5,000 Credits",
+      "₺2.999,99"
+     ],
+     [
+      "Perplexity Max",
+      "₺9.999,99"
+     ],
+     [
+      "Perplexity Pro",
+      "₺9.999,99"
+     ],
+     [
+      "Perplexity Pro",
+      "₺9.999,99"
+     ],
+     [
+      "25,000 Credits",
+      "₺14.999,99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "₦ 29,900.00"
+     ],
+     [
+      "500 Credits",
+      "₦ 7,900.00"
+     ],
+     [
+      "1,000 Credits",
+      "₦ 14,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₦ 299,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₦ 299,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₦ 29,900.00"
+     ],
+     [
+      "Perplexity Max",
+      "₦ 299,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₦ 29,900.00"
+     ],
+     [
+      "2,500 Credits",
+      "₦ 39,900.00"
+     ],
+     [
+      "5,000 Credits",
+      "₦ 79,900.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "Rs 4,900.00"
+     ],
+     [
+      "500 Credits",
+      "Rs 1,300.00"
+     ],
+     [
+      "Perplexity Pro",
+      "Rs 49,900.00"
+     ],
+     [
+      "Perplexity Max",
+      "Rs 49,900.00"
+     ],
+     [
+      "1,000 Credits",
+      "Rs 2,900.00"
+     ],
+     [
+      "2,500 Credits",
+      "Rs 6,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "Rs 4,900.00"
+     ],
+     [
+      "25,000 Credits",
+      "Rs 69,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "Rs 4,900.00"
+     ],
+     [
+      "Perplexity Pro",
+      "Rs 4,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "₹ 1,999"
+     ],
+     [
+      "500 Credits",
+      "₹ 499"
+     ],
+     [
+      "1,000 Credits",
+      "₹ 999"
+     ],
+     [
+      "2,500 Credits",
+      "₹ 2,499"
+     ],
+     [
+      "Perplexity Pro",
+      "₹ 1,999"
+     ],
+     [
+      "Perplexity Pro",
+      "₹ 19,900"
+     ],
+     [
+      "5,000 Credits",
+      "₹ 4,999"
+     ],
+     [
+      "Perplexity Pro",
+      "₹ 1,999"
+     ],
+     [
+      "Perplexity Max",
+      "₹ 19,900"
+     ],
+     [
+      "10,000 Credits",
+      "₹ 9,900"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "Rp 349ribu"
+     ],
+     [
+      "500 Credits",
+      "Rp 99ribu"
+     ],
+     [
+      "1,000 Credits",
+      "Rp 199ribu"
+     ],
+     [
+      "Perplexity Pro",
+      "Rp 3,499juta"
+     ],
+     [
+      "2,500 Credits",
+      "Rp 499ribu"
+     ],
+     [
+      "Perplexity Pro",
+      "Rp 349ribu"
+     ],
+     [
+      "Perplexity Max",
+      "Rp 3,499juta"
+     ],
+     [
+      "Perplexity Pro",
+      "Rp 3,499juta"
+     ],
+     [
+      "5,000 Credits",
+      "Rp 999ribu"
+     ],
+     [
+      "10,000 Credits",
+      "Rp 1,999juta"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "₱ 1,290.00"
+     ],
+     [
+      "500 Credits",
+      "₱ 299.00"
+     ],
+     [
+      "1,000 Credits",
+      "₱ 599.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₱ 12,990.00"
+     ],
+     [
+      "2,500 Credits",
+      "₱ 1,490.00"
+     ],
+     [
+      "Perplexity Max",
+      "₱ 12,990.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₱ 999.00"
+     ],
+     [
+      "5,000 Credits",
+      "₱ 2,990.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₱ 12,990.00"
+     ],
+     [
+      "Perplexity Pro",
+      "₱ 999.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "¥3,000"
+     ],
+     [
+      "500 Credits",
+      "¥800"
+     ],
+     [
+      "1,000 Credits",
+      "¥1,500"
+     ],
+     [
+      "Perplexity Pro",
+      "¥30,000"
+     ],
+     [
+      "Perplexity Pro",
+      "¥3,000"
+     ],
+     [
+      "2,500 Credits",
+      "¥4,000"
+     ],
+     [
+      "Perplexity Max",
+      "¥30,000"
+     ],
+     [
+      "Perplexity Pro",
+      "¥30,000"
+     ],
+     [
+      "Perplexity Pro",
+      "¥3,000"
+     ],
+     [
+      "Perplexity Pro",
+      "¥3,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "￦33,000"
+     ],
+     [
+      "500 Credits",
+      "￦7,700"
+     ],
+     [
+      "1,000 Credits",
+      "￦17,000"
+     ],
+     [
+      "Perplexity Pro",
+      "￦349,000"
+     ],
+     [
+      "Perplexity Pro",
+      "￦29,000"
+     ],
+     [
+      "Perplexity Pro",
+      "￦299,000"
+     ],
+     [
+      "Perplexity Pro",
+      "￦29,000"
+     ],
+     [
+      "Perplexity Max",
+      "￦349,000"
+     ],
+     [
+      "Perplexity Pro",
+      "￦29,000"
+     ],
+     [
+      "2,500 Credits",
+      "￦44,000"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Perplexity Pro",
+      "$30.00"
+     ],
+     [
+      "500 Credits",
+      "$8.00"
+     ],
+     [
+      "1,000 Credits",
+      "$15.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$30.00"
+     ],
+     [
+      "2,500 Credits",
+      "$39.00"
+     ],
+     [
+      "Perplexity Max",
+      "$300.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$300.00"
+     ],
+     [
+      "10,000 Credits",
+      "$150.00"
+     ],
+     [
+      "5,000 Credits",
+      "$80.00"
+     ],
+     [
+      "Perplexity Pro",
+      "$300.00"
+     ]
+    ]
+   }
+  },
+  "kimi": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "$19.00"
+     ],
+     [
+      "Plus",
+      "$19.00"
+     ],
+     [
+      "Allegretto",
+      "$39.00"
+     ],
+     [
+      "Pro",
+      "$39.00"
+     ],
+     [
+      "Allegro",
+      "$99.00"
+     ],
+     [
+      "Vivace",
+      "$199.00"
+     ],
+     [
+      "Max",
+      "$99.00"
+     ],
+     [
+      "Ultra",
+      "$199.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "$180.99"
+     ],
+     [
+      "Plus Annual Pass",
+      "$180.99"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "$25.00"
+     ],
+     [
+      "Plus",
+      "$25.00"
+     ],
+     [
+      "Allegretto",
+      "$49.00"
+     ],
+     [
+      "Pro",
+      "$49.00"
+     ],
+     [
+      "Allegro",
+      "$129.00"
+     ],
+     [
+      "Vivace",
+      "$249.00"
+     ],
+     [
+      "Max",
+      "$129.00"
+     ],
+     [
+      "Ultra",
+      "$249.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "$249.99"
+     ],
+     [
+      "Plus Annual Pass",
+      "$249.99"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "R$ 119,90"
+     ],
+     [
+      "Plus",
+      "R$ 119,90"
+     ],
+     [
+      "Allegretto",
+      "R$ 249,90"
+     ],
+     [
+      "Pro",
+      "R$ 249,90"
+     ],
+     [
+      "Allegro",
+      "R$ 599,90"
+     ],
+     [
+      "Vivace",
+      "R$ 1.299,90"
+     ],
+     [
+      "Max",
+      "R$ 599,90"
+     ],
+     [
+      "Moderato Annual Pass",
+      "R$ 1.199,90"
+     ],
+     [
+      "Allegro Annual Pass",
+      "R$ 5.999,90"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "R$ 2.499,90"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "USD 19.00"
+     ],
+     [
+      "Plus",
+      "USD 19.00"
+     ],
+     [
+      "Allegretto",
+      "USD 39.00"
+     ],
+     [
+      "Allegro",
+      "USD 99.00"
+     ],
+     [
+      "Vivace",
+      "USD 199.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "USD 180.99"
+     ],
+     [
+      "Ultra Annual Pass",
+      "USD 1,999.00"
+     ],
+     [
+      "Ultra",
+      "USD 199.00"
+     ],
+     [
+      "Max Annual Pass",
+      "USD 949.00"
+     ],
+     [
+      "Max",
+      "USD 99.00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "£19.00"
+     ],
+     [
+      "Plus",
+      "£19.00"
+     ],
+     [
+      "Allegretto",
+      "£39.00"
+     ],
+     [
+      "Pro",
+      "£39.00"
+     ],
+     [
+      "Allegro",
+      "£99.00"
+     ],
+     [
+      "Vivace",
+      "£199.00"
+     ],
+     [
+      "Max",
+      "£99.00"
+     ],
+     [
+      "Ultra",
+      "£199.00"
+     ],
+     [
+      "Plus Annual Pass",
+      "£179.99"
+     ],
+     [
+      "Moderato Annual Pass",
+      "£179.99"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "$399.00"
+     ],
+     [
+      "Plus",
+      "$399.00"
+     ],
+     [
+      "Allegretto",
+      "$799.00"
+     ],
+     [
+      "Pro",
+      "$799.00"
+     ],
+     [
+      "Max",
+      "$1,999.00"
+     ],
+     [
+      "Vivace",
+      "$3,999.00"
+     ],
+     [
+      "Ultra",
+      "$3,999.00"
+     ],
+     [
+      "Allegro",
+      "$1,999.00"
+     ],
+     [
+      "Plus Annual Pass",
+      "$3,999.00"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "$7,999.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "22,00 €"
+     ],
+     [
+      "Plus",
+      "22,00 €"
+     ],
+     [
+      "Allegretto",
+      "45,00 €"
+     ],
+     [
+      "Pro",
+      "45,00 €"
+     ],
+     [
+      "Allegro",
+      "99,00 €"
+     ],
+     [
+      "Ultra",
+      "229,00 €"
+     ],
+     [
+      "Plus Annual Pass",
+      "199,99 €"
+     ],
+     [
+      "Vivace",
+      "229,00 €"
+     ],
+     [
+      "Max",
+      "99,00 €"
+     ],
+     [
+      "Moderato Annual Pass",
+      "199,99 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "22,00 €"
+     ],
+     [
+      "Plus",
+      "22,00 €"
+     ],
+     [
+      "Allegretto",
+      "45,00 €"
+     ],
+     [
+      "Pro",
+      "45,00 €"
+     ],
+     [
+      "Allegro",
+      "99,00 €"
+     ],
+     [
+      "Ultra",
+      "229,00 €"
+     ],
+     [
+      "Vivace",
+      "229,00 €"
+     ],
+     [
+      "Plus Annual Pass",
+      "199,99 €"
+     ],
+     [
+      "Max",
+      "99,00 €"
+     ],
+     [
+      "Moderato Annual Pass",
+      "199,99 €"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "179,00 kr"
+     ],
+     [
+      "Plus",
+      "179,00 kr"
+     ],
+     [
+      "Pro",
+      "349,00 kr"
+     ],
+     [
+      "Allegretto",
+      "349,00 kr"
+     ],
+     [
+      "Allegro",
+      "899,00 kr"
+     ],
+     [
+      "Moderato Annual Pass",
+      "1.499,00 kr"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "2.999,00 kr"
+     ],
+     [
+      "Ultra Annual Pass",
+      "17.999,00 kr"
+     ],
+     [
+      "Ultra",
+      "1.799,00 kr"
+     ],
+     [
+      "Max Annual Pass",
+      "7.999,00 kr"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "CHF 20.00"
+     ],
+     [
+      "Plus",
+      "CHF 18.00"
+     ],
+     [
+      "Allegretto",
+      "CHF 40.00"
+     ],
+     [
+      "Pro",
+      "CHF 35.00"
+     ],
+     [
+      "Allegro",
+      "CHF 90.00"
+     ],
+     [
+      "Ultra",
+      "CHF 180.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "CHF 150.00"
+     ],
+     [
+      "Vivace",
+      "CHF 200.00"
+     ],
+     [
+      "Max",
+      "CHF 90.00"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "CHF 300.00"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "EGP 999.99"
+     ],
+     [
+      "Plus",
+      "EGP 999.99"
+     ],
+     [
+      "Allegretto",
+      "EGP 1,999.99"
+     ],
+     [
+      "Allegro",
+      "EGP 4,999.99"
+     ],
+     [
+      "Pro",
+      "EGP 1,999.99"
+     ],
+     [
+      "Max",
+      "EGP 4,999.99"
+     ],
+     [
+      "Ultra",
+      "EGP 9,999.99"
+     ],
+     [
+      "Vivace",
+      "EGP 9,999.99"
+     ],
+     [
+      "Moderato Annual Pass",
+      "EGP 9,999.99"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "EGP 19,999.99"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "₺799,99"
+     ],
+     [
+      "Plus",
+      "₺999,99"
+     ],
+     [
+      "Pro",
+      "₺1.999,99"
+     ],
+     [
+      "Allegretto",
+      "₺1.799,99"
+     ],
+     [
+      "Max",
+      "₺4.999,99"
+     ],
+     [
+      "Allegro",
+      "₺4.999,99"
+     ],
+     [
+      "Vivace",
+      "₺8.999,99"
+     ],
+     [
+      "Ultra",
+      "₺9.999,99"
+     ],
+     [
+      "Moderato Annual Pass",
+      "₺7.699,99"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "₺19.999,99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "₦ 29,900.00"
+     ],
+     [
+      "Plus",
+      "₦ 29,900.00"
+     ],
+     [
+      "Allegretto",
+      "₦ 59,900.00"
+     ],
+     [
+      "Pro",
+      "₦ 59,900.00"
+     ],
+     [
+      "Allegro",
+      "₦ 149,900.00"
+     ],
+     [
+      "Max",
+      "₦ 149,900.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "₦ 299,900.00"
+     ],
+     [
+      "Plus Annual Pass",
+      "₦ 299,900.00"
+     ],
+     [
+      "Ultra Annual Pass",
+      "₦ 3,299,000.00"
+     ],
+     [
+      "Ultra",
+      "₦ 299,900.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "Rs 4,900.00"
+     ],
+     [
+      "Allegretto",
+      "Rs 9,900.00"
+     ],
+     [
+      "Plus",
+      "Rs 4,900.00"
+     ],
+     [
+      "Pro",
+      "Rs 9,900.00"
+     ],
+     [
+      "Allegro",
+      "Rs 24,900.00"
+     ],
+     [
+      "Max",
+      "Rs 24,900.00"
+     ],
+     [
+      "Vivace",
+      "Rs 49,900.00"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "Rs 99,900.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "Rs 49,900.00"
+     ],
+     [
+      "Plus Annual Pass",
+      "Rs 49,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "₹ 1,999"
+     ],
+     [
+      "Plus",
+      "₹ 1,999"
+     ],
+     [
+      "Pro",
+      "₹ 3,999"
+     ],
+     [
+      "Allegretto",
+      "₹ 3,999"
+     ],
+     [
+      "Allegro",
+      "₹ 9,900"
+     ],
+     [
+      "Vivace",
+      "₹ 19,900"
+     ],
+     [
+      "Max",
+      "₹ 9,900"
+     ],
+     [
+      "Plus Annual Pass",
+      "₹ 19,900"
+     ],
+     [
+      "Ultra",
+      "₹ 19,900"
+     ],
+     [
+      "Moderato Annual Pass",
+      "₹ 19,900"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "Rp 299ribu"
+     ],
+     [
+      "Plus",
+      "Rp 299ribu"
+     ],
+     [
+      "Allegretto",
+      "Rp 699ribu"
+     ],
+     [
+      "Allegro",
+      "Rp 1,699juta"
+     ],
+     [
+      "Pro",
+      "Rp 699ribu"
+     ],
+     [
+      "Max",
+      "Rp 1,699juta"
+     ],
+     [
+      "Vivace",
+      "Rp 3,499juta"
+     ],
+     [
+      "Plus Annual Pass",
+      "Rp 2,999juta"
+     ],
+     [
+      "Ultra",
+      "Rp 3,499juta"
+     ],
+     [
+      "Moderato Annual Pass",
+      "Rp 2,999juta"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "₱ 1,190.00"
+     ],
+     [
+      "Plus",
+      "₱ 1,190.00"
+     ],
+     [
+      "Allegretto",
+      "₱ 2,490.00"
+     ],
+     [
+      "Pro",
+      "₱ 2,490.00"
+     ],
+     [
+      "Plus Annual Pass",
+      "₱ 9,990.00"
+     ],
+     [
+      "Allegro",
+      "₱ 5,990.00"
+     ],
+     [
+      "Vivace",
+      "₱ 12,990.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "₱ 9,990.00"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "₱ 22,990.00"
+     ],
+     [
+      "Ultra Annual Pass",
+      "₱ 129,900.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Plus",
+      "¥3,000"
+     ],
+     [
+      "Moderato",
+      "¥3,000"
+     ],
+     [
+      "Allegretto",
+      "¥6,000"
+     ],
+     [
+      "Pro",
+      "¥6,000"
+     ],
+     [
+      "Max",
+      "¥15,000"
+     ],
+     [
+      "Vivace",
+      "¥30,000"
+     ],
+     [
+      "Allegro",
+      "¥15,000"
+     ],
+     [
+      "Plus Annual Pass",
+      "¥30,000"
+     ],
+     [
+      "Moderato Annual Pass",
+      "¥30,000"
+     ],
+     [
+      "Ultra",
+      "¥30,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "￦25,000"
+     ],
+     [
+      "Plus",
+      "￦33,000"
+     ],
+     [
+      "Allegretto",
+      "￦55,000"
+     ],
+     [
+      "Pro",
+      "￦66,000"
+     ],
+     [
+      "Allegro",
+      "￦129,000"
+     ],
+     [
+      "Max",
+      "￦149,000"
+     ],
+     [
+      "Ultra",
+      "￦299,000"
+     ],
+     [
+      "Vivace",
+      "￦299,000"
+     ],
+     [
+      "Pro Annual Pass",
+      "￦599,000"
+     ],
+     [
+      "Plus Annual Pass",
+      "￦299,000"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Moderato",
+      "$29.00"
+     ],
+     [
+      "Plus",
+      "$29.00"
+     ],
+     [
+      "Allegretto",
+      "$59.00"
+     ],
+     [
+      "Pro",
+      "$59.00"
+     ],
+     [
+      "Allegro",
+      "$149.00"
+     ],
+     [
+      "Max",
+      "$149.00"
+     ],
+     [
+      "Vivace",
+      "$299.00"
+     ],
+     [
+      "Moderato Annual Pass",
+      "$299.99"
+     ],
+     [
+      "Allegretto Annual Pass",
+      "$599.99"
+     ],
+     [
+      "Plus Annual Pass",
+      "$299.99"
+     ]
+    ]
+   }
+  },
+  "copilot": {
+   "US": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "$9.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$12.99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$19.99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$19.99"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "$1.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$12.99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$9.99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$99.99"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "$199.99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$9.99"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "$11.49"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$14.49"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$26.99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$26.99"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "$1.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$14.49"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$11.49"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$114.99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$11.49"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "$269.99"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "$184.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$225.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$375.00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "$39.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$375.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$225.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$184.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$184.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$1,849.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$2,299.00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "£8.49"
+     ],
+     [
+      "Microsoft 365 Family",
+      "£10.49"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "£18.99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "£18.99"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "£1.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "£10.49"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "£8.49"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "£8.49"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "£84.99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "£18.99"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "USD 6.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "USD 9.49"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "USD 19.99"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "USD 1.99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "USD 19.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "USD 9.49"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "USD 6.99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "USD 69.99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "USD 6.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "USD 99.99"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "10,00 €"
+     ],
+     [
+      "Microsoft 365 Family",
+      "13,00 €"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "22,00 €"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "1,99 €"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "22,00 €"
+     ],
+     [
+      "Microsoft 365 Family",
+      "13,00 €"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "10,00 €"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "99,00 €"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "10,00 €"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "219,00 €"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "R$ 50,90"
+     ],
+     [
+      "Microsoft 365 Family",
+      "R$ 60,00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "R$ 9,90"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "R$ 109,90"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "R$ 109,90"
+     ],
+     [
+      "Microsoft 365 Family",
+      "R$ 60,00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "R$ 60,00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "R$ 59,90"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "R$ 509,00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "R$ 50,90"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "79,00 kr"
+     ],
+     [
+      "Microsoft 365 Family",
+      "100,00 kr"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "169,00 kr"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "169,00 kr"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "9,00 kr"
+     ],
+     [
+      "Microsoft 365 Family",
+      "100,00 kr"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "789,00 kr"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "79,00 kr"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "79,00 kr"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "789,00 kr"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "10,00 €"
+     ],
+     [
+      "Microsoft 365 Family",
+      "13,00 €"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "22,00 €"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "22,00 €"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "1,99 €"
+     ],
+     [
+      "Microsoft 365 Family",
+      "13,00 €"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "99,00 €"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "10,00 €"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "219,00 €"
+     ],
+     [
+      "Microsoft 365 Family",
+      "129,00 €"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04T04:32:47.530Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "CHF 9.95"
+     ],
+     [
+      "Microsoft 365 Family",
+      "CHF 13.95"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "CHF 19.95"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "CHF 19.95"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "CHF 2.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "CHF 99.95"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "CHF 9.95"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "CHF 199.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "CHF 9.95"
+     ],
+     [
+      "Microsoft 365 Family",
+      "CHF 13.95"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04T04:32:49.773Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "₺329,99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₺409,99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₺719,99"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₺719,99"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "₺55,99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₺409,99"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "₺7.199,99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₺329,99"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₺3.299,99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₺4.099,99"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04T04:32:51.976Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "EGP 239.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "EGP 289.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "EGP 699.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "EGP 699.00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "EGP 59.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "EGP 289.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "EGP 239.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "EGP 2,399.00"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "EGP 6,999.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "EGP 239.00"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04T04:32:54.714Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "₦ 7,200.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₦ 8,900.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₦ 17,000.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₦ 17,000.00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "₦ 1,200.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₦ 7,200.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₦ 71,900.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₦ 8,900.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₦ 17,000.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₦ 89,000.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04T04:32:57.157Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "Rs 2,299.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "Rs 2,899.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "Rs 5,599.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "Rs 5,599.00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "Rs 549.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "Rs 2,899.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "Rs 22,999.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "Rs 5,599.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "Rs 2,299.00"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "Rs 55,999.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04T04:32:59.568Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "₹ 689"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₹ 819"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₹ 1,999"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "₹ 149"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₹ 1,999"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₹ 6,899"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₹ 819"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₹ 689"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₹ 8,199"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₹ 1,999"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04T04:33:02.245Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "Rp 136ribu"
+     ],
+     [
+      "Microsoft 365 Family",
+      "Rp 170ribu"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "Rp 330ribu"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "Rp 29ribu"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "Rp 330ribu"
+     ],
+     [
+      "Microsoft 365 Family",
+      "Rp 170ribu"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "Rp 1,359juta"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "Rp 136ribu"
+     ],
+     [
+      "Microsoft 365 Family",
+      "Rp 1,699juta"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "Rp 136ribu"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04T04:33:05.419Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "₱ 489.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₱ 609.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₱ 1,090.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "₱ 1,090.00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "₱ 99.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₱ 489.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "₱ 609.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₱ 4,890.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "₱ 489.00"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "₱ 10,990.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04T04:33:07.425Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "¥2,100"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "¥2,100"
+     ],
+     [
+      "Microsoft 365 Family",
+      "¥2,700"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "¥3,200"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "¥3,200"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "¥260"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "¥21,000"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "¥2,100"
+     ],
+     [
+      "Microsoft 365 Family",
+      "¥2,700"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "¥32,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04T04:33:09.861Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "￦12,500"
+     ],
+     [
+      "Microsoft 365 Family",
+      "￦15,500"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "￦29,000"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "￦29,000"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "￦3,300"
+     ],
+     [
+      "Microsoft 365 Premium Annual",
+      "￦290,000"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "￦125,000"
+     ],
+     [
+      "Microsoft 365 Family",
+      "￦15,500"
+     ],
+     [
+      "Microsoft 365 Family",
+      "￦155,000"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "￦12,500"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04T04:33:12.820Z",
+    "iaps": [
+     [
+      "Microsoft 365 Personal",
+      "$16.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$18.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$33.00"
+     ],
+     [
+      "Microsoft 365 Premium Monthly",
+      "$33.00"
+     ],
+     [
+      "Microsoft 365 Basic",
+      "$2.99"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$18.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$159.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$16.00"
+     ],
+     [
+      "Microsoft 365 Personal",
+      "$16.00"
+     ],
+     [
+      "Microsoft 365 Family",
+      "$179.00"
+     ]
+    ]
+   }
+  },
+  "poe": {
+   "US": {
+    "at": "2026-12-04T04:33:15.050Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "$19.99"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "$199.99"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "$19.99"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "$4.99"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "$49.99"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "$199.99"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04T04:33:17.291Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "$24.99"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "$249.99"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "$6.99"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "$24.99"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "$69.99"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "$249.99"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04T04:33:19.565Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "$399.00"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "$99.00"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "$3,999.00"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "$399.00"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "$999.00"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "$3,999.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04T04:33:21.849Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "R$ 129,90"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "R$ 29,90"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "R$ 129,90"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "R$ 299,90"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "R$ 1.299,90"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "R$ 1.299,90"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04T04:34:26.895Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "£19.99"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "£199.99"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "£4.99"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "£19.99"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "£49.99"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "£199.99"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04T04:34:29.013Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "22,99 €"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "229,99 €"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "5,99 €"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "22,99 €"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "59,99 €"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "229,99 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04T04:34:31.156Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "22,99 €"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "229,99 €"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "5,99 €"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "22,99 €"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "59,99 €"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "229,99 €"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04T04:34:33.199Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "CHF 20.00"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "CHF 200.00"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "CHF 4.00"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "CHF 18.00"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "CHF 40.00"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "CHF 180.00"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04T04:34:35.365Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "179,00 kr"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "1.799,00 kr"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "179,00 kr"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "39,00 kr"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "399,00 kr"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "1.799,00 kr"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04T04:34:37.705Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "₺799,99"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "₺249,99"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "₺999,99"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "₺7.999,99"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "₺2.499,99"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "₺9.999,99"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04T04:34:39.870Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "EGP 999.99"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "EGP 249.99"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "EGP 9,999.99"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "EGP 999.99"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "EGP 2,499.99"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "EGP 9,999.99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04T04:34:41.917Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "₦ 29,900.00"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "₦ 299,900.00"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "₦ 7,900.00"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "₦ 79,900.00"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "₦ 29,900.00"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "₦ 299,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04T04:34:46.108Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "₹ 1,999"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "₹ 499"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "₹ 1,999"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "₹ 19,900"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "₹ 4,999"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "₹ 19,900"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04T04:34:52.470Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "¥3,000"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "¥30,000"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "¥800"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "¥3,000"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "¥8,000"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "¥30,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04T04:34:54.521Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "￦29,000"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "￦299,000"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "￦6,600"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "￦66,000"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "￦29,000"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "￦299,000"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04T04:34:56.629Z",
+    "iaps": [
+     [
+      "Poe Monthly Subscription",
+      "$29.99"
+     ],
+     [
+      "Poe Yearly Subscription",
+      "$299.99"
+     ],
+     [
+      "Poe Monthly Subscription - Plus",
+      "$29.99"
+     ],
+     [
+      "Poe Monthly Subscription - Basic",
+      "$7.99"
+     ],
+     [
+      "Poe Annual Subscription - Plus",
+      "$299.99"
+     ],
+     [
+      "Poe Annual Subscription - Basic",
+      "$79.99"
+     ]
+    ]
+   }
+  },
+  "manus": {
+   "US": {
+    "at": "2026-12-04T04:34:58.558Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "$39.99"
+     ],
+     [
+      "Manus Pro",
+      "$20.00"
+     ],
+     [
+      "Manus Pro",
+      "$40.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "$19.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "$39.00"
+     ],
+     [
+      "Manus Pro",
+      "$60.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "$20.00"
+     ],
+     [
+      "Manus Pro",
+      "$100.00"
+     ],
+     [
+      "Manus Pro",
+      "$80.00"
+     ],
+     [
+      "Manus Pro",
+      "$200.00"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04T04:35:00.551Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "$49.99"
+     ],
+     [
+      "Manus Pro",
+      "$25.00"
+     ],
+     [
+      "Manus Pro",
+      "$50.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "$25.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "$49.00"
+     ],
+     [
+      "Manus Pro",
+      "$80.00"
+     ],
+     [
+      "Manus Pro",
+      "$129.00"
+     ],
+     [
+      "Manus Pro",
+      "$100.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "$25.00"
+     ],
+     [
+      "Manus Pro",
+      "$249.00"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04T04:35:02.846Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "$899.00"
+     ],
+     [
+      "Manus Pro",
+      "$399.00"
+     ],
+     [
+      "Manus Pro",
+      "$899.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "$399.00"
+     ],
+     [
+      "Manus Pro",
+      "$1,299.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "$799.00"
+     ],
+     [
+      "Manus Pro",
+      "$1,999.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "$399.00"
+     ],
+     [
+      "Manus Pro",
+      "$1,799.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "$799.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04T04:35:04.846Z",
+    "iaps": [
+     [
+      "Manus Basic - Monthly",
+      "R$ 119,90"
+     ],
+     [
+      "Manus Pro",
+      "R$ 249,90"
+     ],
+     [
+      "Manus Pro",
+      "R$ 129,90"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "R$ 249,90"
+     ],
+     [
+      "Manus Pro",
+      "R$ 249,90"
+     ],
+     [
+      "Manus Pro",
+      "R$ 129,90"
+     ],
+     [
+      "Manus Pro",
+      "R$ 399,90"
+     ],
+     [
+      "2000 Manus Credits",
+      "R$ 129,90"
+     ],
+     [
+      "Manus Pro",
+      "R$ 599,90"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "R$ 249,90"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04T04:35:06.969Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "USD 39.99"
+     ],
+     [
+      "Manus Pro",
+      "USD 20.00"
+     ],
+     [
+      "Manus Pro",
+      "USD 40.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "USD 19.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "USD 39.00"
+     ],
+     [
+      "Manus Pro",
+      "USD 80.00"
+     ],
+     [
+      "Manus Pro",
+      "USD 60.00"
+     ],
+     [
+      "Manus Pro",
+      "USD 40.00"
+     ],
+     [
+      "10000 Manus Credits",
+      "USD 100.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "USD 39.00"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04T04:35:09.019Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "£39.99"
+     ],
+     [
+      "Manus Pro",
+      "£20.00"
+     ],
+     [
+      "Manus Pro",
+      "£40.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "£19.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "£39.00"
+     ],
+     [
+      "Manus Pro",
+      "£60.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "£20.00"
+     ],
+     [
+      "Manus Pro",
+      "£100.00"
+     ],
+     [
+      "Manus Pro",
+      "£20.00"
+     ],
+     [
+      "Manus Pro",
+      "£80.00"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04T04:35:11.031Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "44,99 €"
+     ],
+     [
+      "Manus Pro",
+      "22,00 €"
+     ],
+     [
+      "Manus Pro",
+      "45,00 €"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "22,00 €"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "45,00 €"
+     ],
+     [
+      "Manus Pro",
+      "70,00 €"
+     ],
+     [
+      "2000 Manus Credits",
+      "22,00 €"
+     ],
+     [
+      "Manus Pro",
+      "100,00 €"
+     ],
+     [
+      "Manus Pro",
+      "90,00 €"
+     ],
+     [
+      "Manus Pro",
+      "22,00 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04T04:35:13.059Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "44,99 €"
+     ],
+     [
+      "Manus Pro",
+      "22,00 €"
+     ],
+     [
+      "Manus Pro",
+      "45,00 €"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "22,00 €"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "45,00 €"
+     ],
+     [
+      "Manus Pro",
+      "70,00 €"
+     ],
+     [
+      "2000 Manus Credits",
+      "22,00 €"
+     ],
+     [
+      "Manus Pro",
+      "22,00 €"
+     ],
+     [
+      "10000 Manus Credits",
+      "100,00 €"
+     ],
+     [
+      "Manus Pro",
+      "100,00 €"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04T04:35:15.053Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "CHF 35.00"
+     ],
+     [
+      "Manus Pro",
+      "CHF 18.00"
+     ],
+     [
+      "Manus Pro",
+      "CHF 35.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "CHF 18.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "CHF 35.00"
+     ],
+     [
+      "Manus Pro",
+      "CHF 50.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "CHF 18.00"
+     ],
+     [
+      "Manus Pro",
+      "CHF 70.00"
+     ],
+     [
+      "Manus Pro",
+      "CHF 90.00"
+     ],
+     [
+      "Manus Pro",
+      "CHF 180.00"
+     ]
+    ]
+   },
+   "DK": {
+    "at": "2026-12-04T04:35:17.064Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "349,00 kr"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "179,00 kr"
+     ],
+     [
+      "Manus Pro",
+      "179,00 kr"
+     ],
+     [
+      "Manus Pro",
+      "349,00 kr"
+     ],
+     [
+      "Manus Pro",
+      "499,00 kr"
+     ],
+     [
+      "Manus Pro",
+      "899,00 kr"
+     ],
+     [
+      "2000 Manus Credits",
+      "179,00 kr"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "349,00 kr"
+     ],
+     [
+      "Manus Pro",
+      "1.799,00 kr"
+     ],
+     [
+      "Manus Pro",
+      "179,00 kr"
+     ]
+    ]
+   },
+   "TR": {
+    "at": "2026-12-04T04:35:19.083Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "₺1.999,99"
+     ],
+     [
+      "Manus Pro",
+      "₺999,99"
+     ],
+     [
+      "Manus Pro",
+      "₺1.999,99"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "₺999,99"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "₺1.999,99"
+     ],
+     [
+      "Manus Pro",
+      "₺2.999,99"
+     ],
+     [
+      "2000 Manus Credits",
+      "₺1.299,99"
+     ],
+     [
+      "Manus Pro",
+      "₺3.999,99"
+     ],
+     [
+      "Manus Pro",
+      "₺9.999,99"
+     ],
+     [
+      "Manus Pro",
+      "₺4.999,99"
+     ]
+    ]
+   },
+   "EG": {
+    "at": "2026-12-04T04:36:21.894Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "EGP 999.99"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "EGP 999.99"
+     ],
+     [
+      "Manus Pro",
+      "EGP 1,999.99"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "EGP 1,999.99"
+     ],
+     [
+      "Manus Pro",
+      "EGP 2,999.99"
+     ],
+     [
+      "Manus Pro",
+      "EGP 1,999.99"
+     ],
+     [
+      "Manus Pro",
+      "EGP 4,999.99"
+     ],
+     [
+      "2000 Manus Credits",
+      "EGP 1,199.99"
+     ],
+     [
+      "Manus Pro",
+      "EGP 9,999.99"
+     ],
+     [
+      "Manus Pro",
+      "EGP 3,999.99"
+     ]
+    ]
+   },
+   "NG": {
+    "at": "2026-12-04T04:36:24.324Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "₦ 29,900.00"
+     ],
+     [
+      "Manus Pro",
+      "₦ 69,900.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "₦ 29,900.00"
+     ],
+     [
+      "Manus Pro",
+      "₦ 69,900.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "₦ 29,900.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "₦ 59,900.00"
+     ],
+     [
+      "Manus Pro",
+      "₦ 99,900.00"
+     ],
+     [
+      "Manus Pro",
+      "₦ 149,900.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "₦ 59,900.00"
+     ],
+     [
+      "20000 Manus Credits",
+      "₦ 299,900.00"
+     ]
+    ]
+   },
+   "PK": {
+    "at": "2026-12-04T04:36:26.534Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "Rs 4,900.00"
+     ],
+     [
+      "Manus Pro",
+      "Rs 9,900.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "Rs 4,900.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "Rs 9,900.00"
+     ],
+     [
+      "Manus Pro",
+      "Rs 9,900.00"
+     ],
+     [
+      "Manus Pro",
+      "Rs 19,900.00"
+     ],
+     [
+      "Manus Pro",
+      "Rs 14,900.00"
+     ],
+     [
+      "Manus Pro",
+      "Rs 24,900.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "Rs 4,900.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "Rs 9,900.00"
+     ]
+    ]
+   },
+   "IN": {
+    "at": "2026-12-04T04:36:28.786Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "₹ 1,999"
+     ],
+     [
+      "Manus Pro",
+      "₹ 3,999"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "₹ 1,999"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "₹ 3,999"
+     ],
+     [
+      "Manus Pro",
+      "₹ 5,900"
+     ],
+     [
+      "Manus Pro",
+      "₹ 3,999"
+     ],
+     [
+      "2000 Manus Credits",
+      "₹ 1,999"
+     ],
+     [
+      "Manus Pro",
+      "₹ 1,999"
+     ],
+     [
+      "Manus Pro",
+      "₹ 9,900"
+     ],
+     [
+      "Manus Pro",
+      "₹ 7,900"
+     ]
+    ]
+   },
+   "ID": {
+    "at": "2026-12-04T04:37:31.487Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "Rp 399ribu"
+     ],
+     [
+      "Manus Pro",
+      "Rp 799ribu"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "Rp 399ribu"
+     ],
+     [
+      "2000 Manus Credits",
+      "Rp 399ribu"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "Rp 799ribu"
+     ],
+     [
+      "Manus Pro",
+      "Rp 1,499juta"
+     ],
+     [
+      "Manus Pro",
+      "Rp 1,199juta"
+     ],
+     [
+      "Manus Pro",
+      "Rp 799ribu"
+     ],
+     [
+      "Manus Pro",
+      "Rp 5,999juta"
+     ],
+     [
+      "Manus Pro",
+      "Rp 1,999juta"
+     ]
+    ]
+   },
+   "PH": {
+    "at": "2026-12-04T04:37:33.512Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "₱ 1,290.00"
+     ],
+     [
+      "Manus Pro",
+      "₱ 2,490.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "₱ 2,490.00"
+     ],
+     [
+      "Manus Pro",
+      "₱ 3,990.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "₱ 1,190.00"
+     ],
+     [
+      "Manus Pro",
+      "₱ 2,490.00"
+     ],
+     [
+      "Manus Pro",
+      "₱ 5,990.00"
+     ],
+     [
+      "Manus Pro",
+      "₱ 4,990.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "₱ 1,290.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "₱ 2,490.00"
+     ]
+    ]
+   },
+   "JP": {
+    "at": "2026-12-04T04:37:35.535Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "¥3,000"
+     ],
+     [
+      "Manus Pro",
+      "¥6,000"
+     ],
+     [
+      "Manus Pro",
+      "¥6,000"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "¥3,000"
+     ],
+     [
+      "Manus Pro",
+      "¥10,000"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "¥6,000"
+     ],
+     [
+      "Manus Pro",
+      "¥15,000"
+     ],
+     [
+      "Manus Pro",
+      "¥3,000"
+     ],
+     [
+      "Manus Pro",
+      "¥13,000"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "¥6,000"
+     ]
+    ]
+   },
+   "KR": {
+    "at": "2026-12-04T04:37:37.591Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "￦66,000"
+     ],
+     [
+      "Manus Pro",
+      "￦33,000"
+     ],
+     [
+      "Manus Pro",
+      "￦66,000"
+     ],
+     [
+      "Manus Pro",
+      "￦99,000"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "￦33,000"
+     ],
+     [
+      "Manus Pro",
+      "￦149,000"
+     ],
+     [
+      "Manus Pro",
+      "￦129,000"
+     ],
+     [
+      "Manus Pro",
+      "￦349,000"
+     ],
+     [
+      "2000 Manus Credits",
+      "￦33,000"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "￦66,000"
+     ]
+    ]
+   },
+   "AU": {
+    "at": "2026-12-04T04:37:39.588Z",
+    "iaps": [
+     [
+      "Manus Pro",
+      "$59.99"
+     ],
+     [
+      "Manus Pro",
+      "$30.00"
+     ],
+     [
+      "Manus Pro",
+      "$60.00"
+     ],
+     [
+      "Manus Plus - Monthly",
+      "$59.00"
+     ],
+     [
+      "Manus Basic - Monthly",
+      "$29.00"
+     ],
+     [
+      "Manus Pro",
+      "$100.00"
+     ],
+     [
+      "Manus Pro",
+      "$150.00"
+     ],
+     [
+      "2000 Manus Credits",
+      "$30.00"
+     ],
+     [
+      "Manus Pro",
+      "$300.00"
+     ],
+     [
+      "Manus Pro",
+      "$129.00"
+     ]
+    ]
+   }
+  },
+  "le-chat": {
+   "US": {
+    "at": "2026-12-04T04:37:41.598Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "$14.99"
+     ],
+     [
+      "Vibe Pro",
+      "$149.99"
+     ]
+    ]
+   },
+   "CA": {
+    "at": "2026-12-04T04:37:43.861Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "$19.99"
+     ],
+     [
+      "Vibe Pro",
+      "$199.99"
+     ]
+    ]
+   },
+   "MX": {
+    "at": "2026-12-04T04:37:46.008Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "$299.00"
+     ],
+     [
+      "Vibe Pro",
+      "$2,999.00"
+     ]
+    ]
+   },
+   "BR": {
+    "at": "2026-12-04T04:37:48.012Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "R$ 79,90"
+     ],
+     [
+      "Vibe Pro",
+      "R$ 799,90"
+     ]
+    ]
+   },
+   "AR": {
+    "at": "2026-12-04T04:37:50.156Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "USD 14.99"
+     ],
+     [
+      "Vibe Pro",
+      "USD 149.99"
+     ]
+    ]
+   },
+   "GB": {
+    "at": "2026-12-04T04:37:52.214Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "£14.99"
+     ],
+     [
+      "Vibe Pro",
+      "£149.99"
+     ]
+    ]
+   },
+   "FR": {
+    "at": "2026-12-04T04:37:54.160Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "17,99 €"
+     ],
+     [
+      "Vibe Pro",
+      "172,99 €"
+     ]
+    ]
+   },
+   "DE": {
+    "at": "2026-12-04T04:37:56.087Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "17,99 €"
+     ],
+     [
+      "Vibe Pro",
+      "172,99 €"
+     ]
+    ]
+   },
+   "CH": {
+    "at": "2026-12-04T04:37:58.076Z",
+    "iaps": [
+     [
+      "Vibe Pro",
+      "CHF 15.00"
+     ],
+     [
+      "Vibe Pro",
+      "CHF 150.00"
+     ]
+    ]
+   }
+  }
+ }
+}

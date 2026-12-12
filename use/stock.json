@@ -1,0 +1,726 @@
+{
+ "scene": "stock",
+ "count": 80,
+ "items": [
+  {
+   "repo": "TauricResearch/TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "多智能体投研框架：分析师、研究员、交易员分工辩论后下结论",
+   "stars": 125225,
+   "pushed_at": "2026-12-04T19:03:17Z"
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "每天自动分析自选股：行情、新闻、决策看板，定时推送",
+   "stars": 76006,
+   "pushed_at": "2026-12-05T04:16:26Z"
+  },
+  {
+   "repo": "microsoft/qlib",
+   "url": "https://github.com/microsoft/qlib",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "微软开源的 AI 量化投资平台",
+   "stars": 50857,
+   "pushed_at": "2026-12-04T13:33:20Z"
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "港大开源的个人交易智能体，自带回测",
+   "stars": 39638,
+   "pushed_at": "2026-12-05T03:35:18Z"
+  },
+  {
+   "repo": "hsliuping/TradingAgents-CN",
+   "url": "https://github.com/hsliuping/TradingAgents-CN",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "TradingAgents 中文增强版，支持 A 股",
+   "stars": 33193,
+   "pushed_at": "2026-12-02T09:54:25Z"
+  },
+  {
+   "repo": "wilsonfreitas/awesome-quant",
+   "url": "https://github.com/wilsonfreitas/awesome-quant",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "量化金融开源库大全",
+   "stars": 31083,
+   "pushed_at": "2026-12-05T01:02:25Z"
+  },
+  {
+   "repo": "bbfamily/abu",
+   "url": "https://github.com/bbfamily/abu",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "阿布量化：股票、期货、期权量化交易系统",
+   "stars": 19348,
+   "pushed_at": "2026-10-16T11:32:48Z"
+  },
+  {
+   "repo": "UFund-Me/Qbot",
+   "url": "https://github.com/UFund-Me/Qbot",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "完全本地部署的 AI 量化交易机器人",
+   "stars": 18903,
+   "pushed_at": "2026-03-11T12:16:42Z"
+  },
+  {
+   "repo": "paperswithbacktest/awesome-systematic-trading",
+   "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "系统化交易的库、策略和资料合集",
+   "stars": 16145,
+   "pushed_at": "2026-11-21T10:24:06Z"
+  },
+  {
+   "repo": "OpenByteInc/QuantDinger",
+   "url": "https://github.com/OpenByteInc/QuantDinger",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "自托管的智能体量化平台：研究、因子、回测一套",
+   "stars": 14212,
+   "pushed_at": "2026-12-04T15:36:09Z"
+  },
+  {
+   "repo": "simonlin1212/a-stock-data",
+   "url": "https://github.com/simonlin1212/a-stock-data",
+   "need": "data",
+   "kind": "开源",
+   "desc": "A 股全栈数据包：K 线、逐笔、研报、资金面、公告",
+   "stars": 12259,
+   "pushed_at": "2026-11-28T15:13:45Z"
+  },
+  {
+   "repo": "je-suis-tm/quant-trading",
+   "url": "https://github.com/je-suis-tm/quant-trading",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "Python 量化策略合集",
+   "stars": 11390,
+   "pushed_at": "2026-06-20T12:16:37Z"
+  },
+  {
+   "repo": "sngyai/Sequoia-X",
+   "url": "https://github.com/sngyai/Sequoia-X",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "收盘后自动扫描技术形态选股，推送飞书",
+   "stars": 9037,
+   "pushed_at": "2026-07-10T23:17:43Z"
+  },
+  {
+   "repo": "shy3130/tick-stock-panel",
+   "url": "https://github.com/shy3130/tick-stock-panel",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "自建策略、盯盘、回测一体的 A 股量化工作台",
+   "stars": 8657,
+   "pushed_at": "2026-12-04T11:54:07Z"
+  },
+  {
+   "repo": "ArvinLovegood/go-stock",
+   "url": "https://github.com/ArvinLovegood/go-stock",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "AI 选股盯盘桌面工具：行情、资讯、资金、涨跌提醒",
+   "stars": 8343,
+   "pushed_at": "2026-12-04T14:14:41Z"
+  },
+  {
+   "repo": "ranaroussi/quantstats",
+   "url": "https://github.com/ranaroussi/quantstats",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "一键出投资组合收益与风险报告",
+   "stars": 7946,
+   "pushed_at": "2026-11-02T14:00:34Z"
+  },
+  {
+   "repo": "wbh604/UZI-Skill",
+   "url": "https://github.com/wbh604/UZI-Skill",
+   "need": "pick",
+   "kind": "Skill",
+   "desc": "66 位投资大佬的视角帮你看盘",
+   "stars": 7778,
+   "pushed_at": "2026-11-23T16:52:57Z"
+  },
+  {
+   "repo": "LuckyOne7777/LLM-Trading-Lab",
+   "url": "https://github.com/LuckyOne7777/LLM-Trading-Lab",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "让 ChatGPT 管真实资金的实盘实验",
+   "stars": 7567,
+   "pushed_at": "2026-06-24T16:34:59Z"
+  },
+  {
+   "repo": "charliedream1/ai_quant_trade",
+   "url": "https://github.com/charliedream1/ai_quant_trade",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "AI 炒股一站式：从学习、模拟到实盘",
+   "stars": 6811,
+   "pushed_at": "2026-12-05T03:20:15Z"
+  },
+  {
+   "repo": "georgezouq/awesome-ai-in-finance",
+   "url": "https://github.com/georgezouq/awesome-ai-in-finance",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "金融大模型与深度学习策略合集",
+   "stars": 6806,
+   "pushed_at": "2026-11-12T05:25:29Z"
+  },
+  {
+   "repo": "The-Swarm-Corporation/AutoHedge",
+   "url": "https://github.com/The-Swarm-Corporation/AutoHedge",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "几分钟搭一个 AI 对冲基金智能体团队",
+   "stars": 6777,
+   "pushed_at": "2026-05-11T05:44:09Z"
+  },
+  {
+   "repo": "1nchaos/adata",
+   "url": "https://github.com/1nchaos/adata",
+   "need": "data",
+   "kind": "开源",
+   "desc": "免费开源的 A 股量化数据库",
+   "stars": 5467,
+   "pushed_at": "2026-10-31T16:53:50Z"
+  },
+  {
+   "repo": "Hithink-Tech-Org/Financial-API",
+   "url": "https://github.com/Hithink-Tech-Org/Financial-API",
+   "need": "data",
+   "kind": "开源",
+   "desc": "同花顺官方 A 股数据接口，可直接接智能体",
+   "stars": 4802,
+   "pushed_at": "2026-12-02T09:30:24Z"
+  },
+  {
+   "repo": "LLMQuant/quant-wiki",
+   "url": "https://github.com/LLMQuant/quant-wiki",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "开源量化知识百科",
+   "stars": 4486,
+   "pushed_at": "2026-04-16T10:50:54Z"
+  },
+  {
+   "repo": "zvtvz/zvt",
+   "url": "https://github.com/zvtvz/zvt",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "模块化的量化框架",
+   "stars": 4346,
+   "pushed_at": "2026-07-01T09:42:05Z"
+  },
+  {
+   "repo": "simonlin1212/TradingAgents-astock",
+   "url": "https://github.com/simonlin1212/TradingAgents-astock",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "A 股版多智能体投研：接龙虎榜、游资、解禁数据",
+   "stars": 4159,
+   "pushed_at": "2026-10-30T23:03:45Z"
+  },
+  {
+   "repo": "simonlin1212/Vibe-Research",
+   "url": "https://github.com/simonlin1212/Vibe-Research",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "A 股、港股、美股投研工作台：自选、持仓、每日复盘",
+   "stars": 4153,
+   "pushed_at": "2026-11-28T15:19:37Z"
+  },
+  {
+   "repo": "mpquant/Ashare",
+   "url": "https://github.com/mpquant/Ashare",
+   "need": "data",
+   "kind": "开源",
+   "desc": "极简免费的 A 股实时行情接口",
+   "stars": 3959,
+   "pushed_at": "2025-12-24T02:41:10Z"
+  },
+  {
+   "repo": "hello245m/free-stockdb",
+   "url": "https://github.com/hello245m/free-stockdb",
+   "need": "data",
+   "kind": "开源",
+   "desc": "A 股日 K、分钟 K 本地量化数据引擎",
+   "stars": 3233,
+   "pushed_at": "2026-11-11T17:49:12Z"
+  },
+  {
+   "repo": "refraction-ray/xalpha",
+   "url": "https://github.com/refraction-ray/xalpha",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "基金投资管理与回测",
+   "stars": 2758,
+   "pushed_at": "2026-11-30T10:18:47Z"
+  },
+  {
+   "repo": "TNT-Likely/PanWatch",
+   "url": "https://github.com/TNT-Likely/PanWatch",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "A 股、港股、美股 AI 盯盘",
+   "stars": 2626,
+   "pushed_at": "2026-12-03T10:35:05Z"
+  },
+  {
+   "repo": "ginlix-ai/LangAlpha",
+   "url": "https://github.com/ginlix-ai/LangAlpha",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "金融市场版 Claude Code",
+   "stars": 2360,
+   "pushed_at": "2026-12-04T22:59:56Z"
+  },
+  {
+   "repo": "jundizhou/easy-stock",
+   "url": "https://github.com/jundizhou/easy-stock",
+   "need": "research",
+   "kind": "开源",
+   "desc": "A 股 AI 投研桌面软件",
+   "stars": 2130,
+   "pushed_at": "2026-12-04T09:55:57Z"
+  },
+  {
+   "repo": "oficcejo/aiagents-stock",
+   "url": "https://github.com/oficcejo/aiagents-stock",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "模拟分析师团队的多智能体分析盯盘系统",
+   "stars": 2128,
+   "pushed_at": "2026-10-10T10:42:49Z"
+  },
+  {
+   "repo": "qusong0627/QuantMind",
+   "url": "https://github.com/qusong0627/QuantMind",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "基于 Qlib 的 AI 量化平台：因子挖掘、模型、回测",
+   "stars": 2067,
+   "pushed_at": "2026-12-04T09:57:14Z"
+  },
+  {
+   "repo": "zhangxiangliang/stock-api",
+   "url": "https://github.com/zhangxiangliang/stock-api",
+   "need": "data",
+   "kind": "开源",
+   "desc": "A 股、美股、港股、场内基金行情，支持 MCP",
+   "stars": 2016,
+   "pushed_at": "2026-12-05T02:01:22Z"
+  },
+  {
+   "repo": "Barca0412/Introduction-to-Quantitative-Finance",
+   "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "湖南大学开源的量化金融入门",
+   "stars": 1910,
+   "pushed_at": "2026-12-04T04:37:19Z"
+  },
+  {
+   "repo": "khscience/OSkhQuant",
+   "url": "https://github.com/khscience/OSkhQuant",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "免费 A 股量化回测桌面软件，不用开户",
+   "stars": 1727,
+   "pushed_at": "2026-10-19T15:34:16Z"
+  },
+  {
+   "repo": "simonlin1212/vibe-astock",
+   "url": "https://github.com/simonlin1212/vibe-astock",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "A 股短线复盘：异动、连板天梯、题材轮动",
+   "stars": 1170,
+   "pushed_at": "2026-11-28T15:36:47Z"
+  },
+  {
+   "repo": "rootSunc/CNEquity",
+   "url": "https://github.com/rootSunc/CNEquity",
+   "need": "data",
+   "kind": "开源",
+   "desc": "A 股本地数据湖：行情、财务、期货数据",
+   "stars": 1145,
+   "pushed_at": "2026-11-30T15:51:37Z"
+  },
+  {
+   "repo": "kyky2347/ALTA",
+   "url": "https://github.com/kyky2347/ALTA",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "只做研究的多智能体交易平台，带模拟盘",
+   "stars": 1078,
+   "pushed_at": "2026-11-05T09:51:49Z"
+  },
+  {
+   "repo": "LLMQuant/awesome-trading-agents",
+   "url": "https://github.com/LLMQuant/awesome-trading-agents",
+   "need": "learn",
+   "kind": "合集",
+   "desc": "大模型交易智能体、MCP 合集",
+   "stars": 1068,
+   "pushed_at": "2026-11-28T17:45:08Z"
+  },
+  {
+   "repo": "KylinMountain/TradingAgents-AShare",
+   "url": "https://github.com/KylinMountain/TradingAgents-AShare",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "15 个 AI 分析师模拟机构协作的 A 股投研",
+   "stars": 918,
+   "pushed_at": "2026-12-01T09:28:43Z"
+  },
+  {
+   "repo": "jwangkun/claude-for-financial-services-cn",
+   "url": "https://github.com/jwangkun/claude-for-financial-services-cn",
+   "need": "research",
+   "kind": "Skill",
+   "desc": "63 个给 A 股金融从业者的 Claude Skills",
+   "stars": 909,
+   "pushed_at": "2026-09-14T04:55:33Z"
+  },
+  {
+   "repo": "ling-0729/KHunter",
+   "url": "https://github.com/ling-0729/KHunter",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "开箱即用的 A 股量化：选股、择时、风控、回测",
+   "stars": 817,
+   "pushed_at": "2026-11-30T00:48:33Z"
+  },
+  {
+   "repo": "electkismet/eltdx",
+   "url": "https://github.com/electkismet/eltdx",
+   "need": "data",
+   "kind": "开源",
+   "desc": "通达信行情协议 Python 库，带 MCP",
+   "stars": 805,
+   "pushed_at": "2026-12-02T16:14:28Z"
+  },
+  {
+   "repo": "TauricResearch/Trading-R1",
+   "url": "https://github.com/TauricResearch/Trading-R1",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "TradingAgents 团队的交易推理模型",
+   "stars": 803,
+   "pushed_at": "2026-11-25T07:23:38Z"
+  },
+  {
+   "repo": "ZhuLinsen/alphasift",
+   "url": "https://github.com/ZhuLinsen/alphasift",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "AI 量化选股：多因子筛选、公告排雷、公开验真",
+   "stars": 674,
+   "pushed_at": "2026-12-05T04:11:38Z"
+  },
+  {
+   "repo": "Austin-Patrician/eastmoney",
+   "url": "https://github.com/Austin-Patrician/eastmoney",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "A 股智能分析终端：基金、股票、商品监控",
+   "stars": 650,
+   "pushed_at": "2026-11-12T06:46:41Z"
+  },
+  {
+   "repo": "agentpit-io/hunter-community",
+   "url": "https://github.com/agentpit-io/hunter-community",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "本地跑的多智能体投研终端",
+   "stars": 626,
+   "pushed_at": "2026-12-04T04:13:22Z"
+  },
+  {
+   "repo": "BitSoulTech/BitSoulStockSkill",
+   "url": "https://github.com/BitSoulTech/BitSoulStockSkill",
+   "need": "quant",
+   "kind": "Skill",
+   "desc": "A 股全能 Skill：免费历史数据、100+ 因子、回测",
+   "stars": 585,
+   "pushed_at": "2026-03-21T08:19:00Z"
+  },
+  {
+   "repo": "fadewalk/serenity-stock-choke",
+   "url": "https://github.com/fadewalk/serenity-stock-choke",
+   "need": "pick",
+   "kind": "Skill",
+   "desc": "按供应链瓶颈理论选股的 Skill",
+   "stars": 536,
+   "pushed_at": "2026-10-06T11:42:45Z"
+  },
+  {
+   "repo": "lzwme/finance-quant-skills",
+   "url": "https://github.com/lzwme/finance-quant-skills",
+   "need": "quant",
+   "kind": "Skill",
+   "desc": "A 股量化交易 Agent Skills",
+   "stars": 516,
+   "pushed_at": "2026-11-10T02:14:28Z"
+  },
+  {
+   "repo": "theBigGavin/marketingdashboard",
+   "url": "https://github.com/theBigGavin/marketingdashboard",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "一屏实时行情大屏：指数、商品、板块、资金流",
+   "stars": 515,
+   "pushed_at": "2026-11-27T01:20:47Z"
+  },
+  {
+   "repo": "simonlin1212/investment-news",
+   "url": "https://github.com/simonlin1212/investment-news",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "对应 A 股 12 大赛道的全球产业链资讯看板",
+   "stars": 513,
+   "pushed_at": "2026-10-27T10:33:42Z"
+  },
+  {
+   "repo": "Dzy-HW-XD/a-share-quant-selector",
+   "url": "https://github.com/Dzy-HW-XD/a-share-quant-selector",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "碗口反弹策略选股，带网页和钉钉通知",
+   "stars": 517,
+   "pushed_at": "2026-09-08T05:54:14Z"
+  },
+  {
+   "repo": "touhoufan2024/qlibAssistant",
+   "url": "https://github.com/touhoufan2024/qlibAssistant",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "qlib 助手，每天自动预测 A 股",
+   "stars": 480,
+   "pushed_at": "2026-05-30T17:07:33Z"
+  },
+  {
+   "repo": "jing2uo/tdx2db",
+   "url": "https://github.com/jing2uo/tdx2db",
+   "need": "data",
+   "kind": "开源",
+   "desc": "30 秒建好自己的 A 股行情数据库",
+   "stars": 476,
+   "pushed_at": "2026-08-12T10:24:52Z"
+  },
+  {
+   "repo": "elsejj/mcp-cn-a-stock",
+   "url": "https://github.com/elsejj/mcp-cn-a-stock",
+   "need": "data",
+   "kind": "Skill",
+   "desc": "给大模型提供 A 股数据的 MCP",
+   "stars": 463,
+   "pushed_at": "2026-11-24T11:31:25Z"
+  },
+  {
+   "repo": "wenyuanw/a-share-heatmap",
+   "url": "https://github.com/wenyuanw/a-share-heatmap",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "A 股热力图，各板块涨跌一眼可见",
+   "stars": 374,
+   "pushed_at": "2026-12-04T19:21:38Z"
+  },
+  {
+   "repo": "yuanwang589-dev/deepseek-harness-quant",
+   "url": "https://github.com/yuanwang589-dev/deepseek-harness-quant",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "DeepSeek 驱动的 A 股低频量化决策",
+   "stars": 367,
+   "pushed_at": "2026-08-17T08:12:39Z"
+  },
+  {
+   "repo": "Ogannesson/ashare-llm-analyst",
+   "url": "https://github.com/Ogannesson/ashare-llm-analyst",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "大模型 A 股分析工具",
+   "stars": 347,
+   "pushed_at": "2026-12-04T16:47:57Z"
+  },
+  {
+   "repo": "hengruiyun/AI-Stock-Master",
+   "url": "https://github.com/hengruiyun/AI-Stock-Master",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "AI 解读 A 股、港股、美股趋势",
+   "stars": 398,
+   "pushed_at": "2026-12-04T12:05:43Z"
+  },
+  {
+   "repo": "x-pai/AlphaBot",
+   "url": "https://github.com/x-pai/AlphaBot",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "智能股票分析助手",
+   "stars": 411,
+   "pushed_at": "2026-12-04T15:58:54Z"
+  },
+  {
+   "repo": "liangdabiao/Claude-Code-Stock-Deep-Research-Agent",
+   "url": "https://github.com/liangdabiao/Claude-Code-Stock-Deep-Research-Agent",
+   "need": "research",
+   "kind": "Skill",
+   "desc": "Claude Code 八阶段股票尽调",
+   "stars": 379,
+   "pushed_at": "2026-03-07T16:48:07Z"
+  },
+  {
+   "repo": "ymj8903668-droid/trading-review-wiki",
+   "url": "https://github.com/ymj8903668-droid/trading-review-wiki",
+   "need": "watch",
+   "kind": "开源",
+   "desc": "大模型驱动的交易复盘知识库",
+   "stars": 295,
+   "pushed_at": "2026-08-31T02:24:54Z"
+  },
+  {
+   "repo": "FelixZhang028/Prismind",
+   "url": "https://github.com/FelixZhang028/Prismind",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "A 股数据研究工作台：回测、因子、事件研究",
+   "stars": 209,
+   "pushed_at": "2026-12-02T14:53:14Z"
+  },
+  {
+   "repo": "pseudo-longinus/quant-buddy-skills",
+   "url": "https://github.com/pseudo-longinus/quant-buddy-skills",
+   "need": "quant",
+   "kind": "Skill",
+   "desc": "投研全套 Skill：行情、估值、选股、回测",
+   "stars": 207,
+   "pushed_at": "2026-12-04T09:27:44Z"
+  },
+  {
+   "repo": "fqgate/FQGate-agent",
+   "url": "https://github.com/fqgate/FQGate-agent",
+   "need": "data",
+   "kind": "Skill",
+   "desc": "给 Codex、Claude Code 用的本机 A 股行情插件",
+   "stars": 284,
+   "pushed_at": "2026-12-02T06:28:35Z"
+  },
+  {
+   "repo": "shouldnotappearcalm/a-share-skill",
+   "url": "https://github.com/shouldnotappearcalm/a-share-skill",
+   "need": "pick",
+   "kind": "Skill",
+   "desc": "A 股分析、量化选股、模拟交易 Skill",
+   "stars": 263,
+   "pushed_at": "2026-10-11T07:56:40Z"
+  },
+  {
+   "repo": "Wind-Alice/AliceMarket",
+   "url": "https://github.com/Wind-Alice/AliceMarket",
+   "need": "data",
+   "kind": "Skill",
+   "desc": "把 Wind 金融数据和专家 Agent 开放给智能体",
+   "stars": 250,
+   "pushed_at": "2026-10-30T12:01:04Z"
+  },
+  {
+   "repo": "clawyi-com/china-market-data",
+   "url": "https://github.com/clawyi-com/china-market-data",
+   "need": "data",
+   "kind": "Skill",
+   "desc": "A 股行情、研报、资金流数据 Skill",
+   "stars": 196,
+   "pushed_at": "2026-09-28T11:45:44Z"
+  },
+  {
+   "repo": "FunnyKun/stock-value-analyzer",
+   "url": "https://github.com/FunnyKun/stock-value-analyzer",
+   "need": "research",
+   "kind": "Skill",
+   "desc": "按《投资中最简单的事》三好原则做价值分析",
+   "stars": 145,
+   "pushed_at": "2026-06-23T01:18:33Z"
+  },
+  {
+   "repo": "Buptropz/equity-research-tutor",
+   "url": "https://github.com/Buptropz/equity-research-tutor",
+   "need": "research",
+   "kind": "开源",
+   "desc": "股票研究学习工作台：财报证据、DCF 估值、AI 导师",
+   "stars": 101,
+   "pushed_at": "2026-11-01T15:35:41Z"
+  },
+  {
+   "repo": "chengzuopeng/stock-sdk-mcp",
+   "url": "https://github.com/chengzuopeng/stock-sdk-mcp",
+   "need": "data",
+   "kind": "Skill",
+   "desc": "股票行情 MCP + Skills",
+   "stars": 105,
+   "pushed_at": "2026-05-24T05:52:57Z"
+  },
+  {
+   "repo": "Kai-dev7/QuantScope",
+   "url": "https://github.com/Kai-dev7/QuantScope",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "多智能体实时辩论的 AI 股票研究平台",
+   "stars": 125,
+   "pushed_at": "2026-07-09T14:03:49Z"
+  },
+  {
+   "repo": "liangdabiao/easy_investment_Agent_crewai",
+   "url": "https://github.com/liangdabiao/easy_investment_Agent_crewai",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "AKShare + CrewAI 的 A 股多智能体分析",
+   "stars": 679,
+   "pushed_at": "2026-05-07T01:07:08Z"
+  },
+  {
+   "repo": "DR-lin-eng/stock-scanner",
+   "url": "https://github.com/DR-lin-eng/stock-scanner",
+   "need": "pick",
+   "kind": "开源",
+   "desc": "开源 A 股量化分析，配合大模型深度分析",
+   "stars": 1160,
+   "pushed_at": "2026-03-02T13:43:18Z"
+  },
+  {
+   "repo": "pipiku915/FinMem-LLM-StockTrading",
+   "url": "https://github.com/pipiku915/FinMem-LLM-StockTrading",
+   "need": "agent",
+   "kind": "开源",
+   "desc": "分层记忆的大模型交易智能体（论文代码）",
+   "stars": 975,
+   "pushed_at": "2024-08-18T01:58:13Z"
+  },
+  {
+   "repo": "jason8745/llm-agent-trader",
+   "url": "https://github.com/jason8745/llm-agent-trader",
+   "need": "quant",
+   "kind": "开源",
+   "desc": "大模型做决策的股票回测系统",
+   "stars": 517,
+   "pushed_at": "2026-11-21T12:44:10Z"
+  }
+ ]
+}

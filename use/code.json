@@ -1,0 +1,411 @@
+{
+ "scene": "code",
+ "count": 45,
+ "items": [
+  {
+   "repo": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "Anthropic 官方终端编程智能体 Claude Code",
+   "stars": 158514,
+   "pushed_at": "2026-12-08T19:23:29Z"
+  },
+  {
+   "repo": "openai/codex",
+   "url": "https://github.com/openai/codex",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "OpenAI 官方终端编程智能体 Codex",
+   "stars": 137652,
+   "pushed_at": "2026-12-08T19:45:49Z"
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "url": "https://github.com/anomalyco/opencode",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "开源编程智能体，模型随便换",
+   "stars": 231835,
+   "pushed_at": "2026-12-08T19:52:24Z"
+  },
+  {
+   "repo": "cline/cline",
+   "url": "https://github.com/cline/cline",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "VS Code 里的自主编程智能体",
+   "stars": 72126,
+   "pushed_at": "2026-12-08T19:38:09Z"
+  },
+  {
+   "repo": "openinterpreter/openinterpreter",
+   "url": "https://github.com/openinterpreter/openinterpreter",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "用开源模型跑的编程智能体",
+   "stars": 69039,
+   "pushed_at": "2026-12-08T10:43:57Z"
+  },
+  {
+   "repo": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "智能体工具包：统一模型接口 + 命令行编程助手",
+   "stars": 126236,
+   "pushed_at": "2026-12-08T19:23:53Z"
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "need": "coding",
+   "kind": "Skill",
+   "desc": "编程智能体的技能框架：先规划、再测试、再动手",
+   "stars": 334953,
+   "pushed_at": "2026-12-08T19:37:54Z"
+  },
+  {
+   "repo": "jnMetaCode/superpowers-zh",
+   "url": "https://github.com/jnMetaCode/superpowers-zh",
+   "need": "coding",
+   "kind": "Skill",
+   "desc": "superpowers 完整汉化 + 中国原创技能",
+   "stars": 8687,
+   "pushed_at": "2026-12-08T14:49:29Z"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "need": "coding",
+   "kind": "Skill",
+   "desc": "谷歌工程师整理的生产级编程技能",
+   "stars": 123530,
+   "pushed_at": "2026-12-03T05:46:19Z"
+  },
+  {
+   "repo": "multica-ai/andrej-karpathy-skills",
+   "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+   "need": "rules",
+   "kind": "Skill",
+   "desc": "一份 CLAUDE.md，按 Karpathy 的经验调教 Claude Code",
+   "stars": 239452,
+   "pushed_at": "2026-04-20T10:05:04Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "need": "coding",
+   "kind": "Skill",
+   "desc": "给编程智能体加跨会话记忆",
+   "stars": 122245,
+   "pushed_at": "2026-12-08T19:03:57Z"
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "need": "coding",
+   "kind": "Skill",
+   "desc": "让智能体少说废话、省 token",
+   "stars": 125616,
+   "pushed_at": "2026-12-08T11:03:34Z"
+  },
+  {
+   "repo": "farion1231/cc-switch",
+   "url": "https://github.com/farion1231/cc-switch",
+   "need": "coding",
+   "kind": "开源",
+   "desc": "Claude Code / Codex 等多家模型一键切换的桌面助手",
+   "stars": 159921,
+   "pushed_at": "2026-12-08T15:38:03Z"
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "need": "coding",
+   "kind": "合集",
+   "desc": "编程智能体调优全家桶：技能、记忆、安全",
+   "stars": 319389,
+   "pushed_at": "2026-12-07T20:54:38Z"
+  },
+  {
+   "repo": "hesreallyhim/awesome-claude-code",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code",
+   "need": "coding",
+   "kind": "合集",
+   "desc": "Claude Code 优质资源精选",
+   "stars": 59661,
+   "pushed_at": "2026-12-08T18:07:46Z"
+  },
+  {
+   "repo": "VoltAgent/awesome-agent-skills",
+   "url": "https://github.com/VoltAgent/awesome-agent-skills",
+   "need": "coding",
+   "kind": "合集",
+   "desc": "1000+ 官方和社区 Agent Skills 合集",
+   "stars": 37926,
+   "pushed_at": "2026-12-07T15:21:13Z"
+  },
+  {
+   "repo": "KimYx0207/AI-Coding-Guide-Zh",
+   "url": "https://github.com/KimYx0207/AI-Coding-Guide-Zh",
+   "need": "coding",
+   "kind": "合集",
+   "desc": "Claude Code / Codex 中文教程 50 篇",
+   "stars": 6608,
+   "pushed_at": "2026-11-09T18:13:25Z"
+  },
+  {
+   "repo": "dyad-sh/dyad",
+   "url": "https://github.com/dyad-sh/dyad",
+   "need": "site",
+   "kind": "开源",
+   "desc": "本地开源版 Lovable / v0，一句话做应用",
+   "stars": 22552,
+   "pushed_at": "2026-12-07T18:09:11Z"
+  },
+  {
+   "repo": "onlook-dev/onlook",
+   "url": "https://github.com/onlook-dev/onlook",
+   "need": "site",
+   "kind": "开源",
+   "desc": "给设计师用的可视化 AI 建站工具",
+   "stars": 28231,
+   "pushed_at": "2026-12-08T19:52:39Z"
+  },
+  {
+   "repo": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "need": "site",
+   "kind": "开源",
+   "desc": "本地开源的 AI 设计工作台，出网页和原型",
+   "stars": 111546,
+   "pushed_at": "2026-12-08T18:05:06Z"
+  },
+  {
+   "repo": "JCodesMore/ai-website-cloner-template",
+   "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+   "need": "site",
+   "kind": "Skill",
+   "desc": "一条命令用编程智能体复刻任意网站",
+   "stars": 40889,
+   "pushed_at": "2026-12-08T07:27:44Z"
+  },
+  {
+   "repo": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "need": "site",
+   "kind": "Skill",
+   "desc": "给编程智能体审美：做出来的页面不土",
+   "stars": 127118,
+   "pushed_at": "2026-12-04T13:41:16Z"
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "need": "site",
+   "kind": "Skill",
+   "desc": "前端设计词汇表，让智能体把界面打磨精致",
+   "stars": 124034,
+   "pushed_at": "2026-12-08T19:51:50Z"
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "need": "site",
+   "kind": "合集",
+   "desc": "大牌设计系统的 DESIGN.md 合集，丢进项目就能用",
+   "stars": 137432,
+   "pushed_at": "2026-12-06T17:23:54Z"
+  },
+  {
+   "repo": "datawhalechina/easy-vibe",
+   "url": "https://github.com/datawhalechina/easy-vibe",
+   "need": "site",
+   "kind": "合集",
+   "desc": "Vibe Coding 入门课，零基础做 AI 产品",
+   "stars": 20608,
+   "pushed_at": "2026-11-27T06:29:40Z"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "可视化工作流自动化，原生接 AI",
+   "stars": 213524,
+   "pushed_at": "2026-12-08T19:51:04Z"
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "url": "https://github.com/activepieces/activepieces",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "开源自动化平台，自带 400 个 MCP",
+   "stars": 25957,
+   "pushed_at": "2026-12-08T19:51:16Z"
+  },
+  {
+   "repo": "FlowiseAI/Flowise",
+   "url": "https://github.com/FlowiseAI/Flowise",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "拖拽搭 AI 智能体",
+   "stars": 55606,
+   "pushed_at": "2026-08-13T12:38:19Z"
+  },
+  {
+   "repo": "czlonkowski/n8n-skills",
+   "url": "https://github.com/czlonkowski/n8n-skills",
+   "need": "auto",
+   "kind": "Skill",
+   "desc": "让 Claude Code 帮你写 n8n 工作流",
+   "stars": 6773,
+   "pushed_at": "2026-11-18T12:38:18Z"
+  },
+  {
+   "repo": "enescingoz/awesome-n8n-templates",
+   "url": "https://github.com/enescingoz/awesome-n8n-templates",
+   "need": "auto",
+   "kind": "合集",
+   "desc": "280+ 个免费 n8n 自动化模板",
+   "stars": 26737,
+   "pushed_at": "2026-09-12T13:00:32Z"
+  },
+  {
+   "repo": "garrytan/gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "need": "review",
+   "kind": "Skill",
+   "desc": "YC 掌门的代码把关套件：审查、测试、危险命令拦截",
+   "stars": 142917,
+   "pushed_at": "2026-12-08T19:52:02Z"
+  },
+  {
+   "repo": "tirth8205/code-review-graph",
+   "url": "https://github.com/tirth8205/code-review-graph",
+   "need": "review",
+   "kind": "开源",
+   "desc": "本地代码知识图谱，审查改动影响面",
+   "stars": 33084,
+   "pushed_at": "2026-11-16T21:54:55Z"
+  },
+  {
+   "repo": "anthropics/claude-code-security-review",
+   "url": "https://github.com/anthropics/claude-code-security-review",
+   "need": "review",
+   "kind": "开源",
+   "desc": "Claude 做安全审查的 GitHub Action",
+   "stars": 7303,
+   "pushed_at": "2026-02-11T18:01:23Z"
+  },
+  {
+   "repo": "kodustech/kodus-ai",
+   "url": "https://github.com/kodustech/kodus-ai",
+   "need": "review",
+   "kind": "开源",
+   "desc": "自托管 AI 代码审查，模型自选",
+   "stars": 1709,
+   "pushed_at": "2026-12-08T19:32:23Z"
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "need": "review",
+   "kind": "Skill",
+   "desc": "Cloudflare 出的多阶段安全审计技能",
+   "stars": 83332,
+   "pushed_at": "2026-09-14T19:29:02Z"
+  },
+  {
+   "repo": "punkpeye/awesome-mcp-servers",
+   "url": "https://github.com/punkpeye/awesome-mcp-servers",
+   "need": "mcp",
+   "kind": "合集",
+   "desc": "MCP 服务器大全",
+   "stars": 98952,
+   "pushed_at": "2026-12-08T03:59:54Z"
+  },
+  {
+   "repo": "github/github-mcp-server",
+   "url": "https://github.com/github/github-mcp-server",
+   "need": "mcp",
+   "kind": "开源",
+   "desc": "GitHub 官方 MCP",
+   "stars": 35081,
+   "pushed_at": "2026-12-07T14:07:52Z"
+  },
+  {
+   "repo": "microsoft/playwright-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "need": "mcp",
+   "kind": "开源",
+   "desc": "微软官方浏览器自动化 MCP",
+   "stars": 40781,
+   "pushed_at": "2026-12-07T22:30:17Z"
+  },
+  {
+   "repo": "upstash/context7",
+   "url": "https://github.com/upstash/context7",
+   "need": "mcp",
+   "kind": "开源",
+   "desc": "给智能体喂最新官方文档的 MCP",
+   "stars": 66118,
+   "pushed_at": "2026-12-08T18:51:07Z"
+  },
+  {
+   "repo": "GLips/Figma-Context-MCP",
+   "url": "https://github.com/GLips/Figma-Context-MCP",
+   "need": "mcp",
+   "kind": "开源",
+   "desc": "把 Figma 设计稿交给编程智能体",
+   "stars": 16411,
+   "pushed_at": "2026-12-08T06:30:42Z"
+  },
+  {
+   "repo": "PrefectHQ/fastmcp",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "need": "mcp",
+   "kind": "开源",
+   "desc": "用 Python 快速写 MCP 服务",
+   "stars": 28906,
+   "pushed_at": "2026-12-08T19:42:14Z"
+  },
+  {
+   "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+   "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+   "need": "rules",
+   "kind": "合集",
+   "desc": "Cursor、Devin 等 AI 编程工具的系统提示词合集",
+   "stars": 145093,
+   "pushed_at": "2026-10-12T15:19:01Z"
+  },
+  {
+   "repo": "IsHexx/system-prompts-and-models-of-ai-tools-chinese",
+   "url": "https://github.com/IsHexx/system-prompts-and-models-of-ai-tools-chinese",
+   "need": "rules",
+   "kind": "合集",
+   "desc": "AI 编程工具提示词中文版",
+   "stars": 1278,
+   "pushed_at": "2026-10-15T02:00:50Z"
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "need": "rules",
+   "kind": "合集",
+   "desc": "Claude Code 最佳实践",
+   "stars": 69764,
+   "pushed_at": "2026-12-08T06:33:29Z"
+  },
+  {
+   "repo": "instructa/ai-prompts",
+   "url": "https://github.com/instructa/ai-prompts",
+   "need": "rules",
+   "kind": "合集",
+   "desc": "Cursor / Cline / Copilot 规则提示词精选",
+   "stars": 1106,
+   "pushed_at": "2026-11-22T18:52:13Z"
+  }
+ ]
+}

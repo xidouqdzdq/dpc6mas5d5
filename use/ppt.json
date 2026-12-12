@@ -1,0 +1,456 @@
+{
+ "scene": "ppt",
+ "count": 50,
+ "items": [
+  {
+   "repo": "hugohe3/ppt-master",
+   "url": "https://github.com/hugohe3/ppt-master",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "文档或主题直接生成原生可编辑的 PowerPoint",
+   "stars": 82430,
+   "pushed_at": "2026-12-04T19:19:40Z"
+  },
+  {
+   "repo": "op7418/guizang-ppt-skill",
+   "url": "https://github.com/op7418/guizang-ppt-skill",
+   "need": "html",
+   "kind": "Skill",
+   "desc": "歸藏的网页幻灯片 Skill，排版精致",
+   "stars": 30887,
+   "pushed_at": "2026-10-30T12:45:28Z"
+  },
+  {
+   "repo": "Anionex/banana-slides",
+   "url": "https://github.com/Anionex/banana-slides",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "一句话几分钟出整套 PPT，可上传模板图",
+   "stars": 16141,
+   "pushed_at": "2026-12-02T04:35:12Z"
+  },
+  {
+   "repo": "presenton/presenton",
+   "url": "https://github.com/presenton/presenton",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "开源版 Gamma：AI 生成演示文稿，带 API",
+   "stars": 12150,
+   "pushed_at": "2026-12-03T06:58:56Z"
+  },
+  {
+   "repo": "chuspeeism/dashi-ppt-skill",
+   "url": "https://github.com/chuspeeism/dashi-ppt-skill",
+   "need": "html",
+   "kind": "Skill",
+   "desc": "生成能在浏览器里直接改的演示文稿",
+   "stars": 11525,
+   "pushed_at": "2026-11-06T08:26:30Z"
+  },
+  {
+   "repo": "pipipi-pikachu/PPTist",
+   "url": "https://github.com/pipipi-pikachu/PPTist",
+   "need": "edit",
+   "kind": "开源",
+   "desc": "网页版 PowerPoint，带 AI 生成",
+   "stars": 9533,
+   "pushed_at": "2026-12-04T12:51:46Z"
+  },
+  {
+   "repo": "ningzimu/codex-ppt-skill",
+   "url": "https://github.com/ningzimu/codex-ppt-skill",
+   "need": "img",
+   "kind": "Skill",
+   "desc": "用 GPT-Image-2 生成图片式 PPT 的 Codex Skill",
+   "stars": 8379,
+   "pushed_at": "2026-11-16T08:23:13Z"
+  },
+  {
+   "repo": "GordenSun/GordenPPTSkill",
+   "url": "https://github.com/GordenSun/GordenPPTSkill",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "17 套手工打磨的中文 PPT 版式",
+   "stars": 4296,
+   "pushed_at": "2026-06-22T05:48:17Z"
+  },
+  {
+   "repo": "sligter/LandPPT",
+   "url": "https://github.com/sligter/LandPPT",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "文档一键转成专业 PPT，支持多种模型",
+   "stars": 3659,
+   "pushed_at": "2026-12-04T11:13:03Z"
+  },
+  {
+   "repo": "op7418/NanoBanana-PPT-Skills",
+   "url": "https://github.com/op7418/NanoBanana-PPT-Skills",
+   "need": "img",
+   "kind": "Skill",
+   "desc": "用 Nano Banana 生成 PPT 图片和视频",
+   "stars": 3408,
+   "pushed_at": "2026-01-19T03:07:23Z"
+  },
+  {
+   "repo": "allweonedev/presentation-ai",
+   "url": "https://github.com/allweonedev/presentation-ai",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "开源 AI 演示文稿生成器，对标 Gamma",
+   "stars": 3089,
+   "pushed_at": "2026-06-05T05:57:37Z"
+  },
+  {
+   "repo": "arcsin1/oh-my-ppt",
+   "url": "https://github.com/arcsin1/oh-my-ppt",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "说出需求就生成演示、课件、故事板",
+   "stars": 2764,
+   "pushed_at": "2026-12-04T01:30:23Z"
+  },
+  {
+   "repo": "Achuan-2/SlideSCI",
+   "url": "https://github.com/Achuan-2/SlideSCI",
+   "need": "edit",
+   "kind": "开源",
+   "desc": "PPT 插件：素材库、AI 助手、一键对齐",
+   "stars": 2694,
+   "pushed_at": "2026-10-24T13:14:17Z"
+  },
+  {
+   "repo": "Unclecheng-li/AI_Animation",
+   "url": "https://github.com/Unclecheng-li/AI_Animation",
+   "need": "html",
+   "kind": "合集",
+   "desc": "生成炫酷网页动画和 PPT 风格页面的提示词",
+   "stars": 1903,
+   "pushed_at": "2026-10-26T16:15:55Z"
+  },
+  {
+   "repo": "carnot-tech/jinba-consulting-pptx-skill",
+   "url": "https://github.com/carnot-tech/jinba-consulting-pptx-skill",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "日式咨询风格的 PPTX Skill",
+   "stars": 1689,
+   "pushed_at": "2026-12-03T03:34:35Z"
+  },
+  {
+   "repo": "Binaryify/open-kimi-ppt-skill",
+   "url": "https://github.com/Binaryify/open-kimi-ppt-skill",
+   "need": "gen",
+   "kind": "Skill",
+   "desc": "非官方 Kimi 幻灯片 Skill，出可编辑 PPTX",
+   "stars": 1596,
+   "pushed_at": "2026-08-07T07:26:06Z"
+  },
+  {
+   "repo": "SmartSchoolAI/ai-to-pptx",
+   "url": "https://github.com/SmartSchoolAI/ai-to-pptx",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "用 DeepSeek 做 PPTX，前后端都开源",
+   "stars": 1466,
+   "pushed_at": "2026-06-12T16:18:47Z"
+  },
+  {
+   "repo": "tonyqinatcmu/SlideBot-AI",
+   "url": "https://github.com/tonyqinatcmu/SlideBot-AI",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "AI 演示文稿生成器",
+   "stars": 1218,
+   "pushed_at": "2026-01-31T16:12:28Z"
+  },
+  {
+   "repo": "op7418/dsh-guizang-design",
+   "url": "https://github.com/op7418/dsh-guizang-design",
+   "need": "html",
+   "kind": "Skill",
+   "desc": "歸藏设计 DeepSeek 插件：网页 PPT、图文卡片",
+   "stars": 1203,
+   "pushed_at": "2026-11-30T05:29:50Z"
+  },
+  {
+   "repo": "LearnPrompt/humanize-ppt",
+   "url": "https://github.com/LearnPrompt/humanize-ppt",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "先理清大纲再出稿，让 AI PPT 更像人做的",
+   "stars": 1006,
+   "pushed_at": "2026-11-18T15:01:27Z"
+  },
+  {
+   "repo": "ai-ppt-template/free-ppt-template",
+   "url": "https://github.com/ai-ppt-template/free-ppt-template",
+   "need": "tpl",
+   "kind": "合集",
+   "desc": "4000+ 套免费 AI PPT 模板",
+   "stars": 820,
+   "pushed_at": "2026-08-31T16:26:52Z"
+  },
+  {
+   "repo": "limaoyi1/Auto-PPT",
+   "url": "https://github.com/limaoyi1/Auto-PPT",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "用 GPT 自动生成 PPTX",
+   "stars": 753,
+   "pushed_at": "2024-04-04T01:25:02Z"
+  },
+  {
+   "repo": "addsumtech/slides_maker",
+   "url": "https://github.com/addsumtech/slides_maker",
+   "need": "academic",
+   "kind": "开源",
+   "desc": "论文、代码、文档转成能直接讲的演示文稿",
+   "stars": 723,
+   "pushed_at": "2026-12-04T14:27:03Z"
+  },
+  {
+   "repo": "xiao24bei/xiaobei-skill",
+   "url": "https://github.com/xiao24bei/xiaobei-skill",
+   "need": "academic",
+   "kind": "Skill",
+   "desc": "科研参考图逐层重建成可编辑 PPT",
+   "stars": 664,
+   "pushed_at": "2026-11-26T08:37:00Z"
+  },
+  {
+   "repo": "sunchaokun/PPT-Design-Skill",
+   "url": "https://github.com/sunchaokun/PPT-Design-Skill",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "精细的 PPT 设计 Skill",
+   "stars": 535,
+   "pushed_at": "2026-09-16T10:10:01Z"
+  },
+  {
+   "repo": "johnson7788/TrainPPTAgent",
+   "url": "https://github.com/johnson7788/TrainPPTAgent",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "套用模板生成 PPT",
+   "stars": 530,
+   "pushed_at": "2026-10-14T09:40:41Z"
+  },
+  {
+   "repo": "shengjidaguai-china/personal-homepage-skill",
+   "url": "https://github.com/shengjidaguai-china/personal-homepage-skill",
+   "need": "html",
+   "kind": "Skill",
+   "desc": "生成个人主页和网页 PPT，19 个模板",
+   "stars": 374,
+   "pushed_at": "2026-09-17T06:38:33Z"
+  },
+  {
+   "repo": "likaku/Mck-ppt-design-skill",
+   "url": "https://github.com/likaku/Mck-ppt-design-skill",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "咨询公司风格的 PPT 设计规范",
+   "stars": 361,
+   "pushed_at": "2026-11-03T13:51:59Z"
+  },
+  {
+   "repo": "Faust-Donf/beamer-academic",
+   "url": "https://github.com/Faust-Donf/beamer-academic",
+   "need": "academic",
+   "kind": "开源",
+   "desc": "论文一键生成学术答辩 PPT",
+   "stars": 352,
+   "pushed_at": "2026-08-17T03:21:35Z"
+  },
+  {
+   "repo": "CyberTimon/Powerpointer-For-Local-LLMs",
+   "url": "https://github.com/CyberTimon/Powerpointer-For-Local-LLMs",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "用本地大模型生成 PowerPoint",
+   "stars": 315,
+   "pushed_at": "2025-06-12T11:23:40Z"
+  },
+  {
+   "repo": "it235/office-ai-agent",
+   "url": "https://github.com/it235/office-ai-agent",
+   "need": "edit",
+   "kind": "开源",
+   "desc": "Office、WPS 里的 AI 插件，支持 PPT",
+   "stars": 267,
+   "pushed_at": "2026-10-25T14:28:08Z"
+  },
+  {
+   "repo": "vigorX777/ppt-svg-generator",
+   "url": "https://github.com/vigorX777/ppt-svg-generator",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "Markdown 文稿快速转成 PPT 或 PDF",
+   "stars": 263,
+   "pushed_at": "2026-02-14T12:08:44Z"
+  },
+  {
+   "repo": "Akxan/ppt-agent-skill",
+   "url": "https://github.com/Akxan/ppt-agent-skill",
+   "need": "design",
+   "kind": "Skill",
+   "desc": "26 种风格的 AI 演示文稿 Skill",
+   "stars": 251,
+   "pushed_at": "2026-11-18T14:23:59Z"
+  },
+  {
+   "repo": "LangChat/langchat-slides",
+   "url": "https://github.com/LangChat/langchat-slides",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "Vue3 写的 AI PPT 产品",
+   "stars": 219,
+   "pushed_at": "2026-01-15T05:04:31Z"
+  },
+  {
+   "repo": "oil-oil/oil-slide",
+   "url": "https://github.com/oil-oil/oil-slide",
+   "need": "html",
+   "kind": "Skill",
+   "desc": "给智能体用的演示生成器，整套设计一次出",
+   "stars": 211,
+   "pushed_at": "2026-12-04T09:29:22Z"
+  },
+  {
+   "repo": "SkyworkAI/Skywork-Skills",
+   "url": "https://github.com/SkyworkAI/Skywork-Skills",
+   "need": "edit",
+   "kind": "Skill",
+   "desc": "天工 AI 办公套件 Skills，含 PPT",
+   "stars": 209,
+   "pushed_at": "2026-04-02T03:08:45Z"
+  },
+  {
+   "repo": "snowmanzhuang/yixueAIganhuo-PPT",
+   "url": "https://github.com/snowmanzhuang/yixueAIganhuo-PPT",
+   "need": "img",
+   "kind": "开源",
+   "desc": "用 gpt-image-2 加 OCR 做可编辑 PPT 的工作流",
+   "stars": 201,
+   "pushed_at": "2026-10-23T02:44:45Z"
+  },
+  {
+   "repo": "ningzimu/awesome-ai-ppt",
+   "url": "https://github.com/ningzimu/awesome-ai-ppt",
+   "need": "tpl",
+   "kind": "合集",
+   "desc": "AI PPT、PPTX 自动化工具合集",
+   "stars": 201,
+   "pushed_at": "2026-12-05T00:56:46Z"
+  },
+  {
+   "repo": "JuniverseCoder/MinerU2PPT",
+   "url": "https://github.com/JuniverseCoder/MinerU2PPT",
+   "need": "img",
+   "kind": "开源",
+   "desc": "PDF 和图片高保真转成 PPT",
+   "stars": 200,
+   "pushed_at": "2026-05-24T16:08:59Z"
+  },
+  {
+   "repo": "yyy-OPS/slidedeconstruct-ai",
+   "url": "https://github.com/yyy-OPS/slidedeconstruct-ai",
+   "need": "img",
+   "kind": "开源",
+   "desc": "把图片式 AI PPT 还原成可编辑的",
+   "stars": 192,
+   "pushed_at": "2025-12-28T08:23:32Z"
+  },
+  {
+   "repo": "mujingquan835/Dawang-ppt",
+   "url": "https://github.com/mujingquan835/Dawang-ppt",
+   "need": "html",
+   "kind": "开源",
+   "desc": "中文演示排版引擎，图表组件一键出",
+   "stars": 190,
+   "pushed_at": "2026-12-04T13:59:13Z"
+  },
+  {
+   "repo": "Lancelot-Xie/img2pptx",
+   "url": "https://github.com/Lancelot-Xie/img2pptx",
+   "need": "img",
+   "kind": "开源",
+   "desc": "AI 画的图表、图片转成可编辑 PPTX",
+   "stars": 183,
+   "pushed_at": "2026-08-13T19:01:54Z"
+  },
+  {
+   "repo": "DjangoPeng/ChatPPT",
+   "url": "https://github.com/DjangoPeng/ChatPPT",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "多模态 AI 助手，语音、图片生成 PPT",
+   "stars": 177,
+   "pushed_at": "2025-12-11T07:15:53Z"
+  },
+  {
+   "repo": "YOOTeam/ChatPPT-MCP",
+   "url": "https://github.com/YOOTeam/ChatPPT-MCP",
+   "need": "edit",
+   "kind": "Skill",
+   "desc": "ChatPPT 官方 MCP，在智能体里做 PPT",
+   "stars": 150,
+   "pushed_at": "2025-09-15T02:00:41Z"
+  },
+  {
+   "repo": "ykuwai/ppt-mcp",
+   "url": "https://github.com/ykuwai/ppt-mcp",
+   "need": "edit",
+   "kind": "Skill",
+   "desc": "实时控制 PowerPoint 的 MCP",
+   "stars": 139,
+   "pushed_at": "2026-12-05T04:16:19Z"
+  },
+  {
+   "repo": "cclank/lanshu-html-ppt-templates",
+   "url": "https://github.com/cclank/lanshu-html-ppt-templates",
+   "need": "tpl",
+   "kind": "合集",
+   "desc": "20 套网页 PPT 模板，226 页",
+   "stars": 128,
+   "pushed_at": "2026-11-16T00:04:20Z"
+  },
+  {
+   "repo": "brycewang-stanford/many-ppt-skills",
+   "url": "https://github.com/brycewang-stanford/many-ppt-skills",
+   "need": "tpl",
+   "kind": "合集",
+   "desc": "AI 幻灯片 Skill 一页看全",
+   "stars": 104,
+   "pushed_at": "2026-12-04T14:51:57Z"
+  },
+  {
+   "repo": "hughdazz/PPTCopilot",
+   "url": "https://github.com/hughdazz/PPTCopilot",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "AI 做 PPT 助手",
+   "stars": 382,
+   "pushed_at": "2023-08-18T06:40:04Z"
+  },
+  {
+   "repo": "otahina/PowerPoint-Generator-Python-Project",
+   "url": "https://github.com/otahina/PowerPoint-Generator-Python-Project",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "用 GPT-3.5 生成 PowerPoint",
+   "stars": 419,
+   "pushed_at": "2023-11-10T21:24:53Z"
+  },
+  {
+   "repo": "veasion/AiPPT",
+   "url": "https://github.com/veasion/AiPPT",
+   "need": "gen",
+   "kind": "开源",
+   "desc": "主题、文件、网址生成 PPT，支持图表动画",
+   "stars": 1929,
+   "pushed_at": "2025-12-11T07:36:02Z"
+  }
+ ]
+}

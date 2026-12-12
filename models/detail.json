@@ -1,0 +1,2004 @@
+{
+ "source": "models.dev（MIT）",
+ "data": {
+  "alibaba-cn": {
+   "name": "Alibaba (China)",
+   "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
+   "api": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+   "models": {
+    "Qwen3.7 Max": {
+     "id": "qwen3.7-max",
+     "f": "qwen-max",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-05-21",
+     "lu": "2026-05-21",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.65,
+      "output": 4.951,
+      "cache_read": 0.33,
+      "cache_write": 2.0625
+     },
+     "l": {
+      "context": 1000000,
+      "output": 131072
+     }
+    },
+    "Qwen3.6 Flash": {
+     "id": "qwen3.6-flash",
+     "f": "qwen-flash",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-04-27",
+     "lu": "2026-04-27",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.165,
+      "output": 0.99,
+      "cache_read": 0.0165,
+      "cache_write": 0.20625,
+      "tiers": [
+       {
+        "input": 0.66,
+        "output": 3.961,
+        "cache_read": 0.066,
+        "cache_write": 0.825,
+        "tier": {
+         "type": "context",
+         "size": 256000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1000000,
+      "output": 65536
+     }
+    },
+    "Qwen3.6 27B": {
+     "id": "qwen3.6-27b",
+     "f": "qwen",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-04-22",
+     "lu": "2026-04-22",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.449149,
+      "output": 2.694894
+     },
+     "l": {
+      "context": 262144,
+      "output": 65536
+     }
+    },
+    "Qwen3.6 Plus": {
+     "id": "qwen3.6-plus",
+     "f": "qwen-plus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-04-02",
+     "lu": "2026-04-02",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.276,
+      "output": 1.651,
+      "cache_read": 0.0276,
+      "cache_write": 0.345,
+      "tiers": [
+       {
+        "input": 1.101,
+        "output": 6.602,
+        "cache_read": 0.1101,
+        "cache_write": 1.37625,
+        "tier": {
+         "type": "context",
+         "size": 256000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1000000,
+      "output": 65536
+     }
+    },
+    "Qwen4 Max": {
+     "id": "qwen4-max",
+     "f": "qwen-max",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-11-16",
+     "lu": "2026-11-16",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.497163,
+      "output": 4.491489,
+      "cache_read": 0.074858,
+      "cache_write": 1.871454
+     },
+     "l": {
+      "context": 1000000,
+      "output": 262144
+     }
+    },
+    "Qwen3.8 Max": {
+     "id": "qwen3.8-max",
+     "f": "qwen-max",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-08-03",
+     "lu": "2026-08-03",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.77744,
+      "output": 5.33231,
+      "cache_read": 0.22218,
+      "cache_write": 2.22179
+     },
+     "l": {
+      "context": 1000000,
+      "output": 131072
+     }
+    },
+    "Qwen3.6 35B-A3B": {
+     "id": "qwen3.6-35b-a3b",
+     "f": "qwen",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-04-17",
+     "lu": "2026-04-17",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.269489,
+      "output": 1.616936
+     },
+     "l": {
+      "context": 262144,
+      "output": 65536
+     }
+    },
+    "Qwen3.7 Plus": {
+     "id": "qwen3.7-plus",
+     "f": "qwen-plus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-06-02",
+     "lu": "2026-06-02",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.2208,
+      "output": 0.8808,
+      "cache_read": 0.04416,
+      "cache_write": 0.276,
+      "tiers": [
+       {
+        "input": 0.6608,
+        "output": 2.6408,
+        "cache_read": 0.13216,
+        "cache_write": 0.826,
+        "tier": {
+         "type": "context",
+         "size": 256000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1000000,
+      "output": 131072
+     }
+    }
+   }
+  },
+  "anthropic": {
+   "name": "Anthropic",
+   "doc": "https://docs.anthropic.com/en/docs/about-claude/models",
+   "models": {
+    "Claude Opus 4.7": {
+     "id": "claude-opus-4-7",
+     "f": "claude-opus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-01-31",
+     "rd": "2026-04-14",
+     "lu": "2026-04-16",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": 6.25
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Fable 5.1": {
+     "id": "claude-fable-5-1",
+     "f": "claude-fable",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-06",
+     "rd": "2026-09-01",
+     "lu": "2026-09-01",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 10,
+      "output": 50,
+      "cache_read": 0.25,
+      "cache_write": 12.5
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Sonnet 5": {
+     "id": "claude-sonnet-5",
+     "f": "claude-sonnet",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-01-31",
+     "rd": "2026-06-29",
+     "lu": "2026-06-30",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.2,
+      "cache_write": 2.5
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Fable 5": {
+     "id": "claude-fable-5",
+     "f": "claude-fable",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-01-31",
+     "rd": "2026-06-07",
+     "lu": "2026-06-09",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 10,
+      "output": 50,
+      "cache_read": 1,
+      "cache_write": 12.5
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Opus 5.5": {
+     "id": "claude-opus-5-5",
+     "f": "claude-opus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-06",
+     "rd": "2026-09-22",
+     "lu": "2026-09-22",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2,
+      "cache_write": 5
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Sonnet 4.6": {
+     "id": "claude-sonnet-4-6",
+     "f": "claude-sonnet",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2025-08-31",
+     "rd": "2026-02-17",
+     "lu": "2026-03-13",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 3,
+      "output": 15,
+      "cache_read": 0.3,
+      "cache_write": 3.75
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Sonnet 5.5": {
+     "id": "claude-sonnet-5-5",
+     "f": "claude-sonnet",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-06",
+     "rd": "2026-09-28",
+     "lu": "2026-09-28",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.1,
+      "cache_write": 2.5
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Opus 5": {
+     "id": "claude-opus-5",
+     "f": "claude-opus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-05",
+     "rd": "2026-07-24",
+     "lu": "2026-07-24",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": 6.25
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Opus 4.8": {
+     "id": "claude-opus-4-8",
+     "f": "claude-opus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-01",
+     "rd": "2026-05-28",
+     "lu": "2026-05-28",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": 6.25
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Opus 4.6": {
+     "id": "claude-opus-4-6",
+     "f": "claude-opus",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2025-05-31",
+     "rd": "2026-02-04",
+     "lu": "2026-03-13",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": 6.25
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Haiku 5.5": {
+     "id": "claude-haiku-5-5",
+     "f": "claude-haiku",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-06",
+     "rd": "2026-10-07",
+     "lu": "2026-10-07",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125,
+      "tiers": [
+       {
+        "input": 0.5,
+        "output": 2.5,
+        "cache_read": 0.05,
+        "cache_write": 0.625,
+        "tier": {
+         "type": "context",
+         "size": 100000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    },
+    "Claude Fable 5.2": {
+     "id": "claude-fable-5-2",
+     "f": "claude-fable",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-06",
+     "rd": "2026-11-09",
+     "lu": "2026-11-09",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.2,
+      "cache_write": 10
+     },
+     "l": {
+      "context": 1000000,
+      "output": 128000
+     }
+    }
+   }
+  },
+  "deepseek": {
+   "name": "DeepSeek",
+   "doc": "https://api-docs.deepseek.com/quick_start/pricing",
+   "api": "https://api.deepseek.com",
+   "models": {
+    "DeepSeek V4.1 Flash 1017": {
+     "id": "deepseek-flash",
+     "f": "deepseek-flash",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2025-05",
+     "rd": "2026-10-17",
+     "lu": "2026-10-17",
+     "mi": [
+      "text",
+      "image"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.15,
+      "output": 0.6,
+      "reasoning": 0.6,
+      "cache_read": 0.003
+     },
+     "l": {
+      "context": 1048576,
+      "output": 393216
+     }
+    },
+    "DeepSeek V4 Pro": {
+     "id": "deepseek-v4-pro",
+     "f": "deepseek-pro",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-08-13",
+     "lu": "2026-08-22",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.66,
+      "output": 1.98,
+      "reasoning": 1.98,
+      "cache_read": 0.022
+     },
+     "l": {
+      "context": 1048576,
+      "output": 393216
+     }
+    }
+   }
+  },
+  "google": {
+   "name": "Google",
+   "doc": "https://ai.google.dev/gemini-api/docs/models",
+   "models": {
+    "Gemini 3.5 Flash Lite": {
+     "id": "gemini-3.5-flash-lite",
+     "f": "gemini-flash-lite",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-03",
+     "rd": "2026-07-21",
+     "lu": "2026-07-21",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.3,
+      "output": 2.5,
+      "cache_read": 0.03,
+      "input_audio": 0.3
+     },
+     "l": {
+      "context": 1048576,
+      "output": 65536
+     }
+    },
+    "Gemini 4 Hydrogen": {
+     "id": "gemini-4-hydrogen",
+     "f": "gemini",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-03",
+     "rd": "2026-11-12",
+     "lu": "2026-11-12",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075,
+      "input_audio": 1.5
+     },
+     "l": {
+      "context": 1048576,
+      "output": 65536
+     }
+    },
+    "Gemini 3.8 Flash": {
+     "id": "gemini-3.8-flash",
+     "f": "gemini-flash",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-09-02",
+     "lu": "2026-09-02",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.75,
+      "output": 3.75,
+      "cache_read": 0.075,
+      "input_audio": 0.75
+     },
+     "l": {
+      "context": 1048576,
+      "output": 65536
+     }
+    },
+    "Gemini 3.6 Flash": {
+     "id": "gemini-3.6-flash",
+     "f": "gemini-flash",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-03",
+     "rd": "2026-07-21",
+     "lu": "2026-07-21",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.75,
+      "output": 3.75,
+      "cache_read": 0.075,
+      "input_audio": 0.75
+     },
+     "l": {
+      "context": 1048576,
+      "output": 65536
+     }
+    },
+    "Gemini 4 Neon": {
+     "id": "gemini-4-neon",
+     "f": "gemini",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-03",
+     "rd": "2026-11-18",
+     "lu": "2026-11-18",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 3,
+      "output": 15,
+      "cache_read": 0.15,
+      "input_audio": 3
+     },
+     "l": {
+      "context": 1048576,
+      "output": 65536
+     }
+    },
+    "Gemini 4 Carbon": {
+     "id": "gemini-4-carbon",
+     "f": "gemini",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-03",
+     "rd": "2026-11-10",
+     "lu": "2026-11-10",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2,
+      "input_audio": 4
+     },
+     "l": {
+      "context": 1048576,
+      "output": 32768
+     }
+    }
+   }
+  },
+  "meta": {
+   "name": "Meta",
+   "doc": "https://dev.meta.ai/docs",
+   "api": "https://api.meta.ai/v1",
+   "models": {
+    "Muse Spark 1.1": {
+     "id": "muse-spark-1.1",
+     "f": "muse-spark",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-04-08",
+     "lu": "2026-07-09",
+     "mi": [
+      "text",
+      "image",
+      "pdf",
+      "video",
+      "audio"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.25,
+      "output": 4.25,
+      "cache_read": 0.15
+     },
+     "l": {
+      "context": 1048576,
+      "output": 131072
+     }
+    },
+    "Muse Spark 1.3": {
+     "id": "muse-spark-1.3",
+     "f": "muse-spark",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-09-02",
+     "lu": "2026-09-02",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.25,
+      "output": 4.25,
+      "cache_read": 0.15
+     },
+     "l": {
+      "context": 1048576,
+      "output": 131072
+     }
+    },
+    "Muse Spark 1.2": {
+     "id": "muse-spark-1.2",
+     "f": "muse-spark",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-08-05",
+     "lu": "2026-08-05",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.25,
+      "output": 4.25,
+      "cache_read": 0.15
+     },
+     "l": {
+      "context": 1048576,
+      "output": 131072
+     }
+    },
+    "Muse Ember": {
+     "id": "muse-ember-1.0",
+     "f": "muse-ember",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-11-09",
+     "lu": "2026-11-09",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.004,
+      "tiers": [
+       {
+        "input": 0.3,
+        "output": 1.5,
+        "cache_read": 0.012,
+        "tier": {
+         "type": "context",
+         "size": 200000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1048576,
+      "output": 524288
+     }
+    },
+    "Muse Wonder": {
+     "id": "muse-wonder-1.0",
+     "f": "muse-wonder",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-10-12",
+     "lu": "2026-10-12",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf",
+      "audio"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2
+     },
+     "l": {
+      "context": 1048576,
+      "output": 131072
+     },
+     "st": "beta"
+    }
+   }
+  },
+  "minimax-cn": {
+   "name": "MiniMax (minimax.cn)",
+   "doc": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+   "api": "https://api.minimax.cn/anthropic/v1",
+   "models": {
+    "MiniMax-M3": {
+     "id": "MiniMax-M3",
+     "f": "minimax-m",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": false,
+     "tp": true,
+     "rd": "2026-06-01",
+     "lu": "2026-06-25",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.3137,
+      "output": 1.2549,
+      "cache_read": 0.0627,
+      "tiers": [
+       {
+        "input": 0.6275,
+        "output": 2.5098,
+        "cache_read": 0.1255,
+        "tier": {
+         "type": "context",
+         "size": 512000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1000000,
+      "output": 524288
+     }
+    }
+   }
+  },
+  "mistral": {
+   "name": "Mistral",
+   "doc": "https://docs.mistral.ai/getting-started/models/",
+   "models": {
+    "Mistral Large 4": {
+     "id": "mistral-large-4",
+     "f": "mistral-large",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-10-05",
+     "lu": "2026-10-05",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.7,
+      "output": 2.1,
+      "cache_read": 0.07
+     },
+     "l": {
+      "context": 1048576,
+      "output": 262144
+     }
+    }
+   }
+  },
+  "moonshotai-cn": {
+   "name": "Moonshot AI (China)",
+   "doc": "https://platform.kimi.com/docs/api/chat",
+   "api": "https://api.moonshot.cn/v1",
+   "models": {
+    "Kimi K3.1 Pro": {
+     "id": "kimi-k3.1-pro",
+     "f": "kimi-pro",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "rd": "2026-10-23",
+     "lu": "2026-10-23",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 1.9437,
+      "output": 10.1671,
+      "cache_read": 0.1944,
+      "cache_write": 1.9437
+     },
+     "l": {
+      "context": 1048576,
+      "output": 1048576
+     }
+    },
+    "Kimi K3": {
+     "id": "kimi-k3",
+     "f": "kimi",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "rd": "2026-07-16",
+     "lu": "2026-07-16",
+     "mi": [
+      "text",
+      "image",
+      "video"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 2.9879,
+      "output": 14.9395,
+      "cache_read": 0.2988,
+      "cache_write": 2.9879
+     },
+     "l": {
+      "context": 1048576,
+      "output": 1048576
+     }
+    }
+   }
+  },
+  "openai": {
+   "name": "OpenAI",
+   "doc": "https://platform.openai.com/docs/models",
+   "models": {
+    "GPT-6.2 Astra": {
+     "id": "gpt-6.2-astra",
+     "f": "gpt-astra",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-05-18",
+     "rd": "2026-11-17",
+     "lu": "2026-11-17",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "cache_read": 0.8,
+        "cache_write": 20,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-6.1 Terra": {
+     "id": "gpt-6.1-terra",
+     "f": "gpt-terra",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-06-01",
+     "rd": "2026-10-26",
+     "lu": "2026-10-26",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25,
+      "tiers": [
+       {
+        "input": 2,
+        "output": 7.5,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-6 Sol": {
+     "id": "gpt-6-sol",
+     "f": "gpt-sol",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-04-20",
+     "rd": "2026-09-22",
+     "lu": "2026-09-22",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.2,
+      "cache_write": 2.5,
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "cache_read": 0.4,
+        "cache_write": 5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-6.1 Sol": {
+     "id": "gpt-6.1-sol",
+     "f": "gpt-sol",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-04-30",
+     "rd": "2026-09-29",
+     "lu": "2026-09-29",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "cache_read": 0.2,
+        "cache_write": 5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-6 Luna": {
+     "id": "gpt-6-luna",
+     "f": "gpt-luna",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-05-18",
+     "rd": "2026-09-22",
+     "lu": "2026-09-22",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125,
+      "tiers": [
+       {
+        "input": 0.2,
+        "output": 0.75,
+        "cache_read": 0.02,
+        "cache_write": 0.25,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-6 Astra": {
+     "id": "gpt-6-astra",
+     "f": "gpt-astra",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-04-30",
+     "rd": "2026-09-04",
+     "lu": "2026-09-04",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 10,
+      "output": 50,
+      "cache_read": 1,
+      "cache_write": 12.5,
+      "tiers": [
+       {
+        "input": 20,
+        "output": 75,
+        "cache_read": 2,
+        "cache_write": 25,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-6.2 Sol": {
+     "id": "gpt-6.2-sol",
+     "f": "gpt-sol",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": false,
+     "kn": "2026-06-01",
+     "rd": "2026-11-17",
+     "lu": "2026-11-17",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "cache_read": 0.2,
+        "cache_write": 5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    },
+    "GPT-5.6 Sol": {
+     "id": "gpt-5.6-sol",
+     "f": "gpt-sol",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-02-16",
+     "rd": "2026-07-09",
+     "lu": "2026-07-09",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 5,
+      "output": 30,
+      "cache_read": 0.5,
+      "cache_write": 6.25,
+      "tiers": [
+       {
+        "input": 10,
+        "output": 45,
+        "cache_read": 1,
+        "cache_write": 12.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+     }
+    }
+   }
+  },
+  "xai": {
+   "name": "xAI",
+   "doc": "https://docs.x.ai/docs/models",
+   "models": {
+    "Grok 4.6": {
+     "id": "grok-4.6",
+     "f": "grok",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-02-01",
+     "rd": "2026-08-12",
+     "lu": "2026-08-12",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 6,
+      "cache_read": 0.5,
+      "tiers": [
+       {
+        "input": 4,
+        "output": 12,
+        "cache_read": 1,
+        "tier": {
+         "type": "context",
+         "size": 200000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 500000,
+      "output": 500000
+     }
+    },
+    "Grok 4.7": {
+     "id": "grok-4.7",
+     "f": "grok",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "kn": "2026-05",
+     "rd": "2026-09-21",
+     "lu": "2026-09-21",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 6,
+      "cache_read": 0.5,
+      "tiers": [
+       {
+        "input": 4,
+        "output": 12,
+        "cache_read": 1,
+        "tier": {
+         "type": "context",
+         "size": 200000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 500000,
+      "output": 500000
+     }
+    },
+    "Grok 4.20": {
+     "id": "grok-4.20-0309-reasoning",
+     "f": "grok",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-03-09",
+     "lu": "2026-03-09",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 1.25,
+      "output": 2.5,
+      "cache_read": 0.2,
+      "tiers": [
+       {
+        "input": 2.5,
+        "output": 5,
+        "cache_read": 0.4,
+        "tier": {
+         "type": "context",
+         "size": 200000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 1000000,
+      "output": 30000
+     }
+    },
+    "Grok 4.5": {
+     "id": "grok-4.5",
+     "f": "grok",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-07-08",
+     "lu": "2026-07-08",
+     "mi": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": false,
+     "c": {
+      "input": 2,
+      "output": 6,
+      "cache_read": 0.3,
+      "tiers": [
+       {
+        "input": 4,
+        "output": 12,
+        "cache_read": 0.6,
+        "tier": {
+         "type": "context",
+         "size": 200000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 500000,
+      "output": 500000
+     }
+    }
+   }
+  },
+  "zhipuai": {
+   "name": "Zhipu AI",
+   "doc": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+   "api": "https://open.bigmodel.cn/api/paas/v4",
+   "models": {
+    "GLM-4.7": {
+     "id": "glm-4.7",
+     "f": "glm",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "tp": true,
+     "kn": "2025-04",
+     "rd": "2025-12-22",
+     "lu": "2025-12-22",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.44819,
+      "output": 2.09153,
+      "cache_read": 0.08964,
+      "cache_write": 0,
+      "tiers": [
+       {
+        "input": 0.59758,
+        "output": 2.39032,
+        "cache_read": 0.11952,
+        "cache_write": 0,
+        "tier": {
+         "type": "context",
+         "size": 32000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 202752,
+      "output": 131072
+     }
+    },
+    "GLM-5.1": {
+     "id": "glm-5.1",
+     "f": "glm",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-04-07",
+     "lu": "2026-04-07",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.89637,
+      "output": 3.58548,
+      "cache_read": 0.19421,
+      "cache_write": 0,
+      "tiers": [
+       {
+        "input": 1.19516,
+        "output": 4.18306,
+        "cache_read": 0.29879,
+        "cache_write": 0,
+        "tier": {
+         "type": "context",
+         "size": 32000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 202752,
+      "output": 131072
+     }
+    },
+    "GLM-5.3-Flash": {
+     "id": "glm-5.3-flash",
+     "f": "glm-flash",
+     "att": true,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-08-26",
+     "lu": "2026-08-26",
+     "mi": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.11952,
+      "output": 0.41831,
+      "cache_read": 0.03436,
+      "cache_write": 0
+     },
+     "l": {
+      "context": 1000000,
+      "output": 131072
+     }
+    },
+    "GLM-5.3": {
+     "id": "glm-5.3",
+     "f": "glm",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-08-14",
+     "lu": "2026-08-14",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 1.19516,
+      "output": 4.18306,
+      "cache_read": 0.29879,
+      "cache_write": 0
+     },
+     "l": {
+      "context": 1000000,
+      "output": 131072
+     }
+    },
+    "GLM-5": {
+     "id": "glm-5",
+     "f": "glm",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "tp": true,
+     "rd": "2026-02-12",
+     "lu": "2026-02-12",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 0.59758,
+      "output": 2.68911,
+      "cache_read": 0.1494,
+      "cache_write": 0,
+      "tiers": [
+       {
+        "input": 0.89637,
+        "output": 3.28669,
+        "cache_read": 0.22409,
+        "cache_write": 0,
+        "tier": {
+         "type": "context",
+         "size": 32000
+        }
+       }
+      ]
+     },
+     "l": {
+      "context": 202752,
+      "output": 131072
+     }
+    },
+    "GLM-5.2": {
+     "id": "glm-5.2",
+     "f": "glm",
+     "att": false,
+     "rs": true,
+     "tc": true,
+     "so": true,
+     "tp": true,
+     "rd": "2026-06-13",
+     "lu": "2026-06-13",
+     "mi": [
+      "text"
+     ],
+     "mo": [
+      "text"
+     ],
+     "ow": true,
+     "c": {
+      "input": 1.19516,
+      "output": 4.18306,
+      "cache_read": 0.29879,
+      "cache_write": 0
+     },
+     "l": {
+      "context": 1000000,
+      "output": 131072
+     }
+    }
+   }
+  }
+ }
+}

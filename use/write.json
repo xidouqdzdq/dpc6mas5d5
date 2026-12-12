@@ -1,0 +1,501 @@
+{
+ "scene": "write",
+ "count": 55,
+ "items": [
+  {
+   "repo": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "去掉文章里的 AI 痕迹，读起来像人写的",
+   "stars": 77125,
+   "pushed_at": "2026-11-19T18:53:14Z"
+  },
+  {
+   "repo": "Leey21/awesome-ai-research-writing",
+   "url": "https://github.com/Leey21/awesome-ai-research-writing",
+   "need": "paper",
+   "kind": "合集",
+   "desc": "AI 辅助科研写作合集，少走反复润色的弯路",
+   "stars": 36536,
+   "pushed_at": "2026-08-19T02:47:43Z"
+  },
+  {
+   "repo": "zenstory-ai/oh-story-claudecode",
+   "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+   "need": "novel",
+   "kind": "Skill",
+   "desc": "网文写作技能包：扫榜、拆文、大纲、连载、伏笔追踪",
+   "stars": 9150,
+   "pushed_at": "2026-12-04T13:49:01Z"
+  },
+  {
+   "repo": "op7418/guizang-social-card-skill",
+   "url": "https://github.com/op7418/guizang-social-card-skill",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "一键生成小红书图文卡片",
+   "stars": 8395,
+   "pushed_at": "2026-10-30T12:48:55Z"
+  },
+  {
+   "repo": "google-research/paper-orchestra",
+   "url": "https://github.com/google-research/paper-orchestra",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "谷歌研究院的多智能体写论文框架",
+   "stars": 7281,
+   "pushed_at": "2026-12-02T21:55:10Z"
+  },
+  {
+   "repo": "petergyang/no-ai-slop",
+   "url": "https://github.com/petergyang/no-ai-slop",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "去掉 20 多种 AI 套话",
+   "stars": 14016,
+   "pushed_at": "2026-09-02T04:19:00Z"
+  },
+  {
+   "repo": "conorbronsdon/avoid-ai-writing",
+   "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "检查并改写文中的 AI 腔",
+   "stars": 6534,
+   "pushed_at": "2026-12-04T01:28:41Z"
+  },
+  {
+   "repo": "PenglongHuang/chinese-novelist-skill",
+   "url": "https://github.com/PenglongHuang/chinese-novelist-skill",
+   "need": "novel",
+   "kind": "Skill",
+   "desc": "从零写出 10–50 章完整中文小说",
+   "stars": 6029,
+   "pushed_at": "2026-12-04T15:22:22Z"
+  },
+  {
+   "repo": "KKKKhazix/human-writing",
+   "url": "https://github.com/KKKKhazix/human-writing",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "让 AI 写的中文像一个具体的人在说话",
+   "stars": 4862,
+   "pushed_at": "2026-11-15T14:19:27Z"
+  },
+  {
+   "repo": "isjiamu/gzh-design-skill",
+   "url": "https://github.com/isjiamu/gzh-design-skill",
+   "need": "wx",
+   "kind": "Skill",
+   "desc": "Markdown 一键排成公众号精致排版",
+   "stars": 4535,
+   "pushed_at": "2026-10-21T03:53:41Z"
+  },
+  {
+   "repo": "Nanako0129/sepia",
+   "url": "https://github.com/Nanako0129/sepia",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "通用的去 AI 味写作 Skill",
+   "stars": 4030,
+   "pushed_at": "2026-12-04T19:06:02Z"
+  },
+  {
+   "repo": "geekjourneyx/md2wechat-skill",
+   "url": "https://github.com/geekjourneyx/md2wechat-skill",
+   "need": "wx",
+   "kind": "Skill",
+   "desc": "公众号创作发布：排版、AI 配图、存草稿",
+   "stars": 3837,
+   "pushed_at": "2026-12-04T03:39:49Z"
+  },
+  {
+   "repo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+   "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "长篇小说 AI 创作系统：世界观、写法、智能体",
+   "stars": 3619,
+   "pushed_at": "2026-12-05T04:15:45Z"
+  },
+  {
+   "repo": "EthanYoQ/Pagekin",
+   "url": "https://github.com/EthanYoQ/Pagekin",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "书童：免费 AI 小说写作软件，适合长篇网文",
+   "stars": 3060,
+   "pushed_at": "2026-12-05T04:27:15Z"
+  },
+  {
+   "repo": "MrGeDiao/shuorenhua",
+   "url": "https://github.com/MrGeDiao/shuorenhua",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "说人话：中文优先的去 AI 味改写",
+   "stars": 2930,
+   "pushed_at": "2026-12-04T05:36:07Z"
+  },
+  {
+   "repo": "HughYau/AcademicForge",
+   "url": "https://github.com/HughYau/AcademicForge",
+   "need": "paper",
+   "kind": "合集",
+   "desc": "学术写作 Skill 合集",
+   "stars": 2682,
+   "pushed_at": "2026-11-01T23:29:08Z"
+  },
+  {
+   "repo": "Xiangyu-CAS/xiaohongshu-ops-skill",
+   "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "小红书运营助手：分析、选题、创作、复盘",
+   "stars": 2667,
+   "pushed_at": "2026-03-19T11:40:45Z"
+  },
+  {
+   "repo": "theJayTea/WritingTools",
+   "url": "https://github.com/theJayTea/WritingTools",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "全局语法润色助手，任何软件里都能用",
+   "stars": 2559,
+   "pushed_at": "2026-08-19T09:26:09Z"
+  },
+  {
+   "repo": "comeonzhj/Auto-Redbook-Skills",
+   "url": "https://github.com/comeonzhj/Auto-Redbook-Skills",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "写小红书笔记、配图、发布一条龙",
+   "stars": 2513,
+   "pushed_at": "2026-08-13T02:48:18Z"
+  },
+  {
+   "repo": "glowingjade/obsidian-smart-composer",
+   "url": "https://github.com/glowingjade/obsidian-smart-composer",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "Obsidian 里的 AI 写作助手",
+   "stars": 2339,
+   "pushed_at": "2026-02-16T07:43:02Z"
+  },
+  {
+   "repo": "jtydhr88/screenwriting-skills",
+   "url": "https://github.com/jtydhr88/screenwriting-skills",
+   "need": "novel",
+   "kind": "Skill",
+   "desc": "影视剧本写作 Skills",
+   "stars": 2259,
+   "pushed_at": "2026-11-24T10:49:52Z"
+  },
+  {
+   "repo": "delibae/claude-prism",
+   "url": "https://github.com/delibae/claude-prism",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "离线优先的科研写作工作区",
+   "stars": 1868,
+   "pushed_at": "2026-12-03T22:54:06Z"
+  },
+  {
+   "repo": "nhaouari/obsidian-textgenerator-plugin",
+   "url": "https://github.com/nhaouari/obsidian-textgenerator-plugin",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "Obsidian 文本生成插件",
+   "stars": 1998,
+   "pushed_at": "2026-08-06T04:34:34Z"
+  },
+  {
+   "repo": "ziguishian/xhs-visual-director-skill",
+   "url": "https://github.com/ziguishian/xhs-visual-director-skill",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "规划小红书图文的视觉导演 Skill",
+   "stars": 1624,
+   "pushed_at": "2026-07-03T12:13:33Z"
+  },
+  {
+   "repo": "ponysb/91Writing",
+   "url": "https://github.com/ponysb/91Writing",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "AI 小说创作工具，接多种模型",
+   "stars": 1601,
+   "pushed_at": "2026-10-31T05:04:16Z"
+  },
+  {
+   "repo": "caol64/wenyan-mcp",
+   "url": "https://github.com/caol64/wenyan-mcp",
+   "need": "wx",
+   "kind": "Skill",
+   "desc": "文颜：让 AI 排好版直接发公众号",
+   "stars": 1368,
+   "pushed_at": "2026-11-30T02:41:02Z"
+  },
+  {
+   "repo": "aki66938/xhs-toolkit",
+   "url": "https://github.com/aki66938/xhs-toolkit",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "小红书创作者 MCP 工具包",
+   "stars": 1365,
+   "pushed_at": "2026-06-13T14:44:27Z"
+  },
+  {
+   "repo": "Oleafly/Oleafly",
+   "url": "https://github.com/Oleafly/Oleafly",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "LaTeX、Typst、Markdown 编辑器，带实时预览",
+   "stars": 1364,
+   "pushed_at": "2026-12-05T03:42:14Z"
+  },
+  {
+   "repo": "syrizelink/OpenFic",
+   "url": "https://github.com/syrizelink/OpenFic",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "小说创作一站式 Vibe Writing 工具",
+   "stars": 1323,
+   "pushed_at": "2026-12-03T10:44:13Z"
+  },
+  {
+   "repo": "theclaymethod/unslop",
+   "url": "https://github.com/theclaymethod/unslop",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "给文章去 AI 味的 Skill",
+   "stars": 1297,
+   "pushed_at": "2026-11-14T18:34:06Z"
+  },
+  {
+   "repo": "anc95/writely",
+   "url": "https://github.com/anc95/writely",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "Notion AI 替代品，浏览器写作插件",
+   "stars": 1292,
+   "pushed_at": "2026-10-20T09:20:14Z"
+  },
+  {
+   "repo": "labarba/sciwrite",
+   "url": "https://github.com/labarba/sciwrite",
+   "need": "paper",
+   "kind": "Skill",
+   "desc": "论文稿件写作与审阅 Skill",
+   "stars": 1201,
+   "pushed_at": "2026-11-07T00:20:24Z"
+  },
+  {
+   "repo": "orange2ai/renwei-writing",
+   "url": "https://github.com/orange2ai/renwei-writing",
+   "need": "polish",
+   "kind": "Skill",
+   "desc": "人味儿写作：改稿不改掉作者的声音",
+   "stars": 1136,
+   "pushed_at": "2026-06-13T07:49:49Z"
+  },
+  {
+   "repo": "LeonChaoX/qinyan-academic-skills",
+   "url": "https://github.com/LeonChaoX/qinyan-academic-skills",
+   "need": "paper",
+   "kind": "合集",
+   "desc": "182 个可安装的学术写作 Skill",
+   "stars": 1090,
+   "pushed_at": "2026-07-20T11:43:50Z"
+  },
+  {
+   "repo": "alfredxw/denova",
+   "url": "https://github.com/alfredxw/denova",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "小说创作与角色扮演一站式工作台",
+   "stars": 1078,
+   "pushed_at": "2026-12-04T07:37:49Z"
+  },
+  {
+   "repo": "yuanbw2025/storyforge",
+   "url": "https://github.com/yuanbw2025/storyforge",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "故事熔炉：AI 小说创作工作台",
+   "stars": 1070,
+   "pushed_at": "2026-12-05T00:20:36Z"
+  },
+  {
+   "repo": "pyang5166/gbro-cover-design",
+   "url": "https://github.com/pyang5166/gbro-cover-design",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "公众号、小红书封面提示词生成",
+   "stars": 1037,
+   "pushed_at": "2026-07-15T13:36:54Z"
+  },
+  {
+   "repo": "yilujian/easy-writing",
+   "url": "https://github.com/yilujian/easy-writing",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "易创：纯本地的 AI 网文写作桌面软件",
+   "stars": 1015,
+   "pushed_at": "2026-11-03T13:21:30Z"
+  },
+  {
+   "repo": "ganzhi-black/humanities-thesis-skill",
+   "url": "https://github.com/ganzhi-black/humanities-thesis-skill",
+   "need": "paper",
+   "kind": "Skill",
+   "desc": "文科论文写作：从选题到成稿",
+   "stars": 987,
+   "pushed_at": "2026-04-29T08:24:32Z"
+  },
+  {
+   "repo": "principia-ai/WriteHERE",
+   "url": "https://github.com/principia-ai/WriteHERE",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "开源长文写作框架，自动规划结构",
+   "stars": 979,
+   "pushed_at": "2026-09-03T20:16:12Z"
+  },
+  {
+   "repo": "byodian/oneimg",
+   "url": "https://github.com/byodian/oneimg",
+   "need": "xhs",
+   "kind": "开源",
+   "desc": "文字转图片，适合公众号长图和小红书",
+   "stars": 894,
+   "pushed_at": "2026-11-05T07:51:34Z"
+  },
+  {
+   "repo": "CatVinci-Studio/Textus",
+   "url": "https://github.com/CatVinci-Studio/Textus",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "新一代写作环境：文档、AI 协作",
+   "stars": 889,
+   "pushed_at": "2026-12-05T04:20:40Z"
+  },
+  {
+   "repo": "yuwen-cool/yuwen-publish-precheck",
+   "url": "https://github.com/yuwen-cool/yuwen-publish-precheck",
+   "need": "polish",
+   "kind": "Skill",
+   "desc": "发布前让 AI 审一遍哪句可能违规",
+   "stars": 827,
+   "pushed_at": "2026-10-08T09:53:29Z"
+  },
+  {
+   "repo": "otter1101/blogger-distiller",
+   "url": "https://github.com/otter1101/blogger-distiller",
+   "need": "xhs",
+   "kind": "Skill",
+   "desc": "博主蒸馏器：拆解爆款博主的写法",
+   "stars": 826,
+   "pushed_at": "2026-09-23T08:59:25Z"
+  },
+  {
+   "repo": "notnotype/neuro-book",
+   "url": "https://github.com/notnotype/neuro-book",
+   "need": "novel",
+   "kind": "开源",
+   "desc": "长篇小说写作 IDE，一切皆插件",
+   "stars": 822,
+   "pushed_at": "2026-12-03T12:14:01Z"
+  },
+  {
+   "repo": "LifelongLazyLearner/qu-ai-wei",
+   "url": "https://github.com/LifelongLazyLearner/qu-ai-wei",
+   "need": "deai",
+   "kind": "Skill",
+   "desc": "去除简体中文的 AI 写作痕迹",
+   "stars": 820,
+   "pushed_at": "2026-11-30T09:19:21Z"
+  },
+  {
+   "repo": "aiworkskills/wechat-article-skills",
+   "url": "https://github.com/aiworkskills/wechat-article-skills",
+   "need": "wx",
+   "kind": "Skill",
+   "desc": "公众号全流程：选题、写稿、审稿、排版、配图",
+   "stars": 789,
+   "pushed_at": "2026-09-23T01:36:09Z"
+  },
+  {
+   "repo": "hanlulong/econ-writing-skill",
+   "url": "https://github.com/hanlulong/econ-writing-skill",
+   "need": "paper",
+   "kind": "Skill",
+   "desc": "经济学论文写作 Skill",
+   "stars": 772,
+   "pushed_at": "2026-07-20T00:11:11Z"
+  },
+  {
+   "repo": "docwriter-org/plain-writing-skill",
+   "url": "https://github.com/docwriter-org/plain-writing-skill",
+   "need": "polish",
+   "kind": "Skill",
+   "desc": "把话写简单的写作 Skill",
+   "stars": 758,
+   "pushed_at": "2026-12-05T02:06:47Z"
+  },
+  {
+   "repo": "eseckel/ai-for-grant-writing",
+   "url": "https://github.com/eseckel/ai-for-grant-writing",
+   "need": "paper",
+   "kind": "合集",
+   "desc": "用大模型写基金申请书的资料合集",
+   "stars": 4202,
+   "pushed_at": "2026-06-06T03:41:28Z"
+  },
+  {
+   "repo": "hzwer/WritingAIPaper",
+   "url": "https://github.com/hzwer/WritingAIPaper",
+   "need": "paper",
+   "kind": "合集",
+   "desc": "写 AI 顶会论文的新手手册",
+   "stars": 4188,
+   "pushed_at": "2025-07-16T03:14:48Z"
+  },
+  {
+   "repo": "whotto/Video_note_generator",
+   "url": "https://github.com/whotto/Video_note_generator",
+   "need": "xhs",
+   "kind": "开源",
+   "desc": "视频一键转成小红书笔记",
+   "stars": 1851,
+   "pushed_at": "2025-10-30T04:21:09Z"
+  },
+  {
+   "repo": "hanshuaikang/AI-Media2Doc",
+   "url": "https://github.com/hanshuaikang/AI-Media2Doc",
+   "need": "wx",
+   "kind": "开源",
+   "desc": "音视频一键转成公众号、小红书、知识笔记",
+   "stars": 4110,
+   "pushed_at": "2026-02-05T15:34:45Z"
+  },
+  {
+   "repo": "Paramchoudhary/ResumeSkills",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills",
+   "need": "polish",
+   "kind": "Skill",
+   "desc": "简历优化 Skills 合集",
+   "stars": 3467,
+   "pushed_at": "2026-06-19T07:20:29Z"
+  },
+  {
+   "repo": "Tasihi89/vibe-writing-workflow",
+   "url": "https://github.com/Tasihi89/vibe-writing-workflow",
+   "need": "polish",
+   "kind": "开源",
+   "desc": "自己能把控的 AI 写作流程",
+   "stars": 938,
+   "pushed_at": "2025-11-27T16:17:11Z"
+  }
+ ]
+}

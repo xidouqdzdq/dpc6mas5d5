@@ -1,0 +1,303 @@
+{
+ "scene": "office",
+ "count": 33,
+ "items": [
+  {
+   "repo": "iOfficeAI/OfficeCLI",
+   "url": "https://github.com/iOfficeAI/OfficeCLI",
+   "need": "sheet",
+   "kind": "开源",
+   "desc": "专给 AI 智能体用的 Office 套件，读写 Word/Excel/PPT",
+   "stars": 33847,
+   "pushed_at": "2026-12-08T08:29:42Z"
+  },
+  {
+   "repo": "dream-num/univer",
+   "url": "https://github.com/dream-num/univer",
+   "need": "sheet",
+   "kind": "开源",
+   "desc": "开源 AI 表格文档套件，可自建",
+   "stars": 32541,
+   "pushed_at": "2026-12-05T04:17:24Z"
+  },
+  {
+   "repo": "genspark-ai/genoffice",
+   "url": "https://github.com/genspark-ai/genoffice",
+   "need": "sheet",
+   "kind": "开源",
+   "desc": "免费开源的 AI 办公全家桶",
+   "stars": 13528,
+   "pushed_at": "2026-12-08T14:34:47Z"
+  },
+  {
+   "repo": "haris-musa/excel-mcp-server",
+   "url": "https://github.com/haris-musa/excel-mcp-server",
+   "need": "sheet",
+   "kind": "Skill",
+   "desc": "让 Claude / Cursor 直接建表、画图的 Excel MCP",
+   "stars": 4413,
+   "pushed_at": "2026-12-08T15:54:20Z"
+  },
+  {
+   "repo": "sbroenne/mcp-server-excel",
+   "url": "https://github.com/sbroenne/mcp-server-excel",
+   "need": "sheet",
+   "kind": "Skill",
+   "desc": "让 AI 操作真 Excel：透视表、Power Query、VBA",
+   "stars": 987,
+   "pushed_at": "2026-12-08T13:10:03Z"
+  },
+  {
+   "repo": "alchaincyf/huashu-excel",
+   "url": "https://github.com/alchaincyf/huashu-excel",
+   "need": "sheet",
+   "kind": "Skill",
+   "desc": "花叔的数据分析 Skill：清洗、对账、出结论",
+   "stars": 491,
+   "pushed_at": "2026-12-08T03:58:26Z"
+  },
+  {
+   "repo": "getcellm/cellm",
+   "url": "https://github.com/getcellm/cellm",
+   "need": "sheet",
+   "kind": "开源",
+   "desc": "在 Excel 公式里直接调大模型",
+   "stars": 955,
+   "pushed_at": "2026-09-07T07:24:17Z"
+  },
+  {
+   "repo": "RICHQAQ/PasteMD",
+   "url": "https://github.com/RICHQAQ/PasteMD",
+   "need": "sheet",
+   "kind": "开源",
+   "desc": "AI 对话一键粘进 Word / WPS / Excel 不乱格式",
+   "stars": 5471,
+   "pushed_at": "2026-12-05T06:47:02Z"
+  },
+  {
+   "repo": "Zackriya-Solutions/meetily",
+   "url": "https://github.com/Zackriya-Solutions/meetily",
+   "need": "meeting",
+   "kind": "开源",
+   "desc": "本地隐私优先的 AI 会议纪要",
+   "stars": 33363,
+   "pushed_at": "2026-12-08T09:38:20Z"
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "need": "meeting",
+   "kind": "开源",
+   "desc": "不进会议的本地 AI 会议记事本",
+   "stars": 10098,
+   "pushed_at": "2026-12-08T19:44:22Z"
+  },
+  {
+   "repo": "wquguru/cicada",
+   "url": "https://github.com/wquguru/cicada",
+   "need": "meeting",
+   "kind": "开源",
+   "desc": "知了：实时字幕、同声传译、AI 会议纪要",
+   "stars": 4378,
+   "pushed_at": "2026-12-05T05:16:42Z"
+  },
+  {
+   "repo": "silverstein/minutes",
+   "url": "https://github.com/silverstein/minutes",
+   "need": "meeting",
+   "kind": "Skill",
+   "desc": "开源 Granola / Otter，编程智能体也能用",
+   "stars": 1642,
+   "pushed_at": "2026-12-08T17:09:33Z"
+  },
+  {
+   "repo": "yazinsai/OpenOats",
+   "url": "https://github.com/yazinsai/OpenOats",
+   "need": "meeting",
+   "kind": "开源",
+   "desc": "极简 Mac 会议录音，停了就出纪要",
+   "stars": 2697,
+   "pushed_at": "2026-12-07T15:32:32Z"
+  },
+  {
+   "repo": "Vexa-ai/vexa",
+   "url": "https://github.com/Vexa-ai/vexa",
+   "need": "meeting",
+   "kind": "开源",
+   "desc": "会议转写 API：Meet、Teams、Zoom",
+   "stars": 3061,
+   "pushed_at": "2026-12-01T19:19:58Z"
+  },
+  {
+   "repo": "immersive-translate/immersive-translate",
+   "url": "https://github.com/immersive-translate/immersive-translate",
+   "need": "trans",
+   "kind": "开源",
+   "desc": "沉浸式双语网页翻译",
+   "stars": 19972,
+   "pushed_at": "2026-12-02T10:16:38Z"
+  },
+  {
+   "repo": "mengxi-ream/read-frog",
+   "url": "https://github.com/mengxi-ream/read-frog",
+   "need": "trans",
+   "kind": "开源",
+   "desc": "陪读蛙：开源沉浸式翻译 + 学外语",
+   "stars": 10659,
+   "pushed_at": "2026-12-08T19:08:20Z"
+  },
+  {
+   "repo": "WEIFENG2333/VideoCaptioner",
+   "url": "https://github.com/WEIFENG2333/VideoCaptioner",
+   "need": "trans",
+   "kind": "开源",
+   "desc": "卡卡字幕助手：视频字幕生成、翻译",
+   "stars": 16732,
+   "pushed_at": "2026-09-12T06:20:49Z"
+  },
+  {
+   "repo": "xxnuo/MTranServer",
+   "url": "https://github.com/xxnuo/MTranServer",
+   "need": "trans",
+   "kind": "开源",
+   "desc": "自托管离线翻译服务，又快又轻",
+   "stars": 4771,
+   "pushed_at": "2026-12-04T05:28:23Z"
+  },
+  {
+   "repo": "deusyu/translate-book",
+   "url": "https://github.com/deusyu/translate-book",
+   "need": "trans",
+   "kind": "Skill",
+   "desc": "让智能体整本翻译书籍的 Skill",
+   "stars": 2542,
+   "pushed_at": "2026-12-08T16:18:19Z"
+  },
+  {
+   "repo": "hydropix/TranslateBooksWithLLMs",
+   "url": "https://github.com/hydropix/TranslateBooksWithLLMs",
+   "need": "trans",
+   "kind": "开源",
+   "desc": "用大模型翻译整本书和长文档",
+   "stars": 2674,
+   "pushed_at": "2026-11-27T21:37:04Z"
+  },
+  {
+   "repo": "elie222/inbox-zero",
+   "url": "https://github.com/elie222/inbox-zero",
+   "need": "mail",
+   "kind": "开源",
+   "desc": "开源 AI 邮件助理，帮你清空收件箱",
+   "stars": 13256,
+   "pushed_at": "2026-12-07T18:28:38Z"
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "need": "pdf",
+   "kind": "开源",
+   "desc": "PDF / Office 转 Markdown，喂给大模型",
+   "stars": 84889,
+   "pushed_at": "2026-12-08T18:23:58Z"
+  },
+  {
+   "repo": "datalab-to/marker",
+   "url": "https://github.com/datalab-to/marker",
+   "need": "pdf",
+   "kind": "开源",
+   "desc": "又快又准的 PDF 转 Markdown",
+   "stars": 41210,
+   "pushed_at": "2026-12-08T17:48:32Z"
+  },
+  {
+   "repo": "PDFMathTranslate/PDFMathTranslate",
+   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+   "need": "pdf",
+   "kind": "开源",
+   "desc": "PDF 论文翻译，保留排版公式",
+   "stars": 38920,
+   "pushed_at": "2026-12-08T16:21:24Z"
+  },
+  {
+   "repo": "paperless-ngx/paperless-ngx",
+   "url": "https://github.com/paperless-ngx/paperless-ngx",
+   "need": "pdf",
+   "kind": "开源",
+   "desc": "扫描归档文档管理，全文可搜",
+   "stars": 49071,
+   "pushed_at": "2026-12-08T18:44:54Z"
+  },
+  {
+   "repo": "tfriedel/claude-office-skills",
+   "url": "https://github.com/tfriedel/claude-office-skills",
+   "need": "pdf",
+   "kind": "Skill",
+   "desc": "Claude Code 读写 PPTX / DOCX / XLSX / PDF",
+   "stars": 853,
+   "pushed_at": "2026-04-01T11:49:29Z"
+  },
+  {
+   "repo": "bowenliang123/markdown-exporter",
+   "url": "https://github.com/bowenliang123/markdown-exporter",
+   "need": "pdf",
+   "kind": "Skill",
+   "desc": "Markdown 一键导出 Word / PPT / Excel / PDF",
+   "stars": 277,
+   "pushed_at": "2026-08-13T02:30:02Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "need": "kb",
+   "kind": "开源",
+   "desc": "RAGFlow：企业文档知识库问答",
+   "stars": 95319,
+   "pushed_at": "2026-12-08T13:09:32Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "url": "https://github.com/Mintplex-Labs/anything-llm",
+   "need": "kb",
+   "kind": "开源",
+   "desc": "AnythingLLM：本地私有知识库",
+   "stars": 69007,
+   "pushed_at": "2026-12-08T17:17:40Z"
+  },
+  {
+   "repo": "Tencent/WeKnora",
+   "url": "https://github.com/Tencent/WeKnora",
+   "need": "kb",
+   "kind": "开源",
+   "desc": "腾讯开源知识库问答平台",
+   "stars": 39126,
+   "pushed_at": "2026-12-08T08:44:06Z"
+  },
+  {
+   "repo": "CherryHQ/cherry-studio",
+   "url": "https://github.com/CherryHQ/cherry-studio",
+   "need": "kb",
+   "kind": "开源",
+   "desc": "Cherry Studio：多模型 AI 桌面工作台",
+   "stars": 54243,
+   "pushed_at": "2026-12-08T19:26:56Z"
+  },
+  {
+   "repo": "chatchat-space/Langchain-Chatchat",
+   "url": "https://github.com/chatchat-space/Langchain-Chatchat",
+   "need": "kb",
+   "kind": "开源",
+   "desc": "本地中文知识库问答",
+   "stars": 38725,
+   "pushed_at": "2025-11-10T09:27:42Z"
+  },
+  {
+   "repo": "HKUDS/LightRAG",
+   "url": "https://github.com/HKUDS/LightRAG",
+   "need": "kb",
+   "kind": "开源",
+   "desc": "简单快速的检索增强生成",
+   "stars": 41075,
+   "pushed_at": "2026-12-08T19:53:25Z"
+  }
+ ]
+}

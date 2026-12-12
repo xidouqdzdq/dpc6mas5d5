@@ -1,0 +1,285 @@
+{
+ "scene": "learn",
+ "count": 31,
+ "items": [
+  {
+   "repo": "HKUDS/DeepTutor",
+   "url": "https://github.com/HKUDS/DeepTutor",
+   "need": "solve",
+   "kind": "开源",
+   "desc": "港大开源的个性化 AI 家教",
+   "stars": 66446,
+   "pushed_at": "2026-12-08T12:48:12Z"
+  },
+  {
+   "repo": "JushBJJ/Mr.-Ranedeer-AI-Tutor",
+   "url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor",
+   "need": "solve",
+   "kind": "合集",
+   "desc": "经典 AI 家教提示词，按你的水平讲",
+   "stars": 29525,
+   "pushed_at": "2025-09-30T08:08:00Z"
+  },
+  {
+   "repo": "HugeCatLab/ChatTutor",
+   "url": "https://github.com/HugeCatLab/ChatTutor",
+   "need": "solve",
+   "kind": "开源",
+   "desc": "能画图互动讲解的 AI 老师",
+   "stars": 1333,
+   "pushed_at": "2026-01-09T00:36:45Z"
+  },
+  {
+   "repo": "molly554/whiteboard-ai-tutor",
+   "url": "https://github.com/molly554/whiteboard-ai-tutor",
+   "need": "solve",
+   "kind": "开源",
+   "desc": "白板动画讲题的 AI 老师",
+   "stars": 594,
+   "pushed_at": "2026-11-30T03:58:39Z"
+  },
+  {
+   "repo": "smashburger-dev/socratic-workshop",
+   "url": "https://github.com/smashburger-dev/socratic-workshop",
+   "need": "solve",
+   "kind": "Skill",
+   "desc": "苏格拉底式提问，逼你讲明白再学会",
+   "stars": 26,
+   "pushed_at": "2026-11-23T11:13:10Z"
+  },
+  {
+   "repo": "alchaincyf/feynman-skill",
+   "url": "https://github.com/alchaincyf/feynman-skill",
+   "need": "solve",
+   "kind": "Skill",
+   "desc": "费曼学习法 Skill：用大白话讲透",
+   "stars": 329,
+   "pushed_at": "2026-12-08T03:57:59Z"
+  },
+  {
+   "repo": "mengxi-ream/read-frog",
+   "url": "https://github.com/mengxi-ream/read-frog",
+   "need": "words",
+   "kind": "开源",
+   "desc": "陪读蛙：边读外文边记生词卡",
+   "stars": 10659,
+   "pushed_at": "2026-12-08T19:08:20Z"
+  },
+  {
+   "repo": "thiswillbeyourgithub/AnkiAIUtils",
+   "url": "https://github.com/thiswillbeyourgithub/AnkiAIUtils",
+   "need": "words",
+   "kind": "开源",
+   "desc": "用 AI 给 Anki 卡片配解释、助记和插图",
+   "stars": 898,
+   "pushed_at": "2026-06-01T22:44:29Z"
+  },
+  {
+   "repo": "ankimcp/anki-mcp-server",
+   "url": "https://github.com/ankimcp/anki-mcp-server",
+   "need": "words",
+   "kind": "Skill",
+   "desc": "让 AI 直接帮你建 Anki 卡片的 MCP",
+   "stars": 602,
+   "pushed_at": "2026-11-29T18:31:51Z"
+  },
+  {
+   "repo": "m98/fluent",
+   "url": "https://github.com/m98/fluent",
+   "need": "speak",
+   "kind": "Skill",
+   "desc": "给 Claude Code 用的外语学习套件",
+   "stars": 505,
+   "pushed_at": "2026-11-21T14:52:17Z"
+  },
+  {
+   "repo": "artcc/freelingo",
+   "url": "https://github.com/artcc/freelingo",
+   "need": "speak",
+   "kind": "开源",
+   "desc": "自托管 AI 外语陪练，按 CEFR 分级",
+   "stars": 350,
+   "pushed_at": "2026-12-08T10:31:39Z"
+  },
+  {
+   "repo": "ZackAkil/immersive-language-learning-with-live-api",
+   "url": "https://github.com/ZackAkil/immersive-language-learning-with-live-api",
+   "need": "speak",
+   "kind": "开源",
+   "desc": "用 Gemini 实时语音练口语",
+   "stars": 523,
+   "pushed_at": "2026-04-30T16:29:23Z"
+  },
+  {
+   "repo": "umlx5h/LLPlayer",
+   "url": "https://github.com/umlx5h/LLPlayer",
+   "need": "speak",
+   "kind": "开源",
+   "desc": "学外语播放器：双语字幕、AI 字幕",
+   "stars": 4875,
+   "pushed_at": "2026-11-05T07:58:44Z"
+  },
+  {
+   "repo": "wdcpclover/ai4paper",
+   "url": "https://github.com/wdcpclover/ai4paper",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "Zotero AI 插件：全文对照翻译、AI 精读",
+   "stars": 5409,
+   "pushed_at": "2026-12-08T18:54:42Z"
+  },
+  {
+   "repo": "steven-jianhao-li/zotero-AI-Butler",
+   "url": "https://github.com/steven-jianhao-li/zotero-AI-Butler",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "Zotero AI 管家：自动精读论文写笔记",
+   "stars": 1928,
+   "pushed_at": "2026-12-08T18:41:22Z"
+  },
+  {
+   "repo": "Edwardxlai/easyread",
+   "url": "https://github.com/Edwardxlai/easyread",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "把英文论文读成中文，边读边问",
+   "stars": 1498,
+   "pushed_at": "2026-12-07T11:16:34Z"
+  },
+  {
+   "repo": "windingwind/zotero-pdf-translate",
+   "url": "https://github.com/windingwind/zotero-pdf-translate",
+   "need": "paper",
+   "kind": "开源",
+   "desc": "Zotero 里翻译 PDF 和笔记",
+   "stars": 12425,
+   "pushed_at": "2026-12-06T22:04:22Z"
+  },
+  {
+   "repo": "zsyggg/paper-craft-skills",
+   "url": "https://github.com/zsyggg/paper-craft-skills",
+   "need": "paper",
+   "kind": "Skill",
+   "desc": "论文深度解读、画成漫画的 Skill",
+   "stars": 1616,
+   "pushed_at": "2026-05-29T05:42:08Z"
+  },
+  {
+   "repo": "zLanqing/codex-claude-academic-skills",
+   "url": "https://github.com/zLanqing/codex-claude-academic-skills",
+   "need": "paper",
+   "kind": "Skill",
+   "desc": "科研 Skills：读文献、写论文",
+   "stars": 6591,
+   "pushed_at": "2026-05-14T09:08:48Z"
+  },
+  {
+   "repo": "blazickjp/arxiv-mcp-server",
+   "url": "https://github.com/blazickjp/arxiv-mcp-server",
+   "need": "paper",
+   "kind": "Skill",
+   "desc": "让智能体搜和读 arXiv 论文的 MCP",
+   "stars": 3333,
+   "pushed_at": "2026-11-14T17:47:28Z"
+  },
+  {
+   "repo": "zhaoyang97/Paper-Notes",
+   "url": "https://github.com/zhaoyang97/Paper-Notes",
+   "need": "paper",
+   "kind": "合集",
+   "desc": "几千篇 AI 顶会论文，5 分钟读懂",
+   "stars": 2508,
+   "pushed_at": "2026-12-08T14:06:45Z"
+  },
+  {
+   "repo": "MODSetter/SurfSense",
+   "url": "https://github.com/MODSetter/SurfSense",
+   "need": "notes",
+   "kind": "开源",
+   "desc": "开源私有版 NotebookLM",
+   "stars": 17444,
+   "pushed_at": "2026-12-06T23:39:54Z"
+  },
+  {
+   "repo": "CaviraOSS/PageLM",
+   "url": "https://github.com/CaviraOSS/PageLM",
+   "need": "notes",
+   "kind": "开源",
+   "desc": "社区版 NotebookLM，资料变学习材料",
+   "stars": 2082,
+   "pushed_at": "2026-12-06T03:34:10Z"
+  },
+  {
+   "repo": "teng-lin/notebooklm-py",
+   "url": "https://github.com/teng-lin/notebooklm-py",
+   "need": "notes",
+   "kind": "Skill",
+   "desc": "用代码和智能体操作 NotebookLM",
+   "stars": 20530,
+   "pushed_at": "2026-12-08T15:23:45Z"
+  },
+  {
+   "repo": "joeseesun/qiaomu-anything-to-notebooklm",
+   "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
+   "need": "notes",
+   "kind": "Skill",
+   "desc": "公众号、网页等一键丢进 NotebookLM",
+   "stars": 6653,
+   "pushed_at": "2026-10-22T16:49:15Z"
+  },
+  {
+   "repo": "917Dhj/DeepPaperNote",
+   "url": "https://github.com/917Dhj/DeepPaperNote",
+   "need": "notes",
+   "kind": "Skill",
+   "desc": "把一篇论文读成值得留的 Obsidian 笔记",
+   "stars": 1481,
+   "pushed_at": "2026-12-07T11:43:03Z"
+  },
+  {
+   "repo": "ZeKaiNie/universal-examprep-skill",
+   "url": "https://github.com/ZeKaiNie/universal-examprep-skill",
+   "need": "exam",
+   "kind": "Skill",
+   "desc": "极速备考教练：讲义溯源、不瞎编",
+   "stars": 581,
+   "pushed_at": "2026-12-04T03:25:04Z"
+  },
+  {
+   "repo": "2362094903-ops/study-assistant-skills",
+   "url": "https://github.com/2362094903-ops/study-assistant-skills",
+   "need": "exam",
+   "kind": "Skill",
+   "desc": "按教材章节学习，考研期末都能用",
+   "stars": 42,
+   "pushed_at": "2026-08-08T15:50:29Z"
+  },
+  {
+   "repo": "sebastianhaba/book-to-course-skill",
+   "url": "https://github.com/sebastianhaba/book-to-course-skill",
+   "need": "exam",
+   "kind": "Skill",
+   "desc": "把一本书变成互动课程",
+   "stars": 89,
+   "pushed_at": "2026-10-06T04:32:33Z"
+  },
+  {
+   "repo": "lowwwbank/anything-to-course",
+   "url": "https://github.com/lowwwbank/anything-to-course",
+   "need": "exam",
+   "kind": "Skill",
+   "desc": "任何资料变成自学课程",
+   "stars": 42,
+   "pushed_at": "2026-07-07T17:23:14Z"
+  },
+  {
+   "repo": "helixnow/deep-student",
+   "url": "https://github.com/helixnow/deep-student",
+   "need": "exam",
+   "kind": "开源",
+   "desc": "本地优先的 AI 学习工作台",
+   "stars": 494,
+   "pushed_at": "2026-12-08T12:52:18Z"
+  }
+ ]
+}

@@ -1,0 +1,681 @@
+{
+ "scene": "video",
+ "count": 75,
+ "items": [
+  {
+   "repo": "harry0703/MoneyPrinterTurbo",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "给个主题，自动出文案、配音、字幕的短视频",
+   "stars": 147578,
+   "pushed_at": "2026-12-03T23:10:06Z"
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "HeyGen 开源的 AI 剪辑器，用说的剪自己的素材",
+   "stars": 95912,
+   "pushed_at": "2026-12-05T03:52:54Z"
+  },
+  {
+   "repo": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "智能体视频生产线，从选题一路做到成片",
+   "stars": 85582,
+   "pushed_at": "2026-12-01T18:05:51Z"
+  },
+  {
+   "repo": "hypit-ai/hypit",
+   "url": "https://github.com/hypit-ai/hypit",
+   "need": "clone",
+   "kind": "开源",
+   "desc": "用 AI 智能体复刻任意爆款视频",
+   "stars": 32408,
+   "pushed_at": "2026-12-03T17:25:16Z"
+  },
+  {
+   "repo": "ATH-MaaS/Pixelle-Video",
+   "url": "https://github.com/ATH-MaaS/Pixelle-Video",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "基于 ComfyUI 的全自动短视频引擎",
+   "stars": 30712,
+   "pushed_at": "2026-06-14T12:40:58Z"
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "need": "drama",
+   "kind": "Skill",
+   "desc": "Claude Code 电影风格工具箱，一句话出短片",
+   "stars": 25545,
+   "pushed_at": "2026-11-26T09:48:06Z"
+  },
+  {
+   "repo": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "need": "auto",
+   "kind": "Skill",
+   "desc": "给 Claude Code / Codex 用的电影感成片 Skill",
+   "stars": 24902,
+   "pushed_at": "2026-12-04T08:01:07Z"
+  },
+  {
+   "repo": "HBAI-Ltd/Toonflow-app",
+   "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "短剧漫剧一站式：剧本、分镜、角色到成片",
+   "stars": 23694,
+   "pushed_at": "2026-11-27T15:31:55Z"
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "开源版 OpusClip，长视频自动切出爆款片段",
+   "stars": 22140,
+   "pushed_at": "2026-12-05T04:19:06Z"
+  },
+  {
+   "repo": "yihui-dev/awesome-opus5-5-videos",
+   "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+   "need": "prompt",
+   "kind": "合集",
+   "desc": "用 Claude Opus 5.5 做的爆款视频合集，附做法",
+   "stars": 17176,
+   "pushed_at": "2026-10-13T14:46:44Z"
+  },
+  {
+   "repo": "JuneYaooo/rea-video",
+   "url": "https://github.com/JuneYaooo/rea-video",
+   "need": "clone",
+   "kind": "Skill",
+   "desc": "逐镜头拆解任意视频，顺带判断是不是 AI 生成",
+   "stars": 16268,
+   "pushed_at": "2026-12-05T03:13:17Z"
+  },
+  {
+   "repo": "palmier-io/palmier-pro",
+   "url": "https://github.com/palmier-io/palmier-pro",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "为 AI 打造的 macOS 剪辑软件",
+   "stars": 14829,
+   "pushed_at": "2026-12-01T10:17:17Z"
+  },
+  {
+   "repo": "zai-org/CogVideo",
+   "url": "https://github.com/zai-org/CogVideo",
+   "need": "model",
+   "kind": "开源",
+   "desc": "智谱 CogVideoX 文生视频、图生视频模型",
+   "stars": 13248,
+   "pushed_at": "2025-11-04T11:19:04Z"
+  },
+  {
+   "repo": "Lightricks/LTX-Video",
+   "url": "https://github.com/Lightricks/LTX-Video",
+   "need": "model",
+   "kind": "开源",
+   "desc": "Lightricks 开源视频生成模型",
+   "stars": 11601,
+   "pushed_at": "2026-11-02T19:25:43Z"
+  },
+  {
+   "repo": "openfilm/openfilm",
+   "url": "https://github.com/openfilm/openfilm",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "把任意编程智能体变成视频智能体",
+   "stars": 10332,
+   "pushed_at": "2026-12-04T10:18:57Z"
+  },
+  {
+   "repo": "kaomei/stickman-video-director",
+   "url": "https://github.com/kaomei/stickman-video-director",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "把一段文字变成火柴人动画视频",
+   "stars": 9939,
+   "pushed_at": "2026-12-04T06:14:53Z"
+  },
+  {
+   "repo": "ddean2009/MoneyPrinterPlus",
+   "url": "https://github.com/ddean2009/MoneyPrinterPlus",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "批量混剪短视频，自动发抖音、快手、小红书",
+   "stars": 7419,
+   "pushed_at": "2025-03-07T09:17:07Z"
+  },
+  {
+   "repo": "ArcReel/ArcReel",
+   "url": "https://github.com/ArcReel/ArcReel",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "小说剧本转角色、分镜、成片的视频工作台",
+   "stars": 7095,
+   "pushed_at": "2026-12-04T22:34:39Z"
+  },
+  {
+   "repo": "yi1108/printfilm",
+   "url": "https://github.com/yi1108/printfilm",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "AI 营销短视频与短剧制作",
+   "stars": 7092,
+   "pushed_at": "2026-11-27T02:21:24Z"
+  },
+  {
+   "repo": "dramaclaw/dramaclaw",
+   "url": "https://github.com/dramaclaw/dramaclaw",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "从剧本到成片的通用 AIGC 视频引擎",
+   "stars": 6627,
+   "pushed_at": "2026-12-04T03:10:44Z"
+  },
+  {
+   "repo": "YILS-LIN/short-video-factory",
+   "url": "https://github.com/YILS-LIN/short-video-factory",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "一键生成产品营销短视频的桌面工具",
+   "stars": 6395,
+   "pushed_at": "2026-12-04T08:41:44Z"
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "说一句话，让 AI 渲染出 3D 动画",
+   "stars": 5713,
+   "pushed_at": "2026-12-05T03:45:04Z"
+  },
+  {
+   "repo": "zenstory-ai/drama-skills",
+   "url": "https://github.com/zenstory-ai/drama-skills",
+   "need": "drama",
+   "kind": "Skill",
+   "desc": "短剧漫剧技能包：小说改剧本到剪辑成片",
+   "stars": 5397,
+   "pushed_at": "2026-12-01T10:17:22Z"
+  },
+  {
+   "repo": "AILab-CVC/VideoCrafter",
+   "url": "https://github.com/AILab-CVC/VideoCrafter",
+   "need": "model",
+   "kind": "开源",
+   "desc": "腾讯 VideoCrafter2 视频生成模型",
+   "stars": 5123,
+   "pushed_at": "2026-01-09T15:01:22Z"
+  },
+  {
+   "repo": "Tencent-Hunyuan/HunyuanVideo-1.5",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+   "need": "model",
+   "kind": "开源",
+   "desc": "腾讯混元轻量视频生成模型",
+   "stars": 4630,
+   "pushed_at": "2026-04-10T06:14:59Z"
+  },
+  {
+   "repo": "Vincentwei1021/anything2explainer",
+   "url": "https://github.com/Vincentwei1021/anything2explainer",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "输入话题，输出带旁白的科普解说视频",
+   "stars": 3883,
+   "pushed_at": "2026-12-02T08:40:07Z"
+  },
+  {
+   "repo": "ai-boost/awesome-image-video-prompts",
+   "url": "https://github.com/ai-boost/awesome-image-video-prompts",
+   "need": "prompt",
+   "kind": "合集",
+   "desc": "主流视频、生图模型的现成提示词",
+   "stars": 3667,
+   "pushed_at": "2026-12-01T20:05:34Z"
+  },
+  {
+   "repo": "lixiaoxiao9888-create/manju-laoli-skill",
+   "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
+   "need": "drama",
+   "kind": "Skill",
+   "desc": "漫剧老李：短剧漫剧全流程 Skill",
+   "stars": 3637,
+   "pushed_at": "2026-11-26T12:41:43Z"
+  },
+  {
+   "repo": "Alisa0808/vox-director",
+   "url": "https://github.com/Alisa0808/vox-director",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "一个话题做成 Vox 风格纸片动画解说",
+   "stars": 3412,
+   "pushed_at": "2026-10-05T16:15:11Z"
+  },
+  {
+   "repo": "NarratorAI-Studio/narrator-ai-cli-skill",
+   "url": "https://github.com/NarratorAI-Studio/narrator-ai-cli-skill",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "AI 解说大师：影视解说一键生成",
+   "stars": 3388,
+   "pushed_at": "2026-07-05T14:10:21Z"
+  },
+  {
+   "repo": "oil-oil/oil-motion",
+   "url": "https://github.com/oil-oil/oil-motion",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "做跟着讲解走的网页动效",
+   "stars": 3211,
+   "pushed_at": "2026-11-29T15:54:30Z"
+  },
+  {
+   "repo": "cclank/lanshu-create-ai-presenter-video",
+   "url": "https://github.com/cclank/lanshu-create-ai-presenter-video",
+   "need": "host",
+   "kind": "Skill",
+   "desc": "数字人口播视频 Skill",
+   "stars": 3107,
+   "pushed_at": "2026-11-26T23:54:41Z"
+  },
+  {
+   "repo": "digitalsamba/agent-video-toolkit",
+   "url": "https://github.com/digitalsamba/agent-video-toolkit",
+   "need": "auto",
+   "kind": "Skill",
+   "desc": "用编程智能体写脚本、配音、出片",
+   "stars": 2953,
+   "pushed_at": "2026-12-03T09:37:00Z"
+  },
+  {
+   "repo": "glanderness/BeefTV",
+   "url": "https://github.com/glanderness/BeefTV",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "轻量的 AI 原生视频工作台",
+   "stars": 2818,
+   "pushed_at": "2026-12-04T18:21:21Z"
+  },
+  {
+   "repo": "LearnPrompt/awesome-seedance",
+   "url": "https://github.com/LearnPrompt/awesome-seedance",
+   "need": "prompt",
+   "kind": "合集",
+   "desc": "Seedance 2.5 / 2.0 提示词库",
+   "stars": 2760,
+   "pushed_at": "2026-12-04T22:05:55Z"
+  },
+  {
+   "repo": "DozenTwelve/Papermorph",
+   "url": "https://github.com/DozenTwelve/Papermorph",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "把一本书变成带旁白的动画视频",
+   "stars": 2693,
+   "pushed_at": "2026-12-01T12:08:41Z"
+  },
+  {
+   "repo": "xuanyustudio/LocalMiniDrama",
+   "url": "https://github.com/xuanyustudio/LocalMiniDrama",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "本地跑的短剧漫剧生成，接入 Seedance 2",
+   "stars": 2607,
+   "pushed_at": "2026-11-30T06:28:58Z"
+  },
+  {
+   "repo": "alecm20/story-flicks",
+   "url": "https://github.com/alecm20/story-flicks",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "一键生成高清故事短视频",
+   "stars": 2554,
+   "pushed_at": "2025-03-12T15:33:35Z"
+  },
+  {
+   "repo": "shuyu-labs/BigBanana-AI-Director",
+   "url": "https://github.com/shuyu-labs/BigBanana-AI-Director",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "一站式 AI 短剧漫剧导演平台",
+   "stars": 2500,
+   "pushed_at": "2026-11-08T13:12:20Z"
+  },
+  {
+   "repo": "rushindrasinha/youtube-shorts-pipeline",
+   "url": "https://github.com/rushindrasinha/youtube-shorts-pipeline",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "新闻→脚本→成片的 YouTube Shorts 流水线",
+   "stars": 2436,
+   "pushed_at": "2026-06-09T23:55:00Z"
+  },
+  {
+   "repo": "PKU-YuanGroup/Helios",
+   "url": "https://github.com/PKU-YuanGroup/Helios",
+   "need": "model",
+   "kind": "开源",
+   "desc": "北大实时长视频生成模型",
+   "stars": 2291,
+   "pushed_at": "2026-11-01T09:00:35Z"
+  },
+  {
+   "repo": "YouMind-OpenLab/awesome-seedance-2-prompts",
+   "url": "https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts",
+   "need": "prompt",
+   "kind": "合集",
+   "desc": "2000+ 条 Seedance 2.0 提示词",
+   "stars": 2275,
+   "pushed_at": "2026-11-28T17:02:06Z"
+  },
+  {
+   "repo": "xhongc/ai_story",
+   "url": "https://github.com/xhongc/ai_story",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "AI 动漫、短剧自动化生成",
+   "stars": 2176,
+   "pushed_at": "2026-11-26T07:10:50Z"
+  },
+  {
+   "repo": "HanyuanWang/LiveStream-Agent-Studio",
+   "url": "https://github.com/HanyuanWang/LiveStream-Agent-Studio",
+   "need": "host",
+   "kind": "开源",
+   "desc": "抖音直播带货的本地 AI 助手",
+   "stars": 2066,
+   "pushed_at": "2026-08-24T02:48:43Z"
+  },
+  {
+   "repo": "edenfunf/reelmimic",
+   "url": "https://github.com/edenfunf/reelmimic",
+   "need": "clone",
+   "kind": "开源",
+   "desc": "2D 动画视频风格复刻",
+   "stars": 2045,
+   "pushed_at": "2026-11-21T13:48:46Z"
+  },
+  {
+   "repo": "Ebony-Vinyl/EAC-design-world",
+   "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "DeepSeek 本地剪辑与设计插件",
+   "stars": 2022,
+   "pushed_at": "2026-11-08T07:54:28Z"
+  },
+  {
+   "repo": "LingyiChen-AI/AIComicBuilder",
+   "url": "https://github.com/LingyiChen-AI/AIComicBuilder",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "把故事变成动画漫剧",
+   "stars": 2001,
+   "pushed_at": "2026-04-27T01:33:05Z"
+  },
+  {
+   "repo": "shijue-aid/aid-studio",
+   "url": "https://github.com/shijue-aid/aid-studio",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "AI 漫剧、短剧、电影创作平台",
+   "stars": 1942,
+   "pushed_at": "2026-12-03T14:49:57Z"
+  },
+  {
+   "repo": "HaD0Yun/CozyClay",
+   "url": "https://github.com/HaD0Yun/CozyClay",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "浏览器里的 3D 分镜预演",
+   "stars": 1912,
+   "pushed_at": "2026-12-05T00:01:20Z"
+  },
+  {
+   "repo": "HeyChengC/vibe-knowledge-film",
+   "url": "https://github.com/HeyChengC/vibe-knowledge-film",
+   "need": "clone",
+   "kind": "Skill",
+   "desc": "拆解抖音爆款知识短片，复刻画风",
+   "stars": 1791,
+   "pushed_at": "2026-12-02T16:08:13Z"
+  },
+  {
+   "repo": "Agents365-ai/video-podcast-maker",
+   "url": "https://github.com/Agents365-ai/video-podcast-maker",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "话题一键做成 4K 解说视频",
+   "stars": 1743,
+   "pushed_at": "2026-11-29T13:12:30Z"
+  },
+  {
+   "repo": "869413421/ai-moive-studio",
+   "url": "https://github.com/869413421/ai-moive-studio",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "无限画布工作流，用说的做 AI 视频",
+   "stars": 1678,
+   "pushed_at": "2026-09-16T03:10:04Z"
+  },
+  {
+   "repo": "MiniMax-AI/MiniMax-MCP",
+   "url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+   "need": "model",
+   "kind": "开源",
+   "desc": "MiniMax 官方 MCP，在 Claude 里调海螺出视频",
+   "stars": 1618,
+   "pushed_at": "2026-11-10T09:49:32Z"
+  },
+  {
+   "repo": "haidrrrry/claude-remotion-skill",
+   "url": "https://github.com/haidrrrry/claude-remotion-skill",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "教 Claude 用 Remotion 写代码做视频",
+   "stars": 1564,
+   "pushed_at": "2026-08-12T21:05:03Z"
+  },
+  {
+   "repo": "pireel/pireel",
+   "url": "https://github.com/pireel/pireel",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "开源剪映替代：字幕、剪切、B-roll",
+   "stars": 1559,
+   "pushed_at": "2026-11-18T14:39:08Z"
+  },
+  {
+   "repo": "xixihhhh/clipforge",
+   "url": "https://github.com/xixihhhh/clipforge",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "开源 AI 带货短视频生成",
+   "stars": 1553,
+   "pushed_at": "2026-11-30T05:11:53Z"
+  },
+  {
+   "repo": "Phantom-video/Phantom",
+   "url": "https://github.com/Phantom-video/Phantom",
+   "need": "model",
+   "kind": "开源",
+   "desc": "字节主体一致性视频生成模型",
+   "stars": 1537,
+   "pushed_at": "2025-09-11T14:52:42Z"
+  },
+  {
+   "repo": "HeyChengC/wallstreet-explainer",
+   "url": "https://github.com/HeyChengC/wallstreet-explainer",
+   "need": "explain",
+   "kind": "Skill",
+   "desc": "华尔街风格财经科技解读短片",
+   "stars": 1490,
+   "pushed_at": "2026-12-02T16:09:10Z"
+  },
+  {
+   "repo": "PKU-YuanGroup/MagicTime",
+   "url": "https://github.com/PKU-YuanGroup/MagicTime",
+   "need": "model",
+   "kind": "开源",
+   "desc": "延时摄影视频生成模型",
+   "stars": 1337,
+   "pushed_at": "2026-04-14T03:25:38Z"
+  },
+  {
+   "repo": "konlu/story-studio",
+   "url": "https://github.com/konlu/story-studio",
+   "need": "auto",
+   "kind": "Skill",
+   "desc": "从选题到剪映草稿的一站式短视频 Skill",
+   "stars": 1311,
+   "pushed_at": "2026-11-24T09:33:10Z"
+  },
+  {
+   "repo": "eternityspring/reelbench-skills",
+   "url": "https://github.com/eternityspring/reelbench-skills",
+   "need": "clone",
+   "kind": "Skill",
+   "desc": "AI 视频拆镜头、分析的笔记和 Skill",
+   "stars": 1274,
+   "pushed_at": "2026-11-09T14:58:50Z"
+  },
+  {
+   "repo": "OpenMOSS/MOVA",
+   "url": "https://github.com/OpenMOSS/MOVA",
+   "need": "model",
+   "kind": "开源",
+   "desc": "音画同步生成的视频基础模型",
+   "stars": 1155,
+   "pushed_at": "2026-12-04T01:46:52Z"
+  },
+  {
+   "repo": "jipraks/yt-short-clipper",
+   "url": "https://github.com/jipraks/yt-short-clipper",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "YouTube 长视频切短视频的桌面工具",
+   "stars": 1127,
+   "pushed_at": "2026-11-26T07:39:43Z"
+  },
+  {
+   "repo": "zhanghao123vip/ai-manju-skills",
+   "url": "https://github.com/zhanghao123vip/ai-manju-skills",
+   "need": "drama",
+   "kind": "Skill",
+   "desc": "21 个题材的漫剧全流程 Skill",
+   "stars": 1105,
+   "pushed_at": "2026-11-01T02:53:40Z"
+  },
+  {
+   "repo": "athemeroy/awesome-claude-5-5-videos",
+   "url": "https://github.com/athemeroy/awesome-claude-5-5-videos",
+   "need": "prompt",
+   "kind": "合集",
+   "desc": "Claude 5.5 做视频的工作流合集",
+   "stars": 1090,
+   "pushed_at": "2026-11-16T10:02:30Z"
+  },
+  {
+   "repo": "GTAI-1/flow-mcp",
+   "url": "https://github.com/GTAI-1/flow-mcp",
+   "need": "model",
+   "kind": "Skill",
+   "desc": "在 Claude、Codex 里驱动 Google Flow 出片",
+   "stars": 994,
+   "pushed_at": "2026-12-04T12:34:18Z"
+  },
+  {
+   "repo": "Gitruck/cli",
+   "url": "https://github.com/Gitruck/cli",
+   "need": "host",
+   "kind": "Skill",
+   "desc": "一条命令把口播毛片变成剪辑工程",
+   "stars": 977,
+   "pushed_at": "2026-10-30T12:50:51Z"
+  },
+  {
+   "repo": "OSideMedia/higgsfield-ai-prompt-skill",
+   "url": "https://github.com/OSideMedia/higgsfield-ai-prompt-skill",
+   "need": "prompt",
+   "kind": "Skill",
+   "desc": "Higgsfield 电影级提示词 Skill",
+   "stars": 968,
+   "pushed_at": "2026-11-18T14:34:35Z"
+  },
+  {
+   "repo": "liyue-aigc/seedance-2-5-video-director",
+   "url": "https://github.com/liyue-aigc/seedance-2-5-video-director",
+   "need": "prompt",
+   "kind": "Skill",
+   "desc": "Seedance 2.5 导演 Skill：提示词、分镜、续写",
+   "stars": 894,
+   "pushed_at": "2026-08-26T08:42:21Z"
+  },
+  {
+   "repo": "ersinkoc/AI-Video-Factory",
+   "url": "https://github.com/ersinkoc/AI-Video-Factory",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "一个话题到成片的 AI 视频工厂",
+   "stars": 843,
+   "pushed_at": "2026-11-29T11:38:41Z"
+  },
+  {
+   "repo": "liuhaisi2026212-maker/taishang-laojun",
+   "url": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
+   "need": "auto",
+   "kind": "Skill",
+   "desc": "抖音小红书短视频找选题、写稿 Skill",
+   "stars": 741,
+   "pushed_at": "2026-11-26T07:20:30Z"
+  },
+  {
+   "repo": "YeJe-cpu/SeeCut",
+   "url": "https://github.com/YeJe-cpu/SeeCut",
+   "need": "host",
+   "kind": "Skill",
+   "desc": "会自己回看成片的口播剪辑 AI",
+   "stars": 558,
+   "pushed_at": "2026-10-30T09:46:36Z"
+  },
+  {
+   "repo": "xixihhhh/hotclip",
+   "url": "https://github.com/xixihhhh/hotclip",
+   "need": "clip",
+   "kind": "开源",
+   "desc": "直播回放、播客一键切成竖屏短视频",
+   "stars": 548,
+   "pushed_at": "2026-11-30T04:45:39Z"
+  },
+  {
+   "repo": "xhadmincn/FastMovieAI",
+   "url": "https://github.com/xhadmincn/FastMovieAI",
+   "need": "drama",
+   "kind": "开源",
+   "desc": "开源短剧短视频创作平台",
+   "stars": 437,
+   "pushed_at": "2026-02-19T06:39:51Z"
+  },
+  {
+   "repo": "pashangshangpo/AI-Create-Video",
+   "url": "https://github.com/pashangshangpo/AI-Create-Video",
+   "need": "auto",
+   "kind": "开源",
+   "desc": "文本一键生成短视频，傻瓜式",
+   "stars": 385,
+   "pushed_at": "2023-06-11T12:18:33Z"
+  }
+ ]
+}

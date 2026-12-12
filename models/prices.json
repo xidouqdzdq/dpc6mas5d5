@@ -1,0 +1,852 @@
+{
+ "source": "models.dev（MIT）",
+ "unit": "美元 / 百万 tokens",
+ "vendors": [
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "models": [
+    {
+     "name": "GPT-6.1 Sol Healthcare",
+     "input": 2,
+     "output": 10,
+     "context": 1050000,
+     "date": "2026-11-24"
+    },
+    {
+     "name": "GPT-6.2 Sol Healthcare",
+     "input": 2,
+     "output": 10,
+     "context": 1050000,
+     "date": "2026-11-24"
+    },
+    {
+     "name": "GPT-6.2 Astra Healthcare",
+     "input": 8,
+     "output": 40,
+     "context": 1050000,
+     "date": "2026-11-24"
+    },
+    {
+     "name": "GPT-6 Astra Healthcare",
+     "input": 10,
+     "output": 50,
+     "context": 1050000,
+     "date": "2026-11-24"
+    },
+    {
+     "name": "GPT-6.2 Astra",
+     "input": 8,
+     "output": 40,
+     "context": 1050000,
+     "date": "2026-11-17"
+    },
+    {
+     "name": "GPT-6.2 Sol",
+     "input": 2,
+     "output": 10,
+     "context": 1050000,
+     "date": "2026-11-17"
+    },
+    {
+     "name": "GPT-6.1 Terra",
+     "input": 1,
+     "output": 5,
+     "context": 1050000,
+     "date": "2026-10-26"
+    },
+    {
+     "name": "GPT-6.1 Sol",
+     "input": 2,
+     "output": 10,
+     "context": 1050000,
+     "date": "2026-09-29"
+    },
+    {
+     "name": "GPT-6 Sol",
+     "input": 2,
+     "output": 10,
+     "context": 1050000,
+     "date": "2026-09-22"
+    },
+    {
+     "name": "GPT-6 Luna",
+     "input": 0.1,
+     "output": 0.5,
+     "context": 1050000,
+     "date": "2026-09-22"
+    },
+    {
+     "name": "GPT-6 Astra",
+     "input": 10,
+     "output": 50,
+     "context": 1050000,
+     "date": "2026-09-04"
+    },
+    {
+     "name": "GPT-5.6 Sol",
+     "input": 5,
+     "output": 30,
+     "context": 1050000,
+     "date": "2026-07-09"
+    }
+   ]
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic Claude",
+   "models": [
+    {
+     "name": "Claude Fable 5.2",
+     "input": 8,
+     "output": 40,
+     "context": 1000000,
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "input": 0.1,
+     "output": 0.5,
+     "context": 1000000,
+     "date": "2026-10-07"
+    },
+    {
+     "name": "Claude Sonnet 5.5",
+     "input": 2,
+     "output": 10,
+     "context": 1000000,
+     "date": "2026-09-28"
+    },
+    {
+     "name": "Claude Opus 5.5",
+     "input": 4,
+     "output": 20,
+     "context": 1000000,
+     "date": "2026-09-22"
+    },
+    {
+     "name": "Claude Fable 5.1",
+     "input": 10,
+     "output": 50,
+     "context": 1000000,
+     "date": "2026-09-01"
+    },
+    {
+     "name": "Claude Opus 5",
+     "input": 5,
+     "output": 25,
+     "context": 1000000,
+     "date": "2026-07-24"
+    },
+    {
+     "name": "Claude Sonnet 5",
+     "input": 2,
+     "output": 10,
+     "context": 1000000,
+     "date": "2026-06-29"
+    },
+    {
+     "name": "Claude Fable 5",
+     "input": 10,
+     "output": 50,
+     "context": 1000000,
+     "date": "2026-06-07"
+    },
+    {
+     "name": "Claude Opus 4.8",
+     "input": 5,
+     "output": 25,
+     "context": 1000000,
+     "date": "2026-05-28"
+    },
+    {
+     "name": "Claude Opus 4.7",
+     "input": 5,
+     "output": 25,
+     "context": 1000000,
+     "date": "2026-04-14"
+    },
+    {
+     "name": "Claude Sonnet 4.6",
+     "input": 3,
+     "output": 15,
+     "context": 1000000,
+     "date": "2026-02-17"
+    },
+    {
+     "name": "Claude Opus 4.6",
+     "input": 5,
+     "output": 25,
+     "context": 1000000,
+     "date": "2026-02-04"
+    }
+   ]
+  },
+  {
+   "id": "google",
+   "name": "Google Gemini",
+   "models": [
+    {
+     "name": "Gemini 4 Neon",
+     "input": 3,
+     "output": 15,
+     "context": 1048576,
+     "date": "2026-11-18"
+    },
+    {
+     "name": "Gemini 4 Hydrogen",
+     "input": 1.5,
+     "output": 7.5,
+     "context": 1048576,
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Gemini 4 Carbon",
+     "input": 4,
+     "output": 20,
+     "context": 1048576,
+     "date": "2026-11-10"
+    },
+    {
+     "name": "Gemini Flash Latest",
+     "input": 0.75,
+     "output": 3.75,
+     "context": 1048576,
+     "date": "2026-09-02"
+    },
+    {
+     "name": "Gemini 3.8 Flash",
+     "input": 0.75,
+     "output": 3.75,
+     "context": 1048576,
+     "date": "2026-09-02"
+    },
+    {
+     "name": "Gemini 3.6 Flash",
+     "input": 0.75,
+     "output": 3.75,
+     "context": 1048576,
+     "date": "2026-07-21"
+    },
+    {
+     "name": "Gemini 3.5 Flash Lite",
+     "input": 0.3,
+     "output": 2.5,
+     "context": 1048576,
+     "date": "2026-07-21"
+    },
+    {
+     "name": "Gemini Flash-Lite Latest",
+     "input": 0.3,
+     "output": 2.5,
+     "context": 1048576,
+     "date": "2026-07-21"
+    },
+    {
+     "name": "Gemini 3.5 Live Translate Preview",
+     "input": 3.5,
+     "output": 21,
+     "context": 16384,
+     "date": "2026-06-09"
+    },
+    {
+     "name": "Gemini Embedding 2",
+     "input": 0.2,
+     "output": 0,
+     "context": 8192,
+     "date": "2026-04-22"
+    },
+    {
+     "name": "Deep Research Max Preview (Apr-21-2026)",
+     "input": 2,
+     "output": 12,
+     "context": 1048576,
+     "date": "2026-04-21"
+    },
+    {
+     "name": "Deep Research Preview (Apr-21-2026)",
+     "input": 2,
+     "output": 12,
+     "context": 1048576,
+     "date": "2026-04-21"
+    }
+   ]
+  },
+  {
+   "id": "xai",
+   "name": "xAI Grok",
+   "models": [
+    {
+     "name": "Grok 4.7",
+     "input": 2,
+     "output": 6,
+     "context": 500000,
+     "date": "2026-09-21"
+    },
+    {
+     "name": "Grok 4.6",
+     "input": 2,
+     "output": 6,
+     "context": 500000,
+     "date": "2026-08-12"
+    },
+    {
+     "name": "Grok 4.5",
+     "input": 2,
+     "output": 6,
+     "context": 500000,
+     "date": "2026-07-08"
+    },
+    {
+     "name": "Grok 4.3",
+     "input": 1.25,
+     "output": 2.5,
+     "context": 1000000,
+     "date": "2026-04-17"
+    },
+    {
+     "name": "Grok 4.20 (Reasoning)",
+     "input": 1.25,
+     "output": 2.5,
+     "context": 1000000,
+     "date": "2026-03-09"
+    },
+    {
+     "name": "Grok 4.20 Multi-Agent",
+     "input": 1.25,
+     "output": 2.5,
+     "context": 1000000,
+     "date": "2026-03-09"
+    },
+    {
+     "name": "Grok 4.20 (Non-Reasoning)",
+     "input": 1.25,
+     "output": 2.5,
+     "context": 1000000,
+     "date": "2026-03-09"
+    }
+   ]
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "models": [
+    {
+     "name": "DeepSeek V4.1 Flash 1017",
+     "input": 0.15,
+     "output": 0.6,
+     "context": 1048576,
+     "date": "2026-10-17"
+    },
+    {
+     "name": "DeepSeek V4 Pro",
+     "input": 0.66,
+     "output": 1.98,
+     "context": 1048576,
+     "date": "2026-08-13"
+    }
+   ]
+  },
+  {
+   "id": "moonshotai-cn",
+   "name": "Kimi 月之暗面",
+   "models": [
+    {
+     "name": "Kimi K3.1 Pro",
+     "input": 1.9437,
+     "output": 10.1671,
+     "context": 1048576,
+     "date": "2026-10-23"
+    },
+    {
+     "name": "Kimi K3.1 Pro Highspeed",
+     "input": 3.8874,
+     "output": 20.3342,
+     "context": 1048576,
+     "date": "2026-10-23"
+    },
+    {
+     "name": "Kimi K3",
+     "input": 2.9879,
+     "output": 14.9395,
+     "context": 1048576,
+     "date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "id": "zhipuai",
+   "name": "智谱 GLM",
+   "models": [
+    {
+     "name": "GLM-5.4",
+     "input": 1.19516,
+     "output": 4.18306,
+     "context": 1000000,
+     "date": "2026-11-23"
+    },
+    {
+     "name": "GLM-5.3-FlashX-Legal",
+     "input": 0.29943,
+     "output": 1.04801,
+     "context": 1000000,
+     "date": "2026-11-02"
+    },
+    {
+     "name": "GLM-5.3-FlashX",
+     "input": 0.29879,
+     "output": 1.04577,
+     "context": 1000000,
+     "date": "2026-09-18"
+    },
+    {
+     "name": "GLM-5.3-Flash",
+     "input": 0.11952,
+     "output": 0.41831,
+     "context": 1000000,
+     "date": "2026-08-26"
+    },
+    {
+     "name": "GLM-5.3",
+     "input": 1.19516,
+     "output": 4.18306,
+     "context": 1000000,
+     "date": "2026-08-14"
+    },
+    {
+     "name": "GLM-5.2",
+     "input": 1.19516,
+     "output": 4.18306,
+     "context": 1000000,
+     "date": "2026-06-13"
+    },
+    {
+     "name": "GLM-5.1",
+     "input": 0.89637,
+     "output": 3.58548,
+     "context": 202752,
+     "date": "2026-04-07"
+    },
+    {
+     "name": "GLM-5V-Turbo",
+     "input": 0.74698,
+     "output": 3.28669,
+     "context": 202752,
+     "date": "2026-04-01"
+    },
+    {
+     "name": "GLM-5",
+     "input": 0.59758,
+     "output": 2.68911,
+     "context": 202752,
+     "date": "2026-02-12"
+    },
+    {
+     "name": "GLM-4.7-Flash",
+     "input": 0,
+     "output": 0,
+     "context": 202752,
+     "date": "2026-01-19"
+    },
+    {
+     "name": "GLM-4.7-FlashX",
+     "input": 0.0747,
+     "output": 0.44819,
+     "context": 202752,
+     "date": "2026-01-19"
+    },
+    {
+     "name": "GLM-4.7",
+     "input": 0.44819,
+     "output": 2.09153,
+     "context": 202752,
+     "date": "2025-12-22"
+    }
+   ]
+  },
+  {
+   "id": "alibaba-cn",
+   "name": "通义千问",
+   "models": [
+    {
+     "name": "Qwen4 Max",
+     "input": 1.497163,
+     "output": 4.491489,
+     "context": 1000000,
+     "date": "2026-11-16"
+    },
+    {
+     "name": "Qwen3.8 Omni Flash",
+     "input": 0.113,
+     "output": 0.382,
+     "context": 1000000,
+     "date": "2026-09-17"
+    },
+    {
+     "name": "Qwen3.8 Flash",
+     "input": 0.11875,
+     "output": 0.40073,
+     "context": 1000000,
+     "date": "2026-08-26"
+    },
+    {
+     "name": "Qwen3.8 Max",
+     "input": 1.77744,
+     "output": 5.33231,
+     "context": 1000000,
+     "date": "2026-08-03"
+    },
+    {
+     "name": "Qwen3.7 Flash",
+     "input": 0.02962,
+     "output": 0.1185,
+     "context": 1000000,
+     "date": "2026-07-15"
+    },
+    {
+     "name": "Qwen3.7 Plus",
+     "input": 0.2208,
+     "output": 0.8808,
+     "context": 1000000,
+     "date": "2026-06-02"
+    },
+    {
+     "name": "Qwen3.7 Max",
+     "input": 1.65,
+     "output": 4.951,
+     "context": 1000000,
+     "date": "2026-05-21"
+    },
+    {
+     "name": "Qwen3.6 Flash",
+     "input": 0.165,
+     "output": 0.99,
+     "context": 1000000,
+     "date": "2026-04-27"
+    },
+    {
+     "name": "Qwen3.6 27B",
+     "input": 0.449149,
+     "output": 2.694894,
+     "context": 262144,
+     "date": "2026-04-22"
+    },
+    {
+     "name": "Qwen3.6 35B-A3B",
+     "input": 0.269489,
+     "output": 1.616936,
+     "context": 262144,
+     "date": "2026-04-17"
+    },
+    {
+     "name": "Qwen3.6 Plus",
+     "input": 0.276,
+     "output": 1.651,
+     "context": 1000000,
+     "date": "2026-04-02"
+    },
+    {
+     "name": "Qwen MT Plus",
+     "input": 0.259,
+     "output": 0.775,
+     "context": 16384,
+     "date": "2025-07-24"
+    }
+   ]
+  },
+  {
+   "id": "minimax-cn",
+   "name": "MiniMax",
+   "models": [
+    {
+     "name": "MiniMax-M4",
+     "input": 0.7491,
+     "output": 2.9963,
+     "context": 1000000,
+     "date": "2026-12-03"
+    },
+    {
+     "name": "MiniMax-M3.1-Flash",
+     "input": 0.1494,
+     "output": 0.5976,
+     "context": 1000000,
+     "date": "2026-10-19"
+    },
+    {
+     "name": "MiniMax-M3",
+     "input": 0.3137,
+     "output": 1.2549,
+     "context": 1000000,
+     "date": "2026-06-01"
+    }
+   ]
+  },
+  {
+   "id": "stepfun",
+   "name": "阶跃星辰",
+   "models": [
+    {
+     "name": "Step 5",
+     "input": 1.05043,
+     "output": 3.00124,
+     "context": 1000000,
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Step 5 Preview",
+     "input": 1.04613,
+     "output": 2.98895,
+     "context": 1000000,
+     "date": "2026-09-16"
+    },
+    {
+     "name": "Step 3.7 Flash",
+     "input": 0.20175,
+     "output": 1.21052,
+     "context": 256000,
+     "date": "2026-05-29"
+    },
+    {
+     "name": "StepAudio 2.5 Chat",
+     "input": 1.9463,
+     "output": 4.7909,
+     "context": 0,
+     "date": "2026-05-09"
+    },
+    {
+     "name": "Step 3.5 Flash 2603",
+     "input": 0.10461,
+     "output": 0.31384,
+     "context": 256000,
+     "date": "2026-04-02"
+    },
+    {
+     "name": "Step 3.5 Flash",
+     "input": 0.10461,
+     "output": 0.31384,
+     "context": 256000,
+     "date": "2026-01-29"
+    },
+    {
+     "name": "Step-1o Turbo Vision",
+     "input": 0.37429,
+     "output": 1.1977,
+     "context": 32768,
+     "date": "2025-01-21"
+    }
+   ]
+  },
+  {
+   "id": "xiaomi",
+   "name": "小米 MiMo",
+   "models": [
+    {
+     "name": "MiMo-V2.6-Pro-UltraSpeed",
+     "input": 4.35,
+     "output": 8.7,
+     "context": 1048576,
+     "date": "2026-09-22"
+    },
+    {
+     "name": "MiMo-V2.6-Pro",
+     "input": 0.435,
+     "output": 0.87,
+     "context": 1048576,
+     "date": "2026-09-22"
+    },
+    {
+     "name": "MiMo-V2.6-Flash",
+     "input": 0.14,
+     "output": 0.28,
+     "context": 1048576,
+     "date": "2026-09-22"
+    }
+   ]
+  },
+  {
+   "id": "bailing",
+   "name": "蚂蚁百灵",
+   "models": [
+    {
+     "name": "Ling 3.1 Flash",
+     "input": 0.3,
+     "output": 0.9,
+     "context": 1000000,
+     "date": "2026-09-29"
+    },
+    {
+     "name": "Ling 3.0 Flash VL",
+     "input": 0.075,
+     "output": 0.224,
+     "context": 262144,
+     "date": "2026-09-10"
+    },
+    {
+     "name": "Ling 3.0 Flash",
+     "input": 0.075,
+     "output": 0.224,
+     "context": 262144,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  {
+   "id": "longcat",
+   "name": "美团 LongCat",
+   "models": [
+    {
+     "name": "LongCat-2.5",
+     "input": 0.3,
+     "output": 1.2,
+     "context": 1048576,
+     "date": "2026-11-02"
+    },
+    {
+     "name": "LongCat-2.0",
+     "input": 0.3,
+     "output": 1.2,
+     "context": 1048576,
+     "date": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral",
+   "models": [
+    {
+     "name": "Mistral Large (latest)",
+     "input": 0.7,
+     "output": 2.1,
+     "context": 1048576,
+     "date": "2026-10-05"
+    },
+    {
+     "name": "Mistral Large 4",
+     "input": 0.7,
+     "output": 2.1,
+     "context": 1048576,
+     "date": "2026-10-05"
+    },
+    {
+     "name": "Mistral Small 4",
+     "input": 0.15,
+     "output": 0.6,
+     "context": 262144,
+     "date": "2026-03-16"
+    },
+    {
+     "name": "Mistral Small (latest)",
+     "input": 0.15,
+     "output": 0.6,
+     "context": 262144,
+     "date": "2026-03-16"
+    },
+    {
+     "name": "Ministral 3 8B (latest)",
+     "input": 0.15,
+     "output": 0.15,
+     "context": 262144,
+     "date": "2025-12-02"
+    },
+    {
+     "name": "Ministral 3 8B",
+     "input": 0.15,
+     "output": 0.15,
+     "context": 262144,
+     "date": "2025-12-02"
+    },
+    {
+     "name": "Ministral 3 3B",
+     "input": 0.1,
+     "output": 0.1,
+     "context": 131072,
+     "date": "2025-12-02"
+    },
+    {
+     "name": "Ministral 3 14B (latest)",
+     "input": 0.2,
+     "output": 0.2,
+     "context": 262144,
+     "date": "2025-12-02"
+    },
+    {
+     "name": "Ministral 3 14B",
+     "input": 0.2,
+     "output": 0.2,
+     "context": 262144,
+     "date": "2025-12-02"
+    },
+    {
+     "name": "Ministral 3 3B (latest)",
+     "input": 0.1,
+     "output": 0.1,
+     "context": 131072,
+     "date": "2025-12-02"
+    },
+    {
+     "name": "Mistral Embed",
+     "input": 0.1,
+     "output": 0,
+     "context": 8000,
+     "date": "2023-12-11"
+    }
+   ]
+  },
+  {
+   "id": "meta",
+   "name": "Meta",
+   "models": [
+    {
+     "name": "Muse Ember",
+     "input": 0.1,
+     "output": 0.5,
+     "context": 1048576,
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Muse Wonder",
+     "input": 4,
+     "output": 20,
+     "context": 1048576,
+     "date": "2026-10-12"
+    },
+    {
+     "name": "Muse Spark 1.3",
+     "input": 1.25,
+     "output": 4.25,
+     "context": 1048576,
+     "date": "2026-09-02"
+    },
+    {
+     "name": "Muse Spark 1.3 Contributor",
+     "input": 0.1,
+     "output": 0.2,
+     "context": 1048576,
+     "date": "2026-09-02"
+    },
+    {
+     "name": "Muse Spark 1.2 Contributor",
+     "input": 0.1,
+     "output": 0.2,
+     "context": 1048576,
+     "date": "2026-08-05"
+    },
+    {
+     "name": "Muse Spark 1.2",
+     "input": 1.25,
+     "output": 4.25,
+     "context": 1048576,
+     "date": "2026-08-05"
+    },
+    {
+     "name": "Muse Spark 1.1",
+     "input": 1.25,
+     "output": 4.25,
+     "context": 1048576,
+     "date": "2026-04-08"
+    }
+   ]
+  }
+ ]
+}

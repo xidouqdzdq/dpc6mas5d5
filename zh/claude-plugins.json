@@ -1,0 +1,3166 @@
+{
+ "at": "2026-12-08",
+ "src": "anthropics/claude-plugins-official",
+ "items": [
+  {
+   "n": "42crunch-api-security-testing",
+   "t": "42crunch API Security Testing",
+   "s": "自动审计 API 安全",
+   "l": "在 Claude Code 里直接自动化 API 安全：审计 OpenAPI 规范，按 OWASP API 安全风险（含 BOLA/BFLA）找漏洞，并用 AI 修复。按“审计→扫描→修复→验证”循环持续把关，确保 API 上线前达到企业安全标准。",
+   "c": "sec",
+   "d": "42Crunch",
+   "w": "https://42crunch.com",
+   "off": false
+  },
+  {
+   "n": "adobe-for-creativity",
+   "t": "Adobe For Creativity",
+   "s": "用 Adobe AI 修图做设计",
+   "l": "调用 Adobe 的创意 AI 工具修图、自动化设计流程，从抠图、转矢量到专业精修，把创意变成作品。",
+   "c": "design",
+   "d": "Adobe",
+   "w": "https://github.com/adobe/skills/tree/main/plugins/creative-cloud/adobe-for-creativity",
+   "off": false
+  },
+  {
+   "n": "agent-sdk-dev",
+   "t": "Agent SDK Dev",
+   "s": "Claude Agent SDK 开发工具包",
+   "l": "用 Claude Agent SDK 开发智能体的工具包。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/agent-sdk-dev",
+   "off": true
+  },
+  {
+   "n": "agentforce-adlc",
+   "t": "Agentforce ADLC",
+   "s": "Agentforce 智能体全流程开发",
+   "l": "Agentforce 智能体开发生命周期：编写、发现、搭建、部署、测试和优化 .agent 文件。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
+   "off": false
+  },
+  {
+   "n": "ai-plugins",
+   "t": "AI Plugins",
+   "s": "Endor Labs 供应链安全扫描",
+   "l": "安装 endorctl，用 Endor Labs 扫描软件供应链中的安全风险，排好优先级并修复。",
+   "c": "other",
+   "d": "",
+   "w": "https://www.endorlabs.com",
+   "off": false
+  },
+  {
+   "n": "aikido",
+   "t": "Aikido",
+   "s": "Aikido 代码安全扫描",
+   "l": "在 Claude Code 里用 Aikido 做安全扫描：静态代码分析、密钥泄露、基础设施即代码漏洞检测，由 Aikido MCP 服务器驱动。",
+   "c": "other",
+   "d": "",
+   "w": "https://github.com/AikidoSec/aikido-claude-plugin",
+   "off": false
+  },
+  {
+   "n": "airtable",
+   "t": "Airtable",
+   "s": "在 Airtable 建库管数据",
+   "l": "Airtable 是智能体的数据库和运营层，结构化数据配上表格、看板、日历、画廊、时间线等多人共享视图，还能同步 Jira、Salesforce、Google Drive 等。插件让 Claude 熟练使用 Airtable：建库建表、处理记录、共享协作界面，内置官方 Airtable MCP 服务器。",
+   "c": "office",
+   "d": "Airtable",
+   "w": "https://www.airtable.com",
+   "off": false
+  },
+  {
+   "n": "airwallex-agentos",
+   "t": "Airwallex AgentOS",
+   "s": "空中云汇全球财务操作",
+   "l": "把空中云汇的全球金融基础设施接进 Claude。用大白话操作账户：按采购单开发票、按发票录入供应商、查各币种现金头寸。内置财务技能和 MCP 服务器。",
+   "c": "office",
+   "d": "Airwallex",
+   "w": "https://www.airwallex.com/docs",
+   "off": false
+  },
+  {
+   "n": "aiven",
+   "t": "Aiven",
+   "s": "一键部署托管数据库",
+   "l": "轻松部署托管的 PostgreSQL、Kafka、OpenSearch、ClickHouse 等数据库和流服务，有免费额度，几分钟就能跑起来。",
+   "c": "data",
+   "d": "Aiven",
+   "w": "https://aiven.io",
+   "off": false
+  },
+  {
+   "n": "alloydb",
+   "t": "Alloydb",
+   "s": "连接和操作 AlloyDB",
+   "l": "创建、连接并操作 AlloyDB for PostgreSQL 数据库和数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://cloud.google.com/alloydb",
+   "off": false
+  },
+  {
+   "n": "alloydb-omni",
+   "t": "Alloydb Omni",
+   "s": "连接和操作 AlloyDB Omni",
+   "l": "创建、连接并操作 AlloyDB Omni 数据库和数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/alloydb-omni",
+   "off": false
+  },
+  {
+   "n": "altimate-code",
+   "t": "Altimate Code",
+   "s": "把 dbt 和数仓活交给专用代理",
+   "l": "把 dbt 和数据仓库工作交给 altimate-code，一个带 100 多个数据工具的命令行代理：SQL 分析、字段级血缘、dbt 构建测试、数仓画像、成本优化，支持 Snowflake、BigQuery、Redshift、Databricks、Postgres 等。",
+   "c": "data",
+   "d": "AltimateAI",
+   "w": "https://www.altimate.ai",
+   "off": false
+  },
+  {
+   "n": "amazon-location-service",
+   "t": "Amazon Location Service",
+   "s": "接入亚马逊地图和定位",
+   "l": "带你用 Amazon Location Service 加地图、地点搜索、地理编码、路线规划等功能，包括鉴权、SDK 集成和最佳实践。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "amd-skills",
+   "t": "AMD Skills",
+   "s": "AMD 官方 AI 技能包",
+   "l": "AMD 验证过的技能合集：在锐龙 AI 上本地处理图像音频、用 vLLM 在 Instinct GPU 上跑大模型、用 Hyperloom 提升推理吞吐、分析 GPU 内核和 PyTorch 性能。",
+   "c": "dev",
+   "d": "AMD",
+   "w": "https://developer.amd.com/",
+   "off": false
+  },
+  {
+   "n": "amplitude",
+   "t": "Amplitude",
+   "s": "让 Amplitude 当你的数据分析师",
+   "l": "把 Amplitude 当专家分析师用：埋点、发现产品机会、分析图表、建看板、管理实验、了解用户和账户。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/amplitude/mcp-marketplace",
+   "off": false
+  },
+  {
+   "n": "apollo",
+   "t": "Apollo",
+   "s": "Apollo 拓客和销售分析",
+   "l": "用 Apollo.io 找潜客、补全线索信息、加载外联序列、查询销售数据，一键接入 MCP 服务器。",
+   "c": "office",
+   "d": "Apollo.io",
+   "w": "https://www.apollo.io/",
+   "off": false
+  },
+  {
+   "n": "apollo-skills",
+   "t": "Apollo Skills",
+   "s": "Apollo GraphQL 全家桶技能",
+   "l": "Apollo GraphQL 技能合集：Client、Server、Federation、Connectors、Router、Rover CLI、iOS、Kotlin 和 Apollo MCP 服务器，涵盖 Schema 设计、查询优化和最佳实践。",
+   "c": "dev",
+   "d": "Apollo GraphQL",
+   "w": "https://www.apollographql.com",
+   "off": false
+  },
+  {
+   "n": "appwrite",
+   "t": "Appwrite",
+   "s": "Appwrite 后端开发工具",
+   "l": "Appwrite 的 Claude Code 工具，包括 SDK 技能、Appwrite MCP 服务器和部署命令。",
+   "c": "dev",
+   "d": "Appwrite",
+   "w": "https://appwrite.io",
+   "off": false
+  },
+  {
+   "n": "asana",
+   "t": "Asana",
+   "s": "Asana 项目管理",
+   "l": "连接 Asana 的 MCP 服务器，创建和管理任务、搜索项目、改负责人、跟踪进度。首次需配置 Asana OAuth 应用，安装后运行 /asana-setup。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/asana",
+   "off": true
+  },
+  {
+   "n": "astronomer-data-agents",
+   "t": "Astronomer Data Agents",
+   "s": "Airflow 数据工程助手",
+   "l": "面向 Apache Airflow 和 Astronomer 的数据工程：按最佳实践写 DAG、排查管道故障、追踪数据血缘、做表画像、Airflow 2 升级到 3、管理本地和云端部署。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/astronomer/agents",
+   "off": false
+  },
+  {
+   "n": "atlan",
+   "t": "Atlan",
+   "s": "Atlan 数据目录管理",
+   "l": "用自然语言搜索、浏览、治理和管理数据资产，支持语义搜索、血缘追踪、术语表管理、数据质量规则等，由 Atlan MCP 服务器驱动。",
+   "c": "other",
+   "d": "",
+   "w": "https://docs.atlan.com/",
+   "off": false
+  },
+  {
+   "n": "atlassian",
+   "t": "Atlassian",
+   "s": "连接 Jira 和 Confluence",
+   "l": "连接 Jira、Confluence 等 Atlassian 产品：搜索和创建工单、查文档、管理迭代，把开发流程和 Atlassian 协作工具打通。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/atlassian/atlassian-mcp-server",
+   "off": false
+  },
+  {
+   "n": "atlassian-twg-cli",
+   "t": "Atlassian TWG CLI",
+   "s": "Atlassian 工作图谱命令行",
+   "l": "Atlassian 面向智能体的工作上下文入口：Jira 工单、Confluence 页面、Bitbucket PR 以及连接的第三方数据。例如“根据这个 PR 起草 Jira 工单并关联到史诗”。安装后运行 /twg-setup。",
+   "c": "office",
+   "d": "Atlassian",
+   "w": "https://developer.atlassian.com/cloud/twg-cli/",
+   "off": false
+  },
+  {
+   "n": "atomic-agents",
+   "t": "Atomic Agents",
+   "s": "Atomic Agents 智能体开发流程",
+   "l": "用 Atomic Agents 框架开发 AI 智能体的完整流程，带 Schema 设计、架构规划、代码审查和工具开发等专用代理，有引导式流程和最佳实践校验。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/BrainBlend-AI/atomic-agents",
+   "off": false
+  },
+  {
+   "n": "auth0",
+   "t": "Auth0",
+   "s": "快速接入登录和权限",
+   "l": "企业级身份认证，接入简单。按框架给出指导，为任意应用加登录、单点登录、多因素认证和权限控制。",
+   "c": "sec",
+   "d": "Auth0",
+   "w": "https://auth0.com",
+   "off": false
+  },
+  {
+   "n": "aws-agents",
+   "t": "AWS Agents",
+   "s": "在 AWS 上构建 AI 智能体",
+   "l": "在 AWS 上构建、部署和运维 AI 智能体：用 Bedrock AgentCore 搭建，接工具、记忆、策略，做评测、调试和上线加固。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/aws/agent-toolkit-for-aws",
+   "off": false
+  },
+  {
+   "n": "aws-agents-for-devsecops",
+   "t": "AWS Agents For DevSecOps",
+   "s": "AWS 安全运维智能体",
+   "l": "用 AWS DevOps Agent 和 Security Agent 调查故障、审查代码、做发布验收、扫描漏洞、执行渗透测试。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/aws/agent-toolkit-for-aws",
+   "off": false
+  },
+  {
+   "n": "aws-amplify",
+   "t": "AWS Amplify",
+   "s": "用 Amplify 做全栈应用",
+   "l": "用 AWS Amplify Gen 2 引导式搭建全栈应用：认证、数据模型、存储、GraphQL API 和 Lambda 函数。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "aws-core",
+   "t": "AWS Core",
+   "s": "AWS 核心开发技能",
+   "l": "在 AWS 上构建、部署和运维应用：写基础设施即代码、用核心服务、完成常见任务。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/aws/agent-toolkit-for-aws",
+   "off": false
+  },
+  {
+   "n": "aws-data-analytics",
+   "t": "AWS Data Analytics",
+   "s": "AWS 数据湖和分析",
+   "l": "用 S3 Tables、AWS Glue 和 Athena 做数据湖、分析和 ETL。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/aws/agent-toolkit-for-aws",
+   "off": false
+  },
+  {
+   "n": "aws-serverless",
+   "t": "AWS Serverless",
+   "s": "AWS 无服务器开发",
+   "l": "用 AWS 无服务器服务设计、构建、部署、测试和调试应用。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "aws-startup-advisor",
+   "t": "AWS Startup Advisor",
+   "s": "AWS 创业公司顾问",
+   "l": "基于 35 万家创业公司经验的 AWS 指导：按阶段给架构、成本、安全建议；从 Azure、GCP、Heroku 迁到 AWS 并生成 Terraform；把 OpenAI、Gemini 代码迁到 Bedrock；查 AWS Activate 额度资格和 60 多项创业优惠。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/aws/agent-toolkit-for-aws",
+   "off": false
+  },
+  {
+   "n": "aws-transform",
+   "t": "AWS Transform",
+   "s": "迁移和升级代码到 AWS",
+   "l": "把代码迁移、现代化并升级到 AWS：.NET Framework 升 .NET 8/10、COBOL 转 Java、VMware 迁 EC2、SQL Server 迁 Aurora，升级 Java/Python/Node.js 和 AWS SDK，并持续分析技术债和安全问题。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "azure",
+   "t": "Azure",
+   "s": "让 Claude 变 Azure 专家",
+   "l": "集成 Azure MCP 服务器和专用技能，让 Claude 真正动手：列资源、验证部署、诊断基础设施、优化 50 多项 Azure 服务的成本。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/microsoft/azure-skills",
+   "off": false
+  },
+  {
+   "n": "azure-cosmos-db-assistant",
+   "t": "Azure Cosmos DB Assistant",
+   "s": "Cosmos DB 专家助手",
+   "l": "Azure Cosmos DB 专家：数据建模、查询优化、性能调优和最佳实践。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/AzureCosmosDB/cosmosdb-claude-code-plugin",
+   "off": false
+  },
+  {
+   "n": "azure-sql-developer",
+   "t": "Azure SQL Developer",
+   "s": "本地跑 Azure SQL 开发",
+   "l": "Azure SQL Developer（本地容器里的 Azure SQL 引擎）技能：运行引擎、连接、迁移、搭脚手架、做 RAG、接 CI，从本地到云端。",
+   "c": "data",
+   "d": "Microsoft",
+   "w": "https://github.com/microsoft/azure-sql-database-container",
+   "off": false
+  },
+  {
+   "n": "base44",
+   "t": "Base44",
+   "s": "Base44 全栈应用开发",
+   "l": "用 CLI 管理项目，用 JS/TS SDK 开发并部署 Base44 全栈应用。",
+   "c": "dev",
+   "d": "",
+   "w": "https://docs.base44.com",
+   "off": false
+  },
+  {
+   "n": "bigdata-com",
+   "t": "Bigdata Com",
+   "s": "Bigdata.com 金融研究",
+   "l": "Bigdata.com 官方插件，提供金融研究、分析和情报工具，由 Bigdata MCP 驱动。",
+   "c": "data",
+   "d": "RavenPack",
+   "w": "https://docs.bigdata.com",
+   "off": false
+  },
+  {
+   "n": "bigquery-data-analytics",
+   "t": "BigQuery Data Analytics",
+   "s": "BigQuery 查询和分析",
+   "l": "连接、查询 BigQuery 数据集并生成数据洞察。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin",
+   "off": false
+  },
+  {
+   "n": "boltz",
+   "t": "Boltz",
+   "s": "Boltz 蛋白结构预测",
+   "l": "在 Claude Code 里用 Boltz 预测结构、筛选分子和蛋白、设计结合物。",
+   "c": "dev",
+   "d": "Boltz",
+   "w": "https://boltz.bio",
+   "off": false
+  },
+  {
+   "n": "blackrock-advisor-center-plugin",
+   "t": "Blackrock Advisor Center Plugin",
+   "s": "贝莱德投顾工具箱",
+   "l": "面向理财顾问的贝莱德 Advisor Center 技能：组合检视、机会和基金健康检查、基准选择、组合构建、财富预测。需要 Advisor Center 账户和连接器。",
+   "c": "office",
+   "d": "BlackRock Advisor Center",
+   "w": "https://github.com/blackrock/advisor-center-agent-skills",
+   "off": false
+  },
+  {
+   "n": "box",
+   "t": "Box",
+   "s": "在 Claude 里用 Box 文件",
+   "l": "直接在 Claude Code 里用 Box：搜文件、整理文件夹、团队协作，用 Box AI 问答、总结文档、提取数据。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/box/skills",
+   "off": false
+  },
+  {
+   "n": "brightdata-plugin",
+   "t": "Bright Data Plugin",
+   "s": "Bright Data 网页抓取",
+   "l": "Bright Data 驱动的网页抓取、Google 搜索和结构化数据提取：任意网页转 Markdown、谷歌结果转 JSON、从亚马逊、领英、TikTok、YouTube 等 40 多个站点取数据，统筹 60 多个 MCP 工具。",
+   "c": "other",
+   "d": "",
+   "w": "https://docs.brightdata.com",
+   "off": false
+  },
+  {
+   "n": "browser-use",
+   "t": "Browser Use",
+   "s": "给 Claude 一个真浏览器",
+   "l": "给 Claude 一个真浏览器（你的 Chrome 或 Browser Use 云浏览器），浏览、抓取数据、填表、测网站、截图、自动化网页流程。",
+   "c": "office",
+   "d": "Browser Use",
+   "w": "https://browser-use.com",
+   "off": false
+  },
+  {
+   "n": "buildkite",
+   "t": "Buildkite",
+   "s": "Buildkite 持续集成技能",
+   "l": "Buildkite 官方技能：流水线、迁移、预检、Agent 运行时、CLI 和 API。",
+   "c": "dev",
+   "d": "Buildkite",
+   "w": "https://buildkite.com",
+   "off": false
+  },
+  {
+   "n": "canva",
+   "t": "Canva",
+   "s": "创建和编辑 Canva 设计",
+   "l": "通过 Canva MCP 服务器创建、编辑、审阅、改尺寸和检查品牌规范。",
+   "c": "design",
+   "d": "Canva",
+   "w": "https://www.canva.com",
+   "off": false
+  },
+  {
+   "n": "carbone-skill",
+   "t": "Carbone Skill",
+   "s": "Carbone 文档模板语言",
+   "l": "Carbone 官方技能：完整的模板语言参考，含标签、循环、条件、格式化、聚合，以及 DOCX、XLSX、PPTX、PDF 等输出格式。",
+   "c": "office",
+   "d": "Carbone",
+   "w": "https://carbone.io",
+   "off": false
+  },
+  {
+   "n": "carta-cap-table",
+   "t": "Carta Cap Table",
+   "s": "Carta 股权结构表查询",
+   "l": "Carta 股权表插件：查询股权表、期权授予、SAFE、409A 估值、瀑布分配情景等。",
+   "c": "office",
+   "d": "Carta Engineering",
+   "w": "https://carta.com",
+   "off": false
+  },
+  {
+   "n": "carta-crm",
+   "t": "Carta CRM",
+   "s": "对话式管理 Carta CRM",
+   "l": "用对话管理 Carta CRM：搜索、新增、更新和补全投资人、公司、联系人、交易、笔记和融资信息。",
+   "c": "office",
+   "d": "Carta Engineering",
+   "w": "https://carta.com",
+   "off": false
+  },
+  {
+   "n": "carta-investors",
+   "t": "Carta Investors",
+   "s": "Carta 投资人数据",
+   "l": "查询投资人数据、业绩基准、监管报告，生成股东大会演示稿、提取品牌元素等。",
+   "c": "office",
+   "d": "Carta Engineering",
+   "w": "https://carta.com",
+   "off": false
+  },
+  {
+   "n": "catalyst-by-zoho",
+   "t": "Catalyst By Zoho",
+   "s": "Zoho Catalyst 云平台",
+   "l": "Zoho Catalyst 全栈无服务器平台官方插件，技能覆盖所有服务、SDK、CLI、架构模式、定价、迁移指南和资源管理。",
+   "c": "dev",
+   "d": "Catalyst by Zoho",
+   "w": "https://catalyst.zoho.com/",
+   "off": false
+  },
+  {
+   "n": "cds-mcp",
+   "t": "CDS MCP",
+   "s": "SAP CAP 项目开发",
+   "l": "辅助开发 SAP 云应用编程模型（CAP）项目，搜索 CDS 模型和 CAP 文档。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://cap.cloud.sap/",
+   "off": false
+  },
+  {
+   "n": "champion-kit",
+   "t": "Champion Kit",
+   "s": "Claude Code 推广大使工具包",
+   "l": "帮 Claude Code 推广大使办黑客松和答疑会、发现值得分享的用法、带同事提升 AI 使用水平，并写一份可分享的 AI 成熟度报告。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit",
+   "off": true
+  },
+  {
+   "n": "chrome-devtools-mcp",
+   "t": "Chrome Devtools MCP",
+   "s": "用开发者工具调试 Chrome",
+   "l": "在编程代理里控制和检查真实 Chrome：录性能轨迹、分析网络请求、看带源码映射的控制台报错、用 Puppeteer 自动化操作。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "off": false
+  },
+  {
+   "n": "chronograph-gp",
+   "t": "Chronograph GP",
+   "s": "私募 GP 投后监控",
+   "l": "面向私募 GP 团队的投后监控、估值和分析：被投企业一页纸、基金季度回顾、估值调整简报、TVPI 归因、预算与实际对比。需要 Chronograph 账户。",
+   "c": "office",
+   "d": "Chronograph",
+   "w": "https://www.chronograph.pe/",
+   "off": false
+  },
+  {
+   "n": "chronograph-lp",
+   "t": "Chronograph LP",
+   "s": "私募 LP 组合分析",
+   "l": "面向私募 LP 团队的组合监控和分析：现金流预测、出资节奏、穿透敞口、GP 会议准备。需要 Chronograph 账户。",
+   "c": "office",
+   "d": "Chronograph",
+   "w": "https://www.chronograph.pe/",
+   "off": false
+  },
+  {
+   "n": "circle-skills",
+   "t": "Circle Skills",
+   "s": "USDC 稳定币应用开发",
+   "l": "更快做稳定币应用：USDC 支付、跨链转账、钱包、智能合约的最佳实践技能，外加 Circle MCP 服务器实时提供 SDK 和文档指导。",
+   "c": "dev",
+   "d": "Circle",
+   "w": "https://www.circle.com",
+   "off": false
+  },
+  {
+   "n": "circleback",
+   "t": "Circleback",
+   "s": "Circleback 会议记录检索",
+   "l": "搜索和访问会议、邮件、日历事件等对话上下文。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/circlebackai/claude-code-plugin.git",
+   "off": false
+  },
+  {
+   "n": "ckeditor",
+   "t": "Ckeditor",
+   "s": "集成 CKEditor 编辑器",
+   "l": "在任意 JavaScript 项目里安装、配置和集成 CKEditor 5（免费版和高级版）。",
+   "c": "dev",
+   "d": "CKEditor (CKSource)",
+   "w": "https://ckeditor.com",
+   "off": false
+  },
+  {
+   "n": "clangd-lsp",
+   "t": "Clangd LSP",
+   "s": "C/C++ 代码智能提示",
+   "l": "C/C++ 语言服务器（clangd），提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "claude-code-setup",
+   "t": "Claude Code Setup",
+   "s": "给项目配好 Claude Code 自动化",
+   "l": "分析代码库，推荐量身定制的 Claude Code 自动化：钩子、技能、MCP 服务器和子代理。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
+   "off": true
+  },
+  {
+   "n": "claude-md-management",
+   "t": "Claude MD Management",
+   "s": "维护 CLAUDE.md 项目记忆",
+   "l": "维护和改进 CLAUDE.md：审查质量、记录会话中学到的东西、让项目记忆保持最新。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management",
+   "off": true
+  },
+  {
+   "n": "claude-security",
+   "t": "Claude Security",
+   "s": "Claude 官方安全扫描",
+   "l": "在攻击者之前找到并修复漏洞。一组代理梳理代码、搜寻可利用缺陷并逐条质疑发现，让你只处理真问题；补丁由多个代理评审后再按需应用。还能分诊其他扫描器结果、建威胁模型、用 GitHub Action 审 PR。",
+   "c": "sec",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security",
+   "off": true
+  },
+  {
+   "n": "clay",
+   "t": "Clay",
+   "s": "在 Claude 里用 Clay 拓客",
+   "l": "配置并登录 clay CLI，查询分析 Clay 表格，在 Clay 的市场数据库里搜人和公司，管理受众、信号、例程和工作流，起草和审阅 Sequencer 营销活动。需要 Clay 账户。",
+   "c": "office",
+   "d": "Clay",
+   "w": "https://github.com/clay-run/agent-plugins/tree/main/clay",
+   "off": false
+  },
+  {
+   "n": "clickhouse",
+   "t": "ClickHouse",
+   "s": "连接 ClickHouse Cloud",
+   "l": "连接 ClickHouse Cloud 数据库：浏览组织、服务、库表结构，跑只读 SQL 得到分析结果，监控备份、查看账单、检查 ClickPipe 配置，全用对话完成。",
+   "c": "data",
+   "d": "ClickHouse",
+   "w": "https://github.com/ClickHouse/clickhouse-claude-code-plugin",
+   "off": false
+  },
+  {
+   "n": "clickhouse-best-practices",
+   "t": "ClickHouse Best Practices",
+   "s": "ClickHouse 28 条最佳实践",
+   "l": "ClickHouse 表结构设计、查询优化和数据写入的 28 条最佳实践，按影响大小排序。",
+   "c": "data",
+   "d": "ClickHouse Inc",
+   "w": "https://clickhouse.com",
+   "off": false
+  },
+  {
+   "n": "cloud-sql-mysql",
+   "t": "Cloud SQL MySQL",
+   "s": "连接 Cloud SQL MySQL",
+   "l": "连接并操作 Cloud SQL for MySQL 数据库和数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/cloud-sql-mysql",
+   "off": false
+  },
+  {
+   "n": "cloud-sql-postgresql",
+   "t": "Cloud SQL PostgreSQL",
+   "s": "连接 Cloud SQL PostgreSQL",
+   "l": "创建、连接并操作 Cloud SQL for PostgreSQL 数据库和数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://cloud.google.com/sql",
+   "off": false
+  },
+  {
+   "n": "cloud-sql-sqlserver",
+   "t": "Cloud SQL SQL Server",
+   "s": "连接 Cloud SQL SQL Server",
+   "l": "连接 Cloud SQL for SQL Server。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/cloud-sql-sqlserver",
+   "off": false
+  },
+  {
+   "n": "cloudflare",
+   "t": "Cloudflare",
+   "s": "Cloudflare 开发平台技能",
+   "l": "Cloudflare 开发平台技能：Workers、Durable Objects、Agents SDK、MCP 服务器、Wrangler CLI 和网页性能。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/cloudflare/skills",
+   "off": false
+  },
+  {
+   "n": "cloudinary",
+   "t": "Cloudinary",
+   "s": "用 Cloudinary 管理媒体",
+   "l": "在 Claude 里直接用 Cloudinary：管理素材、做变换、优化图片视频，全用对话完成。",
+   "c": "other",
+   "d": "",
+   "w": "https://cloudinary.com/documentation",
+   "off": false
+  },
+  {
+   "n": "cockroachdb",
+   "t": "CockroachDB",
+   "s": "连接 CockroachDB 集群",
+   "l": "把 Claude Code 直接接到 CockroachDB 集群：浏览表结构、写优化 SQL、调试查询、管理分布式集群。含 14 个工具、DBA/开发/运维 3 个专用代理、32 个技能和内置安全钩子。",
+   "c": "data",
+   "d": "Cockroach Labs",
+   "w": "https://github.com/cockroachdb/claude-plugin",
+   "off": false
+  },
+  {
+   "n": "code-modernization",
+   "t": "Code Modernization",
+   "s": "老代码现代化改造",
+   "l": "引导式改造任何遗留代码：用 /modernize 开始，得到评估报告、交互式地图、从代码里挖出的业务规则和待你确认的计划，再升级、重写或重建，并独立验证新代码行为与旧代码一致。含安全加固和一页纸报告。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization",
+   "off": true
+  },
+  {
+   "n": "code-review",
+   "t": "Code Review",
+   "s": "多代理自动审查 PR",
+   "l": "用多个专用代理自动审查 PR，按置信度打分过滤误报。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/code-review",
+   "off": true
+  },
+  {
+   "n": "code-simplifier",
+   "t": "Code Simplifier",
+   "s": "代码精简助手",
+   "l": "在不改变功能的前提下精简代码，让它更清晰、一致、好维护，重点处理最近改动的代码。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier",
+   "off": true
+  },
+  {
+   "n": "coderabbit",
+   "t": "CodeRabbit",
+   "s": "CodeRabbit 代码审查搭档",
+   "l": "你的代码审查搭档：专用 AI 架构加 40 多个静态分析器，从另一个角度抓 bug、安全漏洞、逻辑错误和边界情况，结合语法树和代码图谱分析上下文，自动参照 CLAUDE.md 和项目规范。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/coderabbitai/skills",
+   "off": false
+  },
+  {
+   "n": "codspeed",
+   "t": "CodSpeed",
+   "s": "CodSpeed 性能测试",
+   "l": "一站式性能测试：查看基准结果、火焰图和性能对比，给 Claude 细粒度的性能数据，定位瓶颈并自动迭代优化。",
+   "c": "dev",
+   "d": "CodSpeed",
+   "w": "https://codspeed.io",
+   "off": false
+  },
+  {
+   "n": "commit-commands",
+   "t": "Commit Commands",
+   "s": "Git 提交命令",
+   "l": "Git 提交流程命令：提交、推送、创建 PR。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/commit-commands",
+   "off": true
+  },
+  {
+   "n": "confidence",
+   "t": "Confidence",
+   "s": "Confidence 功能开关和实验",
+   "l": "在 Claude Code 里直接使用 Confidence 的功能开关、实验和迁移工具。",
+   "c": "dev",
+   "d": "Spotify Confidence",
+   "w": "https://confidence.spotify.com",
+   "off": false
+  },
+  {
+   "n": "context7",
+   "t": "Context7",
+   "s": "Context7 查最新文档",
+   "l": "Upstash Context7 MCP 服务器，按版本把官方文档和代码示例直接拉进上下文，无需本地 Node.js，匿名即可用，设置 API Key 可提高限额。",
+   "c": "dev",
+   "d": "Upstash",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/context7",
+   "off": true
+  },
+  {
+   "n": "crowdsec",
+   "t": "CrowdSec",
+   "s": "CrowdSec 部署运维",
+   "l": "在物理机、Docker、Kubernetes 上安装、配置、运维和排查 CrowdSec（cscli、LAPI/CAPI、hub、bouncer、WAF）。",
+   "c": "sec",
+   "d": "CrowdSec",
+   "w": "https://www.crowdsec.net",
+   "off": false
+  },
+  {
+   "n": "crowdstrike-falcon-foundry",
+   "t": "CrowdStrike Falcon Foundry",
+   "s": "Falcon Foundry 安全应用开发",
+   "l": "在 CrowdStrike Falcon 平台上开发安全应用：界面、集合、函数、工作流、API 集成、安全模式和调试。",
+   "c": "sec",
+   "d": "CrowdStrike",
+   "w": "https://github.com/CrowdStrike/foundry-skills",
+   "off": false
+  },
+  {
+   "n": "crowdstrike-falcon-fusion",
+   "t": "CrowdStrike Falcon Fusion",
+   "s": "Falcon Fusion 工作流",
+   "l": "编写、部署和执行 CrowdStrike Falcon Fusion 工作流：发现动作、带校验的 YAML 编写、导入发布、执行监控和 SIEM 查找文件。",
+   "c": "sec",
+   "d": "CrowdStrike",
+   "w": "https://github.com/CrowdStrike/fusion-skills",
+   "off": false
+  },
+  {
+   "n": "csharp-lsp",
+   "t": "Csharp LSP",
+   "s": "C# 代码智能提示",
+   "l": "C# 语言服务器，提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "cwc-makers",
+   "t": "CWC Makers",
+   "s": "Cardputer 一键上手",
+   "l": "一条 /maker-setup 命令配好 Code-with-Claude Makers Cardputer：克隆仓库、刷 UIFlow 固件、安装 Claude Buddy 应用。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://claude.com/cwc-makers",
+   "off": true
+  },
+  {
+   "n": "dash0",
+   "t": "Dash0",
+   "s": "Claude Code 会话可观测性",
+   "l": "用 OpenTelemetry 记录 Claude Code 会话：工具调用、模型调用、token 用量和错误，发到 Dash0 或任何兼容后端。",
+   "c": "ops",
+   "d": "Dash0",
+   "w": "https://dash0.com/",
+   "off": false
+  },
+  {
+   "n": "data",
+   "t": "Data",
+   "s": "Airflow 数据工程",
+   "l": "面向 Apache Airflow 和 Astronomer 的数据工程：写 DAG、排查管道故障、追踪血缘、表画像、Airflow 2 升 3、管理部署。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/astronomer/agents",
+   "off": false
+  },
+  {
+   "n": "data-agent-kit",
+   "t": "Data Agent Kit",
+   "s": "谷歌云数据工程技能包",
+   "l": "给在谷歌云上工作的数据工程师用：用自然语言设计复杂数据管道、用 dbt 转换数据、写 Spark 和 BigQuery SQL 笔记本、编排端到端工作流。",
+   "c": "dev",
+   "d": "Google LLC",
+   "w": "https://cloud.google.com/products/data-agent-kit",
+   "off": false
+  },
+  {
+   "n": "data-engineering",
+   "t": "Data Engineering",
+   "s": "数据工程插件",
+   "l": "数据仓库探索、管道编写和 Airflow 集成。",
+   "c": "other",
+   "d": "",
+   "w": "https://github.com/astronomer/agents",
+   "off": false
+  },
+  {
+   "n": "databases-on-aws",
+   "t": "Databases On AWS",
+   "s": "AWS 数据库专家",
+   "l": "AWS 全线数据库的专家指导：设计表结构、执行查询、处理迁移、为业务选对数据库。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "databricks",
+   "t": "Databricks",
+   "s": "Databricks 全家桶技能",
+   "l": "Databricks 技能：CLI、Apps、Lakebase、模型服务、Lakeflow 作业、Spark 声明式管道、DABs 和迁移到无服务器。",
+   "c": "data",
+   "d": "Databricks",
+   "w": "https://developers.databricks.com/",
+   "off": false
+  },
+  {
+   "n": "datadog",
+   "t": "Datadog",
+   "s": "在 Claude 里查 Datadog",
+   "l": "通过预配置的 Datadog MCP 服务器，用对话查询日志、指标、链路、看板等（预览版）。",
+   "c": "ops",
+   "d": "Datadog",
+   "w": "https://www.datadoghq.com/",
+   "off": false
+  },
+  {
+   "n": "datahub-skills",
+   "t": "DataHub Skills",
+   "s": "DataHub 元数据工具箱",
+   "l": "DataHub 开发和使用工具包：连接器规划、PR 审查、目录搜索、元数据补全、血缘追踪、数据质量管理和连接配置。",
+   "c": "data",
+   "d": "DataHub",
+   "w": "https://datahub.com",
+   "off": false
+  },
+  {
+   "n": "dataproc",
+   "t": "Dataproc",
+   "s": "管理 Dataproc",
+   "l": "管理 Dataproc 集群和作业。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/dataproc",
+   "off": false
+  },
+  {
+   "n": "datarobot-agent-skills",
+   "t": "DataRobot Agent Skills",
+   "s": "DataRobot 机器学习技能",
+   "l": "DataRobot 的 AI/ML 技能：训练、部署、预测、特征工程、监控、可解释性、数据准备、应用 CI/CD 和外部代理监控。",
+   "c": "dev",
+   "d": "DataRobot",
+   "w": "https://datarobot.com",
+   "off": false
+  },
+  {
+   "n": "dataverse",
+   "t": "Dataverse",
+   "s": "Microsoft Dataverse 开发",
+   "l": "用 Dataverse MCP、PAC CLI 和 Python SDK 在 Microsoft Dataverse 上构建、分析和管理。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/microsoft/Dataverse-skills",
+   "off": false
+  },
+  {
+   "n": "deepeval",
+   "t": "DeepEval",
+   "s": "DeepEval 给 AI 应用做评测",
+   "l": "给 AI 应用加 DeepEval 评测、链路追踪、数据集、Confident AI 报告和迭代改进循环。",
+   "c": "dev",
+   "d": "Confident AI",
+   "w": "https://github.com/confident-ai/deepeval",
+   "off": false
+  },
+  {
+   "n": "deploy-on-aws",
+   "t": "Deploy On AWS",
+   "s": "部署应用到 AWS",
+   "l": "把应用部署到 AWS，附架构建议、成本估算和基础设施即代码部署。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "desktop-commander",
+   "t": "Desktop Commander",
+   "s": "终端和文件全能管家",
+   "l": "MCP 服务器：执行终端命令、管理进程，操作文本、代码、PDF、Word、Excel、图片等文件。",
+   "c": "office",
+   "d": "Desktop Commander",
+   "w": "https://desktopcommander.app",
+   "off": false
+  },
+  {
+   "n": "discord",
+   "t": "Discord",
+   "s": "Discord 消息桥",
+   "l": "Discord 消息桥，内置访问控制，用 /discord:access 管理配对、白名单和策略。",
+   "c": "office",
+   "d": "",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "dominodatalab",
+   "t": "Domino Data Lab",
+   "s": "Domino 数据科学平台",
+   "l": "完整支持 Domino Data Lab：工作区、作业、模型部署、实验追踪、生成式 AI 追踪、Spark/Ray/Dask 和应用部署。",
+   "c": "dev",
+   "d": "Domino Data Lab",
+   "w": "https://www.domino.ai",
+   "off": false
+  },
+  {
+   "n": "dropbox",
+   "t": "Dropbox",
+   "s": "在 Claude 里用 Dropbox",
+   "l": "把 Dropbox 接进 Claude：搜索、整理文件、保存生成内容、创建分享链接，沿用你现有的权限。",
+   "c": "office",
+   "d": "Dropbox",
+   "w": "https://www.dropbox.com",
+   "off": false
+  },
+  {
+   "n": "duckdb-skills",
+   "t": "DuckDB Skills",
+   "s": "DuckDB 数据技能",
+   "l": "用 DuckDB 读任意数据文件、挂载查询 DuckDB 库、搜 DuckDB/DuckLake 文档、搜历史会话日志、安装更新扩展。",
+   "c": "data",
+   "d": "DuckDB Foundation",
+   "w": "https://duckdb.org",
+   "off": false
+  },
+  {
+   "n": "duende-skills",
+   "t": "Duende Skills",
+   "s": "Duende 身份认证开发",
+   "l": "覆盖 OAuth/OIDC、IdentityServer、令牌管理、ASP.NET Core 认证授权、BFF 模式和安全身份架构。",
+   "c": "sec",
+   "d": "Duende Software",
+   "w": "https://duendesoftware.com",
+   "off": false
+  },
+  {
+   "n": "exa",
+   "t": "Exa",
+   "s": "Exa 网页搜索和深度研究",
+   "l": "Exa AI 网页搜索、深度研究和内容提取：全网搜索、找人、查公司、搜论文等。",
+   "c": "office",
+   "d": "Exa",
+   "w": "https://exa.ai/docs/reference/exa-mcp",
+   "off": false
+  },
+  {
+   "n": "explanatory-output-style",
+   "t": "Explanatory Output Style",
+   "s": "讲解式输出风格",
+   "l": "在回答里加入实现取舍和代码模式的讲解（还原已下线的“讲解式”输出风格）。",
+   "c": "learn",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/explanatory-output-style",
+   "off": true
+  },
+  {
+   "n": "expo",
+   "t": "Expo",
+   "s": "Expo 移动应用开发",
+   "l": "Expo 官方技能：用 Expo 构建、部署、升级和调试 React Native 应用，含 Expo Router、SwiftUI/Compose 组件、Tailwind、API 路由、CI/CD、上架 App Store 和 Play 商店。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/expo/skills/blob/main/plugins/expo/README.md",
+   "off": false
+  },
+  {
+   "n": "fakechat",
+   "t": "Fakechat",
+   "s": "本地测试用聊天通道",
+   "l": "本地网页聊天，用来测试通道通知流程，无需 token 和第三方服务。",
+   "c": "dev",
+   "d": "",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "fastly-agent-toolkit",
+   "t": "Fastly Agent Toolkit",
+   "s": "Fastly 开发工具",
+   "l": "Fastly 开发工具和平台技能。",
+   "c": "other",
+   "d": "",
+   "w": "https://github.com/fastly/fastly-agent-toolkit/blob/main/README.md",
+   "off": false
+  },
+  {
+   "n": "feature-dev",
+   "t": "Feature Dev",
+   "s": "功能开发完整流程",
+   "l": "完整的功能开发流程，配有代码库探索、架构设计和质量审查专用代理。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/feature-dev",
+   "off": true
+  },
+  {
+   "n": "fiftyone",
+   "t": "FiftyOne",
+   "s": "FiftyOne 视觉数据集",
+   "l": "构建高质量数据集和视觉模型：可视化数据集、分析模型、查重、推理、评估预测、开发插件。",
+   "c": "other",
+   "d": "",
+   "w": "https://docs.voxel51.com/",
+   "off": false
+  },
+  {
+   "n": "figma",
+   "t": "Figma",
+   "s": "Figma 设计转代码",
+   "l": "访问 Figma 设计文件，提取组件信息和设计变量，把设计转成代码，打通设计和开发。",
+   "c": "design",
+   "d": "",
+   "w": "https://github.com/figma/mcp-server-guide",
+   "off": false
+  },
+  {
+   "n": "firebase",
+   "t": "Firebase",
+   "s": "Firebase 后端管理",
+   "l": "谷歌 Firebase MCP 集成：管理 Firestore、认证、云函数、托管和存储。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/firebase",
+   "off": true
+  },
+  {
+   "n": "firecrawl",
+   "t": "Firecrawl",
+   "s": "Firecrawl 网页抓取",
+   "l": "把任意网站转成干净的 Markdown 或结构化数据：抓单页、爬全站、搜网页、提取信息，还有自动跨站收集数据的 AI 代理。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/firecrawl/firecrawl-claude-plugin.git",
+   "off": false
+  },
+  {
+   "n": "firestore-native",
+   "t": "Firestore Native",
+   "s": "连接 Firestore",
+   "l": "连接并操作 Firestore 数据库、集合和文档。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/firestore-native",
+   "off": false
+  },
+  {
+   "n": "forge-skills",
+   "t": "Forge Skills",
+   "s": "Atlassian Forge 应用开发",
+   "l": "Atlassian Forge 技能：搭建和部署应用、为 Rovo 搜索/对话构建连接器、上线前审查、系统化调试，并查 Forge 文档和设计系统。",
+   "c": "dev",
+   "d": "Atlassian",
+   "w": "https://developer.atlassian.com/platform/forge/",
+   "off": false
+  },
+  {
+   "n": "frontend-design",
+   "t": "Frontend Design",
+   "s": "做出有设计感的前端",
+   "l": "生成有辨识度、可上线的高质量前端界面，避免千篇一律的“AI 味”。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/frontend-design",
+   "off": true
+  },
+  {
+   "n": "fullstory",
+   "t": "Fullstory",
+   "s": "Fullstory 用户行为分析",
+   "l": "连接 Fullstory，查询行为分析、会话回放和客户体验洞察。",
+   "c": "ops",
+   "d": "Fullstory",
+   "w": "https://www.fullstory.com",
+   "off": false
+  },
+  {
+   "n": "gc-ai",
+   "t": "GC AI",
+   "s": "GC AI 法务知识库",
+   "l": "在 Claude 里用 GC AI 法务知识库：上传文档、跑审查手册、基于自己的文件提问。",
+   "c": "office",
+   "d": "GC AI",
+   "w": "https://docs.gc.ai/api-reference/mcp/overview",
+   "off": false
+  },
+  {
+   "n": "github",
+   "t": "GitHub",
+   "s": "GitHub 官方插件",
+   "l": "GitHub 官方 MCP 服务器：创建 issue、管理 PR、审查代码、搜索仓库，直接调用 GitHub 完整 API。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/github",
+   "off": true
+  },
+  {
+   "n": "gitkraken",
+   "t": "GitKraken",
+   "s": "GitKraken 跨仓库上下文",
+   "l": "让 Claude 看到你真实的 Git 和项目上下文：所有仓库的提交、分支、PR 和 issue，支持 GitHub、GitLab、Azure DevOps、Bitbucket 和 Jira。",
+   "c": "dev",
+   "d": "GitKraken",
+   "w": "https://www.gitkraken.com",
+   "off": false
+  },
+  {
+   "n": "gitlab",
+   "t": "GitLab",
+   "s": "GitLab 研发平台",
+   "l": "管理仓库、合并请求、CI/CD 流水线、issue 和 wiki，完整使用 GitLab 的研发工具。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/gitlab",
+   "off": true
+  },
+  {
+   "n": "google-cloud-storage",
+   "t": "Google Cloud Storage",
+   "s": "谷歌云存储",
+   "l": "谷歌云存储官方插件：管理存储桶和对象、传输数据，配置 MCP、FUSE、IAM、安全、生命周期、签名链接、Terraform 和 CLI。",
+   "c": "ops",
+   "d": "Google LLC",
+   "w": "https://cloud.google.com/storage",
+   "off": false
+  },
+  {
+   "n": "gopls-lsp",
+   "t": "Gopls LSP",
+   "s": "Go 代码智能提示",
+   "l": "Go 语言服务器，提供代码智能和重构。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "govtribe",
+   "t": "Govtribe",
+   "s": "政府采购投标研究",
+   "l": "在 Claude 里做政府采购研究：商机和管道简报、投不投标与对手分析、报价策略和标书准备。",
+   "c": "office",
+   "d": "GovTribe",
+   "w": "https://govtribe.com",
+   "off": false
+  },
+  {
+   "n": "grafana-assistant",
+   "t": "Grafana Assistant",
+   "s": "Grafana Assistant 开发",
+   "l": "开发和使用 Grafana Assistant 应用及 CLI 的技能和规则。",
+   "c": "ops",
+   "d": "Grafana",
+   "w": "https://grafana.com",
+   "off": false
+  },
+  {
+   "n": "grafana-cloud-mcp",
+   "t": "Grafana Cloud MCP",
+   "s": "Grafana Cloud 托管 MCP",
+   "l": "托管的 MCP 服务器，用 AI 辅助 Grafana Cloud 可观测性，无需本地安装。",
+   "c": "ops",
+   "d": "Grafana",
+   "w": "https://grafana.com",
+   "off": false
+  },
+  {
+   "n": "grafana-mcp",
+   "t": "Grafana MCP",
+   "s": "Grafana 看板和告警",
+   "l": "MCP 服务器，用 AI 辅助管理 Grafana 看板、数据源、告警和故障。",
+   "c": "ops",
+   "d": "Grafana",
+   "w": "https://grafana.com",
+   "off": false
+  },
+  {
+   "n": "greptile",
+   "t": "Greptile",
+   "s": "Greptile AI 代码审查",
+   "l": "面向 GitHub 和 GitLab 的 AI 代码审查：查看和处理 Greptile 的 PR 评论、审查当前分支、搜索团队知识库和代码规范。",
+   "c": "dev",
+   "d": "Greptile",
+   "w": "https://www.greptile.com/docs/mcp-v2/overview",
+   "off": false
+  },
+  {
+   "n": "growthbook",
+   "t": "GrowthBook",
+   "s": "GrowthBook 功能开关和实验",
+   "l": "覆盖 GrowthBook 功能开关和 A/B 实验全生命周期的技能套件。",
+   "c": "dev",
+   "d": "GrowthBook",
+   "w": "https://growthbook.io",
+   "off": false
+  },
+  {
+   "n": "honeycomb",
+   "t": "Honeycomb",
+   "s": "Honeycomb 可观测性",
+   "l": "Honeycomb 可观测性技能和流程：查询模式、线上排查、SLO、OpenTelemetry 埋点和 Beeline 迁移，配合 Honeycomb MCP 服务器使用。",
+   "c": "ops",
+   "d": "Honeycomb",
+   "w": "https://www.honeycomb.io",
+   "off": false
+  },
+  {
+   "n": "hookify",
+   "t": "Hookify",
+   "s": "一句话做 Claude Code 钩子",
+   "l": "根据对话模式或明确指令轻松创建自定义钩子，防止不想要的行为，规则用简单的 Markdown 文件定义。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/hookify",
+   "off": true
+  },
+  {
+   "n": "hostinger",
+   "t": "Hostinger",
+   "s": "Hostinger 建站和主机",
+   "l": "直接在 Claude Code 里部署、管理和监控 Hostinger 服务：上线网站和应用、管理域名和 DNS、运行 WordPress、操作 VPS，本机什么都不用装。",
+   "c": "ops",
+   "d": "Hostinger",
+   "w": "https://www.hostinger.com",
+   "off": false
+  },
+  {
+   "n": "huggingface-skills",
+   "t": "Huggingface Skills",
+   "s": "Hugging Face 模型和数据集",
+   "l": "构建、训练、评测和使用开源 AI 模型、数据集和 Spaces。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/huggingface/skills.git",
+   "off": false
+  },
+  {
+   "n": "hunter",
+   "t": "Hunter",
+   "s": "Hunter 查找企业邮箱",
+   "l": "查找和验证职场邮箱、按域名搜联系人、补全公司数据。",
+   "c": "office",
+   "d": "Hunter.io",
+   "w": "https://hunter.io",
+   "off": false
+  },
+  {
+   "n": "hyperframes",
+   "t": "HyperFrames",
+   "s": "HyperFrames 写 HTML 出视频",
+   "l": "HeyGen 出品：写 HTML 渲染视频，支持合成、GSAP 动画、字幕、配音、音频可视化和网页转视频。",
+   "c": "design",
+   "d": "HeyGen",
+   "w": "https://hyperframes.heygen.com",
+   "off": false
+  },
+  {
+   "n": "idmp-plugin",
+   "t": "IDMP Plugin",
+   "s": "TDengine IDMP 工具",
+   "l": "TDengine IDMP 插件：数据发现、结构检查和安全的运维流程技能。",
+   "c": "dev",
+   "d": "TaosData",
+   "w": "https://github.com/taosdata/agent-skills",
+   "off": false
+  },
+  {
+   "n": "imessage",
+   "t": "iMessage",
+   "s": "iMessage 消息桥",
+   "l": "iMessage 消息桥，内置访问控制，直接读 chat.db、用 AppleScript 发送，用 /imessage:access 管理配对和白名单。",
+   "c": "office",
+   "d": "",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "incident-io",
+   "t": "Incident io",
+   "s": "incident.io 故障响应",
+   "l": "在 Claude 里用 incident.io：响应和调查故障、查值班和升级、编写故障调查要用的手册和架构文档，内置官方 MCP 服务器。",
+   "c": "ops",
+   "d": "incident.io",
+   "w": "https://incident.io",
+   "off": false
+  },
+  {
+   "n": "informatica-for-claude-platform",
+   "t": "Informatica For Claude Platform",
+   "s": "Informatica 企业数据目录",
+   "l": "在 Informatica 企业数据目录里查表、字段、文件、术语和策略，检查负责人、认证、敏感级别和适用策略，查数据前先给出合规使用建议。需要 IDMC 租户。",
+   "c": "data",
+   "d": "Informatica",
+   "w": "https://github.com/forcedotcom/informatica-claude-plugins/tree/main/informatica-for-claude-platform",
+   "off": false
+  },
+  {
+   "n": "intercom",
+   "t": "Intercom",
+   "s": "Intercom 客服数据",
+   "l": "搜索对话、分析客服规律、查联系人和公司、安装 Intercom Messenger，从客户数据里实时获取洞察。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/intercom/claude-plugin-external",
+   "off": false
+  },
+  {
+   "n": "intuit-quickbooks",
+   "t": "Intuit Quickbooks",
+   "s": "QuickBooks 财务洞察",
+   "l": "QuickBooks 经营洞察和操作：利润表、现金流、资产负债和应收的健康简报，行业对标，人力成本分析，逾期发票提醒，从邮件起草报价和发票，薪资调整（需确认）。",
+   "c": "office",
+   "d": "Intuit QuickBooks",
+   "w": "https://github.com/intuit/quickbooks-claude-plugin",
+   "off": false
+  },
+  {
+   "n": "jdtls-lsp",
+   "t": "Jdtls LSP",
+   "s": "Java 代码智能提示",
+   "l": "Java 语言服务器（Eclipse JDT.LS），提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "jfrog",
+   "t": "JFrog",
+   "s": "JFrog 制品和安全",
+   "l": "在 Claude Code 里用 JFrog：Artifactory 仓库和制品、安全发现、包安全检查、研发全流程工作流和平台管理。",
+   "c": "sec",
+   "d": "JFrog Ltd.",
+   "w": "https://jfrog.com",
+   "off": false
+  },
+  {
+   "n": "knowledge-catalog",
+   "t": "Knowledge Catalog",
+   "s": "数据和 AI 资产目录",
+   "l": "连接 Knowledge Catalog，发现、管理、监控和治理数据平台上的数据和 AI 资产。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/knowledge-catalog",
+   "off": false
+  },
+  {
+   "n": "kotlin-lsp",
+   "t": "Kotlin LSP",
+   "s": "Kotlin 代码智能提示",
+   "l": "Kotlin 语言服务器，提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "langfuse-observability",
+   "t": "Langfuse Observability",
+   "s": "Langfuse 大模型可观测性",
+   "l": "把 Claude Code 的链路、跨度和会话数据导出到 Langfuse，用于大模型监控、调试和评测。",
+   "c": "ops",
+   "d": "Langfuse",
+   "w": "https://langfuse.com/integrations/other/claude-code",
+   "off": false
+  },
+  {
+   "n": "laravel-boost",
+   "t": "Laravel Boost",
+   "s": "Laravel 开发助手",
+   "l": "Laravel 开发工具 MCP 服务器：Artisan 命令、Eloquent 查询、路由、迁移和框架代码生成。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/laravel-boost",
+   "off": true
+  },
+  {
+   "n": "leadfeeder",
+   "t": "Leadfeeder",
+   "s": "Leadfeeder 网站访客转商机",
+   "l": "把网站访客信号变成商机：每日访客简报、访客公司研究、找决策人、个性化外联草稿、加入线索列表。需要 Leadfeeder 账户。",
+   "c": "office",
+   "d": "Leadfeeder",
+   "w": "https://www.leadfeeder.com",
+   "off": false
+  },
+  {
+   "n": "learn-with-coursera",
+   "t": "Learn With Coursera",
+   "s": "Coursera 个性化学习",
+   "l": "把学习想法变成个性化的 Coursera 路线：问三个问题（主题、熟悉度、偏好形式），搜课程目录，给出下一步——课程、实战项目、短视频或角色扮演，并规划后续路径。",
+   "c": "learn",
+   "d": "Coursera",
+   "w": "https://github.com/coursera/skills",
+   "off": false
+  },
+  {
+   "n": "learning-output-style",
+   "t": "Learning Output Style",
+   "s": "互动学习模式",
+   "l": "在关键决策点让你亲手写有意义的代码，边做边学（还原未上线的“学习”输出风格）。",
+   "c": "learn",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/learning-output-style",
+   "off": true
+  },
+  {
+   "n": "legalzoom",
+   "t": "Legalzoom",
+   "s": "LegalZoom 法律助手",
+   "l": "面向企业和个人的律师指导和法律工具：AI 审查文档找出关键风险和条款，提示何时该请律师，需要时转给 LegalZoom 律师网络。",
+   "c": "office",
+   "d": "",
+   "w": "https://www.legalzoom.com/",
+   "off": false
+  },
+  {
+   "n": "linear",
+   "t": "Linear",
+   "s": "Linear 项目管理",
+   "l": "创建 issue、管理项目、更新状态、跨工作区搜索，用 Linear 理顺研发流程。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/linear",
+   "off": true
+  },
+  {
+   "n": "linq-alpha",
+   "t": "Linq Alpha",
+   "s": "LinqAlpha 金融研究",
+   "l": "在 Claude 里用 LinqAlpha 做金融研究：引导配置连接器，按需选择基本面、预期、电话会纪要、公告和行情数据源。需要账户。",
+   "c": "office",
+   "d": "LinqAlpha",
+   "w": "https://www.linqalpha.com",
+   "off": false
+  },
+  {
+   "n": "liquid-lsp",
+   "t": "Liquid LSP",
+   "s": "Shopify Liquid 智能提示",
+   "l": "通过 Shopify CLI 主题语言服务器为 Liquid 模板提供语言服务。",
+   "c": "dev",
+   "d": "Shopify",
+   "w": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-lsp",
+   "off": false
+  },
+  {
+   "n": "liquid-skills",
+   "t": "Liquid Skills",
+   "s": "Shopify 主题开发规范",
+   "l": "Shopify 主题的 Liquid 语言基础、CSS/JS/HTML 编码规范和无障碍设计模式。",
+   "c": "dev",
+   "d": "Shopify",
+   "w": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-skills",
+   "off": false
+  },
+  {
+   "n": "logfire",
+   "t": "Logfire",
+   "s": "Logfire 给 Python 加监控",
+   "l": "给 Python 应用加 Logfire 可观测性，自动埋点 FastAPI、httpx、asyncpg、SQLAlchemy 等。",
+   "c": "ops",
+   "d": "Pydantic",
+   "w": "https://github.com/pydantic/skills/tree/main/plugins/logfire",
+   "off": false
+  },
+  {
+   "n": "logrocket",
+   "t": "LogRocket",
+   "s": "LogRocket 会话回放",
+   "l": "用自然语言查询 LogRocket 的会话回放、指标、问题和用户行为。",
+   "c": "ops",
+   "d": "LogRocket",
+   "w": "https://logrocket.com",
+   "off": false
+  },
+  {
+   "n": "looker",
+   "t": "Looker",
+   "s": "Looker 数据分析",
+   "l": "连接 Looker，用 LookML 操作数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/looker",
+   "off": false
+  },
+  {
+   "n": "lovable",
+   "t": "Lovable",
+   "s": "Lovable 应用开发",
+   "l": "在 Claude Code 里构建、迭代、部署和管理 Lovable 应用，内置官方 MCP 服务器，并带额度和发布安全提示。",
+   "c": "dev",
+   "d": "Lovable",
+   "w": "https://lovable.dev",
+   "off": false
+  },
+  {
+   "n": "lua-lsp",
+   "t": "Lua LSP",
+   "s": "Lua 代码智能提示",
+   "l": "Lua 语言服务器，提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "lumen",
+   "t": "Lumen",
+   "s": "本地语义代码搜索",
+   "l": "精准的本地语义代码搜索：用 Go 语法树建索引、用 Ollama 或 LM Studio 做向量，通过 MCP 给 Claude 用，不上云。",
+   "c": "dev",
+   "d": "Ory Corp",
+   "w": "https://www.ory.sh",
+   "off": false
+  },
+  {
+   "n": "lusha",
+   "t": "Lusha",
+   "s": "Lusha 拓客线索",
+   "l": "用 Lusha 的 B2B 数据找潜客、补全信息、生成可直接打电话的线索名单：验证过的电话、公司信号、相似客户定位。",
+   "c": "office",
+   "d": "Lusha",
+   "w": "https://www.lusha.com",
+   "off": false
+  },
+  {
+   "n": "mapbox",
+   "t": "Mapbox",
+   "s": "Mapbox 地图开发",
+   "l": "用 AI 开发位置相关应用的 Mapbox 技能和 MCP 服务器：地理工具、样式管理，以及 Web、iOS、安卓和智能体框架的开发模式。",
+   "c": "dev",
+   "d": "Mapbox",
+   "w": "https://www.mapbox.com",
+   "off": false
+  },
+  {
+   "n": "math-olympiad",
+   "t": "Math Olympiad",
+   "s": "奥数竞赛题求解",
+   "l": "求解 IMO、Putnam、USAMO 等竞赛数学，用对抗式验证抓出自查漏掉的错误：全新上下文的验证者按典型错误攻击证明，宁可放弃也不硬编。",
+   "c": "learn",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-olympiad",
+   "off": true
+  },
+  {
+   "n": "math-proof",
+   "t": "Math Proof",
+   "s": "数学难题证明",
+   "l": "两个攻克数学难题的技能，最后都输出完整的 proof.md：solo 分阶段自己做并记笔记；siege 用裁判和工人子代理轮番攻关数小时，并如实说明证到了哪一步。",
+   "c": "learn",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-proof",
+   "off": true
+  },
+  {
+   "n": "mattpocock-skills",
+   "t": "Matt Pocock Skills",
+   "s": "Matt Pocock 工程技能",
+   "l": "Matt Pocock 的工程向技能：追问需求、规格和工单流程、测试驱动开发、代码审查、领域建模等，即插即用。",
+   "c": "dev",
+   "d": "Matt Pocock",
+   "w": "https://github.com/mattpocock/skills",
+   "off": false
+  },
+  {
+   "n": "mcp-apps",
+   "t": "MCP Apps",
+   "s": "开发 MCP 应用",
+   "l": "用 MCP Apps SDK 开发 MCP 应用的技能。",
+   "c": "dev",
+   "d": "Anthropic / Model Context Protocol",
+   "w": "https://modelcontextprotocol.io",
+   "off": false
+  },
+  {
+   "n": "mcp-server-dev",
+   "t": "MCP Server Dev",
+   "s": "开发 MCP 服务器",
+   "l": "设计和开发能和 Claude 无缝配合的 MCP 服务器：部署方式（远程 HTTP、MCPB、本地）、工具设计模式、鉴权和交互式 MCP 应用。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/mcp-server-dev",
+   "off": true
+  },
+  {
+   "n": "mcp-tunnels",
+   "t": "MCP Tunnels",
+   "s": "通过隧道连接私有 MCP",
+   "l": "通过 Anthropic MCP 隧道连接私有 MCP 服务器，/create-docker-mcp-tunnel 一条命令跑完 Docker Compose 快速上手：证书、代理、cloudflared 和示例服务器。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/mcp-tunnels",
+   "off": true
+  },
+  {
+   "n": "mercadopago",
+   "t": "Mercado Pago",
+   "s": "Mercado Pago 支付集成",
+   "l": "Mercado Pago 全产品集成工具包：一个代理调度集成向导、Webhook、测试配置和审查四个技能，所有接口和代码实时取自官方 MCP 服务器。",
+   "c": "dev",
+   "d": "Mercado Pago Developer Experience",
+   "w": "https://github.com/mercadopago/mercadopago-claude-marketplace/tree/main/plugins/mercadopago",
+   "off": false
+  },
+  {
+   "n": "mergify",
+   "t": "Mergify",
+   "s": "Mergify 合并队列",
+   "l": "Mergify CLI 技能：在终端管理合并队列、堆叠 PR、不稳定测试隔离、合并保护和配置。",
+   "c": "dev",
+   "d": "Mergify",
+   "w": "https://mergify.com",
+   "off": false
+  },
+  {
+   "n": "microsoft-docs",
+   "t": "Microsoft Docs",
+   "s": "微软官方文档查询",
+   "l": "查阅 Azure、.NET、Windows 等微软官方文档、API 参考和代码示例。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/microsoftdocs/mcp",
+   "off": false
+  },
+  {
+   "n": "migration-to-aws",
+   "t": "Migration To AWS",
+   "s": "从谷歌云迁到 AWS",
+   "l": "规划从谷歌云（以及 OpenAI/Gemini 工作负载）迁到 AWS：分析基础设施代码、应用代码和账单，设计 AWS 架构、估算成本、生成迁移材料，数据只在本地处理。",
+   "c": "dev",
+   "d": "Amazon Web Services",
+   "w": "https://github.com/awslabs/startups",
+   "off": false
+  },
+  {
+   "n": "mintlify",
+   "t": "Mintlify",
+   "s": "Mintlify 文档站",
+   "l": "用 Mintlify 做漂亮的文档站：把非 Markdown 文件转成 MDX、正确使用组件增改内容、自动更新文档。",
+   "c": "dev",
+   "d": "",
+   "w": "https://www.mintlify.com/",
+   "off": false
+  },
+  {
+   "n": "miro",
+   "t": "Miro",
+   "s": "Miro 白板",
+   "l": "安全访问 Miro 白板：读取白板内容、画图、生成代码，企业级安全。",
+   "c": "design",
+   "d": "Miro",
+   "w": "https://miro.com",
+   "off": false
+  },
+  {
+   "n": "modern-web-guidance",
+   "t": "Modern Web Guidance",
+   "s": "最新 Web 最佳实践",
+   "l": "让编程代理始终掌握最新的 Web 开发最佳实践。",
+   "c": "dev",
+   "d": "Google Chrome",
+   "w": "https://goo.gle/modern-web-guidance",
+   "off": false
+  },
+  {
+   "n": "mlflow",
+   "t": "MLflow",
+   "s": "MLflow 智能体评测",
+   "l": "用 MLflow 追踪、评测和改进 AI 智能体，覆盖“埋点→追踪→评测→迭代→验证”全流程。",
+   "c": "ops",
+   "d": "MLflow Team",
+   "w": "https://mlflow.org/",
+   "off": false
+  },
+  {
+   "n": "monday-crm",
+   "t": "Monday CRM",
+   "s": "monday CRM 对话管理",
+   "l": "用大白话管理 monday CRM：从零搭销售管道、每天一份按优先级排好的商机简报、预测看板、看板体检、批量清洗数据、把会议纪要变成商机更新。",
+   "c": "office",
+   "d": "monday.com",
+   "w": "https://monday.com",
+   "off": false
+  },
+  {
+   "n": "mongodb",
+   "t": "MongoDB",
+   "s": "MongoDB 官方插件",
+   "l": "MongoDB 官方插件（MCP 服务器 + 技能）：连接数据库、浏览数据、管理集合、优化查询、生成可靠代码、落实最佳实践。",
+   "c": "data",
+   "d": "",
+   "w": "https://www.mongodb.com/docs/mcp-server/overview/",
+   "off": false
+  },
+  {
+   "n": "mongodb-atlas",
+   "t": "MongoDB Atlas",
+   "s": "MongoDB Atlas 托管集群",
+   "l": "通过 Atlas 托管 MCP 服务器连接 Atlas 集群：浏览数据、管理集合、优化查询、生成代码，并管理集群、项目、数据库用户和网络访问。",
+   "c": "data",
+   "d": "MongoDB",
+   "w": "https://www.mongodb.com/docs/mcp-server/get-started/",
+   "off": false
+  },
+  {
+   "n": "neon",
+   "t": "Neon",
+   "s": "Neon 数据库管理",
+   "l": "用 neon-postgres 技能和 Neon MCP 服务器管理 Neon 项目和数据库。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/neondatabase/agent-skills/tree/main/plugins/neon-postgres",
+   "off": false
+  },
+  {
+   "n": "netlify-skills",
+   "t": "Netlify Skills",
+   "s": "Netlify 平台技能",
+   "l": "Netlify 平台技能：函数、边缘函数、Blobs、数据库、图片 CDN、表单、配置、CLI、缓存、AI 网关和部署。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/netlify/context-and-tools",
+   "off": false
+  },
+  {
+   "n": "netsuite-ai-companion",
+   "t": "NetSuite AI Companion",
+   "s": "NetSuite AI 连接器指南",
+   "l": "指导使用 NetSuite AI 连接器的 AI 助手：工具选择顺序、输出格式、NetSuite 业务知识、多子公司和多币种处理、SuiteQL 安全护栏。",
+   "c": "office",
+   "d": "Oracle NetSuite",
+   "w": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-ai-companion",
+   "off": false
+  },
+  {
+   "n": "netsuite-finance-analyst",
+   "t": "NetSuite Finance Analyst",
+   "s": "NetSuite 财务分析师",
+   "l": "基于实时 NetSuite 数据做总监级财务分析：财报、月结、差异、账龄和对账、现金报告，以及给董事会的结论和下一步。",
+   "c": "office",
+   "d": "Oracle NetSuite",
+   "w": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-finance-analyst",
+   "off": false
+  },
+  {
+   "n": "netsuite-suitecloud",
+   "t": "NetSuite SuiteCloud",
+   "s": "NetSuite SuiteCloud 开发",
+   "l": "用 SuiteScript、SDF 和最佳实践开发 NetSuite 方案：记录和升级、SDF 对象、角色权限、单页应用、安全编码和项目文档。",
+   "c": "dev",
+   "d": "Oracle NetSuite",
+   "w": "https://github.com/oracle/netsuite-suitecloud-sdk/tree/ai-plugins-dist/anthropic/netsuite-suitecloud",
+   "off": false
+  },
+  {
+   "n": "newrelic",
+   "t": "New Relic",
+   "s": "New Relic 可观测性",
+   "l": "在终端用 New Relic 数据排查 APM 性能、分析云成本、调试 Kubernetes、写 NRQL 查询、响应告警。",
+   "c": "ops",
+   "d": "New Relic",
+   "w": "https://newrelic.com",
+   "off": false
+  },
+  {
+   "n": "nightvision",
+   "t": "NightVision",
+   "s": "NightVision 漏洞扫描",
+   "l": "使用 NightVision 动态扫描和 API 发现平台，找出 Web 应用和 REST API 中可利用的漏洞。",
+   "c": "other",
+   "d": "",
+   "w": "https://github.com/nvsecurity/nightvision-skills",
+   "off": false
+  },
+  {
+   "n": "nimble",
+   "t": "Nimble",
+   "s": "Nimble 网页数据",
+   "l": "Nimble 网页数据工具包：搜索、提取、绘制站点地图、爬取网页，以及结构化数据代理。",
+   "c": "other",
+   "d": "",
+   "w": "https://docs.nimbleway.com/integrations/agent-skills/plugin-installation",
+   "off": false
+  },
+  {
+   "n": "noibu",
+   "t": "Noibu",
+   "s": "Noibu 电商体验和营收",
+   "l": "为电商打造：把 Claude 接到店铺的会话、报错和转化数据，以及营销、客服、电商平台，找出流失营收的问题并直接采取行动、自动化工作流。",
+   "c": "ops",
+   "d": "Noibu",
+   "w": "https://help.noibu.com/articles/3918362002-overview-of-the-noibu-plugin-for-claude",
+   "off": false
+  },
+  {
+   "n": "notion",
+   "t": "Notion",
+   "s": "Notion 文档和知识库",
+   "l": "搜索页面、创建和更新文档、管理数据库，在 Claude Code 里直接访问团队知识库。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/makenotion/claude-code-notion-plugin",
+   "off": false
+  },
+  {
+   "n": "nvidia-skills",
+   "t": "Nvidia Skills",
+   "s": "英伟达技能导航",
+   "l": "帮你找到合适的英伟达技能：GPU 加速、CUDA、AI 智能体、数据加载、训练、推理、机器人、物理 AI、Omniverse 和仿真。",
+   "c": "dev",
+   "d": "NVIDIA",
+   "w": "https://build.nvidia.com/skills/",
+   "off": false
+  },
+  {
+   "n": "oracle-ai-data-platform-workbench-databricks-migrator",
+   "t": "Oracle AI Data Platform Workbench Databricks Migrator",
+   "s": "Databricks 迁到甲骨文 AIDP",
+   "l": "用自然语言驱动甲骨文 AI 数据平台的 Databricks 迁移工具：自动迁移笔记本、作业、调度和目录 DDL，先改依赖，再在真实集群上逐格执行、验证和修复。",
+   "c": "dev",
+   "d": "Oracle",
+   "w": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html",
+   "off": false
+  },
+  {
+   "n": "oracle-ai-data-platform-workbench-engineer-agent",
+   "t": "Oracle AI Data Platform Workbench Engineer Agent",
+   "s": "甲骨文 AIDP 数据工程代理",
+   "l": "含 37 个技能的数据工程代理，用自然语言操作整个 Spark/Delta 湖仓：把大白话变成准确的 Spark SQL，跑增删改查、合并、优化和时间旅行，导入文件、做数据画像和质量规则。",
+   "c": "dev",
+   "d": "Oracle",
+   "w": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html",
+   "off": false
+  },
+  {
+   "n": "oracle-ai-data-platform-workbench-spark-connectors",
+   "t": "Oracle AI Data Platform Workbench Spark Connectors",
+   "s": "甲骨文 AIDP 数据源连接器",
+   "l": "18 个连接器技能，覆盖常见数据源：甲骨文自治数据库、ExaCS、Fusion ERP、EPM、Essbase、OCI 流和对象存储、Iceberg，以及 PostgreSQL、MySQL 等外部系统。",
+   "c": "dev",
+   "d": "Oracle",
+   "w": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html",
+   "off": false
+  },
+  {
+   "n": "oracledb",
+   "t": "OracleDB",
+   "s": "连接甲骨文数据库",
+   "l": "连接、查询并操作甲骨文数据库和数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/oracledb",
+   "off": false
+  },
+  {
+   "n": "outputai",
+   "t": "Outputai",
+   "s": "Output.ai 工作流开发",
+   "l": "Output.ai 工作流开发工具包：5 个专用代理（规划、构建、调试、写提示词、质量审查）、40 多个斜杠命令技能，启动时自动加载 SDK 规范。",
+   "c": "dev",
+   "d": "Output.ai",
+   "w": "https://output.ai",
+   "off": false
+  },
+  {
+   "n": "pagerduty",
+   "t": "PagerDuty",
+   "s": "PagerDuty 发布风险评分",
+   "l": "用 PagerDuty 风险评分和故障关联提升代码质量和安全：提交前对照历史故障给改动打分，发布前就暴露部署风险。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/PagerDuty/claude-code-plugins",
+   "off": false
+  },
+  {
+   "n": "paypal",
+   "t": "PayPal",
+   "s": "PayPal 支付开发",
+   "l": "用 PayPal 的 API 和 MCP 服务器集成支付、订阅、发票、争议处理等。",
+   "c": "dev",
+   "d": "PayPal",
+   "w": "https://developer.paypal.com/",
+   "off": false
+  },
+  {
+   "n": "pendo-analytics",
+   "t": "Pendo Analytics",
+   "s": "Pendo 产品分析",
+   "l": "把 Pendo 产品分析带进 Claude Code：账户健康、功能采用、会话回放查找和分诊、反馈分析，基于真实使用数据做规划。需要 Pendo 订阅。",
+   "c": "office",
+   "d": "Pendo",
+   "w": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-analytics",
+   "off": false
+  },
+  {
+   "n": "pendo-guides",
+   "t": "Pendo Guides",
+   "s": "Pendo 应用内引导",
+   "l": "通过简短对话生成可上线的 Pendo 应用内引导（新手教程、公告、提醒、问卷、推广），输出 HTML/CSS/JS。",
+   "c": "office",
+   "d": "Pendo",
+   "w": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-guides",
+   "off": false
+  },
+  {
+   "n": "pendo-orchestrate",
+   "t": "Pendo Orchestrate",
+   "s": "Pendo 邮件旅程",
+   "l": "创建、配置和编辑 Pendo Orchestrate 邮件旅程草稿，支持多封邮件和条件分流，激活在 Orchestrate 界面完成。",
+   "c": "office",
+   "d": "Pendo",
+   "w": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/pendo-orchestrate",
+   "off": false
+  },
+  {
+   "n": "php-lsp",
+   "t": "Php LSP",
+   "s": "PHP 代码智能提示",
+   "l": "PHP 语言服务器（Intelephense），提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "pigment",
+   "t": "Pigment",
+   "s": "Pigment 经营建模",
+   "l": "用自然语言分析经营数据，构建 Pigment 模型、指标和看板。",
+   "c": "office",
+   "d": "Pigment",
+   "w": "https://www.pigment.com",
+   "off": false
+  },
+  {
+   "n": "pinecone",
+   "t": "Pinecone",
+   "s": "Pinecone 向量数据库",
+   "l": "管理向量索引、查询数据、快速做原型；/quickstart 生成 AGENTS.md 并初始化 Python 项目，/query 快速浏览索引。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/pinecone-io/pinecone-claude-code-plugin",
+   "off": false
+  },
+  {
+   "n": "pixeltable",
+   "t": "Pixeltable",
+   "s": "Pixeltable 多模态应用",
+   "l": "用 Pixeltable 构建多模态 AI 应用：表、计算列、向量搜索、自定义函数、工具调用代理，集成 25 家以上 AI 服务。",
+   "c": "dev",
+   "d": "Pixeltable",
+   "w": "https://docs.pixeltable.com",
+   "off": false
+  },
+  {
+   "n": "planetscale",
+   "t": "PlanetScale",
+   "s": "PlanetScale 数据库",
+   "l": "托管的 MCP 服务器，访问 PlanetScale 组织、数据库、分支、表结构和 Insights 数据，查询数据、找出慢查询。",
+   "c": "data",
+   "d": "",
+   "w": "https://planetscale.com/",
+   "off": false
+  },
+  {
+   "n": "playground",
+   "t": "Playground",
+   "s": "交互式 HTML 演示台",
+   "l": "生成交互式 HTML 演示台：单文件、带可视化控件、实时预览和可复制的提示词输出，含设计、数据浏览、概念图和文档点评模板。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/playground",
+   "off": true
+  },
+  {
+   "n": "playwright",
+   "t": "Playwright",
+   "s": "Playwright 浏览器自动化",
+   "l": "微软出品的浏览器自动化和端到端测试 MCP 服务器：操作网页、截图、填表、点击，跑自动化测试。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/playwright",
+   "off": true
+  },
+  {
+   "n": "plugin-dev",
+   "t": "Plugin Dev",
+   "s": "开发 Claude Code 插件",
+   "l": "开发 Claude Code 插件的完整工具包：7 个专家技能覆盖钩子、MCP 集成、命令、代理和最佳实践，AI 辅助创建和校验插件。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/plugin-dev",
+   "off": true
+  },
+  {
+   "n": "posthog",
+   "t": "PostHog",
+   "s": "PostHog 产品分析",
+   "l": "在 Claude Code 里直接用 PostHog：分析、功能开关、实验、错误追踪和洞察。",
+   "c": "ops",
+   "d": "",
+   "w": "https://posthog.com/docs/model-context-protocol",
+   "off": false
+  },
+  {
+   "n": "postiz",
+   "t": "Postiz",
+   "s": "Postiz 社媒自动发布",
+   "l": "社交媒体自动化命令行：在 X、领英、Reddit、YouTube、TikTok、Instagram 等 28 个以上平台定时发帖、管理账号、上传素材、追踪数据。",
+   "c": "other",
+   "d": "",
+   "w": "https://postiz.com/agent",
+   "off": false
+  },
+  {
+   "n": "postman",
+   "t": "Postman",
+   "s": "Postman 接口开发",
+   "l": "在智能体里用 Postman：给仓库配好 Postman、接口没写完先 Mock、在 CI 里跑集合和规范检查、监控线上接口、部署调试 Flows、发布 API 文档。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/postmanlabs/postman-plugin",
+   "off": false
+  },
+  {
+   "n": "pr-review-toolkit",
+   "t": "PR Review Toolkit",
+   "s": "PR 审查代理套件",
+   "l": "全面的 PR 审查代理，分别专攻注释、测试、错误处理、类型设计、代码质量和代码精简。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/pr-review-toolkit",
+   "off": true
+  },
+  {
+   "n": "preset-cli-skills",
+   "t": "Preset CLI Skills",
+   "s": "Preset 命令行技能",
+   "l": "用 sup 命令行（superset-sup）做 Shell、脚本和 CI/CD 工作流，仅用于命令行场景。",
+   "c": "dev",
+   "d": "Preset",
+   "w": "https://www.preset.io",
+   "off": false
+  },
+  {
+   "n": "prisma",
+   "t": "Prisma",
+   "s": "Prisma 数据库管理",
+   "l": "Prisma MCP 集成：管理 Postgres 数据库、迁移表结构、执行 SQL、管理连接串，直接开通 Prisma Postgres。",
+   "c": "other",
+   "d": "",
+   "w": "https://prisma.io",
+   "off": false
+  },
+  {
+   "n": "project-artifact",
+   "t": "Project Artifact",
+   "s": "项目状态页一键发布",
+   "l": "生成并发布一个持续更新的项目状态页（概览和成功标准、工作流顺序、下一步），每次刷新重新收集最新状态、更新同一个链接，只汇报变化。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/project-artifact",
+   "off": true
+  },
+  {
+   "n": "pydantic-ai",
+   "t": "Pydantic AI",
+   "s": "写对 Pydantic AI 代码",
+   "l": "一开始就写出正确的 Pydantic AI 代码：最新写法、决策树和常见坑，覆盖代理、工具、结构化输出、流式和多代理应用。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/pydantic/skills/tree/main/plugins/ai",
+   "off": false
+  },
+  {
+   "n": "pyright-lsp",
+   "t": "Pyright LSP",
+   "s": "Python 类型检查和提示",
+   "l": "Python 语言服务器（Pyright），提供类型检查和代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "qdrant-skills",
+   "t": "Qdrant Skills",
+   "s": "Qdrant 向量搜索技能",
+   "l": "Qdrant 向量搜索技能：扩容、性能优化、搜索质量、监控、部署、模型迁移、版本升级，以及各语言 SDK 用法。",
+   "c": "data",
+   "d": "Qdrant",
+   "w": "https://skills.qdrant.tech",
+   "off": false
+  },
+  {
+   "n": "qodo",
+   "t": "Qodo",
+   "s": "Qodo 代码智能和审查",
+   "l": "把 Qodo 的代码库智能、编码规范和代码审查带进编程代理。",
+   "c": "dev",
+   "d": "Qodo",
+   "w": "https://github.com/qodo-ai/qodo-skills.git",
+   "off": false
+  },
+  {
+   "n": "qodo-standards",
+   "t": "Qodo Standards",
+   "s": "Qodo 规范管理",
+   "l": "可选的 Qodo 规则发现和编码规范管理流程。",
+   "c": "dev",
+   "d": "Qodo",
+   "w": "https://github.com/qodo-ai/qodo-skills.git",
+   "off": false
+  },
+  {
+   "n": "qt-development-skills",
+   "t": "Qt Development Skills",
+   "s": "Qt 开发技能",
+   "l": "Qt 软件开发技能：Qt C++/QML 代码审查、QML 编写和代码文档。",
+   "c": "dev",
+   "d": "Qt Group",
+   "w": "https://www.qt.io/",
+   "off": false
+  },
+  {
+   "n": "quarkus-agent",
+   "t": "Quarkus Agent",
+   "s": "Quarkus 应用开发",
+   "l": "给编程代理用的 MCP 服务器：创建、管理和操作 Quarkus 应用，含项目脚手架、开发模式、扩展技能和文档搜索。",
+   "c": "dev",
+   "d": "Quarkus",
+   "w": "https://quarkus.io",
+   "off": false
+  },
+  {
+   "n": "railway",
+   "t": "Railway",
+   "s": "Railway 部署平台",
+   "l": "在 Railway 上部署和管理应用、数据库和基础设施：项目配置、部署、环境变量、网络、排障和监控。",
+   "c": "ops",
+   "d": "",
+   "w": "https://docs.railway.com/ai/claude-code-plugin",
+   "off": false
+  },
+  {
+   "n": "ralph-loop",
+   "t": "Ralph Loop",
+   "s": "Ralph 循环迭代开发",
+   "l": "交互式自我循环迭代开发（Ralph Wiggum 方法）：Claude 反复处理同一个任务，每次都能看到上一轮的成果，直到完成。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/ralph-loop",
+   "off": true
+  },
+  {
+   "n": "rc",
+   "t": "RevenueCat",
+   "s": "RevenueCat 内购配置",
+   "l": "在 Claude Code 里直接配置 RevenueCat 的项目、应用、商品、权益和套餐，管理应用内购后台。",
+   "c": "dev",
+   "d": "",
+   "w": "https://www.revenuecat.com",
+   "off": false
+  },
+  {
+   "n": "receipts",
+   "t": "Receipts",
+   "s": "Claude Code 使用成果报告",
+   "l": "生成个人 Claude Code 成果报告，用来向领导说明或做自我复盘：交付了什么、用在哪些项目、各项目占多少用量。只在本地读记录，报告留在你电脑上。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts",
+   "off": true
+  },
+  {
+   "n": "redis-development",
+   "t": "Redis Development",
+   "s": "Redis 开发最佳实践",
+   "l": "Redis 开发最佳实践：数据结构、查询引擎、向量搜索、缓存和性能优化。",
+   "c": "data",
+   "d": "Redis",
+   "w": "https://redis.io",
+   "off": false
+  },
+  {
+   "n": "remember",
+   "t": "Remember",
+   "s": "让 Claude 记住昨天的事",
+   "l": "给 Claude Code 持续记忆：把对话提取、总结、压缩成分层的每日日志，Claude 能记得你昨天做了什么。",
+   "c": "other",
+   "d": "",
+   "w": "https://github.com/Digital-Process-Tools/claude-remember",
+   "off": false
+  },
+  {
+   "n": "render",
+   "t": "Render",
+   "s": "Render 部署平台",
+   "l": "在 Render 上部署、调试和监控应用，含技能、代理、斜杠命令和 render.yaml 校验钩子。",
+   "c": "ops",
+   "d": "Render",
+   "w": "https://render.com",
+   "off": false
+  },
+  {
+   "n": "resend",
+   "t": "Resend",
+   "s": "Resend 收发邮件",
+   "l": "用 Resend 收发邮件的技能：邮件 API 集成、代理收件箱、CLI、React Email 组件和送达率最佳实践，内置 MCP 服务器。",
+   "c": "dev",
+   "d": "Resend",
+   "w": "https://resend.com",
+   "off": false
+  },
+  {
+   "n": "revenuecat",
+   "t": "RevenueCat",
+   "s": "RevenueCat 内购后台",
+   "l": "在 Claude Code 里直接配置 RevenueCat 的项目、应用、商品、权益和套餐。",
+   "c": "dev",
+   "d": "",
+   "w": "https://www.revenuecat.com",
+   "off": false
+  },
+  {
+   "n": "rill",
+   "t": "Rill",
+   "s": "Rill 商业智能",
+   "l": "在 Rill 商业智能平台上开发和查询项目的技能。",
+   "c": "dev",
+   "d": "Rill Data",
+   "w": "https://docs.rilldata.com/developers/build/ai-configuration",
+   "off": false
+  },
+  {
+   "n": "rootly",
+   "t": "Rootly",
+   "s": "Rootly 故障全流程管理",
+   "l": "故障全生命周期管理：发布安全、故障响应、值班管理和复盘。",
+   "c": "ops",
+   "d": "Rootly",
+   "w": "https://rootly.com",
+   "off": false
+  },
+  {
+   "n": "ruby-lsp",
+   "t": "Ruby LSP",
+   "s": "Ruby 代码智能提示",
+   "l": "Ruby 语言服务器，提供代码智能和分析。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "runway-api",
+   "t": "Runway API",
+   "s": "Runway 视频生成接入",
+   "l": "指导用 Runway API 和官方 SDK 接入视频、图片和音频生成，连接开发者账户查看可用模型和任务报错、管理模型路由和实时数字人。",
+   "c": "design",
+   "d": "Runway",
+   "w": "https://runwayml.com",
+   "off": false
+  },
+  {
+   "n": "rust-analyzer-lsp",
+   "t": "Rust Analyzer LSP",
+   "s": "Rust 代码智能提示",
+   "l": "Rust 语言服务器，提供代码智能和分析。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "sagemaker-ai",
+   "t": "Sagemaker AI",
+   "s": "SageMaker 模型训练部署",
+   "l": "把 AWS 的 AI/ML 专业经验带进编程助手，覆盖 Amazon SageMaker AI，构建、训练和部署模型。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/awslabs/agent-plugins",
+   "off": false
+  },
+  {
+   "n": "salesforce-development",
+   "t": "Salesforce Development",
+   "s": "Salesforce 应用开发",
+   "l": "用元数据、Apex、部署检索、安全、报表等核心模块构建 Salesforce 应用和智能体。",
+   "c": "dev",
+   "d": "Salesforce",
+   "w": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
+   "off": false
+  },
+  {
+   "n": "sanity",
+   "t": "Sanity",
+   "s": "Sanity 内容平台",
+   "l": "Sanity 集成（MCP 服务器、技能、斜杠命令）：查询和撰写内容、写和优化 GROQ 查询、设计 Schema、配置可视化编辑。",
+   "c": "dev",
+   "d": "Sanity",
+   "w": "https://www.sanity.io",
+   "off": false
+  },
+  {
+   "n": "sap-cds-mcp",
+   "t": "SAP CDS MCP",
+   "s": "SAP CAP 项目开发",
+   "l": "辅助开发 SAP 云应用编程模型（CAP）项目，搜索 CDS 模型和 CAP 文档。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://cap.cloud.sap/",
+   "off": false
+  },
+  {
+   "n": "sap-ux-fiori-tools",
+   "t": "SAP UX Fiori Tools",
+   "s": "SAP Fiori 开发",
+   "l": "SAP Fiori 开发的 MCP 服务器和技能，用 AI 构建、修改和测试 Fiori Elements 应用。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://github.com/SAP/open-ux-tools/tree/main/plugins-coding-agents/fiori",
+   "off": false
+  },
+  {
+   "n": "sap-hana-cli",
+   "t": "SAP HANA CLI",
+   "s": "SAP HANA 数据库工具",
+   "l": "150 多个 SAP HANA 数据库工具：查表、导入导出、数据质量画像、表结构对比、备份管理、性能监控，支持云端和本地部署。",
+   "c": "data",
+   "d": "SAP SE",
+   "w": "https://github.com/SAP-samples/hana-cli-claude-plugin",
+   "off": false
+  },
+  {
+   "n": "sap-mdk-server",
+   "t": "SAP MDK Server",
+   "s": "SAP 移动开发套件",
+   "l": "SAP 移动开发套件（MDK）的 MCP 服务器：Schema 查询、动作校验、规则编辑和项目脚手架。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://help.sap.com/docs/MDK",
+   "off": false
+  },
+  {
+   "n": "save-to-spotify",
+   "t": "Save To Spotify",
+   "s": "做播客存到 Spotify",
+   "l": "用语音合成旁白、时间线和封面做出精致的音频节目，通过 CLI 保存到 Spotify。",
+   "c": "office",
+   "d": "Spotify",
+   "w": "https://github.com/spotify/save-to-spotify",
+   "off": false
+  },
+  {
+   "n": "scandit-sdk",
+   "t": "Scandit SDK",
+   "s": "Scandit 扫码 SDK 集成",
+   "l": "集成 Scandit 数据采集 SDK：产品选型、文档和实现指南，覆盖条码扫描、证件识别和智能标签识别。",
+   "c": "dev",
+   "d": "Scandit",
+   "w": "https://www.scandit.com",
+   "off": false
+  },
+  {
+   "n": "security-guidance",
+   "t": "Security Guidance",
+   "s": "AI 生成代码安全审查",
+   "l": "审查 Claude 写的代码：编辑时按模式预警，结束时用大模型审查改动，提交时用代理把关，抓注入、XSS、SSRF、硬编码密钥等 25 类以上漏洞。",
+   "c": "sec",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance",
+   "off": true
+  },
+  {
+   "n": "semgrep",
+   "t": "Semgrep",
+   "s": "Semgrep 实时安全检查",
+   "l": "Semgrep 实时发现安全漏洞，引导 Claude 从一开始就写安全的代码。",
+   "c": "sec",
+   "d": "",
+   "w": "https://github.com/semgrep/mcp-marketplace.git",
+   "off": false
+  },
+  {
+   "n": "sentry",
+   "t": "Sentry",
+   "s": "Sentry 错误监控",
+   "l": "查看错误报告、分析调用栈、按指纹搜问题，在开发环境里直接调试线上错误。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/getsentry/plugin-claude",
+   "off": false
+  },
+  {
+   "n": "sentry-cli",
+   "t": "Sentry CLI",
+   "s": "Sentry 命令行",
+   "l": "在命令行用 Sentry CLI 操作 Sentry 的技能。",
+   "c": "ops",
+   "d": "Sentry",
+   "w": "https://sentry.io",
+   "off": false
+  },
+  {
+   "n": "serena",
+   "t": "Serena",
+   "s": "Serena 语义代码分析",
+   "l": "语义代码分析 MCP 服务器：基于语言服务器协议理解代码、给出重构建议、导航代码库。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/serena",
+   "off": true
+  },
+  {
+   "n": "servicenow-sdk",
+   "t": "Servicenow SDK",
+   "s": "ServiceNow 应用开发",
+   "l": "用 Fluent SDK 轻松创建、编辑和部署 ServiceNow 应用。",
+   "c": "dev",
+   "d": "ServiceNow",
+   "w": "https://servicenow.github.io/sdk/",
+   "off": false
+  },
+  {
+   "n": "session-report",
+   "t": "Session Report",
+   "s": "Claude Code 用量报告",
+   "l": "根据本地会话记录生成可交互的 HTML 用量报告：token、缓存效率、子代理、技能和最贵的提示词。",
+   "c": "office",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report",
+   "off": true
+  },
+  {
+   "n": "setup-agent-analytics",
+   "t": "Setup Agent Analytics",
+   "s": "给 AI 智能体接入分析",
+   "l": "在代码库里找出 AI 智能体，用最合适的方式接入 Pendo 智能体分析：Python SDK、TypeScript SDK、前端 trackAgent() 或对话 API。",
+   "c": "dev",
+   "d": "Pendo",
+   "w": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-agent-analytics",
+   "off": false
+  },
+  {
+   "n": "setup-mcp-agent-analytics",
+   "t": "Setup MCP Agent Analytics",
+   "s": "给 MCP 服务器接入分析",
+   "l": "识别 MCP 服务器的语言（Python、TypeScript 或 Go），接入对应的 Pendo SDK，让工具调用数据流入 Pendo 智能体分析。",
+   "c": "dev",
+   "d": "Pendo",
+   "w": "https://github.com/pendo-io/claude-pendo-plugin/tree/main/plugins/setup-mcp-agent-analytics",
+   "off": false
+  },
+  {
+   "n": "shippo",
+   "t": "Shippo",
+   "s": "Shippo 物流发货",
+   "l": "连接 USPS、UPS、联邦快递、DHL 等 40 多家承运商，在 Claude 里完成整单发货：比价选最便宜或最合适的、买和打印面单（含国际报关）、校验地址、跨承运商追踪包裹。",
+   "c": "office",
+   "d": "Shippo",
+   "w": "https://docs.goshippo.com",
+   "off": false
+  },
+  {
+   "n": "shopify-ai-toolkit",
+   "t": "Shopify AI Toolkit",
+   "s": "Shopify AI 开发工具包",
+   "l": "18 个 Shopify 开发技能：文档搜索、API Schema、GraphQL 和 Liquid 代码校验、Hydrogen 店面、Polaris 扩展、命令行管店，以及给开发者和商家的上手指导。",
+   "c": "dev",
+   "d": "Shopify",
+   "w": "https://shopify.dev",
+   "off": false
+  },
+  {
+   "n": "skill-creator",
+   "t": "Skill Creator",
+   "s": "创建和优化技能",
+   "l": "创建新技能、改进已有技能、衡量技能效果：从零写技能、优化技能、跑评测、做带方差分析的基准测试。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
+   "off": true
+  },
+  {
+   "n": "slack",
+   "t": "Slack",
+   "s": "Slack 消息和频道",
+   "l": "搜索消息、访问频道、读取讨论串，写代码时也能随时掌握团队沟通，快速找到相关讨论。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/slackapi/slack-mcp-plugin/tree/main",
+   "off": false
+  },
+  {
+   "n": "snowflake-cortex-code",
+   "t": "Snowflake Cortex Code",
+   "s": "Snowflake Cortex Code 路由",
+   "l": "自动把 Snowflake 相关请求从 Claude Code 交给 Cortex Code 执行，带代码审查和任务委派命令。",
+   "c": "dev",
+   "d": "Snowflake",
+   "w": "https://docs.snowflake.com/en/user-guide/cortex-code",
+   "off": false
+  },
+  {
+   "n": "sonarqube",
+   "t": "SonarQube",
+   "s": "SonarQube 代码质量门禁",
+   "l": "在编码循环里自动执行 SonarQube 质量和安全检查：40 多种语言 7000 多条规则、密钥扫描、质量门禁，每次改文件后自动分析，阻止 450 多种密钥模式泄露给大模型。",
+   "c": "sec",
+   "d": "SonarSource",
+   "w": "https://www.sonarsource.com",
+   "off": false
+  },
+  {
+   "n": "sonatype-guide",
+   "t": "Sonatype Guide",
+   "s": "Sonatype 依赖安全",
+   "l": "软件供应链和依赖安全：分析依赖漏洞、推荐安全版本、检查组件质量指标。",
+   "c": "sec",
+   "d": "",
+   "w": "https://github.com/sonatype/sonatype-guide-claude-plugin.git",
+   "off": false
+  },
+  {
+   "n": "sourcegraph",
+   "t": "Sourcegraph",
+   "s": "Sourcegraph 跨库代码搜索",
+   "l": "跨代码库搜索和理解代码：搜索、阅读、追踪引用，分析重构影响，通过提交和 diff 搜索排查故障，做定向安全排查。",
+   "c": "dev",
+   "d": "",
+   "w": "https://sourcegraph.com",
+   "off": false
+  },
+  {
+   "n": "spanner",
+   "t": "Spanner",
+   "s": "连接 Spanner 数据库",
+   "l": "用自然语言连接并操作 Spanner 数据。",
+   "c": "data",
+   "d": "Google LLC",
+   "w": "https://github.com/gemini-cli-extensions/spanner",
+   "off": false
+  },
+  {
+   "n": "spotify-ads-api",
+   "t": "Spotify Ads API",
+   "s": "Spotify 广告投放",
+   "l": "用自然语言管理 Spotify 广告：建广告系列、广告组和广告，拉报表，处理授权。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/spotify/ads-claude-plugin",
+   "off": false
+  },
+  {
+   "n": "stackhawk-hawkscan",
+   "t": "StackHawk HawkScan",
+   "s": "HawkScan 动态安全扫描",
+   "l": "在 Claude Code 里配置、运行和解读 HawkScan 动态扫描：生成 stackhawk.yml，用 CLI 或 Docker 扫描，把安全发现变成按优先级排好的修复任务。",
+   "c": "sec",
+   "d": "StackHawk",
+   "w": "https://docs.stackhawk.com/ai-security/",
+   "off": false
+  },
+  {
+   "n": "stackhawk-api",
+   "t": "StackHawk API",
+   "s": "StackHawk 安全态势查询",
+   "l": "查询 StackHawk 平台 API，生成安全态势报告、分析发现、管理应用。",
+   "c": "sec",
+   "d": "StackHawk",
+   "w": "https://docs.stackhawk.com/ai-security/",
+   "off": false
+  },
+  {
+   "n": "streaming-skills-plugin",
+   "t": "Streaming Skills Plugin",
+   "s": "Kafka 和 Flink 开发",
+   "l": "面向流处理开发者的技能：Kafka 和 Flink 客户端库以及 Schema Registry。",
+   "c": "dev",
+   "d": "Confluent",
+   "w": "https://www.confluent.io",
+   "off": false
+  },
+  {
+   "n": "stripe",
+   "t": "Stripe",
+   "s": "Stripe 支付开发",
+   "l": "Stripe 官方开发插件。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/stripe/ai/tree/main/providers/claude/plugin",
+   "off": false
+  },
+  {
+   "n": "sumup",
+   "t": "SumUp",
+   "s": "SumUp 收款集成",
+   "l": "SumUp 线下终端和线上收银集成：用读卡器开发安卓和 iOS 收银应用、用服务端 SDK 和收银组件做线上支付、通过云 API 远程控制读卡器。",
+   "c": "dev",
+   "d": "",
+   "w": "https://www.sumup.com/",
+   "off": false
+  },
+  {
+   "n": "supabase",
+   "t": "Supabase",
+   "s": "Supabase 后端管理",
+   "l": "Supabase MCP 集成：数据库操作、认证、存储和实时订阅，管理项目、执行 SQL。",
+   "c": "data",
+   "d": "",
+   "w": "https://github.com/supabase-community/supabase-plugin",
+   "off": false
+  },
+  {
+   "n": "superdesign",
+   "t": "Superdesign",
+   "s": "Superdesign 无限画布设计",
+   "l": "在 Superdesign 无限画布上设计或改版前端界面和营销图：读取代码库、建立设计系统、生成可分支的设计稿供你细化。",
+   "c": "design",
+   "d": "Superdesign dev, Inc.",
+   "w": "https://superdesign.dev",
+   "off": false
+  },
+  {
+   "n": "superpowers",
+   "t": "Superpowers",
+   "s": "Superpowers 工程超能力",
+   "l": "教 Claude 头脑风暴、子代理驱动开发（自带代码审查）、系统化调试和红绿测试驱动开发，还教它编写和测试新技能。",
+   "c": "dev",
+   "d": "",
+   "w": "https://github.com/obra/superpowers.git",
+   "off": false
+  },
+  {
+   "n": "swift-lsp",
+   "t": "Swift LSP",
+   "s": "Swift 代码智能提示",
+   "l": "Swift 语言服务器（SourceKit-LSP），提供代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "synthflow",
+   "t": "Synthflow",
+   "s": "Synthflow 语音代理",
+   "l": "通过托管 MCP 服务器连接 Synthflow AI 语音代理平台：复盘通话、审查代理提示词、搜索文档。",
+   "c": "office",
+   "d": "Synthflow",
+   "w": "https://synthflow.ai",
+   "off": false
+  },
+  {
+   "n": "tavily",
+   "t": "Tavily",
+   "s": "Tavily 实时网页数据",
+   "l": "用 Tavily 的搜索、提取、爬取和研究 API，构建使用实时网页数据的 AI 应用。",
+   "c": "dev",
+   "d": "Tavily Team",
+   "w": "https://www.tavily.com/",
+   "off": false
+  },
+  {
+   "n": "teamcity-cli",
+   "t": "TeamCity CLI",
+   "s": "TeamCity 持续集成",
+   "l": "用 teamcity 命令行操作 TeamCity：浏览构建、看日志、启动任务、管理队列和代理。",
+   "c": "dev",
+   "d": "JetBrains",
+   "w": "https://www.jetbrains.com/teamcity/",
+   "off": false
+  },
+  {
+   "n": "telegram",
+   "t": "Telegram",
+   "s": "Telegram 消息桥",
+   "l": "Telegram 消息桥，内置访问控制，用 /telegram:access 管理配对、白名单和策略。",
+   "c": "office",
+   "d": "",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "terraform",
+   "t": "Terraform",
+   "s": "Terraform 基础设施即代码",
+   "l": "Terraform MCP 服务器，与 Terraform 生态无缝集成，为基础设施即代码开发提供自动化能力。",
+   "c": "dev",
+   "d": "HashiCorp",
+   "w": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/terraform",
+   "off": true
+  },
+  {
+   "n": "theme-examples",
+   "t": "Theme Examples",
+   "s": "Claude 桌面版动态主题示例",
+   "l": "可阅读、复制和修改的示例插件：在 Claude 桌面版聊天背后放 38 种动态背景和毛玻璃面板，可按项目或会话设置。",
+   "c": "design",
+   "d": "Anthropic",
+   "w": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples",
+   "off": true
+  },
+  {
+   "n": "togetherai-skills",
+   "t": "TogetherAI Skills",
+   "s": "Together AI 平台技能",
+   "l": "Together AI 平台技能：推理、训练、向量、音频、视频、图片、函数调用和算力，覆盖微调、批量推理、评测、沙箱、专用端点和 GPU 集群。",
+   "c": "dev",
+   "d": "Together AI",
+   "w": "https://www.together.ai",
+   "off": false
+  },
+  {
+   "n": "twilio-developer-kit",
+   "t": "Twilio Developer Kit",
+   "s": "Twilio 开发技能",
+   "l": "告诉编程代理该用哪些 Twilio API、按什么顺序、避开什么坑，覆盖短信、语音、WhatsApp、验证、SendGrid、合规等 30 多个产品。",
+   "c": "dev",
+   "d": "Twilio",
+   "w": "https://www.twilio.com",
+   "off": false
+  },
+  {
+   "n": "typescript-lsp",
+   "t": "TypeScript LSP",
+   "s": "TypeScript 代码智能提示",
+   "l": "TypeScript/JavaScript 语言服务器，增强代码智能。",
+   "c": "dev",
+   "d": "Anthropic",
+   "w": "",
+   "off": true
+  },
+  {
+   "n": "ui-theme-designer",
+   "t": "UI Theme Designer",
+   "s": "SAP UI 主题设计器",
+   "l": "SAP UI 主题设计器相关的两个技能：BTP 上主题设计器的用法和概念，以及 SAP 设计系统和 Fiori 设计变量的使用。",
+   "c": "design",
+   "d": "SAP SE",
+   "w": "https://github.com/SAP/ui-theme-designer-plugins-for-coding-agents",
+   "off": false
+  },
+  {
+   "n": "ui5",
+   "t": "UI5",
+   "s": "SAPUI5 开发",
+   "l": "SAPUI5/OpenUI5 插件：创建和校验 UI5 项目、查 API 文档、运行 UI5 检查器、获取开发规范和最佳实践。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://github.com/UI5/plugins-coding-agents",
+   "off": false
+  },
+  {
+   "n": "ui5-modernization",
+   "t": "UI5 Modernization",
+   "s": "UI5 应用现代化",
+   "l": "完整的 UI5 现代化工具包：工作流程加专用修复模式，升级 SAPUI5/OpenUI5 应用。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://github.com/UI5/plugins-coding-agents",
+   "off": false
+  },
+  {
+   "n": "ui5-typescript-conversion",
+   "t": "UI5 TypeScript Conversion",
+   "s": "UI5 转 TypeScript",
+   "l": "把基于 JavaScript 的 UI5 项目转换成 TypeScript。",
+   "c": "dev",
+   "d": "SAP SE",
+   "w": "https://github.com/UI5/plugins-coding-agents",
+   "off": false
+  },
+  {
+   "n": "unity",
+   "t": "Unity",
+   "s": "Unity 游戏开发",
+   "l": "Unity 官方插件，精选游戏开发、变现和性能优化技能。",
+   "c": "dev",
+   "d": "Unity Technologies",
+   "w": "https://unity.com",
+   "off": false
+  },
+  {
+   "n": "unreal-engine-skills-for-claude-code",
+   "t": "Unreal Engine Skills For Claude Code",
+   "s": "用 Claude 操控虚幻引擎",
+   "l": "通过 MCP 直接在 Claude Code 里操控虚幻编辑器：30 多个工具集、数百个工具，覆盖 Actor、蓝图、材质、Niagara、控制绑定、Sequencer、状态树、UI、技能系统和自动化测试。",
+   "c": "dev",
+   "d": "Epic Games",
+   "w": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor",
+   "off": false
+  },
+  {
+   "n": "valtown",
+   "t": "Val Town",
+   "s": "Val Town 开发部署",
+   "l": "在 Val Town 上开发部署：内置 MCP 服务器和平台技能（HTTP、定时任务、SQLite、邮件、OAuth、React 界面、第三方集成、模板）。",
+   "c": "ops",
+   "d": "Val Town",
+   "w": "https://val.town",
+   "off": false
+  },
+  {
+   "n": "vanguard-advisor-tools",
+   "t": "Vanguard Advisor Tools",
+   "s": "先锋领航投顾工具",
+   "l": "面向理财专业人士：研究对比全行业基金和 ETF，准备客户沟通。",
+   "c": "office",
+   "d": "Vanguard",
+   "w": "https://advisors.vanguard.com",
+   "off": false
+  },
+  {
+   "n": "vanta",
+   "t": "Vanta",
+   "s": "Vanta 合规修复",
+   "l": "连接 Vanta 安全合规平台，结合 Vanta 针对具体检查项的修复建议和本地代码上下文，更快修复合规问题。",
+   "c": "sec",
+   "d": "Vanta",
+   "w": "https://help.vanta.com/en/articles/14094979-connecting-to-vanta-mcp#h_887ce3f337",
+   "off": false
+  },
+  {
+   "n": "vanta-mcp-plugin",
+   "t": "Vanta MCP Plugin",
+   "s": "Vanta 合规修复（MCP）",
+   "l": "通过 Vanta MCP 服务器连接安全合规平台，结合修复建议和本地代码，更快修复合规问题。",
+   "c": "sec",
+   "d": "Vanta",
+   "w": "https://help.vanta.com/en/articles/14094979-connecting-to-vanta-mcp#h_887ce3f337",
+   "off": false
+  },
+  {
+   "n": "vercel",
+   "t": "Vercel",
+   "s": "Vercel 部署平台",
+   "l": "管理部署、查看构建状态和日志、配置域名，在 Claude Code 里直接控制前端基础设施。",
+   "c": "ops",
+   "d": "",
+   "w": "https://github.com/vercel/vercel-plugin",
+   "off": false
+  },
+  {
+   "n": "vibe-prospecting",
+   "t": "Vibe Prospecting",
+   "s": "Vibe Prospecting 拓客数据",
+   "l": "连接实时的 B2B 公司和联系人数据，大规模搜索、匹配、补全、筛选和导出潜客，把自然语言请求变成结构化的拓客工作流。",
+   "c": "office",
+   "d": "vibeprospecting.ai",
+   "w": "https://www.vibeprospecting.ai/product/claude-plugin",
+   "off": false
+  },
+  {
+   "n": "vsql-extension-builder",
+   "t": "VSQL Extension Builder",
+   "s": "VillageSQL 扩展构建",
+   "l": "通过 7 个阶段的流程端到端构建 MySQL 的 VillageSQL 扩展，常用于把 PostgreSQL 扩展移植到 MySQL。",
+   "c": "data",
+   "d": "VillageSQL",
+   "w": "https://villagesql.com",
+   "off": false
+  },
+  {
+   "n": "windsor-ai",
+   "t": "Windsor AI",
+   "s": "Windsor.ai 连接 325 个数据源",
+   "l": "通过 Windsor.ai 连接 325 个以上业务数据源，在终端直接查询 Google Ads、Meta、HubSpot、Salesforce、Shopify、Stripe 等的营销、销售、电商和财务数据。",
+   "c": "office",
+   "d": "Windsor.ai",
+   "w": "https://windsor.ai",
+   "off": false
+  },
+  {
+   "n": "wix",
+   "t": "Wix",
+   "s": "Wix 建站和应用",
+   "l": "构建、管理和部署 Wix 网站和应用：后台扩展、后端 API、站点组件和服务插件的开发技能，外加站点管理 MCP 服务器。",
+   "c": "dev",
+   "d": "",
+   "w": "https://dev.wix.com/docs/wix-cli/guides/development/about-wix-skills",
+   "off": false
+  },
+  {
+   "n": "build-with-wordpress",
+   "t": "Build With WordPress",
+   "s": "WordPress 建站开发",
+   "l": "打造可上线的 WordPress 网站和应用，从主题、插件到电商和部署。",
+   "c": "other",
+   "d": "",
+   "w": "https://developer.wordpress.com/wordpress-com-claude-code-plugin/",
+   "off": false
+  },
+  {
+   "n": "workos",
+   "t": "WorkOS",
+   "s": "WorkOS 企业身份集成",
+   "l": "WorkOS 集成技能：AuthKit、单点登录、目录同步、权限、Vault、审计日志、迁移和 API 参考。",
+   "c": "sec",
+   "d": "WorkOS",
+   "w": "https://workos.com",
+   "off": false
+  },
+  {
+   "n": "xcode",
+   "t": "Xcode",
+   "s": "Xcode 项目开发",
+   "l": "在 Claude Code 里操作 Xcode 项目：构建、运行、测试，渲染 SwiftUI 预览，控制模拟器和真机，读构建日志，搜苹果开发文档。",
+   "c": "dev",
+   "d": "Apple Inc.",
+   "w": "https://developer.apple.com/xcode/",
+   "off": false
+  },
+  {
+   "n": "youdotcom-agent-skills",
+   "t": "You.com Agent Skills",
+   "s": "You.com 搜索和研究",
+   "l": "You.com 技能：网页搜索、带引用的研究、内容提取，并指导接入 Vercel AI SDK、Claude Agent SDK、OpenAI Agents SDK、crewAI、LangChain 等。",
+   "c": "office",
+   "d": "You.com",
+   "w": "https://you.com",
+   "off": false
+  },
+  {
+   "n": "zapier",
+   "t": "Zapier",
+   "s": "Zapier 连接 8000 个应用",
+   "l": "把 8000 多个应用接入 AI 工作流，直接发现、启用和执行 Zapier 动作。",
+   "c": "office",
+   "d": "",
+   "w": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier",
+   "off": false
+  },
+  {
+   "n": "zilliz",
+   "t": "Zilliz",
+   "s": "Zilliz Cloud 向量数据库",
+   "l": "14 个 Zilliz Cloud 管理技能：集群生命周期、集合结构、向量搜索、索引调优、批量导入、权限、备份和监控。",
+   "c": "data",
+   "d": "Zilliz",
+   "w": "https://docs.zilliz.com",
+   "off": false
+  },
+  {
+   "n": "zocks-advisor",
+   "t": "Zocks Advisor",
+   "s": "Zocks 理财顾问助手",
+   "l": "基于 Zocks 会议智能的 7 个理财顾问技能：客户行为画像、流失风险排名、外部资产雷达、客户旅程档案、家庭复盘、下一步最佳行动和税务机会扫描。",
+   "c": "office",
+   "d": "Zocks",
+   "w": "https://github.com/zocks-communications/zocks-agent-plugins",
+   "off": false
+  },
+  {
+   "n": "zoom-plugin",
+   "t": "Zoom Plugin",
+   "s": "Zoom 集成开发",
+   "l": "规划、构建和调试 Zoom 集成，覆盖 REST API、SDK、Webhook、机器人和 MCP 工作流。",
+   "c": "dev",
+   "d": "",
+   "w": "https://developers.zoom.us/",
+   "off": false
+  },
+  {
+   "n": "zoominfo",
+   "t": "ZoomInfo",
+   "s": "ZoomInfo 销售线索",
+   "l": "搜公司和联系人、补全线索、找相似客户、获取 AI 排序的联系人推荐，预置技能串起完整的 B2B 销售流程。",
+   "c": "office",
+   "d": "ZoomInfo",
+   "w": "https://www.zoominfo.com",
+   "off": false
+  },
+  {
+   "n": "zscaler",
+   "t": "Zscaler",
+   "s": "Zscaler 云安全管理",
+   "l": "管理 Zscaler 云安全平台（ZPA、ZIA、ZDX、ZCC、EASM、Z-Insights）：创建管理策略、排查连接、审计安全配置、调查事件。",
+   "c": "sec",
+   "d": "Zscaler",
+   "w": "https://github.com/zscaler/zscaler-mcp-server",
+   "off": false
+  },
+  {
+   "n": "langfuse",
+   "t": "Langfuse",
+   "s": "Langfuse 大模型工程平台",
+   "l": "使用开源大模型工程平台 Langfuse 的技能：链路追踪、提示词管理和评测。",
+   "c": "ops",
+   "d": "Langfuse",
+   "w": "https://langfuse.com",
+   "off": false
+  },
+  {
+   "n": "zyte-web-data",
+   "t": "Zyte Web Data",
+   "s": "Zyte 网页抓取",
+   "l": "基于 Zyte API 的网页抓取技能：抓取网站、生成和运行 Scrapy 爬虫、定义提取结构、发布到 Scrapy Cloud。",
+   "c": "office",
+   "d": "Zyte",
+   "w": "https://www.zyte.com",
+   "off": false
+  },
+  {
+   "n": "activecampaign",
+   "t": "ActiveCampaign",
+   "s": "ActiveCampaign 营销自动化",
+   "l": "营销自动化、CRM 和邮件营销：管理联系人、营销活动、自动化流程和商机，获取 AI 营销洞察。",
+   "c": "office",
+   "d": "ActiveCampaign",
+   "w": "https://www.activecampaign.com",
+   "off": false
+  },
+  {
+   "n": "hubspot-sales",
+   "t": "HubSpot Sales",
+   "s": "HubSpot 销售工作台",
+   "l": "在 Claude 里跑完整的 HubSpot 销售日：导入联系人和商机、每天早上一份优先级简报、通话前带完整 CRM 背景做准备、按商机历史起草跟进、口述即可记录通话更新记录、检视管道找出停滞商机。",
+   "c": "office",
+   "d": "HubSpot",
+   "w": "https://www.hubspot.com",
+   "off": false
+  },
+  {
+   "n": "dynatrace",
+   "t": "Dynatrace",
+   "s": "Dynatrace 可观测性",
+   "l": "Dynatrace 技能：DQL 查询、应用和基础设施监控、日志分析、问题调查和故障响应，配合 MCP 服务器实时访问平台。",
+   "c": "ops",
+   "d": "Dynatrace",
+   "w": "https://www.dynatrace.com/hub/detail/claude-code-cli/",
+   "off": false
+  },
+  {
+   "n": "wingspan",
+   "t": "Wingspan",
+   "s": "Wingspan 承包商付款",
+   "l": "问 Claude 你通过 Wingspan 付款的承包商、欠多少、哪笔付款卡住了，并录入承包商和付款草稿，写入前先预览。需要 Wingspan 账户。",
+   "c": "office",
+   "d": "Wingspan",
+   "w": "https://github.com/wingspanHQ/mcp-claude-plugin",
+   "off": false
+  },
+  {
+   "n": "amazon-selling-partner",
+   "t": "Amazon Selling Partner",
+   "s": "亚马逊卖家中心助手",
+   "l": "把亚马逊卖家中心接进 Claude：问销售、库存和商品表现，基于自己的数据拿建议，每个商品、库存或 FBA 操作执行前都由你审核。测试版。",
+   "c": "office",
+   "d": "Amazon",
+   "w": "https://github.com/amzn/selling-partner-agentic-toolkit",
+   "off": false
+  }
+ ]
+}

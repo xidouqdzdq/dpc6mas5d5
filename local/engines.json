@@ -1,0 +1,507 @@
+{
+ "at": "2026-12-08T01:20:00Z",
+ "note": "GitHub search API 快照（12-08）；分类、一句话、平台由编辑整理",
+ "engines": [
+  {
+   "id": "ollama",
+   "n": "Ollama",
+   "repo": "ollama/ollama",
+   "stars": 189517,
+   "pushed": "2026-12-08T01:18:46Z",
+   "cat": [
+    "desk",
+    "dev"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD",
+    "Apple",
+    "CPU"
+   ],
+   "d": "一行命令下载并运行模型，自带接口，最容易上手",
+   "who": "个人 · 开发者"
+  },
+  {
+   "id": "openwebui",
+   "n": "Open WebUI",
+   "repo": "open-webui/open-webui",
+   "stars": 160480,
+   "pushed": "2026-12-08T00:30:42Z",
+   "cat": [
+    "team"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "任意"
+   ],
+   "d": "网页版聊天界面，接 Ollama / vLLM，团队多人共用",
+   "who": "小团队 · 企业内网"
+  },
+  {
+   "id": "llamacpp",
+   "n": "llama.cpp",
+   "repo": "ggml-org/llama.cpp",
+   "stars": 138078,
+   "pushed": "2026-12-07T22:32:59Z",
+   "cat": [
+    "dev",
+    "save"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD",
+    "Apple",
+    "CPU"
+   ],
+   "d": "几乎所有本地工具的底层，GGUF 量化，CPU+GPU 混合跑",
+   "who": "开发者 · 折腾党"
+  },
+  {
+   "id": "vllm",
+   "n": "vLLM",
+   "repo": "vllm-project/vllm",
+   "stars": 98423,
+   "pushed": "2026-12-08T01:03:45Z",
+   "cat": [
+    "ent"
+   ],
+   "os": [
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD"
+   ],
+   "d": "高并发推理服务的事实标准，多人同时用也不卡",
+   "who": "企业生产部署"
+  },
+  {
+   "id": "gpt4all",
+   "n": "GPT4All",
+   "repo": "nomic-ai/gpt4all",
+   "stars": 77327,
+   "pushed": "2025-05-27T20:05:19Z",
+   "cat": [
+    "desk"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "CPU",
+    "NVIDIA",
+    "Apple"
+   ],
+   "d": "老牌桌面端，可以问本地文档；一年多没更新了",
+   "who": "个人"
+  },
+  {
+   "id": "cherry",
+   "n": "Cherry Studio",
+   "repo": "CherryHQ/cherry-studio",
+   "stars": 54224,
+   "pushed": "2026-12-08T00:57:15Z",
+   "cat": [
+    "desk"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "任意"
+   ],
+   "d": "国产桌面客户端，接本地模型和各家 API，带知识库",
+   "who": "个人 · 办公"
+  },
+  {
+   "id": "localai",
+   "n": "LocalAI",
+   "repo": "mudler/LocalAI",
+   "stars": 50742,
+   "pushed": "2026-12-08T01:12:49Z",
+   "cat": [
+    "team"
+   ],
+   "os": [
+    "Linux",
+    "Mac",
+    "Win"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD",
+    "Apple",
+    "CPU"
+   ],
+   "d": "OpenAI 接口兼容，文字、图片、语音一套服务全包",
+   "who": "小团队 · 替换 OpenAI"
+  },
+  {
+   "id": "exo",
+   "n": "exo",
+   "repo": "exo-explore/exo",
+   "stars": 48725,
+   "pushed": "2026-11-06T22:00:57Z",
+   "cat": [
+    "mac",
+    "save"
+   ],
+   "os": [
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "Apple",
+    "NVIDIA"
+   ],
+   "d": "把几台 Mac mini / 电脑拼成集群，一起跑单机放不下的大模型",
+   "who": "Mac 多机 · 家庭实验室"
+  },
+  {
+   "id": "jan",
+   "n": "Jan",
+   "repo": "janhq/jan",
+   "stars": 46506,
+   "pushed": "2026-11-23T07:01:13Z",
+   "cat": [
+    "desk"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "Apple",
+    "CPU"
+   ],
+   "d": "开源的离线版 ChatGPT，装好就能聊",
+   "who": "个人"
+  },
+  {
+   "id": "sglang",
+   "n": "SGLang",
+   "repo": "sgl-project/sglang",
+   "stars": 39536,
+   "pushed": "2026-12-08T01:17:31Z",
+   "cat": [
+    "ent"
+   ],
+   "os": [
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD"
+   ],
+   "d": "高性能推理框架，跑 DeepSeek 等大 MoE 很快",
+   "who": "企业生产部署"
+  },
+  {
+   "id": "mlc",
+   "n": "MLC LLM",
+   "repo": "mlc-ai/mlc-llm",
+   "stars": 23517,
+   "pushed": "2026-11-21T11:46:42Z",
+   "cat": [
+    "dev"
+   ],
+   "os": [
+    "手机",
+    "浏览器",
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "任意"
+   ],
+   "d": "把模型编译到手机、浏览器、各种显卡上跑",
+   "who": "做 App 的开发者"
+  },
+  {
+   "id": "ktransformers",
+   "n": "KTransformers",
+   "repo": "kvcache-ai/ktransformers",
+   "stars": 19741,
+   "pushed": "2026-12-07T12:56:43Z",
+   "cat": [
+    "save",
+    "ent"
+   ],
+   "os": [
+    "Linux",
+    "Win"
+   ],
+   "hw": [
+    "NVIDIA",
+    "CPU"
+   ],
+   "d": "清华出品，CPU 内存 + 一张显卡就能跑满血大 MoE",
+   "who": "显存不够的企业 / 极客"
+  },
+  {
+   "id": "trtllm",
+   "n": "TensorRT-LLM",
+   "repo": "NVIDIA/TensorRT-LLM",
+   "stars": 15216,
+   "pushed": "2026-12-08T01:06:25Z",
+   "cat": [
+    "ent"
+   ],
+   "os": [
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA"
+   ],
+   "d": "英伟达官方，N 卡上速度天花板，配置门槛高",
+   "who": "企业 · N 卡集群"
+  },
+  {
+   "id": "tgi",
+   "n": "TGI",
+   "repo": "huggingface/text-generation-inference",
+   "stars": 10872,
+   "pushed": "2026-03-21T11:34:22Z",
+   "cat": [
+    "ent"
+   ],
+   "os": [
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD"
+   ],
+   "d": "Hugging Face 的推理服务，近几个月更新放缓",
+   "who": "企业"
+  },
+  {
+   "id": "xinference",
+   "n": "Xinference",
+   "repo": "xorbitsai/inference",
+   "stars": 9707,
+   "pushed": "2026-12-07T18:39:22Z",
+   "cat": [
+    "ent",
+    "team"
+   ],
+   "os": [
+    "Linux",
+    "Mac",
+    "Win"
+   ],
+   "hw": [
+    "NVIDIA",
+    "Apple",
+    "CPU"
+   ],
+   "d": "国产一站式平台，对话、向量、重排、语音都能部署",
+   "who": "企业知识库"
+  },
+  {
+   "id": "lmdeploy",
+   "n": "LMDeploy",
+   "repo": "InternLM/lmdeploy",
+   "stars": 8170,
+   "pushed": "2026-12-07T21:27:16Z",
+   "cat": [
+    "ent"
+   ],
+   "os": [
+    "Linux",
+    "Win"
+   ],
+   "hw": [
+    "NVIDIA",
+    "昇腾"
+   ],
+   "d": "上海 AI 实验室出品，量化 + 部署，支持国产卡",
+   "who": "企业 · 国产化"
+  },
+  {
+   "id": "mlxlm",
+   "n": "MLX-LM",
+   "repo": "ml-explore/mlx-lm",
+   "stars": 7880,
+   "pushed": "2026-12-04T00:18:12Z",
+   "cat": [
+    "mac",
+    "dev"
+   ],
+   "os": [
+    "Mac"
+   ],
+   "hw": [
+    "Apple"
+   ],
+   "d": "苹果官方 MLX，Mac 上跑模型最快的路子之一",
+   "who": "Mac 用户"
+  },
+  {
+   "id": "lms",
+   "n": "LM Studio",
+   "repo": "lmstudio-ai/lms",
+   "stars": 5471,
+   "pushed": "2026-12-03T15:49:37Z",
+   "cat": [
+    "desk",
+    "mac"
+   ],
+   "os": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "hw": [
+    "NVIDIA",
+    "AMD",
+    "Apple",
+    "CPU"
+   ],
+   "d": "图形界面搜模型、一键下载，Mac 上自动用 MLX（星数是它的命令行工具）",
+   "who": "个人 · 不想敲命令"
+  },
+  {
+   "id": "ikllama",
+   "n": "ik_llama.cpp",
+   "repo": "ikawrakow/ik_llama.cpp",
+   "stars": 3489,
+   "pushed": "2026-12-07T17:09:33Z",
+   "cat": [
+    "save"
+   ],
+   "os": [
+    "Linux",
+    "Win",
+    "Mac"
+   ],
+   "hw": [
+    "NVIDIA",
+    "CPU"
+   ],
+   "d": "llama.cpp 分支，更狠的量化，同样显存跑更大的模型",
+   "who": "显存不够的极客"
+  }
+ ],
+ "fresh": [
+  {
+   "repo": "opensetlabs/openset-llm",
+   "stars": 3561,
+   "created": "2026-11-13",
+   "d": "纯 CPU、8G 内存就能跑的本地推理，OpenAI 接口兼容",
+   "tag": "没显卡"
+  },
+  {
+   "repo": "dialectmaterial/extensa",
+   "stars": 134,
+   "created": "2026-12-04",
+   "d": "8G 显存的笔记本上跑 35B 模型，128K 上下文",
+   "tag": "省显存"
+  },
+  {
+   "repo": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+   "stars": 166,
+   "created": "2026-12-05",
+   "d": "一张 RTX 3060 8G + 32G 内存跑 Qwen4-35B 的配置",
+   "tag": "省显存"
+  },
+  {
+   "repo": "Veloresearch/kinetic",
+   "stars": 293,
+   "created": "2026-11-10",
+   "d": "在自己电脑上跑 AI 的开源引擎，主打快",
+   "tag": "新引擎"
+  },
+  {
+   "repo": "enwove/flyx",
+   "stars": 259,
+   "created": "2026-11-23",
+   "d": "零依赖本地推理引擎，整个程序约 50MB",
+   "tag": "新引擎"
+  },
+  {
+   "repo": "Picom-code/pico-dgx-ds4",
+   "stars": 222,
+   "created": "2026-11-05",
+   "d": "4 台 DGX Spark 跑 DeepSeek V4.1 Flash 的方案",
+   "tag": "企业"
+  },
+  {
+   "repo": "zellige-ai/basinkv",
+   "stars": 218,
+   "created": "2026-12-01",
+   "d": "给 llama.cpp / SGLang / vLLM 限住显存的 KV 缓存插件",
+   "tag": "插件"
+  },
+  {
+   "repo": "huawei-csl/MACaQ",
+   "stars": 435,
+   "created": "2026-11-10",
+   "d": "华为出的 GGUF 量化新方法",
+   "tag": "量化"
+  },
+  {
+   "repo": "Incept5-AI/inferd",
+   "stars": 83,
+   "created": "2026-11-03",
+   "d": "Apple 芯片原生推理引擎，同时服务很多 Agent",
+   "tag": "Mac"
+  },
+  {
+   "repo": "Kingjinsight/mini-sglang-mac",
+   "stars": 0,
+   "created": "2026-11-25",
+   "d": "把 SGLang 搬到 Mac 的 MLX 上",
+   "tag": "Mac"
+  },
+  {
+   "repo": "TechGuardCoders/nuemac",
+   "stars": 4,
+   "created": "2026-11-21",
+   "d": "给内存小的 Apple 芯片做的本地推理引擎",
+   "tag": "Mac"
+  },
+  {
+   "repo": "thejacer/slop.cpp",
+   "stars": 3,
+   "created": "2026-11-22",
+   "d": "llama.cpp 分支，专门调教 2 张 AMD MI50",
+   "tag": "特定硬件"
+  },
+  {
+   "repo": "maxlawrie/p100-llamacpp-fork-trial",
+   "stars": 2,
+   "created": "2026-11-04",
+   "d": "3 张老 Tesla P100 跑 Qwen3.8-27B 的实测",
+   "tag": "特定硬件"
+  },
+  {
+   "repo": "osahum/llama.cpp-rdna3",
+   "stars": 4,
+   "created": "2026-11-03",
+   "d": "llama.cpp 分支，针对 AMD RX 7900（RDNA3）优化",
+   "tag": "特定硬件"
+  }
+ ]
+}

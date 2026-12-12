@@ -1,0 +1,223 @@
+{
+ "_src": "models.dev/api.json 12-07：np=有多少家供应商提供这个模型（按模型 ID 归一后对上），lo=所有供应商里最低输出价（美元/百万 tokens）",
+ "qwen3.7-max": {
+  "np": 34,
+  "lo": 2.4755
+ },
+ "qwen3.6-flash": {
+  "np": 23,
+  "lo": 0.9248
+ },
+ "qwen3.6-27b": {
+  "np": 23,
+  "lo": 0.76
+ },
+ "qwen3.6-plus": {
+  "np": 27,
+  "lo": 1.5432
+ },
+ "qwen4-max": {
+  "np": 25,
+  "lo": 4.24
+ },
+ "qwen3.8-max": {
+  "np": 48,
+  "lo": 4.5
+ },
+ "qwen3.6-35b-a3b": {
+  "np": 35,
+  "lo": 0.3
+ },
+ "qwen3.7-plus": {
+  "np": 36,
+  "lo": 0.8808
+ },
+ "claude-opus-4-7": {
+  "np": 47,
+  "lo": 5.84
+ },
+ "claude-fable-5-1": {
+  "np": 50,
+  "lo": 19.23
+ },
+ "claude-sonnet-5": {
+  "np": 52,
+  "lo": 3.5
+ },
+ "claude-fable-5": {
+  "np": 51,
+  "lo": 18.5
+ },
+ "claude-opus-5-5": {
+  "np": 58,
+  "lo": 4.4996
+ },
+ "claude-sonnet-4-6": {
+  "np": 51,
+  "lo": 5.55
+ },
+ "claude-sonnet-5-5": {
+  "np": 57,
+  "lo": 3.5
+ },
+ "claude-opus-5": {
+  "np": 49,
+  "lo": 5.84
+ },
+ "claude-opus-4-8": {
+  "np": 52,
+  "lo": 5.84
+ },
+ "claude-opus-4-6": {
+  "np": 39,
+  "lo": 16.25
+ },
+ "claude-haiku-5-5": {
+  "np": 47,
+  "lo": 0.25
+ },
+ "claude-fable-5-2": {
+  "np": 29,
+  "lo": 16
+ },
+ "deepseek-flash": {
+  "np": 11,
+  "lo": 0.2
+ },
+ "deepseek-v4-pro": {
+  "np": 83,
+  "lo": 0.696
+ },
+ "gemini-3.5-flash-lite": {
+  "np": 35,
+  "lo": 1.875
+ },
+ "gemini-4-hydrogen": {
+  "np": 26,
+  "lo": 6.375
+ },
+ "gemini-3.8-flash": {
+  "np": 46,
+  "lo": 1.71
+ },
+ "gemini-3.6-flash": {
+  "np": 32,
+  "lo": 1.71
+ },
+ "gemini-4-neon": {
+  "np": 25,
+  "lo": 15
+ },
+ "gemini-4-carbon": {
+  "np": 26,
+  "lo": 10
+ },
+ "muse-spark-1.1": {
+  "np": 16,
+  "lo": 4.25
+ },
+ "muse-spark-1.3": {
+  "np": 18,
+  "lo": 4.25
+ },
+ "muse-spark-1.2": {
+  "np": 20,
+  "lo": 4.25
+ },
+ "muse-ember-1.0": {
+  "np": 6,
+  "lo": 0.4571
+ },
+ "muse-wonder-1.0": {
+  "np": 11,
+  "lo": 20
+ },
+ "MiniMax-M3": {
+  "np": 60,
+  "lo": 0.88
+ },
+ "mistral-large-4": {
+  "np": 14,
+  "lo": 2.09
+ },
+ "kimi-k3.1-pro": {
+  "np": 73,
+  "lo": 5.46
+ },
+ "kimi-k3": {
+  "np": 96,
+  "lo": 4.5
+ },
+ "gpt-6.2-astra": {
+  "np": 28,
+  "lo": 34
+ },
+ "gpt-6.1-terra": {
+  "np": 33,
+  "lo": 0.7784
+ },
+ "gpt-6-sol": {
+  "np": 44,
+  "lo": 0.6154
+ },
+ "gpt-6.1-sol": {
+  "np": 51,
+  "lo": 0.6154
+ },
+ "gpt-6-luna": {
+  "np": 51,
+  "lo": 0.2
+ },
+ "gpt-6-astra": {
+  "np": 56,
+  "lo": 3.077
+ },
+ "gpt-6.2-sol": {
+  "np": 28,
+  "lo": 8.5
+ },
+ "gpt-5.6-sol": {
+  "np": 56,
+  "lo": 1.231
+ },
+ "grok-4.6": {
+  "np": 35,
+  "lo": 4.5
+ },
+ "grok-4.7": {
+  "np": 39,
+  "lo": 0.598764
+ },
+ "grok-4.20-0309-reasoning": {
+  "np": 6,
+  "lo": 2.5
+ },
+ "grok-4.5": {
+  "np": 30,
+  "lo": 6
+ },
+ "glm-4.7": {
+  "np": 29,
+  "lo": 1.095896
+ },
+ "glm-5.1": {
+  "np": 39,
+  "lo": 2.9
+ },
+ "glm-5.3-flash": {
+  "np": 125,
+  "lo": 0.018513
+ },
+ "glm-5.3": {
+  "np": 125,
+  "lo": 0.64
+ },
+ "glm-5": {
+  "np": 35,
+  "lo": 2.08
+ },
+ "glm-5.2": {
+  "np": 76,
+  "lo": 0.54
+ }
+}
