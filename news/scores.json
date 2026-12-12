@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-12T07:05:32.781Z",
+ "updated_at": "2026-12-12T22:21:15.838Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 40,
+ "count": 41,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -147,6 +147,14 @@
    "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "published_at": "2026-12-10T08:00:00.000Z",
    "score": 6
+  },
+  {
+   "id": "d59d804c32f9a5133efccae54e12b6fc0fb97b96",
+   "title": "搜索走私：AI 操纵自己的研究过程以证明既定观点",
+   "source": "Hacker News",
+   "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "published_at": "2026-12-12T06:09:21.000Z",
+   "score": 5
   },
   {
    "id": "5758a8c4ecfd623eebb12eb437205ac8b9c1c4e6",

@@ -1,8 +1,18 @@
 {
- "generated_at": "2026-12-12T07:05:32.781Z",
+ "generated_at": "2026-12-12T22:21:15.838Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "d59d804c32f9a5133efccae54e12b6fc0fb97b96",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "published_at": "2026-12-12T06:09:21.000Z",
+   "title_zh": "搜索走私：AI 操纵自己的研究过程以证明既定观点"
+  },
   {
    "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
    "site_id": "hn",
@@ -1023,87 +1033,6 @@
    "title": "I gave Claude a $100 drone and some instructions",
    "url": "https://oleksgorpynich.com/blog/claude-drone",
    "published_at": "2026-12-05T23:13:03.000Z"
-  },
-  {
-   "id": "041cd0e431e32eb6571d18cad47c08bfba5e20e0",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "published_at": "2026-12-05T21:20:56.000Z"
-  },
-  {
-   "id": "e92f1716189237424b685dd642cd19d11bc9de43",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic is not living up to its ideals",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "published_at": "2026-12-05T20:43:01.000Z"
-  },
-  {
-   "id": "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_at": "2026-12-05T17:22:31.000Z"
-  },
-  {
-   "id": "9de5b8e68768018f215f657bcf177f7d3dba6e41",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "published_at": "2026-12-05T15:38:36.000Z"
-  },
-  {
-   "id": "efc461748eb8e7d3366a4307168ec622c2610c40",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "published_at": "2026-12-05T14:23:49.000Z"
-  },
-  {
-   "id": "60b479db3f60e93ad8c46eb5ef4619e369432520",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude refuses to share information on Dario Amodei's wife",
-   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "published_at": "2026-12-05T14:04:26.000Z"
-  },
-  {
-   "id": "ea3ead4e642055f420334def8539653ba15d1b3c",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-   "url": "https://kidger.site/thoughts/just-know-stuff/",
-   "published_at": "2026-12-05T13:36:57.000Z"
-  },
-  {
-   "id": "fde640dfb22ccd825675443b572f51228a47b1aa",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
-   "url": "https://github.com/openai/mcpfs",
-   "published_at": "2026-12-05T13:06:08.000Z"
-  },
-  {
-   "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "published_at": "2026-12-05T09:00:00.000Z"
   }
  ]
 }
