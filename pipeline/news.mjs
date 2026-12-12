@@ -1,0 +1,225 @@
+// 新闻流水线：抓官方源 → 模型打分 + 译中文标题 → 高分条目抓原文写摘要 → 写 news/ 下的 JSON
+// 运行：npm ci && node pipeline/news.mjs；GitHub Actions 每 2 小时跑一次（.github/workflows/news.yml）
+// 模型走 Anthropic SDK 的环境变量：ANTHROPIC_API_KEY、ANTHROPIC_BASE_URL；ANTHROPIC_MODEL 换模型。没 key 也能跑，只是不打分
+import Anthropic from '@anthropic-ai/sdk';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { collectNews } from './sources.mjs';
+
+const DIR = 'news';
+const CACHE = `${DIR}/cache.json`;
+const UA = 'Mozilla/5.0 (compatible; news-bot/0.1)';
+const MODEL = process.env.ANTHROPIC_MODEL || 'claude-opus-5-5';
+const MIN_SCORE = 8; // 打分 ≥ 8 才写摘要
+const DAILY_MAX = 40; // 每天最多 40 条摘要，封顶模型费用
+const RECENT_MS = 48 * 3600e3; // 只处理 48 小时内的新闻，首次运行不回填整周
+
+// ---------- 上游数据不可信：url 会被抓取并输出到页面 ----------
+const BLOCKED_HOSTS = ['x.com', 'twitter.com', 'v2ex.com'];
+const BLOCKED_TITLE_RE = /社区公告|[【[](?:广告|推广|赞助|AD|PR|Sponsored)[】\]]|^(?:广告|推广|赞助)[:：\s|]/i;
+const PRIVATE_HOST_RE = /^(localhost|127\.|10\.|0\.|169\.254\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|\[)|\.(local|internal|localhost)$/i;
+
+export function publicHttp(url) {
+  try {
+    const u = new URL(url);
+    return /^https?:$/.test(u.protocol) && !PRIVATE_HOST_RE.test(u.hostname.replace(/\.+$/, ''));
+  } catch {
+    return false;
+  }
+}
+
+export function keep(item) {
+  if (typeof item?.id !== 'string' || !/^[a-z0-9]{8,64}$/i.test(item.id) || !publicHttp(item.url)) return false;
+  const host = new URL(item.url).hostname.toLowerCase().replace(/\.+$/, '');
+  return (
+    !BLOCKED_HOSTS.some((b) => host === b || host.endsWith(`.${b}`)) &&
+    ![item.title, item.title_zh].some((t) => BLOCKED_TITLE_RE.test(t || ''))
+  );
+}
+
+// ---------- 文本 ----------
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+const decode = (s) =>
+  s.replace(/&(#x[\da-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+    if (e[0] !== '#') return ENT[e.toLowerCase()] ?? m;
+    const n = /^#x/i.test(e) ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+    return n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : m;
+  });
+
+export function htmlToText(html) {
+  html = html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|noscript|svg|template|head)\b[\s\S]*?<\/\1>/gi, ' ');
+  // 优先取正文区域：<article>，或公众号文章的 js_content
+  const main = /<article\b[\s\S]*<\/article>/i.exec(html)?.[0] ?? /<[^>]*\bid=["']js_content["'][\s\S]*/i.exec(html)?.[0] ?? html;
+  return decode(main.replace(/<br\s*\/?>|<\/(?:p|div|li|h\d|section|tr)>/gi, '\n').replace(/<[^>]*>/g, ' '))
+    .replace(/[ \t ]+/g, ' ')
+    .replace(/ *\n\s*/g, '\n')
+    .trim();
+}
+
+export function parseJson(s) {
+  try {
+    return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1));
+  } catch {
+    return null;
+  }
+}
+
+// 打分结果每项是 [分数, "中文标题"]，也兼容只给数字；分数夹到 0～10，标题截断防模型乱写
+export function scoreOf(v) {
+  const [s, zh] = Array.isArray(v) ? v : [v];
+  return [Math.min(10, Math.max(0, Math.round(Number(s)) || 0)), typeof zh === 'string' ? zh.trim().slice(0, 120) : ''];
+}
+
+const titleOf = (it) => it.title_zh || it.title || '';
+const day = (t) => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' });
+
+async function fetchText(url) {
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
+    // 跳转后再查一次地址，防止被引到内网
+    if (!r.ok || !publicHttp(r.url) || !/html/i.test(r.headers.get('content-type') || '')) return '';
+    const buf = Buffer.from(await r.arrayBuffer());
+    // 少数中文站仍是 GBK：按响应头或 <meta charset> 解码
+    const cs = /charset=["']?([\w-]+)/i.exec(`${r.headers.get('content-type')} ${buf.toString('latin1', 0, 4096)}`)?.[1];
+    let html;
+    try {
+      html = new TextDecoder(cs || 'utf-8').decode(buf);
+    } catch {
+      html = buf.toString('utf8');
+    }
+    // shortcut: 只给模型前 20000 字（新闻要点在开头），要做长文深度解读时去掉截断
+    return htmlToText(html).slice(0, 20000);
+  } catch {
+    return '';
+  }
+}
+
+// ---------- 模型：打分、写摘要（SCORE_PROMPT 原文会写进 news/METHOD.md） ----------
+export const SCORE_PROMPT = `你是中文 AI 资讯站的编辑。下面每行是一条新闻（编号. [来源] 标题），按“对关注 AI 的中文开发者和从业者有多值得点开读”打 0-10 分：
+- 9-10：行业大事，如重要模型或产品发布、重大研究突破、头部公司重大动态
+- 7-8：值得一读，如有信息量的技术进展、实用工具、深度分析
+- 4-6：一般
+- 0-3：标题党、广告软文、活动招聘、和 AI 关系不大
+同一事件有多条报道时，只给信息最全的一条高分。要严格：通常只有约 5% 的新闻该得 8 分以上。
+同时把标题译成准确简洁的中文（已是中文的照抄，产品名、型号保留原文，不加感叹号和标题党词汇）。
+只输出一个 JSON 对象，键是编号，值是 [整数分数, "中文标题"]，例如 {"1":[7,"OpenAI 发布 GPT-6.3 Astra"],"2":[3,"……"]}。
+
+`;
+
+const summaryPrompt = (it, text) => `下面是一篇新闻网页的文字，可能夹杂导航、广告等无关内容。
+原标题：${titleOf(it)}
+来源：${it.site_name || it.source || ''}
+
+输出一个 JSON 对象：{"title":"中文标题","summary":"中文摘要"}
+- title：准确简洁的中文标题，不用感叹号和标题党词汇
+- summary：2 到 4 句，只写原文里有的事实（谁、做了什么、关键数字），不评论，不编造
+- 如果读不到这条新闻的正文，输出 {"title":"","summary":""}
+
+网页文字：
+${text}`;
+
+let client;
+let llmDown = !process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN;
+// 返回模型文本；拒答返回 ''；出错返回 null 并停掉本次后续调用（SDK 已自带重试，再错多半是凭证或额度问题）
+async function ask(prompt) {
+  if (llmDown) return null;
+  const req = { model: MODEL, max_tokens: 16000, messages: [{ role: 'user', content: prompt }] };
+  try {
+    client ??= new Anthropic();
+    // effort 和拒答兜底只对 Claude 模型加；兼容接口的其他模型不一定认这些参数
+    const res = MODEL.startsWith('claude-')
+      ? await client.beta.messages.create({
+          ...req,
+          output_config: { effort: 'low' },
+          betas: ['server-side-fallback-2026-07-01'],
+          fallbacks: 'default',
+        })
+      : await client.messages.create(req);
+    if (res.stop_reason === 'refusal') return '';
+    return res.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
+  } catch (e) {
+    llmDown = true;
+    console.warn(`模型调用失败，本次跳过打分和摘要：${e.message}`);
+    return null;
+  }
+}
+
+async function summarize(it, cache) {
+  const text = await fetchText(it.url);
+  // 抓不到正文的不写摘要，记 0 分不再重试
+  if (text.length < 200) {
+    cache.scores[it.id] = 0;
+    return;
+  }
+  const out = await ask(summaryPrompt(it, text));
+  if (out === null) return; // 模型不可用，下次再试
+  const r = parseJson(out);
+  if (!r?.summary) {
+    cache.scores[it.id] = 0;
+    return;
+  }
+  cache.items[it.id] = { title: String(r.title || titleOf(it)), summary: String(r.summary), source: it.site_name || it.source || '', url: it.url, time: it.published_at };
+}
+
+async function main() {
+  mkdirSync(DIR, { recursive: true });
+  const cache = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {};
+  cache.scores ??= {};
+  cache.zh ??= {};
+  cache.items ??= {};
+  const feed = await collectNews();
+  for (const f of feed.failed) console.warn(`新闻源拉取失败：${f}`);
+  feed.items = feed.items.filter(keep);
+  const recent = feed.items.filter((it) => Date.now() - Date.parse(it.published_at) < RECENT_MS);
+
+  // 1. 新条目分批打分，顺带译中文标题
+  const todo = recent.filter((it) => !Object.hasOwn(cache.scores, it.id));
+  for (let i = 0; i < todo.length && !llmDown; i += 100) {
+    const batch = todo.slice(i, i + 100);
+    const r = parseJson((await ask(SCORE_PROMPT + batch.map((it, n) => `${n + 1}. [${it.site_name}] ${it.title}`).join('\n'))) || '');
+    if (r)
+      batch.forEach((it, n) => {
+        const [s, zh] = scoreOf(r[n + 1]);
+        cache.scores[it.id] = s;
+        if (zh) cache.zh[it.id] = zh;
+      });
+  }
+  for (const it of feed.items) if (cache.zh[it.id]) it.title_zh = cache.zh[it.id];
+
+  // 2. 高分条目抓原文写摘要，分数高的先做，每天封顶
+  const perDay = {};
+  for (const it of Object.values(cache.items)) perDay[day(it.time)] = (perDay[day(it.time)] || 0) + 1;
+  const hot = recent
+    .filter((it) => cache.scores[it.id] >= MIN_SCORE && !Object.hasOwn(cache.items, it.id))
+    .sort((a, b) => cache.scores[b.id] - cache.scores[a.id])
+    .filter((it) => (perDay[day(it.published_at)] = (perDay[day(it.published_at)] || 0) + 1) <= DAILY_MAX);
+  for (let i = 0; i < hot.length && !llmDown; i += 5) await Promise.all(hot.slice(i, i + 5).map((it) => summarize(it, cache)));
+
+  // 分数只留还在窗口里的（有源拉失败时不清，免得下次全部重打）；摘要永久保留
+  if (feed.items.length && !feed.failed.length) {
+    const live = new Set(feed.items.map((it) => it.id));
+    for (const k of ['scores', 'zh']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
+  }
+
+  const json = (o) => `${JSON.stringify(o, null, 1)}\n`;
+  writeFileSync(CACHE, json(cache));
+  writeFileSync(`${DIR}/feed.json`, json(feed));
+  const scored = feed.items
+    .filter((it) => Object.hasOwn(cache.scores, it.id))
+    .map((it) => ({ id: it.id, title: titleOf(it), source: it.site_name, source_url: it.url, published_at: it.published_at, score: cache.scores[it.id] }))
+    .sort((a, b) => b.score - a.score || b.published_at.localeCompare(a.published_at));
+  writeFileSync(`${DIR}/scores.json`, json({ updated_at: feed.generated_at, scale: '0-10，8 分以上值得读', method: 'news/METHOD.md', count: scored.length, items: scored }));
+  writeFileSync(
+    `${DIR}/METHOD.md`,
+    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。8 分以上的条目会抓原文写 2～4 句摘要。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
+  );
+  console.log(`新闻 ${feed.items.length} 条，已打分 ${scored.length} 条，摘要累计 ${Object.keys(cache.items).length} 条${llmDown ? '（模型不可用，本次没打分）' : ''}`);
+}
+
+if (resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
+  main().catch((e) => {
+    console.error(e);
+    process.exitCode = 1;
+  });
+}

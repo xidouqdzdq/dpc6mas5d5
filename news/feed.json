@@ -1,0 +1,1069 @@
+{
+ "generated_at": "2026-12-12T05:06:30.100Z",
+ "window_hours": 168,
+ "failed": [],
+ "items": [
+  {
+   "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "published_at": "2026-12-11T21:12:51.000Z"
+  },
+  {
+   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published_at": "2026-12-11T19:00:00.000Z"
+  },
+  {
+   "id": "622c21d527f954ad103dd91d6350b0e677704059",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "published_at": "2026-12-11T18:57:48.000Z"
+  },
+  {
+   "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "published_at": "2026-12-11T17:12:56.000Z"
+  },
+  {
+   "id": "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: Technical books for learning AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "published_at": "2026-12-11T15:57:15.000Z"
+  },
+  {
+   "id": "5758a8c4ecfd623eebb12eb437205ac8b9c1c4e6",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.22",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+   "published_at": "2026-12-11T15:53:01.000Z"
+  },
+  {
+   "id": "d4124553ab7690c4fb6fd968363562be450f64f8",
+   "site_id": "gh-transformers",
+   "site_name": "Transformers",
+   "source": "Transformers",
+   "title": "Transformers Patch release v5.27.1",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+   "published_at": "2026-12-11T15:39:17.000Z"
+  },
+  {
+   "id": "34019ad7991090f08b79ae9364d358d35b8f614d",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published_at": "2026-12-11T14:59:34.000Z"
+  },
+  {
+   "id": "c1f06581091989c27351ba35e694274420f0c8ff",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "published_at": "2026-12-11T12:28:05.000Z"
+  },
+  {
+   "id": "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_at": "2026-12-11T09:13:04.000Z"
+  },
+  {
+   "id": "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "published_at": "2026-12-11T08:57:01.000Z"
+  },
+  {
+   "id": "abb26cd63179f9f930685525f3c27433add7301f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "How to make real pixel art games with AI",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "published_at": "2026-12-11T06:19:26.000Z"
+  },
+  {
+   "id": "f41254cd83eb90aba2cebe96e98f87eb34182e71",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "published_at": "2026-12-11T05:00:21.000Z"
+  },
+  {
+   "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Artex: AI autonomous penetration testing system",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "published_at": "2026-12-11T00:31:36.000Z"
+  },
+  {
+   "id": "e9e709dd7903baffc97296bfc97292ec790ab5e7",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published_at": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "51f2b3cffcab07e4486df932d91b07cafdba0363",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "published_at": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "347d71f1c41d10e80103545562950fa39b0d3aad",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published_at": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "be013e536936bd1067dee1c513b78c11870be3c5",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
+   "published_at": "2026-12-10T23:47:56.000Z"
+  },
+  {
+   "id": "51cdfef775dcf97a3eab2bb3799f1dd64de575a5",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.48.2",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
+   "published_at": "2026-12-10T21:24:53.000Z"
+  },
+  {
+   "id": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "published_at": "2026-12-10T19:39:30.000Z"
+  },
+  {
+   "id": "d144f5d457deb607ddcac7126d02117215e1c597",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published_at": "2026-12-10T19:15:09.000Z"
+  },
+  {
+   "id": "cb467c2709b1a23273114e200cd6e2c086414a86",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "published_at": "2026-12-10T19:11:45.000Z"
+  },
+  {
+   "id": "a048b9277c121a9d2b889e0e999164582f4f80ca",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+   "published_at": "2026-12-10T18:03:56.000Z"
+  },
+  {
+   "id": "5c32d3a91dda80e6c6842aa3c5d28579ef43332f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "published_at": "2026-12-10T17:17:34.000Z"
+  },
+  {
+   "id": "1bfd07aab824218ae14b080d2f06b7becd5e4aa6",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published_at": "2026-12-10T17:06:40.000Z"
+  },
+  {
+   "id": "baf7193e75c1452912f925acf07cfb8f6b107f88",
+   "site_id": "nvidia",
+   "site_name": "NVIDIA",
+   "source": "NVIDIA",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "published_at": "2026-12-10T17:00:35.000Z"
+  },
+  {
+   "id": "d6611e3edd57f2233ff9b0739b24564b48258159",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "published_at": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "id": "6f49eb95de113634e78abf4374ced99b9ac17fb8",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "published_at": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "id": "e3583bb0345f9a3db35398cffe129d1e6fe7b0d7",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "published_at": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "id": "4d5b677c50cc563ec7fdbc8c2aa01c4766e5f9ff",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+   "url": "https://news.ycombinator.com/item?id=50840177",
+   "published_at": "2026-12-10T16:14:23.000Z"
+  },
+  {
+   "id": "3f30a6934e72246fff1861082b2a66f2890000ac",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "published_at": "2026-12-10T16:00:00.000Z"
+  },
+  {
+   "id": "cf110853a2fa5f5342af3fc74d0b6cb78a0e20e6",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "published_at": "2026-12-10T15:05:52.000Z"
+  },
+  {
+   "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published_at": "2026-12-10T15:00:00.000Z"
+  },
+  {
+   "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published_at": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "id": "59e896b56ef6c7f0719736e732ecf54d6f961290",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published_at": "2026-12-10T13:59:25.000Z"
+  },
+  {
+   "id": "c75683e9a0581ff00ca18d71c76445a13a3dbb1c",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "published_at": "2026-12-10T12:50:21.000Z"
+  },
+  {
+   "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published_at": "2026-12-10T12:00:00.000Z"
+  },
+  {
+   "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published_at": "2026-12-10T09:18:08.000Z"
+  },
+  {
+   "id": "41618b0d287ab6ae2c6b3e578df7e8e084af5d1e",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "published_at": "2026-12-10T08:34:00.000Z"
+  },
+  {
+   "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published_at": "2026-12-10T08:00:00.000Z"
+  },
+  {
+   "id": "746a89b597eb5e1551b0ee3072bef3c488515f75",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.48.1",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1",
+   "published_at": "2026-12-10T05:39:01.000Z"
+  },
+  {
+   "id": "1eeca6e0621d7e85e9deaed34c40a9b34d51cbbd",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "published_at": "2026-12-10T04:24:35.000Z"
+  },
+  {
+   "id": "1a0feb354722ac3a9894bfb9d41ff4a8b25ef55b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "published_at": "2026-12-10T00:38:34.000Z"
+  },
+  {
+   "id": "349bca1a08ccae4750869ac2efe2355382531a88",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "published_at": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "id": "f213d469e56914e67e9fca0f1edeb6e7c02f27c5",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "published_at": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "id": "3b535143f8aa33bc44c798f049e90717e4160e43",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "published_at": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "id": "ede7fc8631d5ca6348da596869dd58f29319dbed",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published_at": "2026-12-09T22:30:00.000Z"
+  },
+  {
+   "id": "7f620094f3e091db99b879a914364ba3e321a122",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "published_at": "2026-12-09T21:50:25.000Z"
+  },
+  {
+   "id": "a4efc965a73762d75d79948589e7d8f7253cf0d5",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "published_at": "2026-12-09T21:02:22.000Z"
+  },
+  {
+   "id": "f90443991f1515322685ecf62598394b9bd46adc",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.48.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+   "published_at": "2026-12-09T20:37:32.000Z"
+  },
+  {
+   "id": "4fd2cc89ad01d2aa62c6bd0edfe553e40f06785b",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "published_at": "2026-12-09T19:14:53.000Z"
+  },
+  {
+   "id": "177911766bc54539ce92f11b29dc163eac260c00",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "published_at": "2026-12-09T18:24:12.000Z"
+  },
+  {
+   "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published_at": "2026-12-09T18:00:00.000Z"
+  },
+  {
+   "id": "7f8934d3c92924eee5e7f2ae21b534b64047f455",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "published_at": "2026-12-09T17:06:21.000Z"
+  },
+  {
+   "id": "ea9365aaf40a5383d5aa430ca30bbab0f1cc76fd",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "published_at": "2026-12-09T17:04:49.000Z"
+  },
+  {
+   "id": "3c6f4e39276214598670023f272fd3fd12580deb",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "published_at": "2026-12-09T17:00:00.000Z"
+  },
+  {
+   "id": "cb517d005a3843494079baa49b6d82d91621f321",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published_at": "2026-12-09T16:00:00.000Z"
+  },
+  {
+   "id": "b508ef91706bc372bd24a1805158efece0bb3967",
+   "site_id": "qwen",
+   "site_name": "通义千问",
+   "source": "通义千问",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://qwen.ai/blog?id=qwen-svg",
+   "published_at": "2026-12-09T16:00:00.000Z"
+  },
+  {
+   "id": "fb9cf41af9f436d934e63c733581b6ef246e8db3",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "published_at": "2026-12-09T14:59:58.000Z"
+  },
+  {
+   "id": "03bcdc2414cd417c495f1935bd024dfcc69e5bab",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "published_at": "2026-12-09T14:33:33.000Z"
+  },
+  {
+   "id": "d724972858ae0ec25746c23db93acf35c47bdd1f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "published_at": "2026-12-09T14:23:33.000Z"
+  },
+  {
+   "id": "701bc5de9a94196e39106ad50045e9dcf29807e5",
+   "site_id": "hf-meituan-longcat",
+   "site_name": "美团 LongCat",
+   "source": "美团 LongCat",
+   "title": "美团 LongCat 在 Hugging Face 开源 LongCat-AudioDiT2-AR-2.5B",
+   "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+   "published_at": "2026-12-09T12:11:20.000Z"
+  },
+  {
+   "id": "5538194568444831d277f720961204339887984c",
+   "site_id": "hf-meituan-longcat",
+   "site_name": "美团 LongCat",
+   "source": "美团 LongCat",
+   "title": "美团 LongCat 在 Hugging Face 开源 LongCat-AudioDiT2-NAR-3.5B",
+   "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
+   "published_at": "2026-12-09T12:01:46.000Z"
+  },
+  {
+   "id": "e76431827bf285bad09ae573485af7883f9380b9",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published_at": "2026-12-09T09:00:00.000Z"
+  },
+  {
+   "id": "12feecb9170ee7f1331fc3f4c29db7ba93d4a89e",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI made me quit my developer career",
+   "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+   "published_at": "2026-12-09T00:33:18.000Z"
+  },
+  {
+   "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "published_at": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "id": "c4d12c020c937e9fabf6b1e98d2ead4e0d290768",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "published_at": "2026-12-08T19:57:30.000Z"
+  },
+  {
+   "id": "9742d88d6c3c6046b704cea5e89f9443e7bd7c0e",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.47.5",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
+   "published_at": "2026-12-08T18:29:54.000Z"
+  },
+  {
+   "id": "ae6e10d0938716260e11bf39f160c7d528ae91b5",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "published_at": "2026-12-08T18:09:27.000Z"
+  },
+  {
+   "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "published_at": "2026-12-08T18:00:00.000Z"
+  },
+  {
+   "id": "0d5f0719e6b2f83bde9f12d6f93c2a22f97bd200",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Copilot Fusion",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "published_at": "2026-12-08T17:50:55.000Z"
+  },
+  {
+   "id": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "published_at": "2026-12-08T17:00:16.000Z"
+  },
+  {
+   "id": "6beea8712156a3d5030c8711625f33305fd8e84e",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "published_at": "2026-12-08T17:00:00.000Z"
+  },
+  {
+   "id": "2539737451c2a10ad5911a65fccd93a41ed940ca",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "published_at": "2026-12-08T17:00:00.000Z"
+  },
+  {
+   "id": "f86062a39cd2817bad7633fd47c30aec89be696f",
+   "site_id": "nvidia",
+   "site_name": "NVIDIA",
+   "source": "NVIDIA",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "published_at": "2026-12-08T16:12:03.000Z"
+  },
+  {
+   "id": "d96c261218c3d0243d77034688d05d278edf241f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "published_at": "2026-12-08T15:34:23.000Z"
+  },
+  {
+   "id": "88d5387b9160d5d7158e6e94295d3da3e9fcfde3",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "published_at": "2026-12-08T14:48:53.000Z"
+  },
+  {
+   "id": "00e8920eed20fc3bd0947dfea87cd88f1d62aeae",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published_at": "2026-12-08T14:20:38.000Z"
+  },
+  {
+   "id": "719fb748b2d4e567a47cc7115d0befa7c40b77fc",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "published_at": "2026-12-08T11:43:29.000Z"
+  },
+  {
+   "id": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "vLLM v0.35.0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "published_at": "2026-12-08T11:07:57.000Z"
+  },
+  {
+   "id": "cc87b25e86111816cd4f4cad0d41e40cc327816a",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published_at": "2026-12-08T08:00:00.000Z"
+  },
+  {
+   "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published_at": "2026-12-08T05:00:00.000Z"
+  },
+  {
+   "id": "893a5a6519c39ee70a96e27c24ab5ab560e0a724",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+   "published_at": "2026-12-08T04:56:11.000Z"
+  },
+  {
+   "id": "dfa41f0050025ccd37bff26378947da0b1884bd9",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://zhoujingyu.com/nedo/",
+   "published_at": "2026-12-08T02:03:23.000Z"
+  },
+  {
+   "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "published_at": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "9dc88386aad08e78cddb31caddd6c65cdefbd1b7",
+   "site_id": "nvidia",
+   "site_name": "NVIDIA",
+   "source": "NVIDIA",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "published_at": "2026-12-07T23:05:46.000Z"
+  },
+  {
+   "id": "f54128ca3bfc8923c88c4f43d568af9b1176c033",
+   "site_id": "nvidia",
+   "site_name": "NVIDIA",
+   "source": "NVIDIA",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "published_at": "2026-12-07T22:09:17.000Z"
+  },
+  {
+   "id": "ed97c15c8e3665e2f2fad99176ae8549eb4b5b82",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.47.4",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
+   "published_at": "2026-12-07T21:26:18.000Z"
+  },
+  {
+   "id": "eae7c6ad72be40aac81c246a7dc30fd4341625fa",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "published_at": "2026-12-07T18:47:02.000Z"
+  },
+  {
+   "id": "be4a6b22ba43fe0bd60573a7064cdffd039e5eb1",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "published_at": "2026-12-07T18:00:00.000Z"
+  },
+  {
+   "id": "7c1f74b90239383cc98ae7169d173f8735fe078a",
+   "site_id": "gh-transformers",
+   "site_name": "Transformers",
+   "source": "Transformers",
+   "title": "Transformers Release v5.27.0",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "published_at": "2026-12-07T17:05:26.000Z"
+  },
+  {
+   "id": "d4327896f5ce6dfe63b490a963d5a638ac205f50",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "published_at": "2026-12-07T15:39:06.000Z"
+  },
+  {
+   "id": "0737a96613e3683c027259c5ffcc303d8216c467",
+   "site_id": "hf-tencent",
+   "site_name": "腾讯",
+   "source": "腾讯",
+   "title": "腾讯 在 Hugging Face 开源 WeMM-Embedding-Omni-35B-A3B 等 5 个尺寸",
+   "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
+   "published_at": "2026-12-07T10:41:50.000Z"
+  },
+  {
+   "id": "a835fb6cc8a61ab62576224bd7ab0de39ece6341",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "published_at": "2026-12-07T08:28:33.000Z"
+  },
+  {
+   "id": "c23e5b105743bf0c242dad45be6de8ab3a2f8e8f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "published_at": "2026-12-07T07:08:03.000Z"
+  },
+  {
+   "id": "68ad145706fc1afd23327403a6f56ac34966f7b4",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "published_at": "2026-12-07T03:10:45.000Z"
+  },
+  {
+   "id": "764a76d55de7e7318643d2e6d3f6e3fb34b9efda",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 Ling-3.2-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "published_at": "2026-12-07T02:55:30.000Z"
+  },
+  {
+   "id": "40bcf391c440e771379a473000aa00c65b8a0037",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "published_at": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "id": "2603d008b7aeb304ed9a0f5617a2f17276875168",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "StudyBolt – Every AI study tool combined into one platform",
+   "url": "https://studybolt.ai/",
+   "published_at": "2026-12-06T20:59:31.000Z"
+  },
+  {
+   "id": "2fd1b547f226cc833adb15c1ca7a127670cce7b6",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "published_at": "2026-12-06T20:29:13.000Z"
+  },
+  {
+   "id": "9365393c5cb822b2396b0d08bd9b01a663cc693e",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "published_at": "2026-12-06T20:21:36.000Z"
+  },
+  {
+   "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Learnings from running an LLM honeypot network",
+   "url": "https://vectoral.com/blog/llm-honeypot-network",
+   "published_at": "2026-12-06T20:02:17.000Z"
+  },
+  {
+   "id": "c0a99f31e4d22055a3ccd15b4001e61446c42e80",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "vLLM v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+   "published_at": "2026-12-06T19:43:58.000Z"
+  },
+  {
+   "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "LLM UI smells and how to avoid them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "published_at": "2026-12-06T13:36:11.000Z"
+  },
+  {
+   "id": "58b91e16b6757d5801ad454267e7e90986b541db",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "published_at": "2026-12-06T02:30:00.000Z"
+  },
+  {
+   "id": "875ef9741d194e5dd4675c1c51b244b673fa5f14",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+   "published_at": "2026-12-06T00:55:53.000Z"
+  },
+  {
+   "id": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "published_at": "2026-12-06T00:06:28.000Z"
+  },
+  {
+   "id": "65c3db178116edf0b681387f3e1182974065c7a1",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "published_at": "2026-12-06T00:06:27.000Z"
+  },
+  {
+   "id": "4067f4c7924d40bf7317e2786a5e140c91eb1673",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "published_at": "2026-12-05T23:13:03.000Z"
+  },
+  {
+   "id": "041cd0e431e32eb6571d18cad47c08bfba5e20e0",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "published_at": "2026-12-05T21:20:56.000Z"
+  },
+  {
+   "id": "e92f1716189237424b685dd642cd19d11bc9de43",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "published_at": "2026-12-05T20:43:01.000Z"
+  },
+  {
+   "id": "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_at": "2026-12-05T17:22:31.000Z"
+  },
+  {
+   "id": "9de5b8e68768018f215f657bcf177f7d3dba6e41",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "published_at": "2026-12-05T15:38:36.000Z"
+  },
+  {
+   "id": "efc461748eb8e7d3366a4307168ec622c2610c40",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "published_at": "2026-12-05T14:23:49.000Z"
+  },
+  {
+   "id": "60b479db3f60e93ad8c46eb5ef4619e369432520",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "published_at": "2026-12-05T14:04:26.000Z"
+  },
+  {
+   "id": "ea3ead4e642055f420334def8539653ba15d1b3c",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+   "url": "https://kidger.site/thoughts/just-know-stuff/",
+   "published_at": "2026-12-05T13:36:57.000Z"
+  },
+  {
+   "id": "fde640dfb22ccd825675443b572f51228a47b1aa",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "published_at": "2026-12-05T13:06:08.000Z"
+  },
+  {
+   "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "published_at": "2026-12-05T09:00:00.000Z"
+  }
+ ]
+}

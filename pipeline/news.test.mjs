@@ -1,0 +1,55 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { htmlToText, keep, parseJson, scoreOf } from './news.mjs';
+import { groupSizes, parseFeed } from './sources.mjs';
+
+test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
+  const ok = { id: '8ba908e15d8f54860462cf69a731522b94c04fbe', url: 'https://www.qbitai.com/2026/12/1.html', title: 'OpenAI 发布新模型' };
+  assert.equal(keep(ok), true);
+  for (const bad of [
+    { ...ok, url: 'javascript:alert(1)' },
+    { ...ok, url: 'http://192.168.1.1/admin' },
+    { ...ok, url: 'http://2130706433/' }, // 127.0.0.1 的整数写法
+    { ...ok, url: 'http://[::1]/' },
+    { ...ok, url: 'https://x.com/sama/status/1' },
+    { ...ok, title: '【广告】某某课程' },
+    { ...ok, id: '../../etc/passwd' },
+    { ...ok, id: '__proto__' },
+  ]) assert.equal(keep(bad), false, JSON.stringify(bad));
+});
+
+test('htmlToText 取正文、去脚本、解实体', () => {
+  const html =
+    '<html><head><title>t</title></head><body><nav>菜单</nav><script>var a=1</script>' +
+    '<article><p>第一段 &amp; 引用&#65;</p><p>第二段&nbsp;内容</p></article></body></html>';
+  assert.equal(htmlToText(html), '第一段 & 引用A\n第二段 内容');
+  // 公众号正文：从 js_content 所在标签开始截，标签属性不能漏进正文
+  assert.equal(htmlToText('<div class="nav">导航</div><div id="js_content" style="visibility: hidden;"><p>正文</p></div>'), '正文');
+});
+
+test('parseJson 能读带代码块的输出，坏输出返回 null', () => {
+  assert.deepEqual(parseJson('```json\n{"1":9,"2":3}\n```'), { 1: 9, 2: 3 });
+  assert.equal(parseJson('抱歉，无法处理'), null);
+  assert.equal(parseJson(null), null);
+});
+
+test('parseFeed 认 RSS item（CDATA、实体）和 Atom entry（link href）', () => {
+  const rss = '<rss><channel><atom:link href="https://x.com/self"/><item><title><![CDATA[GPT &amp; Claude]]></title><link>https://a.com/1</link><pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate></item></channel></rss>';
+  assert.deepEqual(parseFeed(rss), [{ title: 'GPT & Claude', url: 'https://a.com/1', time: '2026-12-11T19:00:00.000Z' }]);
+  const atom = '<feed><entry><title>v0.40.22</title><link rel="alternate" href="https://github.com/o/o/releases/tag/v0.40.22"/><updated>2026-12-11T15:53:00Z</updated></entry></feed>';
+  assert.deepEqual(parseFeed(atom), [{ title: 'v0.40.22', url: 'https://github.com/o/o/releases/tag/v0.40.22', time: '2026-12-11T15:53:00.000Z' }]);
+  assert.equal(parseFeed('<item><title>x</title><pubDate>bad</pubDate></item>')[0].time, '');
+});
+
+test('scoreOf 读 [分数, 中文标题]，兼容纯数字，夹住越界值', () => {
+  assert.deepEqual(scoreOf([7, ' OpenAI 发布新模型 ']), [7, 'OpenAI 发布新模型']);
+  assert.deepEqual(scoreOf(8), [8, '']);
+  assert.deepEqual(scoreOf(['12', 3]), [10, '']);
+  assert.deepEqual(scoreOf(undefined), [0, '']);
+});
+
+test('groupSizes 把同一天、只差参数量的模型并成一条', () => {
+  const m = (id, d = '2026-12-07') => ({ id, createdAt: `${d}T08:00:00Z` });
+  const out = groupSizes([m('t/WeMM-Omni-35B-A3B'), m('t/WeMM-Omni-9B'), m('t/WeMM-Omni-0.9B'), m('t/Other-9B'), m('t/WeMM-Omni-4B', '2026-12-08')]);
+  assert.deepEqual(out.map(([x, n]) => [x.id, n]), [['t/WeMM-Omni-35B-A3B', 3], ['t/Other-9B', 1], ['t/WeMM-Omni-4B', 1]]);
+});

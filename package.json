@@ -1,0 +1,12 @@
+{
+  "name": "news-pipeline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "news": "node pipeline/news.mjs",
+    "test": "node --test pipeline/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
