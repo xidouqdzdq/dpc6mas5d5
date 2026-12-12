@@ -1,6 +1,6 @@
-# ALL IN AI 开放数据
+# 中文 AI 开放数据
 
-[allinai.win](https://allinai.win) 各栏目背后的数据和评分方法，每份都是 JSON / CSV，可以直接给 Agent、网站、表格用。
+中文 AI 站各栏目背后的数据和评分方法，每份都是 JSON / CSV，可以直接给 Agent、网站、表格用。
 
 | 目录 | 栏目 | 内容 |
 |---|---|---|
@@ -15,7 +15,7 @@
 
 ## 许可
 
-- 本仓库的数据按 [CC BY 4.0](LICENSE) 开放：可以商用、改编，**请注明来自 allinai.win 并附链接**。
+- 本仓库的数据按 [CC BY 4.0](LICENSE) 开放：可以商用、改编，**请注明出处并附本仓库链接**。
 - 部分数据来自第三方，按其许可使用，引用时请一并署名：
   - 模型价格与参数：[models.dev](https://models.dev)（MIT）
   - 模型能力指数 ECI：[Epoch AI](https://epoch.ai)（CC BY 4.0）
