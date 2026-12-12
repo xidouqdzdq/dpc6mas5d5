@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:53:18.926Z",
+ "generated_at": "2026-12-12T07:05:32.781Z",
  "window_hours": 168,
  "failed": [],
  "items": [
@@ -10,7 +10,8 @@
    "source": "Hacker News",
    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "published_at": "2026-12-11T21:12:51.000Z"
+   "published_at": "2026-12-11T21:12:51.000Z",
+   "title_zh": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍"
   },
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -19,7 +20,8 @@
    "source": "OpenAI",
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published_at": "2026-12-11T19:00:00.000Z"
+   "published_at": "2026-12-11T19:00:00.000Z",
+   "title_zh": "OpenAI 发布 GPT‑6.3 Astra"
   },
   {
    "id": "622c21d527f954ad103dd91d6350b0e677704059",
@@ -28,7 +30,8 @@
    "source": "Hacker News",
    "title": "GPT-6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "published_at": "2026-12-11T18:57:48.000Z"
+   "published_at": "2026-12-11T18:57:48.000Z",
+   "title_zh": "GPT-6.3 Astra"
   },
   {
    "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
@@ -37,7 +40,8 @@
    "source": "Hacker News",
    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "url": "https://arxiv.org/abs/2509.24372",
-   "published_at": "2026-12-11T17:12:56.000Z"
+   "published_at": "2026-12-11T17:12:56.000Z",
+   "title_zh": "大规模进化策略：超越强化学习的 LLM 微调方法"
   },
   {
    "id": "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9",
@@ -46,7 +50,8 @@
    "source": "Hacker News",
    "title": "Ask HN: Technical books for learning AI?",
    "url": "https://news.ycombinator.com/item?id=50854831",
-   "published_at": "2026-12-11T15:57:15.000Z"
+   "published_at": "2026-12-11T15:57:15.000Z",
+   "title_zh": "Ask HN：有哪些学习 AI 的技术书籍推荐？"
   },
   {
    "id": "5758a8c4ecfd623eebb12eb437205ac8b9c1c4e6",
@@ -55,7 +60,8 @@
    "source": "Ollama",
    "title": "Ollama v0.40.22",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-   "published_at": "2026-12-11T15:53:01.000Z"
+   "published_at": "2026-12-11T15:53:01.000Z",
+   "title_zh": "Ollama v0.40.22 发布"
   },
   {
    "id": "d4124553ab7690c4fb6fd968363562be450f64f8",
@@ -64,7 +70,8 @@
    "source": "Transformers",
    "title": "Transformers Patch release v5.27.1",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-   "published_at": "2026-12-11T15:39:17.000Z"
+   "published_at": "2026-12-11T15:39:17.000Z",
+   "title_zh": "Transformers 补丁版本 v5.27.1 发布"
   },
   {
    "id": "34019ad7991090f08b79ae9364d358d35b8f614d",
@@ -73,7 +80,8 @@
    "source": "Google DeepMind",
    "title": "Easing power grid congestion",
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "published_at": "2026-12-11T14:59:34.000Z"
+   "published_at": "2026-12-11T14:59:34.000Z",
+   "title_zh": "Google DeepMind：缓解电网拥堵"
   },
   {
    "id": "c1f06581091989c27351ba35e694274420f0c8ff",
@@ -82,7 +90,8 @@
    "source": "Hacker News",
    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "published_at": "2026-12-11T12:28:05.000Z"
+   "published_at": "2026-12-11T12:28:05.000Z",
+   "title_zh": "Dario Amodei 想借 TRACE 法案扼杀开源大模型？"
   },
   {
    "id": "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c",
@@ -91,7 +100,8 @@
    "source": "Hacker News",
    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": "2026-12-11T09:13:04.000Z"
+   "published_at": "2026-12-11T09:13:04.000Z",
+   "title_zh": "更新 8 月风险报告中的对齐与 AI 研发风险评估"
   },
   {
    "id": "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982",
@@ -100,7 +110,8 @@
    "source": "Hacker News",
    "title": "OpenFace – A permanent archive for open-source AI models",
    "url": "https://openface.co/",
-   "published_at": "2026-12-11T08:57:01.000Z"
+   "published_at": "2026-12-11T08:57:01.000Z",
+   "title_zh": "OpenFace：开源 AI 模型的永久存档库"
   },
   {
    "id": "abb26cd63179f9f930685525f3c27433add7301f",
@@ -109,7 +120,8 @@
    "source": "Hacker News",
    "title": "How to make real pixel art games with AI",
    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "published_at": "2026-12-11T06:19:26.000Z"
+   "published_at": "2026-12-11T06:19:26.000Z",
+   "title_zh": "如何用 AI 制作真正的像素风游戏"
   },
   {
    "id": "f41254cd83eb90aba2cebe96e98f87eb34182e71",
@@ -118,7 +130,8 @@
    "source": "Hacker News",
    "title": "Is your son an open source AI hacker?",
    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "published_at": "2026-12-11T05:00:21.000Z"
+   "published_at": "2026-12-11T05:00:21.000Z",
+   "title_zh": "你的儿子是开源 AI 黑客吗？"
   },
   {
    "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
@@ -127,7 +140,8 @@
    "source": "Hacker News",
    "title": "Artex: AI autonomous penetration testing system",
    "url": "https://github.com/BaaRai/ARTEX",
-   "published_at": "2026-12-11T00:31:36.000Z"
+   "published_at": "2026-12-11T00:31:36.000Z",
+   "title_zh": "Artex：AI 自主渗透测试系统"
   },
   {
    "id": "e9e709dd7903baffc97296bfc97292ec790ab5e7",
@@ -136,7 +150,8 @@
    "source": "OpenAI",
    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "published_at": "2026-12-11T00:00:00.000Z"
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "title_zh": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞"
   },
   {
    "id": "51f2b3cffcab07e4486df932d91b07cafdba0363",
@@ -145,7 +160,8 @@
    "source": "Hugging Face",
    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
    "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "published_at": "2026-12-11T00:00:00.000Z"
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "title_zh": "Swarms、Solos、Messageboards 与 Artifactory：何时让智能体群相互通信有益？"
   },
   {
    "id": "347d71f1c41d10e80103545562950fa39b0d3aad",
@@ -154,7 +170,8 @@
    "source": "Hugging Face",
    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "url": "https://huggingface.co/blog/hf-s3ream",
-   "published_at": "2026-12-11T00:00:00.000Z"
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制"
   },
   {
    "id": "be013e536936bd1067dee1c513b78c11870be3c5",
@@ -163,7 +180,8 @@
    "source": "Ollama",
    "title": "Ollama v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
-   "published_at": "2026-12-10T23:47:56.000Z"
+   "published_at": "2026-12-10T23:47:56.000Z",
+   "title_zh": "Ollama v0.40.22-rc2：mlx 过期清理未使用的磁盘缓存并明确磁盘限制"
   },
   {
    "id": "51cdfef775dcf97a3eab2bb3799f1dd64de575a5",
@@ -172,7 +190,8 @@
    "source": "ComfyUI",
    "title": "ComfyUI v0.48.2",
    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
-   "published_at": "2026-12-10T21:24:53.000Z"
+   "published_at": "2026-12-10T21:24:53.000Z",
+   "title_zh": "ComfyUI v0.48.2 发布"
   },
   {
    "id": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
@@ -181,7 +200,8 @@
    "source": "Hacker News",
    "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-   "published_at": "2026-12-10T19:39:30.000Z"
+   "published_at": "2026-12-10T19:39:30.000Z",
+   "title_zh": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 达 61.1%，解码速度提升 2.1 倍"
   },
   {
    "id": "d144f5d457deb607ddcac7126d02117215e1c597",
@@ -190,7 +210,8 @@
    "source": "Hugging Face",
    "title": "The Open Data Behind Nemotron Models",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "published_at": "2026-12-10T19:15:09.000Z"
+   "published_at": "2026-12-10T19:15:09.000Z",
+   "title_zh": "Nemotron 模型背后的开放数据"
   },
   {
    "id": "cb467c2709b1a23273114e200cd6e2c086414a86",
@@ -199,7 +220,8 @@
    "source": "Hacker News",
    "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "published_at": "2026-12-10T19:11:45.000Z"
+   "published_at": "2026-12-10T19:11:45.000Z",
+   "title_zh": "消息称 DeepSeek 考虑以 2500 亿美元估值 IPO，或于 2 月初前提交申请"
   },
   {
    "id": "a048b9277c121a9d2b889e0e999164582f4f80ca",
@@ -208,7 +230,8 @@
    "source": "Hacker News",
    "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
    "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-   "published_at": "2026-12-10T18:03:56.000Z"
+   "published_at": "2026-12-10T18:03:56.000Z",
+   "title_zh": "和 Sabine Hossenfelder 一样，我也曾被出钱要求宣扬 AI 将毁灭人类"
   },
   {
    "id": "5c32d3a91dda80e6c6842aa3c5d28579ef43332f",
@@ -217,7 +240,8 @@
    "source": "Hacker News",
    "title": "Gemini Transcribe 1",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "published_at": "2026-12-10T17:17:34.000Z"
+   "published_at": "2026-12-10T17:17:34.000Z",
+   "title_zh": "Gemini Transcribe 1"
   },
   {
    "id": "1bfd07aab824218ae14b080d2f06b7becd5e4aa6",
@@ -226,7 +250,8 @@
    "source": "Google DeepMind",
    "title": "Accurate, robust transcription for real-world audio",
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "published_at": "2026-12-10T17:06:40.000Z"
+   "published_at": "2026-12-10T17:06:40.000Z",
+   "title_zh": "Google DeepMind 推出 Gemini Transcribe 1：面向真实场景音频的准确稳健转录"
   },
   {
    "id": "baf7193e75c1452912f925acf07cfb8f6b107f88",
@@ -235,7 +260,8 @@
    "source": "NVIDIA",
    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "published_at": "2026-12-10T17:00:35.000Z"
+   "published_at": "2026-12-10T17:00:35.000Z",
+   "title_zh": "Into the Omniverse：开发者如何借助前沿 AI 智能体将创意转化为仿真"
   },
   {
    "id": "d6611e3edd57f2233ff9b0739b24564b48258159",
@@ -244,7 +270,8 @@
    "source": "Google AI",
    "title": "New updates to SynthID Detector",
    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "published_at": "2026-12-10T17:00:00.000Z"
+   "published_at": "2026-12-10T17:00:00.000Z",
+   "title_zh": "SynthID Detector 新功能更新"
   },
   {
    "id": "6f49eb95de113634e78abf4374ced99b9ac17fb8",
@@ -253,7 +280,8 @@
    "source": "Google AI",
    "title": "Playground is expanding to more countries and languages around the world.",
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "published_at": "2026-12-10T17:00:00.000Z"
+   "published_at": "2026-12-10T17:00:00.000Z",
+   "title_zh": "Playground 扩展至更多国家和语言"
   },
   {
    "id": "e3583bb0345f9a3db35398cffe129d1e6fe7b0d7",
@@ -262,7 +290,8 @@
    "source": "Google AI",
    "title": "Search Live adds new visual responses for your voice conversations.",
    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "published_at": "2026-12-10T17:00:00.000Z"
+   "published_at": "2026-12-10T17:00:00.000Z",
+   "title_zh": "Search Live 为语音对话新增视觉化回答"
   },
   {
    "id": "4d5b677c50cc563ec7fdbc8c2aa01c4766e5f9ff",
@@ -271,7 +300,8 @@
    "source": "Hacker News",
    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
    "url": "https://news.ycombinator.com/item?id=50840177",
-   "published_at": "2026-12-10T16:14:23.000Z"
+   "published_at": "2026-12-10T16:14:23.000Z",
+   "title_zh": "AI 热潮下 YC 还接收非 AI 创业公司吗？"
   },
   {
    "id": "3f30a6934e72246fff1861082b2a66f2890000ac",
@@ -280,7 +310,8 @@
    "source": "Google AI",
    "title": "Our work with the Farm Bureau to support U.S. farmers",
    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "published_at": "2026-12-10T16:00:00.000Z"
+   "published_at": "2026-12-10T16:00:00.000Z",
+   "title_zh": "Google 与农业局合作支持美国农民"
   },
   {
    "id": "cf110853a2fa5f5342af3fc74d0b6cb78a0e20e6",
@@ -289,7 +320,8 @@
    "source": "Hugging Face",
    "title": "Training the next Olmo with Google Cloud TPUs",
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "published_at": "2026-12-10T15:05:52.000Z"
+   "published_at": "2026-12-10T15:05:52.000Z",
+   "title_zh": "使用 Google Cloud TPU 训练下一代 Olmo"
   },
   {
    "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
@@ -298,7 +330,8 @@
    "source": "OpenAI",
    "title": "Investing in San Francisco",
    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "published_at": "2026-12-10T15:00:00.000Z"
+   "published_at": "2026-12-10T15:00:00.000Z",
+   "title_zh": "OpenAI 投资旧金山"
   },
   {
    "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
@@ -307,7 +340,8 @@
    "source": "OpenAI",
    "title": "Honoring human rights defenders",
    "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "published_at": "2026-12-10T14:00:00.000Z"
+   "published_at": "2026-12-10T14:00:00.000Z",
+   "title_zh": "OpenAI 致敬人权捍卫者"
   },
   {
    "id": "59e896b56ef6c7f0719736e732ecf54d6f961290",
@@ -316,7 +350,8 @@
    "source": "Google DeepMind",
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "published_at": "2026-12-10T13:59:25.000Z"
+   "published_at": "2026-12-10T13:59:25.000Z",
+   "title_zh": "AlphaFold Kinome：绘制细胞内部信号网络图谱"
   },
   {
    "id": "c75683e9a0581ff00ca18d71c76445a13a3dbb1c",
@@ -325,7 +360,8 @@
    "source": "Hacker News",
    "title": "Qwen-SVG",
    "url": "https://github.com/QwenLM/Qwen-SVG",
-   "published_at": "2026-12-10T12:50:21.000Z"
+   "published_at": "2026-12-10T12:50:21.000Z",
+   "title_zh": "Qwen-SVG"
   },
   {
    "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
@@ -334,7 +370,8 @@
    "source": "OpenAI",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information",
-   "published_at": "2026-12-10T12:00:00.000Z"
+   "published_at": "2026-12-10T12:00:00.000Z",
+   "title_zh": "面向澳大利亚用户的补充隐私信息"
   },
   {
    "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
@@ -343,7 +380,8 @@
    "source": "Hugging Face",
    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "published_at": "2026-12-10T09:18:08.000Z"
+   "published_at": "2026-12-10T09:18:08.000Z",
+   "title_zh": "QVAC TranscribePsy2：从手机到 GPU 的更精准多语言语音识别"
   },
   {
    "id": "41618b0d287ab6ae2c6b3e578df7e8e084af5d1e",
@@ -352,7 +390,8 @@
    "source": "Hacker News",
    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "published_at": "2026-12-10T08:34:00.000Z"
+   "published_at": "2026-12-10T08:34:00.000Z",
+   "title_zh": "借助 Claude 逐步排障，花 7 美元救回六个变砖的 Google WiFi"
   },
   {
    "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
@@ -361,7 +400,8 @@
    "source": "OpenAI",
    "title": "Reconstructing molecular structures with AI",
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "published_at": "2026-12-10T08:00:00.000Z"
+   "published_at": "2026-12-10T08:00:00.000Z",
+   "title_zh": "OpenAI：用 AI 重建分子结构"
   },
   {
    "id": "746a89b597eb5e1551b0ee3072bef3c488515f75",
