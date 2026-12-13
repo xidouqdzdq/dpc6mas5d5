@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-12T22:21:15.838Z",
+ "updated_at": "2026-12-13T13:33:38.173Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 41,
+ "count": 44,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -67,6 +67,14 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "838f173754f37c1bb7a2396cd5cb8bef77cef40e",
+   "title": "据报道 OpenAI 收入增速大幅放缓",
+   "source": "Hacker News",
+   "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "published_at": "2026-12-12T21:00:02.000Z",
+   "score": 6
   },
   {
    "id": "34019ad7991090f08b79ae9364d358d35b8f614d",
@@ -253,6 +261,14 @@
    "score": 4
   },
   {
+   "id": "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77",
+   "title": "Ask HN：Anthropic 为什么不推出软件工厂？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50859956",
+   "published_at": "2026-12-11T22:04:24.000Z",
+   "score": 3
+  },
+  {
    "id": "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9",
    "title": "Ask HN：有哪些学习 AI 的技术书籍推荐？",
    "source": "Hacker News",
@@ -323,6 +339,14 @@
    "source_url": "https://openai.com/policies/au-privacy-information",
    "published_at": "2026-12-10T12:00:00.000Z",
    "score": 1
+  },
+  {
+   "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",
+   "title": "OpenAI 声称证明了 Schanuel 猜想（PDF）",
+   "source": "Hacker News",
+   "source_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "published_at": "2026-12-12T21:35:37.000Z",
+   "score": 0
   },
   {
    "id": "cb467c2709b1a23273114e200cd6e2c086414a86",

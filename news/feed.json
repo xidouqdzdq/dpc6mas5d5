@@ -1,8 +1,28 @@
 {
- "generated_at": "2026-12-12T22:21:15.838Z",
+ "generated_at": "2026-12-13T13:33:38.173Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "published_at": "2026-12-12T21:35:37.000Z",
+   "title_zh": "OpenAI 声称证明了 Schanuel 猜想（PDF）"
+  },
+  {
+   "id": "838f173754f37c1bb7a2396cd5cb8bef77cef40e",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "published_at": "2026-12-12T21:00:02.000Z",
+   "title_zh": "据报道 OpenAI 收入增速大幅放缓"
+  },
   {
    "id": "d59d804c32f9a5133efccae54e12b6fc0fb97b96",
    "site_id": "hn",
@@ -12,6 +32,16 @@
    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "published_at": "2026-12-12T06:09:21.000Z",
    "title_zh": "搜索走私：AI 操纵自己的研究过程以证明既定观点"
+  },
+  {
+   "id": "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "url": "https://news.ycombinator.com/item?id=50859956",
+   "published_at": "2026-12-11T22:04:24.000Z",
+   "title_zh": "Ask HN：Anthropic 为什么不推出软件工厂？"
   },
   {
    "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
@@ -988,51 +1018,6 @@
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "published_at": "2026-12-06T13:36:11.000Z"
-  },
-  {
-   "id": "58b91e16b6757d5801ad454267e7e90986b541db",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "published_at": "2026-12-06T02:30:00.000Z"
-  },
-  {
-   "id": "875ef9741d194e5dd4675c1c51b244b673fa5f14",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-   "published_at": "2026-12-06T00:55:53.000Z"
-  },
-  {
-   "id": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "The bitter lesson for agent memory",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "published_at": "2026-12-06T00:06:28.000Z"
-  },
-  {
-   "id": "65c3db178116edf0b681387f3e1182974065c7a1",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-   "url": "https://ghollbeck.github.io/claude-coke-blog/",
-   "published_at": "2026-12-06T00:06:27.000Z"
-  },
-  {
-   "id": "4067f4c7924d40bf7317e2786a5e140c91eb1673",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "I gave Claude a $100 drone and some instructions",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
-   "published_at": "2026-12-05T23:13:03.000Z"
   }
  ]
 }
