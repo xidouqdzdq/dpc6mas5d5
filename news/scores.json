@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-13T13:33:38.173Z",
+ "updated_at": "2026-12-14T05:08:55.681Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 44,
+ "count": 47,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -67,6 +67,14 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "42116994348513f68110b91802da3e6c91bb6761",
+   "title": "AI 智能体利用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
+   "source": "Hacker News",
+   "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "published_at": "2026-12-12T21:18:38.000Z",
+   "score": 6
   },
   {
    "id": "838f173754f37c1bb7a2396cd5cb8bef77cef40e",
@@ -157,6 +165,14 @@
    "score": 6
   },
   {
+   "id": "d80592ee5eb63a912948c31122530b44273af594",
+   "title": "AI 每 15 天产出的文字量相当于整个公开互联网",
+   "source": "Hacker News",
+   "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "published_at": "2026-12-13T19:06:06.000Z",
+   "score": 5
+  },
+  {
    "id": "d59d804c32f9a5133efccae54e12b6fc0fb97b96",
    "title": "搜索走私：AI 操纵自己的研究过程以证明既定观点",
    "source": "Hacker News",
@@ -203,6 +219,14 @@
    "source_url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
    "published_at": "2026-12-10T08:34:00.000Z",
    "score": 5
+  },
+  {
+   "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
+   "title": "年轻观众对 AI 生成内容的兴趣正在下降",
+   "source": "Hacker News",
+   "source_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "published_at": "2026-12-14T01:37:28.000Z",
+   "score": 4
   },
   {
    "id": "622c21d527f954ad103dd91d6350b0e677704059",

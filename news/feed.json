@@ -1,8 +1,28 @@
 {
- "generated_at": "2026-12-13T13:33:38.173Z",
+ "generated_at": "2026-12-14T05:08:55.681Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "published_at": "2026-12-14T01:37:28.000Z",
+   "title_zh": "年轻观众对 AI 生成内容的兴趣正在下降"
+  },
+  {
+   "id": "d80592ee5eb63a912948c31122530b44273af594",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "published_at": "2026-12-13T19:06:06.000Z",
+   "title_zh": "AI 每 15 天产出的文字量相当于整个公开互联网"
+  },
   {
    "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",
    "site_id": "hn",
@@ -12,6 +32,16 @@
    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
    "published_at": "2026-12-12T21:35:37.000Z",
    "title_zh": "OpenAI 声称证明了 Schanuel 猜想（PDF）"
+  },
+  {
+   "id": "42116994348513f68110b91802da3e6c91bb6761",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "published_at": "2026-12-12T21:18:38.000Z",
+   "title_zh": "AI 智能体利用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密"
   },
   {
    "id": "838f173754f37c1bb7a2396cd5cb8bef77cef40e",
@@ -937,87 +967,6 @@
    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
    "published_at": "2026-12-07T07:08:03.000Z"
-  },
-  {
-   "id": "68ad145706fc1afd23327403a6f56ac34966f7b4",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-   "published_at": "2026-12-07T03:10:45.000Z"
-  },
-  {
-   "id": "764a76d55de7e7318643d2e6d3f6e3fb34b9efda",
-   "site_id": "hf-inclusionai",
-   "site_name": "蚂蚁百灵",
-   "source": "蚂蚁百灵",
-   "title": "蚂蚁百灵 在 Hugging Face 开源 Ling-3.2-flash",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
-   "published_at": "2026-12-07T02:55:30.000Z"
-  },
-  {
-   "id": "40bcf391c440e771379a473000aa00c65b8a0037",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Harness Adapters for All, Now!",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "published_at": "2026-12-07T00:00:00.000Z"
-  },
-  {
-   "id": "2603d008b7aeb304ed9a0f5617a2f17276875168",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "StudyBolt – Every AI study tool combined into one platform",
-   "url": "https://studybolt.ai/",
-   "published_at": "2026-12-06T20:59:31.000Z"
-  },
-  {
-   "id": "2fd1b547f226cc833adb15c1ca7a127670cce7b6",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "published_at": "2026-12-06T20:29:13.000Z"
-  },
-  {
-   "id": "9365393c5cb822b2396b0d08bd9b01a663cc693e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "published_at": "2026-12-06T20:21:36.000Z"
-  },
-  {
-   "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Learnings from running an LLM honeypot network",
-   "url": "https://vectoral.com/blog/llm-honeypot-network",
-   "published_at": "2026-12-06T20:02:17.000Z"
-  },
-  {
-   "id": "c0a99f31e4d22055a3ccd15b4001e61446c42e80",
-   "site_id": "gh-vllm",
-   "site_name": "vLLM",
-   "source": "vLLM",
-   "title": "vLLM v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
-   "published_at": "2026-12-06T19:43:58.000Z"
-  },
-  {
-   "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "LLM UI smells and how to avoid them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "published_at": "2026-12-06T13:36:11.000Z"
   }
  ]
 }
