@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-14T05:08:55.681Z",
+ "updated_at": "2026-12-15T01:59:03.745Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 47,
+ "count": 65,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -13,12 +13,28 @@
    "score": 9
   },
   {
+   "id": "9da93871f8470b047b745c8690d0f53ab41f9fb3",
+   "title": "DeepSeek-V4.1-Flash-1214：更自主，更省力",
+   "source": "DeepSeek",
+   "source_url": "https://api-docs.deepseek.com/news/news261214/",
+   "published_at": "2026-12-13T16:00:00.000Z",
+   "score": 8
+  },
+  {
    "id": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
    "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 达 61.1%，解码速度提升 2.1 倍",
    "source": "Hacker News",
    "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "score": 8
+  },
+  {
+   "id": "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5",
+   "title": "AI Hulud：针对 AI 智能体的恶意攻击活动正在扩散",
+   "source": "Hacker News",
+   "source_url": "https://www.air.security/blog-posts/ai-hulud",
+   "published_at": "2026-12-13T18:47:49.000Z",
+   "score": 7
   },
   {
    "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
@@ -67,6 +83,14 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
+   "title": "在超级智能时代保持人类的理解力",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/preserving-human-understanding",
+   "published_at": "2026-12-14T12:00:00.000Z",
+   "score": 6
   },
   {
    "id": "42116994348513f68110b91802da3e6c91bb6761",
@@ -165,6 +189,38 @@
    "score": 6
   },
   {
+   "id": "91f25bb73689731ae68b78e6a384a7b30eb3dd66",
+   "title": "程序化推理：将请求编译为可自我验证的程序",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "published_at": "2026-12-14T21:49:44.000Z",
+   "score": 5
+  },
+  {
+   "id": "b9456b2e0643cb410d51e0ddc2394d2f9e582380",
+   "title": "Gemini Agent",
+   "source": "Hacker News",
+   "source_url": "https://gemini.google/overview/agent/",
+   "published_at": "2026-12-14T17:12:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "ef287b396fa4ea50971d5ff430b03edb270b9048",
+   "title": "AI 模型持续进步，企业应该投资什么？",
+   "source": "NVIDIA",
+   "source_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "published_at": "2026-12-14T17:00:57.000Z",
+   "score": 5
+  },
+  {
+   "id": "1f8e1fd86fa05393b83822e65b8d3f4ee1a303ba",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "source": "Hacker News",
+   "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "published_at": "2026-12-14T12:40:17.000Z",
+   "score": 5
+  },
+  {
    "id": "d80592ee5eb63a912948c31122530b44273af594",
    "title": "AI 每 15 天产出的文字量相当于整个公开互联网",
    "source": "Hacker News",
@@ -221,11 +277,51 @@
    "score": 5
   },
   {
+   "id": "94e0efa5129c43174105fce9414178f298937e3f",
+   "title": "ComfyUI v0.49.0 发布",
+   "source": "ComfyUI",
+   "source_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+   "published_at": "2026-12-15T01:20:26.000Z",
+   "score": 4
+  },
+  {
+   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+   "title": "认识 Skydive",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/meet-skydive",
+   "published_at": "2026-12-14T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+   "title": "保险是答案吗？",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/is-insurance-the-answer",
+   "published_at": "2026-12-14T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "7ca84078edc630a695a17dd6c19aa78295fc135b",
+   "title": "DeepSeek v4.1 Flash 1214 使用一小时后的体验",
+   "source": "Hacker News",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "published_at": "2026-12-14T13:59:18.000Z",
+   "score": 4
+  },
+  {
    "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
    "title": "年轻观众对 AI 生成内容的兴趣正在下降",
    "source": "Hacker News",
    "source_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
    "published_at": "2026-12-14T01:37:28.000Z",
+   "score": 4
+  },
+  {
+   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+   "title": "MIXI 各团队如何用 Codex 构建软件",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
    "score": 4
   },
   {
@@ -285,6 +381,38 @@
    "score": 4
   },
   {
+   "id": "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf",
+   "title": "Ollama v0.40.23 发布",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "published_at": "2026-12-14T20:48:44.000Z",
+   "score": 3
+  },
+  {
+   "id": "b0864f3f41107ac0bdcb75d5e7ebf0fe63d00446",
+   "title": "Ask HN：你如何应对 AI 焦虑？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50890747",
+   "published_at": "2026-12-14T14:50:12.000Z",
+   "score": 3
+  },
+  {
+   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+   "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
+   "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "score": 3
+  },
+  {
    "id": "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77",
    "title": "Ask HN：Anthropic 为什么不推出软件工厂？",
    "source": "Hacker News",
@@ -333,6 +461,14 @@
    "score": 3
   },
   {
+   "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+   "title": "OpenAI 与 NORAD 合作为“NORAD 追踪圣诞老人”增添节日氛围",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published_at": "2026-12-14T20:00:00.000Z",
+   "score": 2
+  },
+  {
    "id": "3f30a6934e72246fff1861082b2a66f2890000ac",
    "title": "Google 与农业局合作支持美国农民",
    "source": "Google AI",
@@ -363,6 +499,14 @@
    "source_url": "https://openai.com/policies/au-privacy-information",
    "published_at": "2026-12-10T12:00:00.000Z",
    "score": 1
+  },
+  {
+   "id": "25173f5158b6504e1bb7e08d72e4e1b5acea8bc7",
+   "title": "橙剂与越战老兵骨髓增生异常综合征发病率升高相关",
+   "source": "Hacker News",
+   "source_url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+   "published_at": "2026-12-14T16:45:03.000Z",
+   "score": 0
   },
   {
    "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",

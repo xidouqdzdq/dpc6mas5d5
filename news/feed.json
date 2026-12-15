@@ -1,8 +1,138 @@
 {
- "generated_at": "2026-12-14T05:08:55.681Z",
+ "generated_at": "2026-12-15T01:59:03.745Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "94e0efa5129c43174105fce9414178f298937e3f",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.49.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+   "published_at": "2026-12-15T01:20:26.000Z",
+   "title_zh": "ComfyUI v0.49.0 发布"
+  },
+  {
+   "id": "91f25bb73689731ae68b78e6a384a7b30eb3dd66",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "published_at": "2026-12-14T21:49:44.000Z",
+   "title_zh": "程序化推理：将请求编译为可自我验证的程序"
+  },
+  {
+   "id": "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "published_at": "2026-12-14T20:48:44.000Z",
+   "title_zh": "Ollama v0.40.23 发布"
+  },
+  {
+   "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published_at": "2026-12-14T20:00:00.000Z",
+   "title_zh": "OpenAI 与 NORAD 合作为“NORAD 追踪圣诞老人”增添节日氛围"
+  },
+  {
+   "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published_at": "2026-12-14T18:00:00.000Z",
+   "title_zh": "认识 Skydive"
+  },
+  {
+   "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published_at": "2026-12-14T18:00:00.000Z",
+   "title_zh": "保险是答案吗？"
+  },
+  {
+   "id": "b9456b2e0643cb410d51e0ddc2394d2f9e582380",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "published_at": "2026-12-14T17:12:31.000Z",
+   "title_zh": "Gemini Agent"
+  },
+  {
+   "id": "ef287b396fa4ea50971d5ff430b03edb270b9048",
+   "site_id": "nvidia",
+   "site_name": "NVIDIA",
+   "source": "NVIDIA",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "published_at": "2026-12-14T17:00:57.000Z",
+   "title_zh": "AI 模型持续进步，企业应该投资什么？"
+  },
+  {
+   "id": "25173f5158b6504e1bb7e08d72e4e1b5acea8bc7",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+   "published_at": "2026-12-14T16:45:03.000Z",
+   "title_zh": "橙剂与越战老兵骨髓增生异常综合征发病率升高相关"
+  },
+  {
+   "id": "b0864f3f41107ac0bdcb75d5e7ebf0fe63d00446",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "published_at": "2026-12-14T14:50:12.000Z",
+   "title_zh": "Ask HN：你如何应对 AI 焦虑？"
+  },
+  {
+   "id": "7ca84078edc630a695a17dd6c19aa78295fc135b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "published_at": "2026-12-14T13:59:18.000Z",
+   "title_zh": "DeepSeek v4.1 Flash 1214 使用一小时后的体验"
+  },
+  {
+   "id": "1f8e1fd86fa05393b83822e65b8d3f4ee1a303ba",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "published_at": "2026-12-14T12:40:17.000Z",
+   "title_zh": "DeepSeek-v4.1-Flash-1214"
+  },
+  {
+   "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "published_at": "2026-12-14T12:00:00.000Z",
+   "title_zh": "在超级智能时代保持人类的理解力"
+  },
   {
    "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
    "site_id": "hn",
@@ -14,6 +144,36 @@
    "title_zh": "年轻观众对 AI 生成内容的兴趣正在下降"
   },
   {
+   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
+  },
+  {
+   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
+  },
+  {
+   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
+  },
+  {
    "id": "d80592ee5eb63a912948c31122530b44273af594",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -22,6 +182,26 @@
    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
    "published_at": "2026-12-13T19:06:06.000Z",
    "title_zh": "AI 每 15 天产出的文字量相当于整个公开互联网"
+  },
+  {
+   "id": "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "published_at": "2026-12-13T18:47:49.000Z",
+   "title_zh": "AI Hulud：针对 AI 智能体的恶意攻击活动正在扩散"
+  },
+  {
+   "id": "9da93871f8470b047b745c8690d0f53ab41f9fb3",
+   "site_id": "deepseek",
+   "site_name": "DeepSeek",
+   "source": "DeepSeek",
+   "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+   "url": "https://api-docs.deepseek.com/news/news261214/",
+   "published_at": "2026-12-13T16:00:00.000Z",
+   "title_zh": "DeepSeek-V4.1-Flash-1214：更自主，更省力"
   },
   {
    "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",
@@ -52,6 +232,15 @@
    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
    "published_at": "2026-12-12T21:00:02.000Z",
    "title_zh": "据报道 OpenAI 收入增速大幅放缓"
+  },
+  {
+   "id": "6dd2adaed7878f54f141b68e1c1a85a1ce2c88cc",
+   "site_id": "hf-deepseek-ai",
+   "site_name": "DeepSeek",
+   "source": "DeepSeek",
+   "title": "DeepSeek 在 Hugging Face 开源 DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "published_at": "2026-12-12T15:40:56.000Z"
   },
   {
    "id": "d59d804c32f9a5133efccae54e12b6fc0fb97b96",
@@ -600,15 +789,6 @@
    "published_at": "2026-12-09T17:06:21.000Z"
   },
   {
-   "id": "ea9365aaf40a5383d5aa430ca30bbab0f1cc76fd",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "published_at": "2026-12-09T17:04:49.000Z"
-  },
-  {
    "id": "3c6f4e39276214598670023f272fd3fd12580deb",
    "site_id": "google-ai",
    "site_name": "Google AI",
@@ -868,105 +1048,6 @@
    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
    "url": "https://zhoujingyu.com/nedo/",
    "published_at": "2026-12-08T02:03:23.000Z"
-  },
-  {
-   "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Post-quantum SSH on the Hub",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "published_at": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "id": "9dc88386aad08e78cddb31caddd6c65cdefbd1b7",
-   "site_id": "nvidia",
-   "site_name": "NVIDIA",
-   "source": "NVIDIA",
-   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-   "published_at": "2026-12-07T23:05:46.000Z"
-  },
-  {
-   "id": "f54128ca3bfc8923c88c4f43d568af9b1176c033",
-   "site_id": "nvidia",
-   "site_name": "NVIDIA",
-   "source": "NVIDIA",
-   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "published_at": "2026-12-07T22:09:17.000Z"
-  },
-  {
-   "id": "ed97c15c8e3665e2f2fad99176ae8549eb4b5b82",
-   "site_id": "gh-comfyui",
-   "site_name": "ComfyUI",
-   "source": "ComfyUI",
-   "title": "ComfyUI v0.47.4",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
-   "published_at": "2026-12-07T21:26:18.000Z"
-  },
-  {
-   "id": "eae7c6ad72be40aac81c246a7dc30fd4341625fa",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-   "published_at": "2026-12-07T18:47:02.000Z"
-  },
-  {
-   "id": "be4a6b22ba43fe0bd60573a7064cdffd039e5eb1",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "published_at": "2026-12-07T18:00:00.000Z"
-  },
-  {
-   "id": "7c1f74b90239383cc98ae7169d173f8735fe078a",
-   "site_id": "gh-transformers",
-   "site_name": "Transformers",
-   "source": "Transformers",
-   "title": "Transformers Release v5.27.0",
-   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
-   "published_at": "2026-12-07T17:05:26.000Z"
-  },
-  {
-   "id": "d4327896f5ce6dfe63b490a963d5a638ac205f50",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "published_at": "2026-12-07T15:39:06.000Z"
-  },
-  {
-   "id": "0737a96613e3683c027259c5ffcc303d8216c467",
-   "site_id": "hf-tencent",
-   "site_name": "腾讯",
-   "source": "腾讯",
-   "title": "腾讯 在 Hugging Face 开源 WeMM-Embedding-Omni-35B-A3B 等 5 个尺寸",
-   "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
-   "published_at": "2026-12-07T10:41:50.000Z"
-  },
-  {
-   "id": "a835fb6cc8a61ab62576224bd7ab0de39ece6341",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-   "published_at": "2026-12-07T08:28:33.000Z"
-  },
-  {
-   "id": "c23e5b105743bf0c242dad45be6de8ab3a2f8e8f",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "published_at": "2026-12-07T07:08:03.000Z"
   }
  ]
 }

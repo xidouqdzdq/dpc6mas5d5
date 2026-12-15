@@ -46,7 +46,25 @@
   "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77": 3,
   "1a4e79a5012fd16299b10883fc68e44839ddcf50": 4,
   "d80592ee5eb63a912948c31122530b44273af594": 5,
-  "42116994348513f68110b91802da3e6c91bb6761": 6
+  "42116994348513f68110b91802da3e6c91bb6761": 6,
+  "94e0efa5129c43174105fce9414178f298937e3f": 4,
+  "91f25bb73689731ae68b78e6a384a7b30eb3dd66": 5,
+  "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf": 3,
+  "596894ac2d3e333ef035786dd430fd736d57ebfb": 2,
+  "250fe17bbcbb989ed0b513c933f44b8e52a7300b": 4,
+  "6b47347d51fbf3ad472c84c598172ed4b27c073a": 4,
+  "b9456b2e0643cb410d51e0ddc2394d2f9e582380": 5,
+  "ef287b396fa4ea50971d5ff430b03edb270b9048": 5,
+  "25173f5158b6504e1bb7e08d72e4e1b5acea8bc7": 0,
+  "b0864f3f41107ac0bdcb75d5e7ebf0fe63d00446": 3,
+  "7ca84078edc630a695a17dd6c19aa78295fc135b": 4,
+  "1f8e1fd86fa05393b83822e65b8d3f4ee1a303ba": 5,
+  "763f7b94f11864e5572fdacbde3f9ebc600470e7": 6,
+  "b14c2b6f4293d599347b49d5a14092e98c6f1391": 4,
+  "9c6dcac455d4dd972decd9fff81aae64ddf37de6": 3,
+  "e7d1442e165695bf50ff8ef68f5b51a99841d7bc": 3,
+  "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5": 7,
+  "9da93871f8470b047b745c8690d0f53ab41f9fb3": 8
  },
  "zh": {
   "8176e92ea46f9b60f10b884c47055de60e12b484": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
@@ -95,7 +113,25 @@
   "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77": "Ask HN：Anthropic 为什么不推出软件工厂？",
   "1a4e79a5012fd16299b10883fc68e44839ddcf50": "年轻观众对 AI 生成内容的兴趣正在下降",
   "d80592ee5eb63a912948c31122530b44273af594": "AI 每 15 天产出的文字量相当于整个公开互联网",
-  "42116994348513f68110b91802da3e6c91bb6761": "AI 智能体利用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密"
+  "42116994348513f68110b91802da3e6c91bb6761": "AI 智能体利用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
+  "94e0efa5129c43174105fce9414178f298937e3f": "ComfyUI v0.49.0 发布",
+  "91f25bb73689731ae68b78e6a384a7b30eb3dd66": "程序化推理：将请求编译为可自我验证的程序",
+  "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf": "Ollama v0.40.23 发布",
+  "596894ac2d3e333ef035786dd430fd736d57ebfb": "OpenAI 与 NORAD 合作为“NORAD 追踪圣诞老人”增添节日氛围",
+  "250fe17bbcbb989ed0b513c933f44b8e52a7300b": "认识 Skydive",
+  "6b47347d51fbf3ad472c84c598172ed4b27c073a": "保险是答案吗？",
+  "b9456b2e0643cb410d51e0ddc2394d2f9e582380": "Gemini Agent",
+  "ef287b396fa4ea50971d5ff430b03edb270b9048": "AI 模型持续进步，企业应该投资什么？",
+  "25173f5158b6504e1bb7e08d72e4e1b5acea8bc7": "橙剂与越战老兵骨髓增生异常综合征发病率升高相关",
+  "b0864f3f41107ac0bdcb75d5e7ebf0fe63d00446": "Ask HN：你如何应对 AI 焦虑？",
+  "7ca84078edc630a695a17dd6c19aa78295fc135b": "DeepSeek v4.1 Flash 1214 使用一小时后的体验",
+  "1f8e1fd86fa05393b83822e65b8d3f4ee1a303ba": "DeepSeek-v4.1-Flash-1214",
+  "763f7b94f11864e5572fdacbde3f9ebc600470e7": "在超级智能时代保持人类的理解力",
+  "b14c2b6f4293d599347b49d5a14092e98c6f1391": "MIXI 各团队如何用 Codex 构建软件",
+  "9c6dcac455d4dd972decd9fff81aae64ddf37de6": "CodeRabbit 的设计师用 Codex 把想法变成软件",
+  "e7d1442e165695bf50ff8ef68f5b51a99841d7bc": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
+  "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5": "AI Hulud：针对 AI 智能体的恶意攻击活动正在扩散",
+  "9da93871f8470b047b745c8690d0f53ab41f9fb3": "DeepSeek-V4.1-Flash-1214：更自主，更省力"
  },
  "items": {
   "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
@@ -111,6 +147,13 @@
    "source": "Hacker News",
    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "time": "2026-12-10T19:39:30.000Z"
+  },
+  "9da93871f8470b047b745c8690d0f53ab41f9fb3": {
+   "title": "DeepSeek发布V4.1-Flash-1214：强化智能体能力，缩短任务耗时",
+   "summary": "DeepSeek于2026年12月14日发布DeepSeek-V4.1-Flash-1214，已在网页端、App和API上线，API调用方式保持不变。新版本通过并行工具调用，在输出长度相近的情况下大幅缩短端到端任务时间，并在编程（DeepSWE v1.1）和长程任务（Terminal-Bench 4.1）上改善了性能与耗时的帕累托前沿。官方称其综合性能可与体量数倍于它的开源模型相当，但与领先的闭源模型仍有差距。模型在长程电脑操作、基于视频重建3D场景等方面有提升，并针对自身训练所需的内核开发和框架设计能力，构建了Internal-RSI-Infra-Bench和Internal-Ascend-Kernel-Bench两项内部基准；模型已在Hugging Face和ModelScope开源。",
+   "source": "DeepSeek",
+   "url": "https://api-docs.deepseek.com/news/news261214/",
+   "time": "2026-12-13T16:00:00.000Z"
   }
  }
 }
