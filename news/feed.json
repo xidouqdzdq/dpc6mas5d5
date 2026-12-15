@@ -1,8 +1,198 @@
 {
- "generated_at": "2026-12-15T01:59:03.745Z",
+ "generated_at": "2026-12-15T21:47:07.213Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "c89a305ded372f40f11ed5636bfd0700e65293e9",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published_at": "2026-12-15T18:01:30.000Z",
+   "title_zh": "Lyria 4：音乐生成迈向协同创作"
+  },
+  {
+   "id": "0eed3d618a97cbf63b27744b391364af30148f05",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published_at": "2026-12-15T18:00:53.000Z",
+   "title_zh": "NVIDIA 与 Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入 LLM"
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "title_zh": "判断力泡沫"
+  },
+  {
+   "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "title_zh": "动态怪异机器编程"
+  },
+  {
+   "id": "cfa097ca476c487407429c81070827cd3e256aa9",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "title_zh": "Google Flow 推出更实用的创意智能体"
+  },
+  {
+   "id": "c082269cff0e940cdf04a691b69ad06cc26aeb9b",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published_at": "2026-12-15T17:53:30.000Z",
+   "title_zh": "Gemini 4 如何帮助科学家加速研究"
+  },
+  {
+   "id": "4655025a191864706d314a965b9610e9aa1a8ff1",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "published_at": "2026-12-15T17:30:00.000Z",
+   "title_zh": "Gemini 4 如何帮助科学家加速研究（重复报道）"
+  },
+  {
+   "id": "cb6abc3bd12f0986699f5ce1095bb522ae6c0643",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_at": "2026-12-15T16:30:49.000Z",
+   "title_zh": "ChatGPT：聊天、工作与 Codex 现共享用量上限"
+  },
+  {
+   "id": "c469347ed2343b2aa7b2d739f7bb672ae7717924",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "published_at": "2026-12-15T16:19:24.000Z",
+   "title_zh": "Anthropic 与 OpenAI SDK 使我的 Go 二进制文件增大 75 MB"
+  },
+  {
+   "id": "ba2aeecae33d96a721b36a98e20bd36c1f3a907b",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published_at": "2026-12-15T15:47:52.000Z",
+   "title_zh": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中习得"
+  },
+  {
+   "id": "7b1a45eb0a6a905caa8a82d4c71390602156f15f",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "published_at": "2026-12-15T15:13:08.000Z",
+   "title_zh": "构建稳健且适配领域的表格基础模型"
+  },
+  {
+   "id": "a4534d543522bc17d4daa97d9dff1cd4ce141459",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published_at": "2026-12-15T15:00:00.000Z",
+   "title_zh": "新数据揭示科学家如何真正使用 AI"
+  },
+  {
+   "id": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "published_at": "2026-12-15T14:53:47.000Z",
+   "title_zh": "LLM 时代的 Go 项目贡献"
+  },
+  {
+   "id": "77ed80f7ef22c5724912f0118c88f06e8e084492",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "published_at": "2026-12-15T14:00:00.000Z",
+   "title_zh": "从 6000 万次 AI 交互中得到的 3 点启示"
+  },
+  {
+   "id": "b998739adf02806ac2449f65d3e61013f36ff7e1",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published_at": "2026-12-15T08:00:00.000Z",
+   "title_zh": "Meesho 如何让 AI 审批低风险拉取请求"
+  },
+  {
+   "id": "13e5af9b8da85f00ad59f01102fc45e168cd619f",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "vLLM v0.36.0rc0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+   "published_at": "2026-12-15T07:03:10.000Z",
+   "title_zh": "vLLM v0.36.0rc0 发布"
+  },
+  {
+   "id": "6276ecf02783ca15b81a14020947d0dc3b700445",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published_at": "2026-12-15T06:00:00.000Z",
+   "title_zh": "AI 使用加速，企业之间的差距也在拉大"
+  },
+  {
+   "id": "b48bef14e03939dd70859dd5a811b20f3fa8a021",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.49.1",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
+   "published_at": "2026-12-15T02:51:13.000Z",
+   "title_zh": "ComfyUI v0.49.1 发布"
+  },
+  {
+   "id": "2d99a31436496cdd34153f964c61a9ed32c188d6",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "published_at": "2026-12-15T01:24:02.000Z",
+   "title_zh": "巴西 Nubank 将为 AI 智能体提供 MCP 服务器"
+  },
   {
    "id": "94e0efa5129c43174105fce9414178f298937e3f",
    "site_id": "gh-comfyui",
@@ -14,14 +204,44 @@
    "title_zh": "ComfyUI v0.49.0 发布"
   },
   {
-   "id": "91f25bb73689731ae68b78e6a384a7b30eb3dd66",
+   "id": "ae819e39d3f5f3a21ef49f4275285a065b005162",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published_at": "2026-12-15T00:41:50.000Z",
+   "title_zh": "GPT-6.3 Astra 在视频创作和 3D 建模上表现出色"
+  },
+  {
+   "id": "1135b00329c4d01f73cc23043ff3c731882a760e",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "published_at": "2026-12-15T00:05:28.000Z",
+   "title_zh": "Alpöge–Anonymous–Claude Lean 证明的验证"
+  },
+  {
+   "id": "1c1029e3ac6adc66ec516994c85efffd15dd1c2d",
    "site_id": "huggingface",
    "site_name": "Hugging Face",
    "source": "Hugging Face",
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "published_at": "2026-12-14T21:49:44.000Z",
-   "title_zh": "程序化推理：将请求编译为可自我验证的程序"
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "title_zh": "Diffusers.js 发布：在浏览器中本地生成图像、视频和音乐"
+  },
+  {
+   "id": "a914997cff1f97cb39f4b4609f871caffb8ca9cc",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "title_zh": "Phonon 再缩小：开源三个 12 MB 至 22 MB 的文本转语音模型"
   },
   {
    "id": "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf",
@@ -94,6 +314,16 @@
    "title_zh": "橙剂与越战老兵骨髓增生异常综合征发病率升高相关"
   },
   {
+   "id": "4718acfa4fcf648a2604dc4fa99f4ffa4a258c71",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "LLM Memory Calculator",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "published_at": "2026-12-14T16:01:18.000Z",
+   "title_zh": "LLM 内存计算器"
+  },
+  {
    "id": "b0864f3f41107ac0bdcb75d5e7ebf0fe63d00446",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -134,6 +364,26 @@
    "title_zh": "在超级智能时代保持人类的理解力"
   },
   {
+   "id": "2edd0743e94befa6e858514e0004d3fdda6161c5",
+   "site_id": "hf-tencent",
+   "site_name": "腾讯",
+   "source": "腾讯",
+   "title": "腾讯 在 Hugging Face 开源 LIVoice-Simul-4B",
+   "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+   "published_at": "2026-12-14T11:42:36.000Z",
+   "title_zh": "腾讯在 Hugging Face 开源 LIVoice-Simul-4B"
+  },
+  {
+   "id": "7034b28fb1e1939b176933821ba1d47c5168becb",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "How AI is impacting Math 55 at Harvard",
+   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "published_at": "2026-12-14T06:52:28.000Z",
+   "title_zh": "AI 如何影响哈佛 Math 55 课程"
+  },
+  {
    "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -144,14 +394,14 @@
    "title_zh": "年轻观众对 AI 生成内容的兴趣正在下降"
   },
   {
-   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
    "site_id": "openai",
    "site_name": "OpenAI",
    "source": "OpenAI",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
+   "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
   },
   {
    "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
@@ -164,14 +414,14 @@
    "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
   },
   {
-   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
+   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
    "site_id": "openai",
    "site_name": "OpenAI",
    "source": "OpenAI",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
+   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
   },
   {
    "id": "d80592ee5eb63a912948c31122530b44273af594",
@@ -251,6 +501,15 @@
    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "published_at": "2026-12-12T06:09:21.000Z",
    "title_zh": "搜索走私：AI 操纵自己的研究过程以证明既定观点"
+  },
+  {
+   "id": "02690a331a4ecd6b381813ee871478e873518941",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+   "url": "https://eraofai.org/",
+   "published_at": "2026-12-12T01:34:36.000Z"
   },
   {
    "id": "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77",
@@ -461,16 +720,6 @@
    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "title_zh": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 达 61.1%，解码速度提升 2.1 倍"
-  },
-  {
-   "id": "d144f5d457deb607ddcac7126d02117215e1c597",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "published_at": "2026-12-10T19:15:09.000Z",
-   "title_zh": "Nemotron 模型背后的开放数据"
   },
   {
    "id": "cb467c2709b1a23273114e200cd6e2c086414a86",
@@ -886,168 +1135,6 @@
    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
    "url": "https://huggingface.co/blog/recall-eval",
    "published_at": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "id": "c4d12c020c937e9fabf6b1e98d2ead4e0d290768",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "published_at": "2026-12-08T19:57:30.000Z"
-  },
-  {
-   "id": "9742d88d6c3c6046b704cea5e89f9443e7bd7c0e",
-   "site_id": "gh-comfyui",
-   "site_name": "ComfyUI",
-   "source": "ComfyUI",
-   "title": "ComfyUI v0.47.5",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
-   "published_at": "2026-12-08T18:29:54.000Z"
-  },
-  {
-   "id": "ae6e10d0938716260e11bf39f160c7d528ae91b5",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "published_at": "2026-12-08T18:09:27.000Z"
-  },
-  {
-   "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "published_at": "2026-12-08T18:00:00.000Z"
-  },
-  {
-   "id": "0d5f0719e6b2f83bde9f12d6f93c2a22f97bd200",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Copilot Fusion",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "published_at": "2026-12-08T17:50:55.000Z"
-  },
-  {
-   "id": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "State of AI, 2026",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "published_at": "2026-12-08T17:00:16.000Z"
-  },
-  {
-   "id": "6beea8712156a3d5030c8711625f33305fd8e84e",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "published_at": "2026-12-08T17:00:00.000Z"
-  },
-  {
-   "id": "2539737451c2a10ad5911a65fccd93a41ed940ca",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "published_at": "2026-12-08T17:00:00.000Z"
-  },
-  {
-   "id": "f86062a39cd2817bad7633fd47c30aec89be696f",
-   "site_id": "nvidia",
-   "site_name": "NVIDIA",
-   "source": "NVIDIA",
-   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "published_at": "2026-12-08T16:12:03.000Z"
-  },
-  {
-   "id": "d96c261218c3d0243d77034688d05d278edf241f",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic makes first payment in record £1.1B settlement",
-   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "published_at": "2026-12-08T15:34:23.000Z"
-  },
-  {
-   "id": "88d5387b9160d5d7158e6e94295d3da3e9fcfde3",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "published_at": "2026-12-08T14:48:53.000Z"
-  },
-  {
-   "id": "00e8920eed20fc3bd0947dfea87cd88f1d62aeae",
-   "site_id": "deepmind",
-   "site_name": "Google DeepMind",
-   "source": "Google DeepMind",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "published_at": "2026-12-08T14:20:38.000Z"
-  },
-  {
-   "id": "719fb748b2d4e567a47cc7115d0befa7c40b77fc",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Local LLM development is here?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "published_at": "2026-12-08T11:43:29.000Z"
-  },
-  {
-   "id": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
-   "site_id": "gh-vllm",
-   "site_name": "vLLM",
-   "source": "vLLM",
-   "title": "vLLM v0.35.0",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-   "published_at": "2026-12-08T11:07:57.000Z"
-  },
-  {
-   "id": "cc87b25e86111816cd4f4cad0d41e40cc327816a",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "published_at": "2026-12-08T08:00:00.000Z"
-  },
-  {
-   "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "published_at": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "893a5a6519c39ee70a96e27c24ab5ab560e0a724",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.22-rc1: openai: keep assistant text in responses with tool calls (#20182)",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
-   "published_at": "2026-12-08T04:56:11.000Z"
-  },
-  {
-   "id": "dfa41f0050025ccd37bff26378947da0b1884bd9",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-   "url": "https://zhoujingyu.com/nedo/",
-   "published_at": "2026-12-08T02:03:23.000Z"
   }
  ]
 }

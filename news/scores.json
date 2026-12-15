@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T01:59:03.745Z",
+ "updated_at": "2026-12-15T21:47:07.213Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 65,
+ "count": 89,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -11,6 +11,22 @@
    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "published_at": "2026-12-11T19:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "c89a305ded372f40f11ed5636bfd0700e65293e9",
+   "title": "Lyria 4：音乐生成迈向协同创作",
+   "source": "Google DeepMind",
+   "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published_at": "2026-12-15T18:01:30.000Z",
+   "score": 8
+  },
+  {
+   "id": "c082269cff0e940cdf04a691b69ad06cc26aeb9b",
+   "title": "Gemini 4 如何帮助科学家加速研究",
+   "source": "Google DeepMind",
+   "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published_at": "2026-12-15T17:53:30.000Z",
+   "score": 8
   },
   {
    "id": "9da93871f8470b047b745c8690d0f53ab41f9fb3",
@@ -27,6 +43,22 @@
    "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "score": 8
+  },
+  {
+   "id": "1135b00329c4d01f73cc23043ff3c731882a760e",
+   "title": "Alpöge–Anonymous–Claude Lean 证明的验证",
+   "source": "Hacker News",
+   "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "published_at": "2026-12-15T00:05:28.000Z",
+   "score": 7
+  },
+  {
+   "id": "1c1029e3ac6adc66ec516994c85efffd15dd1c2d",
+   "title": "Diffusers.js 发布：在浏览器中本地生成图像、视频和音乐",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/diffusersjs",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "score": 7
   },
   {
    "id": "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5",
@@ -83,6 +115,46 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "0eed3d618a97cbf63b27744b391364af30148f05",
+   "title": "NVIDIA 与 Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入 LLM",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published_at": "2026-12-15T18:00:53.000Z",
+   "score": 6
+  },
+  {
+   "id": "c469347ed2343b2aa7b2d739f7bb672ae7717924",
+   "title": "Anthropic 与 OpenAI SDK 使我的 Go 二进制文件增大 75 MB",
+   "source": "Hacker News",
+   "source_url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "published_at": "2026-12-15T16:19:24.000Z",
+   "score": 6
+  },
+  {
+   "id": "ba2aeecae33d96a721b36a98e20bd36c1f3a907b",
+   "title": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中习得",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published_at": "2026-12-15T15:47:52.000Z",
+   "score": 6
+  },
+  {
+   "id": "a4534d543522bc17d4daa97d9dff1cd4ce141459",
+   "title": "新数据揭示科学家如何真正使用 AI",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published_at": "2026-12-15T15:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "a914997cff1f97cb39f4b4609f871caffb8ca9cc",
+   "title": "Phonon 再缩小：开源三个 12 MB 至 22 MB 的文本转语音模型",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/phonon-small",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "score": 6
   },
   {
    "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
@@ -149,14 +221,6 @@
    "score": 6
   },
   {
-   "id": "d144f5d457deb607ddcac7126d02117215e1c597",
-   "title": "Nemotron 模型背后的开放数据",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "published_at": "2026-12-10T19:15:09.000Z",
-   "score": 6
-  },
-  {
    "id": "cf110853a2fa5f5342af3fc74d0b6cb78a0e20e6",
    "title": "使用 Google Cloud TPU 训练下一代 Olmo",
    "source": "Hugging Face",
@@ -189,11 +253,75 @@
    "score": 6
   },
   {
-   "id": "91f25bb73689731ae68b78e6a384a7b30eb3dd66",
-   "title": "程序化推理：将请求编译为可自我验证的程序",
+   "id": "cfa097ca476c487407429c81070827cd3e256aa9",
+   "title": "Google Flow 推出更实用的创意智能体",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "cb6abc3bd12f0986699f5ce1095bb522ae6c0643",
+   "title": "ChatGPT：聊天、工作与 Codex 现共享用量上限",
+   "source": "Hacker News",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_at": "2026-12-15T16:30:49.000Z",
+   "score": 5
+  },
+  {
+   "id": "7b1a45eb0a6a905caa8a82d4c71390602156f15f",
+   "title": "构建稳健且适配领域的表格基础模型",
    "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "published_at": "2026-12-14T21:49:44.000Z",
+   "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "published_at": "2026-12-15T15:13:08.000Z",
+   "score": 5
+  },
+  {
+   "id": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
+   "title": "LLM 时代的 Go 项目贡献",
+   "source": "Hacker News",
+   "source_url": "https://go.dev/blog/llm-era",
+   "published_at": "2026-12-15T14:53:47.000Z",
+   "score": 5
+  },
+  {
+   "id": "77ed80f7ef22c5724912f0118c88f06e8e084492",
+   "title": "从 6000 万次 AI 交互中得到的 3 点启示",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "published_at": "2026-12-15T14:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "b998739adf02806ac2449f65d3e61013f36ff7e1",
+   "title": "Meesho 如何让 AI 审批低风险拉取请求",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published_at": "2026-12-15T08:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "6276ecf02783ca15b81a14020947d0dc3b700445",
+   "title": "AI 使用加速，企业之间的差距也在拉大",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published_at": "2026-12-15T06:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "2d99a31436496cdd34153f964c61a9ed32c188d6",
+   "title": "巴西 Nubank 将为 AI 智能体提供 MCP 服务器",
+   "source": "Hacker News",
+   "source_url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "published_at": "2026-12-15T01:24:02.000Z",
+   "score": 5
+  },
+  {
+   "id": "ae819e39d3f5f3a21ef49f4275285a065b005162",
+   "title": "GPT-6.3 Astra 在视频创作和 3D 建模上表现出色",
+   "source": "Hacker News",
+   "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published_at": "2026-12-15T00:41:50.000Z",
    "score": 5
   },
   {
@@ -218,6 +346,14 @@
    "source": "Hacker News",
    "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
    "published_at": "2026-12-14T12:40:17.000Z",
+   "score": 5
+  },
+  {
+   "id": "2edd0743e94befa6e858514e0004d3fdda6161c5",
+   "title": "腾讯在 Hugging Face 开源 LIVoice-Simul-4B",
+   "source": "腾讯",
+   "source_url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+   "published_at": "2026-12-14T11:42:36.000Z",
    "score": 5
   },
   {
@@ -277,6 +413,30 @@
    "score": 5
   },
   {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "title": "判断力泡沫",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
+   "title": "动态怪异机器编程",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "13e5af9b8da85f00ad59f01102fc45e168cd619f",
+   "title": "vLLM v0.36.0rc0 发布",
+   "source": "vLLM",
+   "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+   "published_at": "2026-12-15T07:03:10.000Z",
+   "score": 4
+  },
+  {
    "id": "94e0efa5129c43174105fce9414178f298937e3f",
    "title": "ComfyUI v0.49.0 发布",
    "source": "ComfyUI",
@@ -301,11 +461,27 @@
    "score": 4
   },
   {
+   "id": "4718acfa4fcf648a2604dc4fa99f4ffa4a258c71",
+   "title": "LLM 内存计算器",
+   "source": "Hacker News",
+   "source_url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "published_at": "2026-12-14T16:01:18.000Z",
+   "score": 4
+  },
+  {
    "id": "7ca84078edc630a695a17dd6c19aa78295fc135b",
    "title": "DeepSeek v4.1 Flash 1214 使用一小时后的体验",
    "source": "Hacker News",
    "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
    "published_at": "2026-12-14T13:59:18.000Z",
+   "score": 4
+  },
+  {
+   "id": "7034b28fb1e1939b176933821ba1d47c5168becb",
+   "title": "AI 如何影响哈佛 Math 55 课程",
+   "source": "Hacker News",
+   "source_url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "published_at": "2026-12-14T06:52:28.000Z",
    "score": 4
   },
   {
@@ -381,6 +557,14 @@
    "score": 4
   },
   {
+   "id": "b48bef14e03939dd70859dd5a811b20f3fa8a021",
+   "title": "ComfyUI v0.49.1 发布",
+   "source": "ComfyUI",
+   "source_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
+   "published_at": "2026-12-15T02:51:13.000Z",
+   "score": 3
+  },
+  {
    "id": "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf",
    "title": "Ollama v0.40.23 发布",
    "source": "Ollama",
@@ -397,18 +581,18 @@
    "score": 3
   },
   {
-   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
-   "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
    "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
    "source": "OpenAI",
    "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+   "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 3
   },
@@ -459,6 +643,14 @@
    "source_url": "https://news.ycombinator.com/item?id=50840177",
    "published_at": "2026-12-10T16:14:23.000Z",
    "score": 3
+  },
+  {
+   "id": "4655025a191864706d314a965b9610e9aa1a8ff1",
+   "title": "Gemini 4 如何帮助科学家加速研究（重复报道）",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "published_at": "2026-12-15T17:30:00.000Z",
+   "score": 2
   },
   {
    "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
