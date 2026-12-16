@@ -1,8 +1,78 @@
 {
- "generated_at": "2026-12-15T21:47:07.213Z",
+ "generated_at": "2026-12-16T09:52:25.276Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "4a68b438cdc86eb6b122a67a203d3dc9f31decbd",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "proto-v0.7.0: vllm-proto 0.7.0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+   "published_at": "2026-12-16T07:44:31.000Z",
+   "title_zh": "vllm-proto 0.7.0 发布"
+  },
+  {
+   "id": "144854c0e3d70557d81377b4455be820a3c964cf",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+   "published_at": "2026-12-16T06:47:07.000Z",
+   "title_zh": "Ollama v0.40.23 发布"
+  },
+  {
+   "id": "882de82dcd35197eb2906cd09d9f3e55090bf304",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+   "published_at": "2026-12-16T04:13:44.000Z",
+   "title_zh": "Ollama v0.40.23-rc1：mlx 新增 Nemotron 3.5 Decision 8B 支持"
+  },
+  {
+   "id": "8d286c5d2a39445bcab46f505a86fb94b0ec46a0",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published_at": "2026-12-16T03:26:39.000Z",
+   "title_zh": "AI 攻击工具开始向技术债“催缴保证金”"
+  },
+  {
+   "id": "467051d5f6b263c469c37e13a32fe6cacb9f1eab",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Way faster lossless compression with LLMs",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "published_at": "2026-12-16T01:42:12.000Z",
+   "title_zh": "借助 LLM 实现更快的无损压缩"
+  },
+  {
+   "id": "79155542d04e6473a7337e35c02aed3f5d157fb4",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "published_at": "2026-12-15T22:07:20.000Z",
+   "title_zh": "Gemini Decision 2"
+  },
+  {
+   "id": "44f12bb84cfa625f5db1cb5f2311bece1d835200",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI was cheap until we couldn't work without it",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "published_at": "2026-12-15T21:57:34.000Z",
+   "title_zh": "AI 原本很便宜，直到我们离不开它"
+  },
   {
    "id": "c89a305ded372f40f11ed5636bfd0700e65293e9",
    "site_id": "deepmind",
@@ -144,6 +214,16 @@
    "title_zh": "从 6000 万次 AI 交互中得到的 3 点启示"
   },
   {
+   "id": "ff2380d1c0771a9f42f8a05ee473dee8e89464c9",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published_at": "2026-12-15T09:55:26.000Z",
+   "title_zh": "Gemini Decision 2：前沿决策模型发布"
+  },
+  {
    "id": "b998739adf02806ac2449f65d3e61013f36ff7e1",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -244,16 +324,6 @@
    "title_zh": "Phonon 再缩小：开源三个 12 MB 至 22 MB 的文本转语音模型"
   },
   {
-   "id": "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.23",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-   "published_at": "2026-12-14T20:48:44.000Z",
-   "title_zh": "Ollama v0.40.23 发布"
-  },
-  {
    "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -262,6 +332,16 @@
    "url": "https://openai.com/index/norad-tracks-santa-2026",
    "published_at": "2026-12-14T20:00:00.000Z",
    "title_zh": "OpenAI 与 NORAD 合作为“NORAD 追踪圣诞老人”增添节日氛围"
+  },
+  {
+   "id": "8374b7b15038303fc691d3d1c5e13f1db8c1e4bf",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23-rc0",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "published_at": "2026-12-14T19:57:38.000Z",
+   "title_zh": "Ollama v0.40.23 发布"
   },
   {
    "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
@@ -1108,33 +1188,6 @@
    "title": "美团 LongCat 在 Hugging Face 开源 LongCat-AudioDiT2-NAR-3.5B",
    "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
    "published_at": "2026-12-09T12:01:46.000Z"
-  },
-  {
-   "id": "e76431827bf285bad09ae573485af7883f9380b9",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "published_at": "2026-12-09T09:00:00.000Z"
-  },
-  {
-   "id": "12feecb9170ee7f1331fc3f4c29db7ba93d4a89e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "AI made me quit my developer career",
-   "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-   "published_at": "2026-12-09T00:33:18.000Z"
-  },
-  {
-   "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "url": "https://huggingface.co/blog/recall-eval",
-   "published_at": "2026-12-09T00:00:00.000Z"
   }
  ]
 }

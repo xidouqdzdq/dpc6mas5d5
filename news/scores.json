@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T21:47:07.213Z",
+ "updated_at": "2026-12-16T09:52:25.276Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 89,
+ "count": 97,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -26,6 +26,14 @@
    "source": "Google DeepMind",
    "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "published_at": "2026-12-15T17:53:30.000Z",
+   "score": 8
+  },
+  {
+   "id": "ff2380d1c0771a9f42f8a05ee473dee8e89464c9",
+   "title": "Gemini Decision 2：前沿决策模型发布",
+   "source": "Google DeepMind",
+   "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published_at": "2026-12-15T09:55:26.000Z",
    "score": 8
   },
   {
@@ -115,6 +123,14 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "467051d5f6b263c469c37e13a32fe6cacb9f1eab",
+   "title": "借助 LLM 实现更快的无损压缩",
+   "source": "Hacker News",
+   "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "published_at": "2026-12-16T01:42:12.000Z",
+   "score": 6
   },
   {
    "id": "0eed3d618a97cbf63b27744b391364af30148f05",
@@ -251,6 +267,30 @@
    "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "published_at": "2026-12-10T08:00:00.000Z",
    "score": 6
+  },
+  {
+   "id": "8d286c5d2a39445bcab46f505a86fb94b0ec46a0",
+   "title": "AI 攻击工具开始向技术债“催缴保证金”",
+   "source": "Hacker News",
+   "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published_at": "2026-12-16T03:26:39.000Z",
+   "score": 5
+  },
+  {
+   "id": "79155542d04e6473a7337e35c02aed3f5d157fb4",
+   "title": "Gemini Decision 2",
+   "source": "Hacker News",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "published_at": "2026-12-15T22:07:20.000Z",
+   "score": 5
+  },
+  {
+   "id": "44f12bb84cfa625f5db1cb5f2311bece1d835200",
+   "title": "AI 原本很便宜，直到我们离不开它",
+   "source": "Hacker News",
+   "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "published_at": "2026-12-15T21:57:34.000Z",
+   "score": 5
   },
   {
    "id": "cfa097ca476c487407429c81070827cd3e256aa9",
@@ -413,6 +453,14 @@
    "score": 5
   },
   {
+   "id": "882de82dcd35197eb2906cd09d9f3e55090bf304",
+   "title": "Ollama v0.40.23-rc1：mlx 新增 Nemotron 3.5 Decision 8B 支持",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+   "published_at": "2026-12-16T04:13:44.000Z",
+   "score": 4
+  },
+  {
    "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
    "title": "判断力泡沫",
    "source": "OpenAI",
@@ -557,6 +605,22 @@
    "score": 4
   },
   {
+   "id": "4a68b438cdc86eb6b122a67a203d3dc9f31decbd",
+   "title": "vllm-proto 0.7.0 发布",
+   "source": "vLLM",
+   "source_url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+   "published_at": "2026-12-16T07:44:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "144854c0e3d70557d81377b4455be820a3c964cf",
+   "title": "Ollama v0.40.23 发布",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+   "published_at": "2026-12-16T06:47:07.000Z",
+   "score": 3
+  },
+  {
    "id": "b48bef14e03939dd70859dd5a811b20f3fa8a021",
    "title": "ComfyUI v0.49.1 发布",
    "source": "ComfyUI",
@@ -569,7 +633,7 @@
    "title": "Ollama v0.40.23 发布",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-   "published_at": "2026-12-14T20:48:44.000Z",
+   "published_at": "2026-12-14T19:57:38.000Z",
    "score": 3
   },
   {

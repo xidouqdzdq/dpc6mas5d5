@@ -88,7 +88,15 @@
   "a914997cff1f97cb39f4b4609f871caffb8ca9cc": 6,
   "4718acfa4fcf648a2604dc4fa99f4ffa4a258c71": 4,
   "2edd0743e94befa6e858514e0004d3fdda6161c5": 5,
-  "7034b28fb1e1939b176933821ba1d47c5168becb": 4
+  "7034b28fb1e1939b176933821ba1d47c5168becb": 4,
+  "4a68b438cdc86eb6b122a67a203d3dc9f31decbd": 3,
+  "144854c0e3d70557d81377b4455be820a3c964cf": 3,
+  "882de82dcd35197eb2906cd09d9f3e55090bf304": 4,
+  "8d286c5d2a39445bcab46f505a86fb94b0ec46a0": 5,
+  "467051d5f6b263c469c37e13a32fe6cacb9f1eab": 6,
+  "79155542d04e6473a7337e35c02aed3f5d157fb4": 5,
+  "44f12bb84cfa625f5db1cb5f2311bece1d835200": 5,
+  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": 8
  },
  "zh": {
   "8176e92ea46f9b60f10b884c47055de60e12b484": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
@@ -179,7 +187,15 @@
   "a914997cff1f97cb39f4b4609f871caffb8ca9cc": "Phonon 再缩小：开源三个 12 MB 至 22 MB 的文本转语音模型",
   "4718acfa4fcf648a2604dc4fa99f4ffa4a258c71": "LLM 内存计算器",
   "2edd0743e94befa6e858514e0004d3fdda6161c5": "腾讯在 Hugging Face 开源 LIVoice-Simul-4B",
-  "7034b28fb1e1939b176933821ba1d47c5168becb": "AI 如何影响哈佛 Math 55 课程"
+  "7034b28fb1e1939b176933821ba1d47c5168becb": "AI 如何影响哈佛 Math 55 课程",
+  "4a68b438cdc86eb6b122a67a203d3dc9f31decbd": "vllm-proto 0.7.0 发布",
+  "144854c0e3d70557d81377b4455be820a3c964cf": "Ollama v0.40.23 发布",
+  "882de82dcd35197eb2906cd09d9f3e55090bf304": "Ollama v0.40.23-rc1：mlx 新增 Nemotron 3.5 Decision 8B 支持",
+  "8d286c5d2a39445bcab46f505a86fb94b0ec46a0": "AI 攻击工具开始向技术债“催缴保证金”",
+  "467051d5f6b263c469c37e13a32fe6cacb9f1eab": "借助 LLM 实现更快的无损压缩",
+  "79155542d04e6473a7337e35c02aed3f5d157fb4": "Gemini Decision 2",
+  "44f12bb84cfa625f5db1cb5f2311bece1d835200": "AI 原本很便宜，直到我们离不开它",
+  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": "Gemini Decision 2：前沿决策模型发布"
  },
  "items": {
   "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
@@ -216,6 +232,13 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "time": "2026-12-15T17:53:30.000Z"
+  },
+  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": {
+   "title": "谷歌 DeepMind 发布决策模型 Gemini Decision 2",
+   "summary": "谷歌 DeepMind 发布决策模型 Gemini Decision 2，支持文本、图像、音频、视频和 PDF 输入，在 Artificial Analysis Decision Index 上得分 79，与最高分并列，端到端 API 延迟降至 120-170 毫秒。该模型可通过 Google AI Studio 使用，也在 Gemini for business 中公开预览，价格为每百万输入 token 0.10 美元，输出 token 不收费。文中称，自上月推出 Gemini Decisions API 以来，已有超过 300 亿次决策通过该 API 完成评分。YouTube 和谷歌购物团队已用它评估内容质量和筛选商品报价。",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "time": "2026-12-15T09:55:26.000Z"
   }
  }
 }
