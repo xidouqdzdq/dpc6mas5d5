@@ -96,7 +96,23 @@
   "467051d5f6b263c469c37e13a32fe6cacb9f1eab": 6,
   "79155542d04e6473a7337e35c02aed3f5d157fb4": 5,
   "44f12bb84cfa625f5db1cb5f2311bece1d835200": 5,
-  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": 8
+  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": 8,
+  "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78": 4,
+  "87cedf3ae512a1c49ca7f6556b0d567bb27a5551": 4,
+  "175c9f6fbaf852179918b5cc4534e8ccb97c430c": 3,
+  "c0248bc467732a3fc32da4e53b97603396ce4e22": 6,
+  "85e46afb51ef57ddd08e994846eb6ae8d3dff95b": 3,
+  "a86a87e2bac1d83dc7863ed5e4a839643da2910f": 5,
+  "bc9e82c2ed0c54f0994e1aa678118a71951a2f05": 5,
+  "486cd75f8f63632e43efa9379dc782cdb7292eeb": 8,
+  "49d14c1f92e54aecdf30b10d91b6541e376341a1": 5,
+  "418de61b1f0c3d676d6ee08ec261e1b4e4ce52e4": 6,
+  "07fc61cf5d9f930477d681bd6a5f273ae2bc8619": 5,
+  "19e31c1d63ba9b9d7bce8dfe232973f5597378ab": 4,
+  "7f51f50a057ed584062375b9df9251545828ea09": 6,
+  "bab42aca1526c7ebd8098471e4cc5349a87c157e": 3,
+  "4c652b41984807633156091d8f202908f3fa08a0": 4,
+  "f258e33b5eb5e3ada64c4f66437833726467e71f": 7
  },
  "zh": {
   "8176e92ea46f9b60f10b884c47055de60e12b484": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
@@ -195,7 +211,23 @@
   "467051d5f6b263c469c37e13a32fe6cacb9f1eab": "借助 LLM 实现更快的无损压缩",
   "79155542d04e6473a7337e35c02aed3f5d157fb4": "Gemini Decision 2",
   "44f12bb84cfa625f5db1cb5f2311bece1d835200": "AI 原本很便宜，直到我们离不开它",
-  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": "Gemini Decision 2：前沿决策模型发布"
+  "ff2380d1c0771a9f42f8a05ee473dee8e89464c9": "Gemini Decision 2：前沿决策模型发布",
+  "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78": "ComfyUI v0.49.2 发布",
+  "87cedf3ae512a1c49ca7f6556b0d567bb27a5551": "为什么我认为 Anthropic 不值得信任",
+  "175c9f6fbaf852179918b5cc4534e8ccb97c430c": "为什么有人乐于看到 AI 取代人类？",
+  "c0248bc467732a3fc32da4e53b97603396ce4e22": "新版 DeepSeek Flash 在我们的编程基准上超过 Sonnet 5.5 和 GPT-6 Astra",
+  "85e46afb51ef57ddd08e994846eb6ae8d3dff95b": "每月 799 美元的热水器：用两块 RTX 4090 加热淋浴水并运行 AI",
+  "a86a87e2bac1d83dc7863ed5e4a839643da2910f": "AI 削弱了数十年来关于有效解决问题的研究成果",
+  "bc9e82c2ed0c54f0994e1aa678118a71951a2f05": "Allstate 遭 AI 工具近乎持续的攻击",
+  "486cd75f8f63632e43efa9379dc782cdb7292eeb": "借助 Gemini Titanium 推进前沿网络防御",
+  "49d14c1f92e54aecdf30b10d91b6541e376341a1": "借助 Gemini Titanium 推进前沿网络防御（Google AI 版）",
+  "418de61b1f0c3d676d6ee08ec261e1b4e4ce52e4": "谷歌将支付 10 亿美元，并在 FTC 和解中允许学校关闭 AI 模式",
+  "07fc61cf5d9f930477d681bd6a5f273ae2bc8619": "Opensky：OpenAI Skydive 的开源替代品",
+  "19e31c1d63ba9b9d7bce8dfe232973f5597378ab": "Hugging Face Memo 系列",
+  "7f51f50a057ed584062375b9df9251545828ea09": "“停止培训放射科医生”十年后，AI 在完整 CT 报告上的错误率达 81%-93%",
+  "bab42aca1526c7ebd8098471e4cc5349a87c157e": "德国电信如何将对话转化为连接",
+  "4c652b41984807633156091d8f202908f3fa08a0": "Brex 测试 Daybreak 以加快安全审查",
+  "f258e33b5eb5e3ada64c4f66437833726467e71f": "tokenizers v1.0.0 发布：更快、更准确、全平台支持"
  },
  "items": {
   "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
@@ -239,6 +271,13 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "time": "2026-12-15T09:55:26.000Z"
+  },
+  "486cd75f8f63632e43efa9379dc782cdb7292eeb": {
+   "title": "谷歌DeepMind发布网络安全模型Gemini Titanium，通过Fairwind Beacon层级向获批合作伙伴开放",
+   "summary": "谷歌DeepMind推出前沿网络安全模型Gemini Titanium，仅通过Fairwind计划中新设的、审核更严格的Fairwind Beacon层级向获批合作伙伴提供。在Chromium测试中，该模型发现的已验证漏洞数量是同类竞品模型的5倍，其中包括140个此前未知的漏洞，并在超过97%的情况下生成了质量更高的补丁。在SEC-bench Pro上其pass@1得分为92.2%，在SRE-Bench上成功率为99.2%；五个研究团队使用该模型48小时，发现并上报了100多个零日漏洞。该模型定价为每百万输入token 6美元、每百万输出token 30美元，数周内将接入CodeMender。",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "time": "2026-12-16T16:00:35.000Z"
   }
  }
 }

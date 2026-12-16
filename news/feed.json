@@ -1,8 +1,138 @@
 {
- "generated_at": "2026-12-16T09:52:25.276Z",
+ "generated_at": "2026-12-16T19:56:43.231Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.49.2",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+   "published_at": "2026-12-16T19:29:14.000Z",
+   "title_zh": "ComfyUI v0.49.2 发布"
+  },
+  {
+   "id": "87cedf3ae512a1c49ca7f6556b0d567bb27a5551",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Why I believe Anthropic is not trustworthy",
+   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+   "published_at": "2026-12-16T17:29:10.000Z",
+   "title_zh": "为什么我认为 Anthropic 不值得信任"
+  },
+  {
+   "id": "175c9f6fbaf852179918b5cc4534e8ccb97c430c",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Why is there such glee for AI subsuming humanity?",
+   "url": "https://news.ycombinator.com/item?id=50922488",
+   "published_at": "2026-12-16T17:10:35.000Z",
+   "title_zh": "为什么有人乐于看到 AI 取代人类？"
+  },
+  {
+   "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "published_at": "2026-12-16T16:53:55.000Z",
+   "title_zh": "新版 DeepSeek Flash 在我们的编程基准上超过 Sonnet 5.5 和 GPT-6 Astra"
+  },
+  {
+   "id": "85e46afb51ef57ddd08e994846eb6ae8d3dff95b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "published_at": "2026-12-16T16:24:50.000Z",
+   "title_zh": "每月 799 美元的热水器：用两块 RTX 4090 加热淋浴水并运行 AI"
+  },
+  {
+   "id": "a86a87e2bac1d83dc7863ed5e4a839643da2910f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "published_at": "2026-12-16T16:23:17.000Z",
+   "title_zh": "AI 削弱了数十年来关于有效解决问题的研究成果"
+  },
+  {
+   "id": "bc9e82c2ed0c54f0994e1aa678118a71951a2f05",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "published_at": "2026-12-16T16:22:03.000Z",
+   "title_zh": "Allstate 遭 AI 工具近乎持续的攻击"
+  },
+  {
+   "id": "486cd75f8f63632e43efa9379dc782cdb7292eeb",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published_at": "2026-12-16T16:00:35.000Z",
+   "title_zh": "借助 Gemini Titanium 推进前沿网络防御"
+  },
+  {
+   "id": "49d14c1f92e54aecdf30b10d91b6541e376341a1",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published_at": "2026-12-16T16:00:00.000Z",
+   "title_zh": "借助 Gemini Titanium 推进前沿网络防御（Google AI 版）"
+  },
+  {
+   "id": "418de61b1f0c3d676d6ee08ec261e1b4e4ce52e4",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "published_at": "2026-12-16T15:54:59.000Z",
+   "title_zh": "谷歌将支付 10 亿美元，并在 FTC 和解中允许学校关闭 AI 模式"
+  },
+  {
+   "id": "07fc61cf5d9f930477d681bd6a5f273ae2bc8619",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "published_at": "2026-12-16T15:19:06.000Z",
+   "title_zh": "Opensky：OpenAI Skydive 的开源替代品"
+  },
+  {
+   "id": "19e31c1d63ba9b9d7bce8dfe232973f5597378ab",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published_at": "2026-12-16T12:20:44.000Z",
+   "title_zh": "Hugging Face Memo 系列"
+  },
+  {
+   "id": "7f51f50a057ed584062375b9df9251545828ea09",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "published_at": "2026-12-16T11:02:32.000Z",
+   "title_zh": "“停止培训放射科医生”十年后，AI 在完整 CT 报告上的错误率达 81%-93%"
+  },
   {
    "id": "4a68b438cdc86eb6b122a67a203d3dc9f31decbd",
    "site_id": "gh-vllm",
@@ -54,6 +184,36 @@
    "title_zh": "借助 LLM 实现更快的无损压缩"
   },
   {
+   "id": "bab42aca1526c7ebd8098471e4cc5349a87c157e",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "title_zh": "德国电信如何将对话转化为连接"
+  },
+  {
+   "id": "4c652b41984807633156091d8f202908f3fa08a0",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "title_zh": "Brex 测试 Daybreak 以加快安全审查"
+  },
+  {
+   "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "title_zh": "tokenizers v1.0.0 发布：更快、更准确、全平台支持"
+  },
+  {
    "id": "79155542d04e6473a7337e35c02aed3f5d157fb4",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -94,16 +254,6 @@
    "title_zh": "NVIDIA 与 Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入 LLM"
   },
   {
-   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "title_zh": "判断力泡沫"
-  },
-  {
    "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -112,6 +262,16 @@
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published_at": "2026-12-15T18:00:00.000Z",
    "title_zh": "动态怪异机器编程"
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "title_zh": "判断力泡沫"
   },
   {
    "id": "cfa097ca476c487407429c81070827cd3e256aa9",
@@ -484,16 +644,6 @@
    "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
   },
   {
-   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
-  },
-  {
    "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -502,6 +652,16 @@
    "url": "https://openai.com/business/customer-stories/mixi-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
    "title_zh": "MIXI 各团队如何用 Codex 构建软件"
+  },
+  {
+   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
   },
   {
    "id": "d80592ee5eb63a912948c31122530b44273af594",
@@ -1080,114 +1240,6 @@
    "title": "ComfyUI v0.48.0",
    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
    "published_at": "2026-12-09T20:37:32.000Z"
-  },
-  {
-   "id": "4fd2cc89ad01d2aa62c6bd0edfe553e40f06785b",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "published_at": "2026-12-09T19:14:53.000Z"
-  },
-  {
-   "id": "177911766bc54539ce92f11b29dc163eac260c00",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "published_at": "2026-12-09T18:24:12.000Z"
-  },
-  {
-   "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "published_at": "2026-12-09T18:00:00.000Z"
-  },
-  {
-   "id": "7f8934d3c92924eee5e7f2ae21b534b64047f455",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic tries to block Claude from being used to crack security systems",
-   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "published_at": "2026-12-09T17:06:21.000Z"
-  },
-  {
-   "id": "3c6f4e39276214598670023f272fd3fd12580deb",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "We’re co-designing an AI research assistant for policymakers.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "published_at": "2026-12-09T17:00:00.000Z"
-  },
-  {
-   "id": "cb517d005a3843494079baa49b6d82d91621f321",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "published_at": "2026-12-09T16:00:00.000Z"
-  },
-  {
-   "id": "b508ef91706bc372bd24a1805158efece0bb3967",
-   "site_id": "qwen",
-   "site_name": "通义千问",
-   "source": "通义千问",
-   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-   "url": "https://qwen.ai/blog?id=qwen-svg",
-   "published_at": "2026-12-09T16:00:00.000Z"
-  },
-  {
-   "id": "fb9cf41af9f436d934e63c733581b6ef246e8db3",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "url": "https://weightspacelabs.ai/theta/",
-   "published_at": "2026-12-09T14:59:58.000Z"
-  },
-  {
-   "id": "03bcdc2414cd417c495f1935bd024dfcc69e5bab",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-   "published_at": "2026-12-09T14:33:33.000Z"
-  },
-  {
-   "id": "d724972858ae0ec25746c23db93acf35c47bdd1f",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Why are we taking AI executives seriously?",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "published_at": "2026-12-09T14:23:33.000Z"
-  },
-  {
-   "id": "701bc5de9a94196e39106ad50045e9dcf29807e5",
-   "site_id": "hf-meituan-longcat",
-   "site_name": "美团 LongCat",
-   "source": "美团 LongCat",
-   "title": "美团 LongCat 在 Hugging Face 开源 LongCat-AudioDiT2-AR-2.5B",
-   "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
-   "published_at": "2026-12-09T12:11:20.000Z"
-  },
-  {
-   "id": "5538194568444831d277f720961204339887984c",
-   "site_id": "hf-meituan-longcat",
-   "site_name": "美团 LongCat",
-   "source": "美团 LongCat",
-   "title": "美团 LongCat 在 Hugging Face 开源 LongCat-AudioDiT2-NAR-3.5B",
-   "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
-   "published_at": "2026-12-09T12:01:46.000Z"
   }
  ]
 }

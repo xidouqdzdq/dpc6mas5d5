@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T09:52:25.276Z",
+ "updated_at": "2026-12-16T19:56:43.231Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 97,
+ "count": 113,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -11,6 +11,14 @@
    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "published_at": "2026-12-11T19:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "486cd75f8f63632e43efa9379dc782cdb7292eeb",
+   "title": "借助 Gemini Titanium 推进前沿网络防御",
+   "source": "Google DeepMind",
+   "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published_at": "2026-12-16T16:00:35.000Z",
+   "score": 8
   },
   {
    "id": "c89a305ded372f40f11ed5636bfd0700e65293e9",
@@ -51,6 +59,14 @@
    "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "score": 8
+  },
+  {
+   "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
+   "title": "tokenizers v1.0.0 发布：更快、更准确、全平台支持",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "score": 7
   },
   {
    "id": "1135b00329c4d01f73cc23043ff3c731882a760e",
@@ -123,6 +139,30 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
+   "title": "新版 DeepSeek Flash 在我们的编程基准上超过 Sonnet 5.5 和 GPT-6 Astra",
+   "source": "Hacker News",
+   "source_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "published_at": "2026-12-16T16:53:55.000Z",
+   "score": 6
+  },
+  {
+   "id": "418de61b1f0c3d676d6ee08ec261e1b4e4ce52e4",
+   "title": "谷歌将支付 10 亿美元，并在 FTC 和解中允许学校关闭 AI 模式",
+   "source": "Hacker News",
+   "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "published_at": "2026-12-16T15:54:59.000Z",
+   "score": 6
+  },
+  {
+   "id": "7f51f50a057ed584062375b9df9251545828ea09",
+   "title": "“停止培训放射科医生”十年后，AI 在完整 CT 报告上的错误率达 81%-93%",
+   "source": "Hacker News",
+   "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "published_at": "2026-12-16T11:02:32.000Z",
+   "score": 6
   },
   {
    "id": "467051d5f6b263c469c37e13a32fe6cacb9f1eab",
@@ -267,6 +307,38 @@
    "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "published_at": "2026-12-10T08:00:00.000Z",
    "score": 6
+  },
+  {
+   "id": "a86a87e2bac1d83dc7863ed5e4a839643da2910f",
+   "title": "AI 削弱了数十年来关于有效解决问题的研究成果",
+   "source": "Hacker News",
+   "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "published_at": "2026-12-16T16:23:17.000Z",
+   "score": 5
+  },
+  {
+   "id": "bc9e82c2ed0c54f0994e1aa678118a71951a2f05",
+   "title": "Allstate 遭 AI 工具近乎持续的攻击",
+   "source": "Hacker News",
+   "source_url": "https://www.allstate.com/serviceupdate",
+   "published_at": "2026-12-16T16:22:03.000Z",
+   "score": 5
+  },
+  {
+   "id": "49d14c1f92e54aecdf30b10d91b6541e376341a1",
+   "title": "借助 Gemini Titanium 推进前沿网络防御（Google AI 版）",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published_at": "2026-12-16T16:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "07fc61cf5d9f930477d681bd6a5f273ae2bc8619",
+   "title": "Opensky：OpenAI Skydive 的开源替代品",
+   "source": "Hacker News",
+   "source_url": "https://github.com/saadkamal/opensky",
+   "published_at": "2026-12-16T15:19:06.000Z",
+   "score": 5
   },
   {
    "id": "8d286c5d2a39445bcab46f505a86fb94b0ec46a0",
@@ -453,6 +525,30 @@
    "score": 5
   },
   {
+   "id": "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78",
+   "title": "ComfyUI v0.49.2 发布",
+   "source": "ComfyUI",
+   "source_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+   "published_at": "2026-12-16T19:29:14.000Z",
+   "score": 4
+  },
+  {
+   "id": "87cedf3ae512a1c49ca7f6556b0d567bb27a5551",
+   "title": "为什么我认为 Anthropic 不值得信任",
+   "source": "Hacker News",
+   "source_url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+   "published_at": "2026-12-16T17:29:10.000Z",
+   "score": 4
+  },
+  {
+   "id": "19e31c1d63ba9b9d7bce8dfe232973f5597378ab",
+   "title": "Hugging Face Memo 系列",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published_at": "2026-12-16T12:20:44.000Z",
+   "score": 4
+  },
+  {
    "id": "882de82dcd35197eb2906cd09d9f3e55090bf304",
    "title": "Ollama v0.40.23-rc1：mlx 新增 Nemotron 3.5 Decision 8B 支持",
    "source": "Ollama",
@@ -461,11 +557,11 @@
    "score": 4
   },
   {
-   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-   "title": "判断力泡沫",
+   "id": "4c652b41984807633156091d8f202908f3fa08a0",
+   "title": "Brex 测试 Daybreak 以加快安全审查",
    "source": "OpenAI",
-   "source_url": "https://openai.com/index/the-judgement-bubble",
-   "published_at": "2026-12-15T18:00:00.000Z",
+   "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published_at": "2026-12-16T00:00:00.000Z",
    "score": 4
   },
   {
@@ -473,6 +569,14 @@
    "title": "动态怪异机器编程",
    "source": "OpenAI",
    "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "title": "判断力泡沫",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/the-judgement-bubble",
    "published_at": "2026-12-15T18:00:00.000Z",
    "score": 4
   },
@@ -605,6 +709,22 @@
    "score": 4
   },
   {
+   "id": "175c9f6fbaf852179918b5cc4534e8ccb97c430c",
+   "title": "为什么有人乐于看到 AI 取代人类？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50922488",
+   "published_at": "2026-12-16T17:10:35.000Z",
+   "score": 3
+  },
+  {
+   "id": "85e46afb51ef57ddd08e994846eb6ae8d3dff95b",
+   "title": "每月 799 美元的热水器：用两块 RTX 4090 加热淋浴水并运行 AI",
+   "source": "Hacker News",
+   "source_url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "published_at": "2026-12-16T16:24:50.000Z",
+   "score": 3
+  },
+  {
    "id": "4a68b438cdc86eb6b122a67a203d3dc9f31decbd",
    "title": "vllm-proto 0.7.0 发布",
    "source": "vLLM",
@@ -618,6 +738,14 @@
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
    "published_at": "2026-12-16T06:47:07.000Z",
+   "score": 3
+  },
+  {
+   "id": "bab42aca1526c7ebd8098471e4cc5349a87c157e",
+   "title": "德国电信如何将对话转化为连接",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published_at": "2026-12-16T00:00:00.000Z",
    "score": 3
   },
   {
