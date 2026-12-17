@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T16:39:31.089Z",
+ "updated_at": "2026-12-17T22:11:59.721Z",
  "min_mentions": 3,
- "count": 11,
+ "count": 14,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 30
+   "mentions_7d": 34
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 24
+   "mentions_7d": 27
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 15
+   "mentions_7d": 20
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 10
+   "mentions_7d": 13
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 8
+   "mentions_7d": 9
   },
   {
    "name": "DeepSeek",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 6
+   "mentions_7d": 7
   },
   {
    "name": "Ollama",
@@ -85,6 +85,33 @@
    ],
    "domain": "ollama.com",
    "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
    "ticker": null,
    "mentions_7d": 5
   },
@@ -99,20 +126,6 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 4
-  },
-  {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
    "mentions_7d": 4
   },
   {
@@ -140,6 +153,32 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
    "mentions_7d": 3
   }
  ]

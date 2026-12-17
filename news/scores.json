@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T16:39:31.089Z",
+ "updated_at": "2026-12-17T22:11:59.721Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 270,
+ "count": 302,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -18,6 +18,14 @@
    "source": "Hacker News",
    "source_url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
    "published_at": "2026-12-17T16:05:10.000Z",
+   "score": 8
+  },
+  {
+   "id": "ec20de4376eeaa1d276bd4be793f8c14a241b1da",
+   "title": "Mistral 5：Nano 与 Flash",
+   "source": "Mistral AI",
+   "source_url": "https://mistral.ai/news/mistral-5/",
+   "published_at": "2026-12-17T12:00:06.000Z",
    "score": 8
   },
   {
@@ -53,12 +61,36 @@
    "score": 8
   },
   {
-   "id": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
-   "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 达 61.1%，解码速度提升 2.1 倍",
+   "id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+   "title": "Mistral 认为其新开源权重模型足够便宜，可超越中国模型",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "published_at": "2026-12-17T18:42:51.000Z",
+   "score": 7
+  },
+  {
+   "id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+   "title": "Mistral 推出两款新模型，瞄准中国开源 AI 优势",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "published_at": "2026-12-17T18:29:37.000Z",
+   "score": 7
+  },
+  {
+   "id": "e621cbb3e635ef59ef6be9f7164c6fac50a79cbd",
+   "title": "Mistral 5 Flash",
    "source": "Hacker News",
-   "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-   "published_at": "2026-12-10T19:39:30.000Z",
-   "score": 8
+   "source_url": "https://docs.mistral.ai/models/mistral-5-flash",
+   "published_at": "2026-12-17T17:56:25.000Z",
+   "score": 7
+  },
+  {
+   "id": "0a1fec14b70bd75b9527c514305f1648811de183",
+   "title": "Anthropic 研究 Harness：删掉 80% 提示词后 Agent 反而更聪明",
+   "source": "雷峰网",
+   "source_url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+   "published_at": "2026-12-17T15:57:00.000Z",
+   "score": 7
   },
   {
    "id": "32f3ac9fde6bda0d553bbd2c20cf12569a216c2d",
@@ -90,6 +122,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/340.htm",
    "published_at": "2026-12-17T05:23:28.000Z",
+   "score": 7
+  },
+  {
+   "id": "98485e87b11cdb2c052815fea5373b2c526ad272",
+   "title": "Anthropic 推出 Claude Conjectures",
+   "source": "Anthropic",
+   "source_url": "https://www.anthropic.com/conjectures",
+   "published_at": "2026-12-17T00:00:00.000Z",
    "score": 7
   },
   {
@@ -205,12 +245,52 @@
    "score": 7
   },
   {
-   "id": "1bfd07aab824218ae14b080d2f06b7becd5e4aa6",
-   "title": "Google DeepMind 推出 Gemini Transcribe 1：面向真实场景音频的准确稳健转录",
-   "source": "Google DeepMind",
-   "source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "published_at": "2026-12-10T17:06:40.000Z",
-   "score": 7
+   "id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
+   "title": "Lutnick 称将要求科技公司对走私至中国的芯片和 GPU 实施“变砖”",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "published_at": "2026-12-17T19:55:41.000Z",
+   "score": 6
+  },
+  {
+   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
+   "title": "为 vLLM 上的 Molmo 3 添加分割和无文字指向功能",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "published_at": "2026-12-17T19:24:18.000Z",
+   "score": 6
+  },
+  {
+   "id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+   "title": "现在可用 Claude 在其他应用和网站中语音听写",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "published_at": "2026-12-17T18:12:25.000Z",
+   "score": 6
+  },
+  {
+   "id": "c202a2d7eca8cf87efe7e4ffb117c29fdd75879a",
+   "title": "Lovable 现支持 vibe coding 原生 iOS 和 Android 应用",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "published_at": "2026-12-17T18:09:35.000Z",
+   "score": 6
+  },
+  {
+   "id": "68b223ca4c39b4c897ba36108e41a713fcdfc226",
+   "title": "推出面向生物医学的 EmbeddingGemma",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "published_at": "2026-12-17T17:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "773bfe3304b7d92fdfeb1064fbafd3d540d4e44e",
+   "title": "Google 因涉嫌违反 Gemini 条款暂停了我们整个 GCP 项目",
+   "source": "Hacker News",
+   "source_url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "published_at": "2026-12-17T16:45:43.000Z",
+   "score": 6
   },
   {
    "id": "29c4bef99e74319ff7968ad24743cf8919069321",
@@ -253,6 +333,14 @@
    "score": 6
   },
   {
+   "id": "3d57441a6211fb1b4dabd2ba2ae21c239fd2a6ef",
+   "title": "DeepSeek 开源昇腾推理代码后，国产大模型反过来优化国产芯片",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517805.html",
+   "published_at": "2026-12-17T10:54:26.000Z",
+   "score": 6
+  },
+  {
    "id": "ea08ddbfb3230ad4f694f63978f0247d53189325",
    "title": "Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s",
    "source": "IT之家",
@@ -282,6 +370,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/332.htm",
    "published_at": "2026-12-17T04:21:45.000Z",
+   "score": 6
+  },
+  {
+   "id": "eaa2f2c85500f9e2cc39861eb3a6d463fa197787",
+   "title": "腾讯混元发布 Hy Image3.5，支撑精准可控的专业创作工作流",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517675.html",
+   "published_at": "2026-12-17T03:24:00.000Z",
    "score": 6
   },
   {
@@ -517,6 +613,78 @@
    "score": 6
   },
   {
+   "id": "b5db69034a8de96fc1c9a18d16eed2ef85ebdaed",
+   "title": "据报道 OpenAI 推迟智能音箱，正考虑商用场景",
+   "source": "Ars Technica",
+   "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "published_at": "2026-12-17T21:45:45.000Z",
+   "score": 5
+  },
+  {
+   "id": "6ee19beacb8e0e8530f3c3579cb5f5c2b343bb6e",
+   "title": "Mercor 承认安全事件后客户暂停了项目",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "published_at": "2026-12-17T20:58:38.000Z",
+   "score": 5
+  },
+  {
+   "id": "1671aa9739a9aec7481d8dd563fde855eb360951",
+   "title": "Lutnick 力挺深陷风波的英伟达 CEO 黄仁勋",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "published_at": "2026-12-17T20:52:29.000Z",
+   "score": 5
+  },
+  {
+   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+   "title": "网友用 GPT-6.3 Astra 打造监控工具并走红",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "published_at": "2026-12-17T18:53:08.000Z",
+   "score": 5
+  },
+  {
+   "id": "9b73c2d3d6b9b0f050a2c16bfceb70a3d9f13f21",
+   "title": "AI 业内人士想用更多 AI 来审计前沿实验室",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "published_at": "2026-12-17T18:16:09.000Z",
+   "score": 5
+  },
+  {
+   "id": "c8730a398a65be67421c4165552a7563837214a7",
+   "title": "Meta 的 Muse 想成为你应用的声音",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "published_at": "2026-12-17T18:00:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
+   "title": "Claude 现可通过语音触发任务和撰写邮件",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "published_at": "2026-12-17T18:00:08.000Z",
+   "score": 5
+  },
+  {
+   "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
+   "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "published_at": "2026-12-17T17:52:43.000Z",
+   "score": 5
+  },
+  {
+   "id": "813c7fa8e92ea88001baafa140eb870d04f94e2e",
+   "title": "Anthropic 想攻克生物学，需要科学家帮忙",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published_at": "2026-12-17T17:00:00.000Z",
+   "score": 5
+  },
+  {
    "id": "0fefa541990cf9bd05fb54cdaaf214e673776c26",
    "title": "Signal 的 Meredith Whittaker 警告：AI 可能在两年内终结私密通讯",
    "source": "The Verge",
@@ -538,6 +706,14 @@
    "source": "The Verge",
    "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
    "published_at": "2026-12-17T13:30:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "117e77df9afb3f2cf056b4510d1dacedf46c305e",
+   "title": "推理成本不到7分钱，36B 国产具身模型刷新榜单并免费开放 API",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517829.html",
+   "published_at": "2026-12-17T11:50:19.000Z",
    "score": 5
   },
   {
@@ -757,18 +933,18 @@
    "score": 5
   },
   {
-   "id": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
-   "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "published_at": "2026-12-16T14:00:00.000Z",
-   "score": 5
-  },
-  {
    "id": "c2431685fe9b92cf4fc9cfc62bc24bd9e9ccc5d3",
    "title": "机器人已占领互联网，数据证实了这一点",
    "source": "MIT Technology Review",
    "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "published_at": "2026-12-16T14:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
+   "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
    "published_at": "2026-12-16T14:00:00.000Z",
    "score": 5
   },
@@ -1061,12 +1237,52 @@
    "score": 5
   },
   {
-   "id": "d6611e3edd57f2233ff9b0739b24564b48258159",
-   "title": "SynthID Detector 新功能更新",
-   "source": "Google AI",
-   "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "published_at": "2026-12-10T17:00:00.000Z",
-   "score": 5
+   "id": "cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b",
+   "title": "国会找到了比黄仁勋更让他们恼火的人",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "published_at": "2026-12-17T21:56:23.000Z",
+   "score": 4
+  },
+  {
+   "id": "7e162bc130f5147a4c38f0ff424a1398227ccbec",
+   "title": "联邦机构为何关心 AI 研究人员的私生活？",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+   "published_at": "2026-12-17T21:19:42.000Z",
+   "score": 4
+  },
+  {
+   "id": "20d7738e2d905c630f2bd491e92b9550d4e1943e",
+   "title": "英伟达董事会被要求明年就芯片走私公开作证",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "published_at": "2026-12-17T17:42:57.000Z",
+   "score": 4
+  },
+  {
+   "id": "baf7193e75c1452912f925acf07cfb8f6b107f88",
+   "title": "Into the Omniverse：开发者如何借助前沿 AI 智能体把想法变成仿真",
+   "source": "NVIDIA",
+   "source_url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "published_at": "2026-12-17T17:00:35.000Z",
+   "score": 4
+  },
+  {
+   "id": "7379159793efdd5e636919084ef9743f2d8035a1",
+   "title": "全球选举后报告",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/global-post-election-report",
+   "published_at": "2026-12-17T17:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "fbd471c91c49638b61c2eedce90ff0c1c6a9d142",
+   "title": "Pocket 称已售出 60 万台设备，筹备推出工作自动化智能体",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "published_at": "2026-12-17T17:00:00.000Z",
+   "score": 4
   },
   {
    "id": "4fc3313ea8d2adae93214c684573375d209db762",
@@ -1122,6 +1338,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/676.htm",
    "published_at": "2026-12-17T11:01:55.000Z",
+   "score": 4
+  },
+  {
+   "id": "5ecab2cb2bd7377698f9114ce4cc2201df236016",
+   "title": "OpenAI Skydive 切入具身智能，宇树成“大睡理论”面壁人",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517765.html",
+   "published_at": "2026-12-17T09:34:39.000Z",
    "score": 4
   },
   {
@@ -1613,44 +1837,36 @@
    "score": 4
   },
   {
-   "id": "51cdfef775dcf97a3eab2bb3799f1dd64de575a5",
-   "title": "ComfyUI v0.48.2 发布",
-   "source": "ComfyUI",
-   "source_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
-   "published_at": "2026-12-10T21:24:53.000Z",
-   "score": 4
+   "id": "1466a801955020a7e67326a69bacaadb000a1a4a",
+   "title": "Ollama v0.40.24",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+   "published_at": "2026-12-17T22:05:01.000Z",
+   "score": 3
   },
   {
-   "id": "a048b9277c121a9d2b889e0e999164582f4f80ca",
-   "title": "和 Sabine Hossenfelder 一样，我也曾被出钱要求宣扬 AI 将毁灭人类",
-   "source": "Hacker News",
-   "source_url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-   "published_at": "2026-12-10T18:03:56.000Z",
-   "score": 4
+   "id": "4dbfecb42e16004817aee74d3490e97697113b0b",
+   "title": "小型管道或成大生意，前提是 Autofac 能将其自动化",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "published_at": "2026-12-17T19:30:32.000Z",
+   "score": 3
   },
   {
-   "id": "5c32d3a91dda80e6c6842aa3c5d28579ef43332f",
-   "title": "Gemini Transcribe 1",
-   "source": "Hacker News",
-   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "published_at": "2026-12-10T17:17:34.000Z",
-   "score": 4
+   "id": "d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
+   "title": "LG 宣布为 2027 款显示器推出“AI 助手”软件",
+   "source": "Ars Technica",
+   "source_url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "published_at": "2026-12-17T19:18:22.000Z",
+   "score": 3
   },
   {
-   "id": "baf7193e75c1452912f925acf07cfb8f6b107f88",
-   "title": "Into the Omniverse：开发者如何借助前沿 AI 智能体将创意转化为仿真",
-   "source": "NVIDIA",
-   "source_url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "published_at": "2026-12-10T17:00:35.000Z",
-   "score": 4
-  },
-  {
-   "id": "e3583bb0345f9a3db35398cffe129d1e6fe7b0d7",
-   "title": "Search Live 为语音对话新增视觉化回答",
+   "id": "839530fbda4853bd84fa737a7bc82163bf430945",
+   "title": "全新 Google Finance iOS 应用上线，提供实时行情和即时洞察",
    "source": "Google AI",
-   "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "published_at": "2026-12-10T17:00:00.000Z",
-   "score": 4
+   "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "published_at": "2026-12-17T17:00:00.000Z",
+   "score": 3
   },
   {
    "id": "9536f9f14d7960b741f49b5093ef96bba59b21bb",
@@ -1658,6 +1874,22 @@
    "source": "Google AI",
    "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "published_at": "2026-12-17T14:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "4412a47eb9d5d630683557fcb841dd9c9b731873",
+   "title": "如果 AI 抢走所有工作，人们整天做什么？",
+   "source": "Hacker News",
+   "source_url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "published_at": "2026-12-17T13:40:46.000Z",
+   "score": 3
+  },
+  {
+   "id": "757e7b3e0a7d766c97dd6c9c783aff1a3fc5f37b",
+   "title": "还在让 AI 当打字机？AI 可自主研究量子物理",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517821.html",
+   "published_at": "2026-12-17T11:48:44.000Z",
    "score": 3
   },
   {
@@ -1674,6 +1906,14 @@
    "source": "Wired",
    "source_url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
    "published_at": "2026-12-17T10:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "866e9d20a06120542b62a8b5e7f9250e1cd438b6",
+   "title": "AIROB 消费级四足机器人 Brio 首次亮相",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517780.html",
+   "published_at": "2026-12-17T09:49:46.000Z",
    "score": 3
   },
   {
@@ -1730,6 +1970,14 @@
    "source": "爱范儿",
    "source_url": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-17T06:16:15.000Z",
+   "score": 3
+  },
+  {
+   "id": "e785fa94e5a3b723179cea8283a7d4ab6677054a",
+   "title": "AnySearch 升级代码搜索，覆盖 2.5 亿+真实源码",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517687.html",
+   "published_at": "2026-12-17T05:39:59.000Z",
    "score": 3
   },
   {
@@ -1981,14 +2229,6 @@
    "score": 3
   },
   {
-   "id": "6f49eb95de113634e78abf4374ced99b9ac17fb8",
-   "title": "Playground 扩展至更多国家和语言",
-   "source": "Google AI",
-   "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "published_at": "2026-12-10T17:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "27970fc42d518ada7a21f6316ede30522e056465",
    "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
    "source": "IT之家",
@@ -2013,6 +2253,14 @@
    "score": 2
   },
   {
+   "id": "8353171cdda11a1a4bb1118c1ac96d793b0d8163",
+   "title": "威云创达探索空间智能与算力协同新路径",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517786.html",
+   "published_at": "2026-12-17T10:00:11.000Z",
+   "score": 2
+  },
+  {
    "id": "331a57423d57b6092dedf306a6b76ff1f00f1e68",
    "title": "七彩虹推出法务版 COLORFIRE 灵创 K16 移动工作站，预装案件自动化管理智能体",
    "source": "IT之家",
@@ -2029,11 +2277,27 @@
    "score": 2
   },
   {
+   "id": "6df43684c80f141d2a4f1de3ef04012e0c2f6a13",
+   "title": "762秒出招94次，黑客攻击暴涨800%，云厂商如何反击",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517698.html",
+   "published_at": "2026-12-17T07:50:00.000Z",
+   "score": 2
+  },
+  {
    "id": "40e2fbeb864c822f1515f8021951f5fac9714fcd",
    "title": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴",
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/366.htm",
    "published_at": "2026-12-17T06:07:09.000Z",
+   "score": 2
+  },
+  {
+   "id": "014a9761ab587d8db22ca16b269afb6fd3c07065",
+   "title": "OmAI联汇发布 OttoPlex 御行F1 智飞盒子",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517693.html",
+   "published_at": "2026-12-17T06:04:03.000Z",
    "score": 2
   },
   {
@@ -2154,14 +2418,6 @@
    "source": "Hacker News",
    "source_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
    "published_at": "2026-12-12T21:35:37.000Z",
-   "score": 0
-  },
-  {
-   "id": "cb467c2709b1a23273114e200cd6e2c086414a86",
-   "title": "消息称 DeepSeek 考虑以 2500 亿美元估值 IPO，或于 2 月初前提交申请",
-   "source": "Hacker News",
-   "source_url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "published_at": "2026-12-10T19:11:45.000Z",
    "score": 0
   }
  ]
