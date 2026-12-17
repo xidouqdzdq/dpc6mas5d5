@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T05:52:58.264Z",
+ "updated_at": "2026-12-17T08:31:45.345Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 229,
+ "count": 239,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -67,6 +67,14 @@
    "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "score": 8
+  },
+  {
+   "id": "1fbee595331ae18113b91c6a6c7f62f0bd8a47b2",
+   "title": "Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/500.htm",
+   "published_at": "2026-12-17T07:37:41.000Z",
+   "score": 7
   },
   {
    "id": "a0954449b5fa6b512a646d33b593aff59b3bea8b",
@@ -525,12 +533,36 @@
    "score": 6
   },
   {
-   "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
-   "title": "OpenAI：用 AI 重建分子结构",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "published_at": "2026-12-10T08:00:00.000Z",
-   "score": 6
+   "id": "098c50ce9e2bef62c6343db2b2d974d04071c416",
+   "title": "孙宇晨系 Blackrand 出价 4000 万美元竞购 Character.AI 被拒",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/510.htm",
+   "published_at": "2026-12-17T07:59:18.000Z",
+   "score": 5
+  },
+  {
+   "id": "0c7d3d143a78fc970f25de02a947d32b21b80da7",
+   "title": "Anthropic 推出 Claude 一键登录功能，对标谷歌、苹果",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/490.htm",
+   "published_at": "2026-12-17T07:16:20.000Z",
+   "score": 5
+  },
+  {
+   "id": "c6c59379abfeaa26b5f8929b9210fad954a868c4",
+   "title": "OpenAI 高管：2027 年 AI 智能体将进入“精简之年”",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/489.htm",
+   "published_at": "2026-12-17T07:15:47.000Z",
+   "score": 5
+  },
+  {
+   "id": "1d906e22c06eebabf3d098f3795f543a1f59668b",
+   "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+   "source": "少数派",
+   "source_url": "https://sspai.com/post/120090",
+   "published_at": "2026-12-17T06:16:18.000Z",
+   "score": 5
   },
   {
    "id": "b78b0646744d467d2d1b809d41f262c9ece1edad",
@@ -963,6 +995,30 @@
    "source_url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
    "published_at": "2026-12-10T08:34:00.000Z",
    "score": 5
+  },
+  {
+   "id": "a5f100e3913010ba4d63f642b00ed6e5c1b69338",
+   "title": "“AI 阴谋论”在硅谷蔓延：多人囤积物资、修建避难所以备“末日”",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/506.htm",
+   "published_at": "2026-12-17T07:50:49.000Z",
+   "score": 4
+  },
+  {
+   "id": "d62c6a31516bc00228b42c6fc0ffc43463508b82",
+   "title": "Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/447.htm",
+   "published_at": "2026-12-17T06:50:02.000Z",
+   "score": 4
+  },
+  {
+   "id": "9c751d38889bdd21956d6b3e66559863818f1942",
+   "title": "英国团队研发“智能袜”：用 AI 帮助重度智力障碍人士传达疼痛或情绪",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/412.htm",
+   "published_at": "2026-12-17T06:32:01.000Z",
+   "score": 4
   },
   {
    "id": "1602d01abd2f81da11c21cc2ee19a750af4a609b",
@@ -1413,6 +1469,22 @@
    "score": 4
   },
   {
+   "id": "255715cd10868556b182c9bd9ee71fd431d4ea7c",
+   "title": "英伟达芯片一年内两度被盗，涉案金额 13 亿元",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-17T06:16:15.000Z",
+   "score": 3
+  },
+  {
+   "id": "1243c73f50743c186399c8f288b8997ce12b2df1",
+   "title": "谴责 Alpöge 与 Anthropic 的反科学行为",
+   "source": "Hacker News",
+   "source_url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "published_at": "2026-12-17T04:20:49.000Z",
+   "score": 3
+  },
+  {
    "id": "81895a0285b4e61768c4a95e800c3171b3dc9241",
    "title": "《机器人产品标识码》国标正式发布，机器人将有数字身份",
    "source": "IT之家",
@@ -1699,6 +1771,14 @@
    "source_url": "https://news.ycombinator.com/item?id=50840177",
    "published_at": "2026-12-10T16:14:23.000Z",
    "score": 3
+  },
+  {
+   "id": "40e2fbeb864c822f1515f8021951f5fac9714fcd",
+   "title": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴范围",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/366.htm",
+   "published_at": "2026-12-17T06:07:09.000Z",
+   "score": 2
   },
   {
    "id": "792efbb2793064c1dd17e474171a050796afe19d",

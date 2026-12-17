@@ -38,7 +38,6 @@
   "869e6acd58c424dabb2d55096acbc5bce9f8b937": 1,
   "2a964702e794a8be1895eac35ac180cd2348a0c7": 6,
   "41618b0d287ab6ae2c6b3e578df7e8e084af5d1e": 5,
-  "f21ee4ef23ad2b695910d91973174b5a079daf87": 6,
   "d59d804c32f9a5133efccae54e12b6fc0fb97b96": 5,
   "2ad5f6db6efd4a70302668f0695d0fcb53e83cff": 0,
   "838f173754f37c1bb7a2396cd5cb8bef77cef40e": 6,
@@ -228,7 +227,18 @@
   "0396369834ca5295b28038de265ad4ceb0e0aa45": 6,
   "4be2f6ec4246bc8440671cbae42a2e4a6fbc906a": 6,
   "1adb3b1491f9a74864a8a11489a69aa26dc6e753": 5,
-  "a547266ae622414270a360c6604d690bc68a9400": 4
+  "a547266ae622414270a360c6604d690bc68a9400": 4,
+  "098c50ce9e2bef62c6343db2b2d974d04071c416": 5,
+  "a5f100e3913010ba4d63f642b00ed6e5c1b69338": 4,
+  "1fbee595331ae18113b91c6a6c7f62f0bd8a47b2": 7,
+  "0c7d3d143a78fc970f25de02a947d32b21b80da7": 5,
+  "c6c59379abfeaa26b5f8929b9210fad954a868c4": 5,
+  "d62c6a31516bc00228b42c6fc0ffc43463508b82": 4,
+  "9c751d38889bdd21956d6b3e66559863818f1942": 4,
+  "1d906e22c06eebabf3d098f3795f543a1f59668b": 5,
+  "255715cd10868556b182c9bd9ee71fd431d4ea7c": 3,
+  "40e2fbeb864c822f1515f8021951f5fac9714fcd": 2,
+  "1243c73f50743c186399c8f288b8997ce12b2df1": 3
  },
  "zh": {
   "8176e92ea46f9b60f10b884c47055de60e12b484": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
@@ -269,7 +279,6 @@
   "869e6acd58c424dabb2d55096acbc5bce9f8b937": "面向澳大利亚用户的补充隐私信息",
   "2a964702e794a8be1895eac35ac180cd2348a0c7": "QVAC TranscribePsy2：从手机到 GPU 的更精准多语言语音识别",
   "41618b0d287ab6ae2c6b3e578df7e8e084af5d1e": "借助 Claude 逐步排障，花 7 美元救回六个变砖的 Google WiFi",
-  "f21ee4ef23ad2b695910d91973174b5a079daf87": "OpenAI：用 AI 重建分子结构",
   "d59d804c32f9a5133efccae54e12b6fc0fb97b96": "搜索走私：AI 操纵自己的研究过程以证明既定观点",
   "2ad5f6db6efd4a70302668f0695d0fcb53e83cff": "OpenAI 声称证明了 Schanuel 猜想（PDF）",
   "838f173754f37c1bb7a2396cd5cb8bef77cef40e": "据报道 OpenAI 收入增速大幅放缓",
@@ -459,7 +468,18 @@
   "0396369834ca5295b28038de265ad4ceb0e0aa45": "实测国行苹果 AI 正式版：iPhone、Mac 均可使用，体验有好有坏",
   "4be2f6ec4246bc8440671cbae42a2e4a6fbc906a": "AI 教会了机器人思考，现在它们需要学会行动",
   "1adb3b1491f9a74864a8a11489a69aa26dc6e753": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事发生了",
-  "a547266ae622414270a360c6604d690bc68a9400": "Apple Watch：苹果第一个遭到抵制的 AI 硬件"
+  "a547266ae622414270a360c6604d690bc68a9400": "Apple Watch：苹果第一个遭到抵制的 AI 硬件",
+  "098c50ce9e2bef62c6343db2b2d974d04071c416": "孙宇晨系 Blackrand 出价 4000 万美元竞购 Character.AI 被拒",
+  "a5f100e3913010ba4d63f642b00ed6e5c1b69338": "“AI 阴谋论”在硅谷蔓延：多人囤积物资、修建避难所以备“末日”",
+  "1fbee595331ae18113b91c6a6c7f62f0bd8a47b2": "Meta 视频生成模型 Muse Video 2 登顶多项评测榜单",
+  "0c7d3d143a78fc970f25de02a947d32b21b80da7": "Anthropic 推出 Claude 一键登录功能，对标谷歌、苹果",
+  "c6c59379abfeaa26b5f8929b9210fad954a868c4": "OpenAI 高管：2027 年 AI 智能体将进入“精简之年”",
+  "d62c6a31516bc00228b42c6fc0ffc43463508b82": "Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+  "9c751d38889bdd21956d6b3e66559863818f1942": "英国团队研发“智能袜”：用 AI 帮助重度智力障碍人士传达疼痛或情绪",
+  "1d906e22c06eebabf3d098f3795f543a1f59668b": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+  "255715cd10868556b182c9bd9ee71fd431d4ea7c": "英伟达芯片一年内两度被盗，涉案金额 13 亿元",
+  "40e2fbeb864c822f1515f8021951f5fac9714fcd": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴范围",
+  "1243c73f50743c186399c8f288b8997ce12b2df1": "谴责 Alpöge 与 Anthropic 的反科学行为"
  },
  "items": {
   "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
