@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T12:19:01.924Z",
+ "updated_at": "2026-12-17T16:39:31.089Z",
  "min_mentions": 3,
- "count": 10,
+ "count": 11,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 29
+   "mentions_7d": 30
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 23
+   "mentions_7d": 24
   },
   {
    "name": "Anthropic",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 9
+   "mentions_7d": 10
   },
   {
    "name": "Meta",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 5
+   "mentions_7d": 6
   },
   {
    "name": "Ollama",
@@ -99,6 +99,20 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
+   "mentions_7d": 4
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 4
   },
   {

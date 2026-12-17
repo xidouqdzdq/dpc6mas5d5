@@ -1,8 +1,158 @@
 {
- "generated_at": "2026-12-17T12:19:01.924Z",
+ "generated_at": "2026-12-17T16:39:31.089Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "4f282129605c245a04da924731689cb098cc023d",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Mistral 5 Flash and Nano",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "published_at": "2026-12-17T16:05:10.000Z",
+   "title_zh": "Mistral 5 Flash 与 Nano 发布"
+  },
+  {
+   "id": "4fc3313ea8d2adae93214c684573375d209db762",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
+   "url": "https://www.ithome.com/1/043/784.htm",
+   "published_at": "2026-12-17T15:55:19.000Z",
+   "title_zh": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押"
+  },
+  {
+   "id": "29c4bef99e74319ff7968ad24743cf8919069321",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
+   "url": "https://www.ithome.com/1/043/783.htm",
+   "published_at": "2026-12-17T15:53:39.000Z",
+   "title_zh": "DeepSeek 上线语音聊天功能"
+  },
+  {
+   "id": "9643877b69a604aa7df6dccdca4eab611da25484",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
+   "url": "https://www.ithome.com/1/043/779.htm",
+   "published_at": "2026-12-17T15:22:31.000Z",
+   "title_zh": "摩根大通推出新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体"
+  },
+  {
+   "id": "5537250a4071b8bbed9c30dc0444fc4de5715ba6",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "published_at": "2026-12-17T15:21:16.000Z",
+   "title_zh": "前沿实验室不向用户开放 AI 聊天机器人的安全测试"
+  },
+  {
+   "id": "27970fc42d518ada7a21f6316ede30522e056465",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
+   "url": "https://www.ithome.com/1/043/776.htm",
+   "published_at": "2026-12-17T15:08:34.000Z",
+   "title_zh": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月"
+  },
+  {
+   "id": "0fefa541990cf9bd05fb54cdaaf214e673776c26",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "published_at": "2026-12-17T15:00:00.000Z",
+   "title_zh": "Signal 的 Meredith Whittaker 警告：AI 可能在两年内终结私密通讯"
+  },
+  {
+   "id": "5cd0a2b981b5223eef6ed3dc2e60963dbfa57eb2",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
+   "url": "https://www.ithome.com/1/043/772.htm",
+   "published_at": "2026-12-17T14:50:02.000Z",
+   "title_zh": "网易《逆水寒》手游上线 DIY“拼豆”玩法，由伏羲 AI 加持"
+  },
+  {
+   "id": "fd68ac12bd2b2b64ccecdbd108154f79f5ce6718",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
+   "url": "https://www.ithome.com/1/043/771.htm",
+   "published_at": "2026-12-17T14:48:52.000Z",
+   "title_zh": "国家能源局预计 2030 年全国算力用电量或相当于 8 个三峡大坝发电量"
+  },
+  {
+   "id": "8f032e583edcffff0acd9b7f80114685ed247ced",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
+   "url": "https://www.ithome.com/1/043/767.htm",
+   "published_at": "2026-12-17T14:31:47.000Z",
+   "title_zh": "传 GPT 6.3 Astra 可直接解析马赛克并识别文字信息"
+  },
+  {
+   "id": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "published_at": "2026-12-17T14:30:22.000Z",
+   "title_zh": "Lutnick 就 Megaspeed 延迟作证，参议员追问“谁在何时知情”"
+  },
+  {
+   "id": "9536f9f14d7960b741f49b5093ef96bba59b21bb",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "published_at": "2026-12-17T14:00:00.000Z",
+   "title_zh": "艺术家教会我们的 2026 年创意工具经验"
+  },
+  {
+   "id": "beea060f09140f09f3afc063229bf14e45af42b4",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "published_at": "2026-12-17T13:30:00.000Z",
+   "title_zh": "AI 智能体动用你的钱，谁来负责？目前无人说得清"
+  },
+  {
+   "id": "e5acea4fc05a8f0e210c06076839819e00003e5f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢",
+   "url": "https://www.ithome.com/1/043/732.htm",
+   "published_at": "2026-12-17T12:35:22.000Z",
+   "title_zh": "波士顿动力 Atlas 在现代汽车工厂工作一周：零部件排序完成率 98%，但速度太慢"
+  },
+  {
+   "id": "a94a0d7eacf691e2e457dbe963417b534534efeb",
+   "site_id": "ifanr",
+   "site_name": "爱范儿",
+   "source": "爱范儿",
+   "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
+   "url": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-17T12:21:05.000Z",
+   "title_zh": "为什么模型总在“大智”与“大傻”之间反复横跳？"
+  },
   {
    "id": "82b4cc9627bfeb53b0c30cd045a41b0c20f9d629",
    "site_id": "ars",
@@ -22,6 +172,26 @@
    "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
    "published_at": "2026-12-17T11:45:00.000Z",
    "title_zh": "尼日利亚创作者发布虚假名人 AI 八卦，赚取愤怒点击"
+  },
+  {
+   "id": "c2e719bbe8358b72ad62ad963e5739b1b7c14394",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+   "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
+   "published_at": "2026-12-17T11:38:00.000Z",
+   "title_zh": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？"
+  },
+  {
+   "id": "212209a89208cccb76c7a735e44e19f5256d566a",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+   "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
+   "published_at": "2026-12-17T11:23:00.000Z",
+   "title_zh": "深圳让全球先见未来：一场 AI 硬件的“提前上映”"
   },
   {
    "id": "32f3ac9fde6bda0d553bbd2c20cf12569a216c2d",
@@ -78,7 +248,7 @@
    "site_id": "wired",
    "site_name": "Wired",
    "source": "Wired",
-   "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+   "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
    "published_at": "2026-12-17T10:00:00.000Z",
    "title_zh": "伴侣治疗师开始用 AI 帮助化解关系冲突"
@@ -662,6 +832,26 @@
    "url": "https://openai.com/business/customer-stories/perfectted",
    "published_at": "2026-12-17T00:00:00.000Z",
    "title_zh": "PerfectTed 让 AI 成为每个人的优势"
+  },
+  {
+   "id": "2521eacaea280db2affc7cc59f5aa493ca4387da",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "published_at": "2026-12-17T00:00:00.000Z",
+   "title_zh": "AI 评测生态图谱：专业性、可及性与开放性"
+  },
+  {
+   "id": "824bc9422260b81c3ebf7bfbefffb8c364b82747",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "published_at": "2026-12-17T00:00:00.000Z",
+   "title_zh": "SmolSwarm：通过自蒸馏学习协作"
   },
   {
    "id": "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf",
@@ -2863,85 +3053,6 @@
    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
    "url": "https://news.ycombinator.com/item?id=50840628",
    "published_at": "2026-12-10T16:47:56.000Z"
-  },
-  {
-   "id": "4d5b677c50cc563ec7fdbc8c2aa01c4766e5f9ff",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-   "url": "https://news.ycombinator.com/item?id=50840177",
-   "published_at": "2026-12-10T16:14:23.000Z",
-   "title_zh": "AI 热潮下 YC 还接收非 AI 创业公司吗？"
-  },
-  {
-   "id": "3f30a6934e72246fff1861082b2a66f2890000ac",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "Our work with the Farm Bureau to support U.S. farmers",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "published_at": "2026-12-10T16:00:00.000Z",
-   "title_zh": "Google 与农业局合作支持美国农民"
-  },
-  {
-   "id": "cf110853a2fa5f5342af3fc74d0b6cb78a0e20e6",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "published_at": "2026-12-10T15:05:52.000Z",
-   "title_zh": "使用 Google Cloud TPU 训练下一代 Olmo"
-  },
-  {
-   "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "published_at": "2026-12-10T15:00:00.000Z",
-   "title_zh": "OpenAI 投资旧金山"
-  },
-  {
-   "id": "dca6a1d8519e83e9117dfe27a4894aed300f5b01",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-   "url": "https://whyileftgoogle.ai/",
-   "published_at": "2026-12-10T14:57:43.000Z"
-  },
-  {
-   "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "published_at": "2026-12-10T14:00:00.000Z",
-   "title_zh": "OpenAI 致敬人权捍卫者"
-  },
-  {
-   "id": "59e896b56ef6c7f0719736e732ecf54d6f961290",
-   "site_id": "deepmind",
-   "site_name": "Google DeepMind",
-   "source": "Google DeepMind",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "published_at": "2026-12-10T13:59:25.000Z",
-   "title_zh": "AlphaFold Kinome：绘制细胞内部信号网络图谱"
-  },
-  {
-   "id": "c75683e9a0581ff00ca18d71c76445a13a3dbb1c",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "published_at": "2026-12-10T12:50:21.000Z",
-   "title_zh": "Qwen-SVG"
   }
  ]
 }
