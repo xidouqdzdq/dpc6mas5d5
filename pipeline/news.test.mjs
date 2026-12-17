@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { htmlToText, keep, mergeFeed, parseJson, scoreOf } from './news.mjs';
+import { htmlToText, keep, mergeFeed, parseJson, profileOf, scoreOf } from './news.mjs';
 import { groupSizes, isAI, parseFeed } from './sources.mjs';
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
@@ -42,10 +42,10 @@ test('parseFeed 认 RSS item（CDATA、实体）和 Atom entry（link href）', 
 });
 
 test('scoreOf 读 [分数, 中文标题]，兼容纯数字，夹住越界值', () => {
-  assert.deepEqual(scoreOf([7, ' OpenAI 发布新模型 ']), [7, 'OpenAI 发布新模型']);
-  assert.deepEqual(scoreOf(8), [8, '']);
-  assert.deepEqual(scoreOf(['12', 3]), [10, '']);
-  assert.deepEqual(scoreOf(undefined), [0, '']);
+  assert.deepEqual(scoreOf([7, ' OpenAI 发布新模型 ']), [7, 'OpenAI 发布新模型', []]);
+  assert.deepEqual(scoreOf(8), [8, '', []]);
+  assert.deepEqual(scoreOf(['12', 3]), [10, '', []]);
+  assert.deepEqual(scoreOf(undefined), [0, '', []]);
 });
 
 test('groupSizes 把同一天、只差参数量的模型并成一条', () => {
@@ -63,4 +63,16 @@ test('mergeFeed 保留窗口内的旧条目、去重、按时间倒序', () => {
 test('isAI 认中英文 AI 标题，放过普通科技新闻', () => {
   for (const t of ['腾讯混元发布新版本', 'OpenAI launches GPT-6', '字节具身机器人亮相', 'Claude Code 更新']) assert.equal(isAI(t), true, t);
   for (const t of ['LG 预告 OLED 显示器 45GX950C', '小米汽车 12 月交付破 4 万']) assert.equal(isAI(t), false, t);
+});
+
+test('scoreOf 读第三项公司列表，去重限长', () => {
+  assert.deepEqual(scoreOf([7, '标题', ['OpenAI', 'OpenAI', ' Samsung ', 3]]), [7, '标题', ['OpenAI', 'Samsung']]);
+  assert.deepEqual(scoreOf([7, '标题']), [7, '标题', []]);
+});
+
+test('profileOf 清洗公司资料，坏字段置空，缺名字整条丢掉', () => {
+  assert.deepEqual(profileOf({ zh: '三星', aliases: ['三星', 'Samsung', 'x'], domain: 'Samsung.com', cc: 'KR', ticker: '005930.KS' }), { zh: '三星', aliases: ['三星', 'Samsung'], domain: 'samsung.com', cc: 'KR', ticker: '005930.KS' });
+  assert.deepEqual(profileOf({ zh: '某', aliases: ['某公司'], domain: 'evil.com/<x>', cc: 'kr', ticker: null }), { zh: '某', aliases: ['某公司'], domain: null, cc: null, ticker: null });
+  assert.equal(profileOf(null), null);
+  assert.equal(profileOf({ zh: '', aliases: ['a b'] }), null);
 });

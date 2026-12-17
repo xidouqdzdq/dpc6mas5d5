@@ -14,7 +14,8 @@ const MODEL = process.env.ANTHROPIC_MODEL || 'claude-opus-5-5';
 // 12-17 用户：每条新闻都在站内有完整中文正文（点了不跳别人网站），正文用便宜的 Haiku 写；打分仍用 MODEL
 const WRITE_MODEL = process.env.WRITE_MODEL || 'claude-haiku-5-5';
 const DAILY_MAX = 150; // 每天最多写 150 篇，封顶模型费用
-const RECENT_MS = 48 * 3600e3; // 只处理 48 小时内的新闻，首次运行不回填整周
+const RECENT_MS = 48 * 3600e3;
+const CO_MIN = 3; // 7 天内被 3 条以上新闻提到的公司才建档，免得一次性提到的小公司刷进公司表 // 只处理 48 小时内的新闻，首次运行不回填整周
 
 // ---------- 上游数据不可信：url 会被抓取并输出到页面 ----------
 const BLOCKED_HOSTS = ['x.com', 'twitter.com', 'v2ex.com'];
@@ -66,16 +67,30 @@ export function parseJson(s) {
   }
 }
 
-// 打分结果每项是 [分数, "中文标题"]，也兼容只给数字；分数夹到 0～10，标题截断防模型乱写
+// 打分结果每项是 [分数, "中文标题", ["公司"]]，也兼容只给数字；分数夹到 0～10，标题截断防模型乱写，公司最多 5 个
 export function scoreOf(v) {
-  const [s, zh] = Array.isArray(v) ? v : [v];
-  return [Math.min(10, Math.max(0, Math.round(Number(s)) || 0)), typeof zh === 'string' ? zh.trim().slice(0, 120) : ''];
+  const [s, zh, co] = Array.isArray(v) ? v : [v];
+  return [
+    Math.min(10, Math.max(0, Math.round(Number(s)) || 0)),
+    typeof zh === 'string' ? zh.trim().slice(0, 120) : '',
+    Array.isArray(co) ? [...new Set(co.filter((c) => typeof c === 'string' && c.trim()).map((c) => c.trim().slice(0, 40)))].slice(0, 5) : [],
+  ];
 }
 
 // 新抓的在前；旧条目没过期、没重复的补进来，按时间倒序
 export function mergeFeed(fresh, old = [], windowMs, now = Date.now()) {
   const ids = new Set(fresh.map((it) => it.id));
   return [...fresh, ...old.filter((it) => !ids.has(it.id) && now - Date.parse(it.published_at) < windowMs)].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+}
+
+// 公司资料清洗：别名会拼进站点的匹配正则、域名会被抓图标，都要限长限字符
+export function profileOf(v) {
+  if (!v || typeof v !== 'object') return null;
+  const str = (x, re) => (typeof x === 'string' && re.test(x.trim()) ? x.trim() : null);
+  const zh = str(v.zh, /^.{1,20}$/);
+  const aliases = (Array.isArray(v.aliases) ? v.aliases : []).map((a) => str(a, /^[^\n]{2,30}$/)).filter(Boolean).slice(0, 6);
+  if (!zh || !aliases.length) return null;
+  return { zh, aliases, domain: str(v.domain, /^[a-z0-9-]+(\.[a-z0-9-]+)+$/i)?.toLowerCase() || null, cc: str(v.cc, /^[A-Z]{2}$/), ticker: str(v.ticker, /^[A-Z0-9.]{1,12}$/) };
 }
 
 const titleOf = (it) => it.title_zh || it.title || '';
@@ -110,9 +125,17 @@ export const SCORE_PROMPT = `你是中文 AI 资讯站的编辑。下面每行�
 - 0-3：标题党、广告软文、活动招聘、和 AI 关系不大
 同一事件有多条报道时，只给信息最全的一条高分。要严格：通常只有约 5% 的新闻该得 8 分以上。
 同时把标题译成准确简洁的中文（已是中文的照抄，产品名、型号保留原文，不加感叹号和标题党词汇）。
-只输出一个 JSON 对象，键是编号，值是 [整数分数, "中文标题"]，例如 {"1":[7,"OpenAI 发布 GPT-6.3 Astra"],"2":[3,"……"]}。
+再列出标题里提到的公司（只要公司，不要产品、人名、媒体；用公司常用英文名，如 Alibaba、ByteDance、Samsung；产品要换成它的公司，如 ChatGPT 写 OpenAI；没有就给空数组）。
+只输出一个 JSON 对象，键是编号，值是 [整数分数, "中文标题", ["公司"]]，例如 {"1":[7,"OpenAI 发布 GPT-6.3 Astra",["OpenAI"]],"2":[3,"……",[]]}。
 
 `;
+
+// 新公司建档：只对反复出现的公司问一次，结果永久缓存在 cache.profiles（非 AI 相关的记 null，不再问）
+const companyPrompt = (names) => `下面是最近 AI 新闻里反复出现的公司名。给每家建一份资料，只输出一个 JSON 对象，键是原名，值是：
+{"zh":"中文常用简称（如 三星、软银；没有通行中文名就用英文名）","aliases":["标题里可能出现的写法，中英文都列，如 三星、Samsung"],"domain":"官网主域名，如 samsung.com","cc":"总部所在国家两位代码，如 KR","ticker":"主要上市地的股票代码，美股如 NVDA、港股如 0700.HK、A 股如 600519.SS、韩股如 005930.KS；未上市写 null"}
+不是公司、或和 AI 行业基本无关的，值写 null。不确定的字段写 null，不要编造。
+
+${names.join('\n')}`;
 
 const summaryPrompt = (it, text) => `下面是一篇新闻网页的文字，可能夹杂导航、广告等无关内容。
 原标题：${titleOf(it)}
@@ -179,6 +202,8 @@ async function main() {
   cache.zh ??= {};
   cache.fail ??= {};
   cache.items ??= {};
+  cache.co ??= {};
+  cache.profiles ??= {};
   const feed = await collectNews();
   for (const f of feed.failed) console.warn(`新闻源拉取失败：${f}`);
   // 12-17：上一次的条目在 7 天窗口内继续保留。IT之家这类 RSS 只列最新几十条，不累积的话滚出去就从站上消失了
@@ -186,19 +211,30 @@ async function main() {
   feed.items = feed.items.filter(keep);
   const recent = feed.items.filter((it) => Date.now() - Date.parse(it.published_at) < RECENT_MS);
 
-  // 1. 新条目分批打分，顺带译中文标题
-  const todo = recent.filter((it) => !Object.hasOwn(cache.scores, it.id));
+  // 1. 新条目分批打分，顺带译中文标题、找出提到的公司（12-17 加公司；没有 co 的旧条目重打一次补上）
+  const todo = recent.filter((it) => !Object.hasOwn(cache.scores, it.id) || !Object.hasOwn(cache.co, it.id));
   for (let i = 0; i < todo.length && !llmDown; i += 100) {
     const batch = todo.slice(i, i + 100);
     const r = parseJson((await ask(SCORE_PROMPT + batch.map((it, n) => `${n + 1}. [${it.site_name}] ${it.title}`).join('\n'))) || '');
     if (r)
       batch.forEach((it, n) => {
-        const [s, zh] = scoreOf(r[n + 1]);
+        const [s, zh, co] = scoreOf(r[n + 1]);
         cache.scores[it.id] = s;
         if (zh) cache.zh[it.id] = zh;
+        cache.co[it.id] = co;
       });
   }
   for (const it of feed.items) if (cache.zh[it.id]) it.title_zh = cache.zh[it.id];
+
+  // 1.5 反复出现的公司建档，写 companies.json（站点据此把新公司自动加进公司表）
+  const count = {};
+  for (const it of feed.items) for (const c of cache.co[it.id] || []) count[c] = (count[c] || 0) + 1;
+  const fresh = Object.keys(count).filter((c) => count[c] >= CO_MIN && !Object.hasOwn(cache.profiles, c));
+  for (let i = 0; i < fresh.length && !llmDown; i += 50) {
+    const batch = fresh.slice(i, i + 50);
+    const r = parseJson((await ask(companyPrompt(batch), WRITE_MODEL)) || '');
+    if (r) for (const c of batch) cache.profiles[c] = profileOf(r[c]);
+  }
 
   // 2. 每条都抓原文写导读 + 正文，分数高的先做，每天封顶
   const perDay = {};
@@ -212,13 +248,18 @@ async function main() {
   // 分数只留还在窗口里的（有源拉失败时不清，免得下次全部重打）；导读永久保留，正文出窗口就删（站内页也只出 7 天内的），免得 cache.json 越涨越大
   if (feed.items.length && !feed.failed.length) {
     const live = new Set(feed.items.map((it) => it.id));
-    for (const k of ['scores', 'zh', 'fail']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
+    for (const k of ['scores', 'zh', 'fail', 'co']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
     for (const [id, v] of Object.entries(cache.items)) if (!live.has(id)) delete v.body;
   }
 
   const json = (o) => `${JSON.stringify(o, null, 1)}\n`;
   writeFileSync(CACHE, json(cache));
   writeFileSync(`${DIR}/feed.json`, json(feed));
+  const companies = Object.entries(cache.profiles)
+    .filter(([c, p]) => p && count[c])
+    .map(([name, p]) => ({ name, ...p, mentions_7d: count[name] }))
+    .sort((a, b) => b.mentions_7d - a.mentions_7d);
+  writeFileSync(`${DIR}/companies.json`, json({ updated_at: feed.generated_at, min_mentions: CO_MIN, count: companies.length, items: companies }));
   const scored = feed.items
     .filter((it) => Object.hasOwn(cache.scores, it.id))
     .map((it) => ({ id: it.id, title: titleOf(it), source: it.site_name, source_url: it.url, published_at: it.published_at, score: cache.scores[it.id] }))
