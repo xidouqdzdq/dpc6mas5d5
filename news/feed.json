@@ -1,8 +1,68 @@
 {
- "generated_at": "2026-12-16T19:56:43.231Z",
+ "generated_at": "2026-12-17T01:26:26.360Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "41ac156a3a67f40ffc35c7cc19c18cee9befed7b",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+   "published_at": "2026-12-17T01:05:10.000Z",
+   "title_zh": "Ollama v0.40.23 发布"
+  },
+  {
+   "id": "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "published_at": "2026-12-16T23:28:40.000Z",
+   "title_zh": "我不想要你那些 Claude 生成的输出"
+  },
+  {
+   "id": "0cdf7eb146c122e089e9b874165070e655ad4fbe",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+   "published_at": "2026-12-16T20:31:46.000Z",
+   "title_zh": "Ollama v0.40.23-rc4：mlxrunner 在接近 Metal 容量加载时绕过文件缓存"
+  },
+  {
+   "id": "05865f2fd7b53585d41413d94f79d74c79e6e45d",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "published_at": "2026-12-16T20:07:25.000Z",
+   "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1"
+  },
+  {
+   "id": "1b0d3f6ab7d7354bdcb36d7369c5c0e2e39efce9",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published_at": "2026-12-16T20:03:38.000Z",
+   "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1 推动自然对话体验的前沿"
+  },
+  {
+   "id": "3acf438b9d3d1f0d678254ee8a8730e200da592a",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+   "published_at": "2026-12-16T19:56:31.000Z",
+   "title_zh": "Ollama v0.40.23-rc3：mlx 新增对 GLM 5.3 和 5.3 Flash 的支持"
+  },
   {
    "id": "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78",
    "site_id": "gh-comfyui",
@@ -12,6 +72,16 @@
    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
    "published_at": "2026-12-16T19:29:14.000Z",
    "title_zh": "ComfyUI v0.49.2 发布"
+  },
+  {
+   "id": "c2d84007833d23a23309e492d6f8cd9bdd27dd29",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "published_at": "2026-12-16T19:15:05.000Z",
+   "title_zh": "Alpöge、Anon 与 Claude 公布 41 个定理之后的更多定理"
   },
   {
    "id": "87cedf3ae512a1c49ca7f6556b0d567bb27a5551",
@@ -28,7 +98,7 @@
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "Why is there such glee for AI subsuming humanity?",
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
    "url": "https://news.ycombinator.com/item?id=50922488",
    "published_at": "2026-12-16T17:10:35.000Z",
    "title_zh": "为什么有人乐于看到 AI 取代人类？"
@@ -148,9 +218,9 @@
    "site_id": "gh-ollama",
    "site_name": "Ollama",
    "source": "Ollama",
-   "title": "Ollama v0.40.23",
+   "title": "Ollama v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
-   "published_at": "2026-12-16T06:47:07.000Z",
+   "published_at": "2026-12-16T06:11:28.000Z",
    "title_zh": "Ollama v0.40.23 发布"
   },
   {
@@ -1168,78 +1238,6 @@
    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "published_at": "2026-12-10T04:24:35.000Z"
-  },
-  {
-   "id": "1a0feb354722ac3a9894bfb9d41ff4a8b25ef55b",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "published_at": "2026-12-10T00:38:34.000Z"
-  },
-  {
-   "id": "349bca1a08ccae4750869ac2efe2355382531a88",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Phonon TTS now speaks 15 languages",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "published_at": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "id": "f213d469e56914e67e9fca0f1edeb6e7c02f27c5",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Accelerating Color’s beta development with open models",
-   "url": "https://huggingface.co/blog/color-speech",
-   "published_at": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "id": "3b535143f8aa33bc44c798f049e90717e4160e43",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-   "published_at": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "id": "ede7fc8631d5ca6348da596869dd58f29319dbed",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "published_at": "2026-12-09T22:30:00.000Z"
-  },
-  {
-   "id": "7f620094f3e091db99b879a914364ba3e321a122",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic announces Explore, a Claude artifacts app store",
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "published_at": "2026-12-09T21:50:25.000Z"
-  },
-  {
-   "id": "a4efc965a73762d75d79948589e7d8f7253cf0d5",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "published_at": "2026-12-09T21:02:22.000Z"
-  },
-  {
-   "id": "f90443991f1515322685ecf62598394b9bd46adc",
-   "site_id": "gh-comfyui",
-   "site_name": "ComfyUI",
-   "source": "ComfyUI",
-   "title": "ComfyUI v0.48.0",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
-   "published_at": "2026-12-09T20:37:32.000Z"
   }
  ]
 }

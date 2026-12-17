@@ -112,7 +112,14 @@
   "7f51f50a057ed584062375b9df9251545828ea09": 6,
   "bab42aca1526c7ebd8098471e4cc5349a87c157e": 3,
   "4c652b41984807633156091d8f202908f3fa08a0": 4,
-  "f258e33b5eb5e3ada64c4f66437833726467e71f": 7
+  "f258e33b5eb5e3ada64c4f66437833726467e71f": 7,
+  "41ac156a3a67f40ffc35c7cc19c18cee9befed7b": 4,
+  "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf": 4,
+  "0cdf7eb146c122e089e9b874165070e655ad4fbe": 3,
+  "05865f2fd7b53585d41413d94f79d74c79e6e45d": 5,
+  "1b0d3f6ab7d7354bdcb36d7369c5c0e2e39efce9": 7,
+  "3acf438b9d3d1f0d678254ee8a8730e200da592a": 4,
+  "c2d84007833d23a23309e492d6f8cd9bdd27dd29": 6
  },
  "zh": {
   "8176e92ea46f9b60f10b884c47055de60e12b484": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
@@ -227,7 +234,14 @@
   "7f51f50a057ed584062375b9df9251545828ea09": "“停止培训放射科医生”十年后，AI 在完整 CT 报告上的错误率达 81%-93%",
   "bab42aca1526c7ebd8098471e4cc5349a87c157e": "德国电信如何将对话转化为连接",
   "4c652b41984807633156091d8f202908f3fa08a0": "Brex 测试 Daybreak 以加快安全审查",
-  "f258e33b5eb5e3ada64c4f66437833726467e71f": "tokenizers v1.0.0 发布：更快、更准确、全平台支持"
+  "f258e33b5eb5e3ada64c4f66437833726467e71f": "tokenizers v1.0.0 发布：更快、更准确、全平台支持",
+  "41ac156a3a67f40ffc35c7cc19c18cee9befed7b": "Ollama v0.40.23 发布",
+  "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf": "我不想要你那些 Claude 生成的输出",
+  "0cdf7eb146c122e089e9b874165070e655ad4fbe": "Ollama v0.40.23-rc4：mlxrunner 在接近 Metal 容量加载时绕过文件缓存",
+  "05865f2fd7b53585d41413d94f79d74c79e6e45d": "Gemini Live 1 与 Gemini Live Duplex 1",
+  "1b0d3f6ab7d7354bdcb36d7369c5c0e2e39efce9": "Gemini Live 1 与 Gemini Live Duplex 1 推动自然对话体验的前沿",
+  "3acf438b9d3d1f0d678254ee8a8730e200da592a": "Ollama v0.40.23-rc3：mlx 新增对 GLM 5.3 和 5.3 Flash 的支持",
+  "c2d84007833d23a23309e492d6f8cd9bdd27dd29": "Alpöge、Anon 与 Claude 公布 41 个定理之后的更多定理"
  },
  "items": {
   "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {

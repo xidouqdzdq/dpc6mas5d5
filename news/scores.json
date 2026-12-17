@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T19:56:43.231Z",
+ "updated_at": "2026-12-17T01:26:26.360Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 113,
+ "count": 120,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -59,6 +59,14 @@
    "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "score": 8
+  },
+  {
+   "id": "1b0d3f6ab7d7354bdcb36d7369c5c0e2e39efce9",
+   "title": "Gemini Live 1 与 Gemini Live Duplex 1 推动自然对话体验的前沿",
+   "source": "Google DeepMind",
+   "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published_at": "2026-12-16T20:03:38.000Z",
+   "score": 7
   },
   {
    "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
@@ -139,6 +147,14 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "c2d84007833d23a23309e492d6f8cd9bdd27dd29",
+   "title": "Alpöge、Anon 与 Claude 公布 41 个定理之后的更多定理",
+   "source": "Hacker News",
+   "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "published_at": "2026-12-16T19:15:05.000Z",
+   "score": 6
   },
   {
    "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
@@ -307,6 +323,14 @@
    "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "published_at": "2026-12-10T08:00:00.000Z",
    "score": 6
+  },
+  {
+   "id": "05865f2fd7b53585d41413d94f79d74c79e6e45d",
+   "title": "Gemini Live 1 与 Gemini Live Duplex 1",
+   "source": "Hacker News",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "published_at": "2026-12-16T20:07:25.000Z",
+   "score": 5
   },
   {
    "id": "a86a87e2bac1d83dc7863ed5e4a839643da2910f",
@@ -525,6 +549,30 @@
    "score": 5
   },
   {
+   "id": "41ac156a3a67f40ffc35c7cc19c18cee9befed7b",
+   "title": "Ollama v0.40.23 发布",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+   "published_at": "2026-12-17T01:05:10.000Z",
+   "score": 4
+  },
+  {
+   "id": "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf",
+   "title": "我不想要你那些 Claude 生成的输出",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50927814",
+   "published_at": "2026-12-16T23:28:40.000Z",
+   "score": 4
+  },
+  {
+   "id": "3acf438b9d3d1f0d678254ee8a8730e200da592a",
+   "title": "Ollama v0.40.23-rc3：mlx 新增对 GLM 5.3 和 5.3 Flash 的支持",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+   "published_at": "2026-12-16T19:56:31.000Z",
+   "score": 4
+  },
+  {
    "id": "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78",
    "title": "ComfyUI v0.49.2 发布",
    "source": "ComfyUI",
@@ -709,6 +757,14 @@
    "score": 4
   },
   {
+   "id": "0cdf7eb146c122e089e9b874165070e655ad4fbe",
+   "title": "Ollama v0.40.23-rc4：mlxrunner 在接近 Metal 容量加载时绕过文件缓存",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+   "published_at": "2026-12-16T20:31:46.000Z",
+   "score": 3
+  },
+  {
    "id": "175c9f6fbaf852179918b5cc4534e8ccb97c430c",
    "title": "为什么有人乐于看到 AI 取代人类？",
    "source": "Hacker News",
@@ -737,7 +793,7 @@
    "title": "Ollama v0.40.23 发布",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
-   "published_at": "2026-12-16T06:47:07.000Z",
+   "published_at": "2026-12-16T06:11:28.000Z",
    "score": 3
   },
   {
