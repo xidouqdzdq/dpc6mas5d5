@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T08:31:45.345Z",
+ "updated_at": "2026-12-17T11:37:32.680Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 239,
+ "count": 252,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -67,6 +67,22 @@
    "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
    "published_at": "2026-12-10T19:39:30.000Z",
    "score": 8
+  },
+  {
+   "id": "32f3ac9fde6bda0d553bbd2c20cf12569a216c2d",
+   "title": "阿里 MaaS 年化经常性收入突破 300 亿元，提前 3 个月完成财年目标",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/708.htm",
+   "published_at": "2026-12-17T11:17:46.000Z",
+   "score": 7
+  },
+  {
+   "id": "f6dc3c215dea37e7060d320cfc24525081d95118",
+   "title": "数学家联名谴责 Anthropic 故意混淆证明代码，但 41 个猜想均通过验证",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/583.htm",
+   "published_at": "2026-12-17T09:29:15.000Z",
+   "score": 7
   },
   {
    "id": "1fbee595331ae18113b91c6a6c7f62f0bd8a47b2",
@@ -211,6 +227,30 @@
    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published_at": "2026-12-10T13:59:25.000Z",
    "score": 7
+  },
+  {
+   "id": "ea08ddbfb3230ad4f694f63978f0247d53189325",
+   "title": "Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/642.htm",
+   "published_at": "2026-12-17T10:13:02.000Z",
+   "score": 6
+  },
+  {
+   "id": "ae85e8ca46ca359745710fe5765d6842286aaa07",
+   "title": "10 张图表看 2026 年 AI 的变化",
+   "source": "MIT Technology Review",
+   "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "published_at": "2026-12-17T09:40:09.000Z",
+   "score": 6
+  },
+  {
+   "id": "93e7ea4eeb78706f4f21601bb13e2f57d9f75d1f",
+   "title": "MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/566.htm",
+   "published_at": "2026-12-17T08:55:55.000Z",
+   "score": 6
   },
   {
    "id": "a84ce80e349cc75e0fe0492dc38657dd954c5160",
@@ -525,12 +565,36 @@
    "score": 6
   },
   {
-   "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
-   "title": "QVAC TranscribePsy2：从手机到 GPU 的更精准多语言语音识别",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "published_at": "2026-12-10T09:18:08.000Z",
-   "score": 6
+   "id": "fce604a9d0e89c7b60b0fd6868356ea060513ec8",
+   "title": "威刚 CES 2027 将展示 KV Cache 卸载方案：协同调度 GPU 显存、DRAM 与 SSD，称可将 AI 部署成本减半",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/676.htm",
+   "published_at": "2026-12-17T11:01:55.000Z",
+   "score": 5
+  },
+  {
+   "id": "630779e9ddb51221f4c4101e6b8e8e52e18e90ca",
+   "title": "韩国 NAVER 发布 AI 智能体 Bird，定位日常生活助手",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/645.htm",
+   "published_at": "2026-12-17T10:21:17.000Z",
+   "score": 5
+  },
+  {
+   "id": "5305cc29dec7770cbf8b43d5fb9037f484b147fb",
+   "title": "询问华为 GPU 与本地模型时触发 Opus5.5 安全防护",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50933107",
+   "published_at": "2026-12-17T09:18:12.000Z",
+   "score": 5
+  },
+  {
+   "id": "e49647d440164f4cf47a0b0b0812d0caf18d7d1f",
+   "title": "赛力斯 AIROB 发布首款消费级四足机器人 Brio：搭载豆包模型，定位物理 AI 助手",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/534.htm",
+   "published_at": "2026-12-17T08:27:02.000Z",
+   "score": 5
   },
   {
    "id": "098c50ce9e2bef62c6343db2b2d974d04071c416",
@@ -989,12 +1053,12 @@
    "score": 5
   },
   {
-   "id": "41618b0d287ab6ae2c6b3e578df7e8e084af5d1e",
-   "title": "借助 Claude 逐步排障，花 7 美元救回六个变砖的 Google WiFi",
-   "source": "Hacker News",
-   "source_url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "published_at": "2026-12-10T08:34:00.000Z",
-   "score": 5
+   "id": "361327182c64aecee4c8319435b90f49cd9eef3d",
+   "title": "心理咨询师开始用 AI 帮助化解伴侣冲突",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+   "published_at": "2026-12-17T10:00:00.000Z",
+   "score": 4
   },
   {
    "id": "a5f100e3913010ba4d63f642b00ed6e5c1b69338",
@@ -1309,18 +1373,18 @@
    "score": 4
   },
   {
-   "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
-   "title": "动态怪异机器编程",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "score": 4
-  },
-  {
    "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
    "title": "判断力泡沫",
    "source": "OpenAI",
    "source_url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
+   "title": "动态怪异机器编程",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published_at": "2026-12-15T18:00:00.000Z",
    "score": 4
   },
@@ -1469,6 +1533,38 @@
    "score": 4
   },
   {
+   "id": "7a822f98e235ace036fe49c29f581534bf0774c3",
+   "title": "当一首 AI 神曲有了「真人版」",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-17T10:29:01.000Z",
+   "score": 3
+  },
+  {
+   "id": "bc75c34dc6930696b20be9c24f869cc4374e52ef",
+   "title": "三星 Galaxy S26 系列国行版推送 One UI 9.0：Galaxy AI、三星健康、Bixby 等功能升级",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/573.htm",
+   "published_at": "2026-12-17T09:22:11.000Z",
+   "score": 3
+  },
+  {
+   "id": "331a57423d57b6092dedf306a6b76ff1f00f1e68",
+   "title": "七彩虹推出法务版 COLORFIRE 灵创 K16 移动工作站，预装案件自动化管理智能体",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/568.htm",
+   "published_at": "2026-12-17T09:06:17.000Z",
+   "score": 3
+  },
+  {
+   "id": "c1f8a6070147f5cdce474f97662911b8787880b2",
+   "title": "搭载锐龙 AI Max+ 395 的 COLORFIRE 灵创 Mini Pro 亮相，厚度 35mm",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/549.htm",
+   "published_at": "2026-12-17T08:39:04.000Z",
+   "score": 3
+  },
+  {
    "id": "255715cd10868556b182c9bd9ee71fd431d4ea7c",
    "title": "英伟达芯片一年内两度被盗，涉案金额 13 亿元",
    "source": "爱范儿",
@@ -1522,6 +1618,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/220.htm",
    "published_at": "2026-12-17T01:15:46.000Z",
+   "score": 3
+  },
+  {
+   "id": "3bf7f4bcfffbb28843c94a5c4b6af488d1cf3a73",
+   "title": "PerfectTed：让 AI 成为每个人的优势",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/perfectted",
+   "published_at": "2026-12-17T00:00:00.000Z",
    "score": 3
   },
   {
@@ -1709,18 +1813,18 @@
    "score": 3
   },
   {
-   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
-   "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
    "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
    "source": "OpenAI",
    "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
+   "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 3
   },
