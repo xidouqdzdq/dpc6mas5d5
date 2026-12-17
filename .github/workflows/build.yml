@@ -22,6 +22,8 @@ jobs:
           node-version: 24
       # 公开仓库的日志人人可看，构建和部署的输出只写本地文件、不打印
       - name: 构建
+        env:
+          NEWS_CDN: https://raw.githubusercontent.com/${{ github.repository }}/main/news # jsDelivr 缓存刷新慢
         run: |
           node --test build.test.mjs > build.log 2>&1 && node build.mjs >> build.log 2>&1 || { echo 构建失败; exit 1; }
           rm -rf dist/proto
