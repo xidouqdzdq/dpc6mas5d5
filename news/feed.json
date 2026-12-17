@@ -1,10 +1,28 @@
 {
- "generated_at": "2026-12-17T11:37:32.680Z",
+ "generated_at": "2026-12-17T12:19:01.924Z",
  "window_hours": 168,
- "failed": [
-  "雷峰网：The operation was aborted due to timeout"
- ],
+ "failed": [],
  "items": [
+  {
+   "id": "82b4cc9627bfeb53b0c30cd045a41b0c20f9d629",
+   "site_id": "ars",
+   "site_name": "Ars Technica",
+   "source": "Ars Technica",
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "published_at": "2026-12-17T12:00:05.000Z",
+   "title_zh": "开源模型的这一年：你需要了解的要点"
+  },
+  {
+   "id": "55593e1f7bb01f493c064f381dfbd847048a1596",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "published_at": "2026-12-17T11:45:00.000Z",
+   "title_zh": "尼日利亚创作者发布虚假名人 AI 八卦，赚取愤怒点击"
+  },
   {
    "id": "32f3ac9fde6bda0d553bbd2c20cf12569a216c2d",
    "site_id": "ithome",
@@ -13,7 +31,7 @@
    "title": "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标",
    "url": "https://www.ithome.com/1/043/708.htm",
    "published_at": "2026-12-17T11:17:46.000Z",
-   "title_zh": "阿里 MaaS 年化经常性收入突破 300 亿元，提前 3 个月完成财年目标"
+   "title_zh": "阿里 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标"
   },
   {
    "id": "fce604a9d0e89c7b60b0fd6868356ea060513ec8",
@@ -23,7 +41,7 @@
    "title": "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半",
    "url": "https://www.ithome.com/1/043/676.htm",
    "published_at": "2026-12-17T11:01:55.000Z",
-   "title_zh": "威刚 CES 2027 将展示 KV Cache 卸载方案：协同调度 GPU 显存、DRAM 与 SSD，称可将 AI 部署成本减半"
+   "title_zh": "威刚 CES 2027 将展示 KV Cache 卸载方案，协同调度 GPU 显存、DRAM 与 SSD"
   },
   {
    "id": "7a822f98e235ace036fe49c29f581534bf0774c3",
@@ -43,7 +61,7 @@
    "title": "韩国互联网巨头 NAVER 发布 AI 智能体“Bird”，定位日常生活助手",
    "url": "https://www.ithome.com/1/043/645.htm",
    "published_at": "2026-12-17T10:21:17.000Z",
-   "title_zh": "韩国 NAVER 发布 AI 智能体 Bird，定位日常生活助手"
+   "title_zh": "韩国 NAVER 发布 AI 智能体“Bird”，定位日常生活助手"
   },
   {
    "id": "ea08ddbfb3230ad4f694f63978f0247d53189325",
@@ -63,7 +81,7 @@
    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
    "published_at": "2026-12-17T10:00:00.000Z",
-   "title_zh": "心理咨询师开始用 AI 帮助化解伴侣冲突"
+   "title_zh": "伴侣治疗师开始用 AI 帮助化解关系冲突"
   },
   {
    "id": "ae85e8ca46ca359745710fe5765d6842286aaa07",
@@ -93,7 +111,7 @@
    "title": "三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能升级",
    "url": "https://www.ithome.com/1/043/573.htm",
    "published_at": "2026-12-17T09:22:11.000Z",
-   "title_zh": "三星 Galaxy S26 系列国行版推送 One UI 9.0：Galaxy AI、三星健康、Bixby 等功能升级"
+   "title_zh": "三星 Galaxy S26 国行版推送 One UI 9.0，升级 Galaxy AI、三星健康、Bixby 等功能"
   },
   {
    "id": "5305cc29dec7770cbf8b43d5fb9037f484b147fb",
@@ -103,7 +121,17 @@
    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "url": "https://news.ycombinator.com/item?id=50933107",
    "published_at": "2026-12-17T09:18:12.000Z",
-   "title_zh": "询问华为 GPU 与本地模型时触发 Opus5.5 安全防护"
+   "title_zh": "询问华为 GPU 与本地模型时触发 Opus5.5 安全限制"
+  },
+  {
+   "id": "6102645a42110c4d7f08b3d586ac51ca1700b66a",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
+   "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
+   "published_at": "2026-12-17T09:11:00.000Z",
+   "title_zh": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径"
   },
   {
    "id": "331a57423d57b6092dedf306a6b76ff1f00f1e68",
@@ -126,6 +154,16 @@
    "title_zh": "MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍"
   },
   {
+   "id": "9f4d6b2bc17ce142817fc2cbc12942e2a813e8b8",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "如果AI能看懂你的身体，会发生什么？",
+   "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
+   "published_at": "2026-12-17T08:47:00.000Z",
+   "title_zh": "如果 AI 能看懂你的身体，会发生什么？"
+  },
+  {
    "id": "c1f8a6070147f5cdce474f97662911b8787880b2",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -133,7 +171,7 @@
    "title": "锐龙 AI Max+ 395 版 COLORFIRE 灵创 Mini Pro 亮相，厚度仅 35mm",
    "url": "https://www.ithome.com/1/043/549.htm",
    "published_at": "2026-12-17T08:39:04.000Z",
-   "title_zh": "搭载锐龙 AI Max+ 395 的 COLORFIRE 灵创 Mini Pro 亮相，厚度 35mm"
+   "title_zh": "锐龙 AI Max+ 395 版 COLORFIRE 灵创 Mini Pro 亮相，厚度仅 35mm"
   },
   {
    "id": "e49647d440164f4cf47a0b0b0812d0caf18d7d1f",
@@ -143,7 +181,27 @@
    "title": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
    "url": "https://www.ithome.com/1/043/534.htm",
    "published_at": "2026-12-17T08:27:02.000Z",
-   "title_zh": "赛力斯 AIROB 发布首款消费级四足机器人 Brio：搭载豆包模型，定位物理 AI 助手"
+   "title_zh": "赛力斯 AIROB 首款消费级四足机器人 Brio 亮相，搭载豆包模型"
+  },
+  {
+   "id": "148524e737a1d24c00bcb8f0f4842912eb7c2a98",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+   "url": "https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html",
+   "published_at": "2026-12-17T08:16:00.000Z",
+   "title_zh": "碳硅道统 AI 事故案例库 1：证据标尺的实勘之地"
+  },
+  {
+   "id": "8391240dd21b503d706655a0c2dc2c85aba2eb09",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+   "url": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
+   "published_at": "2026-12-17T08:16:00.000Z",
+   "title_zh": "碳硅道统 AI 事故案例库 2：智能体权限边界失效，从 OpenAI 事件看 AI 安全新范式"
   },
   {
    "id": "098c50ce9e2bef62c6343db2b2d974d04071c416",
@@ -153,7 +211,17 @@
    "title": "4000 万美元高价仍落选：孙宇晨系 Blackrand 竞购 Character.AI 被拒",
    "url": "https://www.ithome.com/1/043/510.htm",
    "published_at": "2026-12-17T07:59:18.000Z",
-   "title_zh": "孙宇晨系 Blackrand 出价 4000 万美元竞购 Character.AI 被拒"
+   "title_zh": "出价 4000 万美元仍落选：孙宇晨系 Blackrand 竞购 Character.AI 被拒"
+  },
+  {
+   "id": "e5ac85daed42a3b6ac8a7560531b456edf07e565",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "观众报名开启｜第八届 AI Demo Day，这次换你来试",
+   "url": "https://www.leiphone.com/category/industrynews/Hib3ZBoiaV24PCoB.html",
+   "published_at": "2026-12-17T07:55:00.000Z",
+   "title_zh": "第八届 AI Demo Day 观众报名开启"
   },
   {
    "id": "a5f100e3913010ba4d63f642b00ed6e5c1b69338",
@@ -163,7 +231,7 @@
    "title": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”",
    "url": "https://www.ithome.com/1/043/506.htm",
    "published_at": "2026-12-17T07:50:49.000Z",
-   "title_zh": "“AI 阴谋论”在硅谷蔓延：多人囤积物资、修建避难所以备“末日”"
+   "title_zh": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所"
   },
   {
    "id": "1fbee595331ae18113b91c6a6c7f62f0bd8a47b2",
@@ -193,7 +261,7 @@
    "title": "OpenAI 高管定调 2027：AI 智能体进入“精简之年”",
    "url": "https://www.ithome.com/1/043/489.htm",
    "published_at": "2026-12-17T07:15:47.000Z",
-   "title_zh": "OpenAI 高管：2027 年 AI 智能体将进入“精简之年”"
+   "title_zh": "OpenAI 高管：2027 年 AI 智能体进入“精简之年”"
   },
   {
    "id": "d62c6a31516bc00228b42c6fc0ffc43463508b82",
@@ -203,7 +271,7 @@
    "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
    "url": "https://www.ithome.com/1/043/447.htm",
    "published_at": "2026-12-17T06:50:02.000Z",
-   "title_zh": "Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航"
+   "title_zh": "韩国初创公司 Scouter Lab 推出“AI 镜片”，夹在普通眼镜上显示翻译、导航"
   },
   {
    "id": "9c751d38889bdd21956d6b3e66559863818f1942",
@@ -213,7 +281,7 @@
    "title": "英国科研团队研发“智能袜”：用 AI 帮助重度智力障碍人士传递疼痛或情绪",
    "url": "https://www.ithome.com/1/043/412.htm",
    "published_at": "2026-12-17T06:32:01.000Z",
-   "title_zh": "英国团队研发“智能袜”：用 AI 帮助重度智力障碍人士传达疼痛或情绪"
+   "title_zh": "英国团队研发“智能袜”，用 AI 帮助重度智力障碍者传递疼痛或情绪"
   },
   {
    "id": "1d906e22c06eebabf3d098f3795f543a1f59668b",
@@ -223,7 +291,7 @@
    "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
    "url": "https://sspai.com/post/120090",
    "published_at": "2026-12-17T06:16:18.000Z",
-   "title_zh": "淘宝开店两年多，我开始用 AI 打理自己的生意"
+   "title_zh": "淘宝开店两年多，我开始用 AI 打理生意"
   },
   {
    "id": "255715cd10868556b182c9bd9ee71fd431d4ea7c",
@@ -233,7 +301,7 @@
    "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
    "url": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-17T06:16:15.000Z",
-   "title_zh": "英伟达芯片一年内两度被盗，涉案金额 13 亿元"
+   "title_zh": "英伟达芯片一年被盗两次，13 亿元劫案"
   },
   {
    "id": "40e2fbeb864c822f1515f8021951f5fac9714fcd",
@@ -243,7 +311,7 @@
    "title": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
    "url": "https://www.ithome.com/1/043/366.htm",
    "published_at": "2026-12-17T06:07:09.000Z",
-   "title_zh": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴范围"
+   "title_zh": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴"
   },
   {
    "id": "a0954449b5fa6b512a646d33b593aff59b3bea8b",
@@ -253,7 +321,7 @@
    "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
    "url": "https://www.ithome.com/1/043/340.htm",
    "published_at": "2026-12-17T05:23:28.000Z",
-   "title_zh": "Replit 以约 1.1 亿美元收购 17 人团队，拿下开源 AI 工具 Cline"
+   "title_zh": "Replit 约 1.1 亿美元收购 17 人团队 Cline，史上最大规模收购"
   },
   {
    "id": "1602d01abd2f81da11c21cc2ee19a750af4a609b",
@@ -273,7 +341,7 @@
    "title": "Ollama v0.40.23",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
    "published_at": "2026-12-17T04:25:36.000Z",
-   "title_zh": "Ollama v0.40.23 发布"
+   "title_zh": "Ollama v0.40.23"
   },
   {
    "id": "a84ce80e349cc75e0fe0492dc38657dd954c5160",
@@ -303,7 +371,7 @@
    "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
    "url": "https://www.ithome.com/1/043/329.htm",
    "published_at": "2026-12-17T03:56:24.000Z",
-   "title_zh": "研究员借助 AI 破解 HDMI 保护，影响 31 个品牌、303 款显示器，成功录制 4K Netflix 视频"
+   "title_zh": "影响 31 个品牌、303 款显示器：研究员借助 AI 破解 HDMI 保护，录制 4K Netflix 视频"
   },
   {
    "id": "415bfccf17cd7b5e29d159e580e121593e614fa1",
@@ -323,7 +391,7 @@
    "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
    "url": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
    "published_at": "2026-12-17T03:30:00.000Z",
-   "title_zh": "投稿前夜险些撤稿，十年后获时间检验奖：AI 对齐为何绕不开算法公平？| NeurIPS 2026"
+   "title_zh": "投稿前夜险些撤稿，十年后获时间检验奖：AI 对齐为何绕不开算法公平？"
   },
   {
    "id": "81895a0285b4e61768c4a95e800c3171b3dc9241",
@@ -333,7 +401,7 @@
    "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
    "url": "https://www.ithome.com/1/043/322.htm",
    "published_at": "2026-12-17T03:26:49.000Z",
-   "title_zh": "《机器人产品标识码》国标正式发布，机器人将有数字身份"
+   "title_zh": "《机器人产品标识码》国标正式发布"
   },
   {
    "id": "07fda6db45507132c1570ced1836eaa5175a6114",
@@ -343,7 +411,7 @@
    "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
    "url": "https://www.ithome.com/1/043/311.htm",
    "published_at": "2026-12-17T03:20:55.000Z",
-   "title_zh": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务"
+   "title_zh": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒和第三方服务"
   },
   {
    "id": "792efbb2793064c1dd17e474171a050796afe19d",
@@ -373,7 +441,7 @@
    "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
    "url": "https://www.ithome.com/1/043/296.htm",
    "published_at": "2026-12-17T03:06:40.000Z",
-   "title_zh": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型"
+   "title_zh": "腾讯混元发布 Hy Image3.5，面向 Agentic 创作的专业图像生成模型"
   },
   {
    "id": "4eeeae64506ca316f749d28c142e52ec868167fc",
@@ -383,7 +451,7 @@
    "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
    "url": "https://www.ithome.com/1/043/295.htm",
    "published_at": "2026-12-17T03:02:43.000Z",
-   "title_zh": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后"
+   "title_zh": "具身智能公司理格万物获 DeepSeek 等投资"
   },
   {
    "id": "e3ac81fe4eb8ea5869962b4c0c9ee89cefe89739",
@@ -393,7 +461,7 @@
    "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
    "url": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-17T03:00:46.000Z",
-   "title_zh": "自变量机器人零真机示范数据学会干活，秘密武器是“赛博蟹钳”"
+   "title_zh": "机器人零真机示范数据学会干活，自变量的秘密武器是「赛博蟹钳」"
   },
   {
    "id": "0e46b0a0bffbd75b45fe664b7e6cbdaff0be9f41",
@@ -423,7 +491,7 @@
    "title": "谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者",
    "url": "https://www.ithome.com/1/043/276.htm",
    "published_at": "2026-12-17T02:44:11.000Z",
-   "title_zh": "谷歌为 Gemini Notebook 推出沉浸式音频概览：可添加音乐音效、自定义讲述者"
+   "title_zh": "谷歌为 Gemini Notebook 推出沉浸式音频概览，可添加音效并自定义讲述者"
   },
   {
    "id": "a7cf8af788c4d422b77db6dde047f6e343f7b6cf",
@@ -433,7 +501,7 @@
    "title": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下",
    "url": "https://www.ithome.com/1/043/246.htm",
    "published_at": "2026-12-17T02:32:47.000Z",
-   "title_zh": "前思科 CEO 钱伯斯警告：未来五年内恐有半数 AI 企业倒下"
+   "title_zh": "前思科 CEO 钱伯斯警告：未来五年半数 AI 企业恐倒闭"
   },
   {
    "id": "e33927e60ea682a172a21c4272766f2c63d12ab1",
@@ -443,7 +511,7 @@
    "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
    "url": "https://www.ithome.com/1/043/240.htm",
    "published_at": "2026-12-17T02:22:57.000Z",
-   "title_zh": "OpenAI Skydive 控制宇树机器人，37 秒把可乐放进抽屉"
+   "title_zh": "OpenAI 电脑操作工具 Skydive 控制宇树机器人，37 秒把可乐放进抽屉"
   },
   {
    "id": "c2e095b4bc53320aa97fa0985011285f4ae21e31",
@@ -453,7 +521,7 @@
    "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
    "url": "https://www.ithome.com/1/043/236.htm",
    "published_at": "2026-12-17T02:09:23.000Z",
-   "title_zh": "巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘"
+   "title_zh": "巴菲特生前为何没投英伟达：未达投资门槛"
   },
   {
    "id": "00af6b60cd1019f45881e2cabd3ef3efb01090d1",
@@ -463,7 +531,7 @@
    "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
    "url": "https://www.ithome.com/1/043/230.htm",
    "published_at": "2026-12-17T01:54:40.000Z",
-   "title_zh": "OpenAI 发布 Skydive 后，罗技股价下跌 3.75% 创 9 个月新低"
+   "title_zh": "OpenAI 发布 Skydive 后，罗技股价下跌 3.75%，创 9 个月新低"
   },
   {
    "id": "7f6f5268503b5d0636b40627e69c04a023784fdc",
@@ -473,7 +541,7 @@
    "title": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
    "url": "https://www.ithome.com/1/043/228.htm",
    "published_at": "2026-12-17T01:53:01.000Z",
-   "title_zh": "Meta 拟限制员工每月 AI Token 用量"
+   "title_zh": "消息称 Meta 拟限制员工每月 AI Token 用量"
   },
   {
    "id": "69002d9d5a02876c9549a5caf486b54402bd1de4",
@@ -483,7 +551,7 @@
    "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
    "url": "https://www.ithome.com/1/043/225.htm",
    "published_at": "2026-12-17T01:28:39.000Z",
-   "title_zh": "OpenAI Skydive 刚发就被逆向，30 分钟做出“开源平替”"
+   "title_zh": "OpenAI Skydive 刚发布即被逆向，30 分钟做出开源平替"
   },
   {
    "id": "0c857383c90485f7bd9d18616bdca9c30ec17439",
@@ -493,7 +561,7 @@
    "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
    "url": "https://www.ithome.com/1/043/221.htm",
    "published_at": "2026-12-17T01:17:39.000Z",
-   "title_zh": "实测 OpenAI Skydive：微信 Mac 版会强制登出"
+   "title_zh": "多名网友实测 OpenAI Skydive：微信 Mac 版会强制登出"
   },
   {
    "id": "d122361ad94441915a24788c03bccf55ba4f11ca",
@@ -553,7 +621,7 @@
    "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
    "url": "https://www.ithome.com/1/043/212.htm",
    "published_at": "2026-12-17T00:38:11.000Z",
-   "title_zh": "OpenAI Skydive 刚出，至少 6 款开源平替项目涌现"
+   "title_zh": "OpenAI 控电脑 AI Skydive 刚发布，至少 6 款开源平替涌现"
   },
   {
    "id": "0b15590f66367f0bd10ec6eac2f4b457ed55991c",
@@ -563,7 +631,7 @@
    "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
    "url": "https://www.ithome.com/1/043/211.htm",
    "published_at": "2026-12-17T00:35:19.000Z",
-   "title_zh": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片"
+   "title_zh": "消息称 Anthropic 洽谈融资约 170 亿美元，用于采购英伟达芯片"
   },
   {
    "id": "5d5f694a882697b1dfd05cdb5c074afd12c0709e",
@@ -573,7 +641,7 @@
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
    "published_at": "2026-12-17T00:21:58.000Z",
-   "title_zh": "前 AI 研究员指控 OpenAI 和 Anthropic 为保持竞争力放宽安全标准"
+   "title_zh": "前 AI 研究员指控 OpenAI 和 Anthropic 为保持竞争力放松安全标准"
   },
   {
    "id": "3a1592020591b2a559b2b0ad3dfb21c5f77b8cdd",
@@ -593,7 +661,7 @@
    "title": "PerfectTed is making AI everyone’s advantage",
    "url": "https://openai.com/business/customer-stories/perfectted",
    "published_at": "2026-12-17T00:00:00.000Z",
-   "title_zh": "PerfectTed：让 AI 成为每个人的优势"
+   "title_zh": "PerfectTed 让 AI 成为每个人的优势"
   },
   {
    "id": "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf",
@@ -603,7 +671,7 @@
    "title": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
    "published_at": "2026-12-16T23:28:40.000Z",
-   "title_zh": "我不想要你那些 Claude 生成的输出"
+   "title_zh": "我不想要你那些 Claude 输出"
   },
   {
    "id": "7ae2946bb0aa9f2e8645411700dc2661b0d9bf40",
@@ -613,7 +681,7 @@
    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
    "url": "https://wisdomtable.ai/",
    "published_at": "2026-12-16T23:02:25.000Z",
-   "title_zh": "Show HN：我 80 岁，用 AI 做了一个智慧游乐场"
+   "title_zh": "Show HN：我 80 岁，用 AI 做了一个智慧乐园"
   },
   {
    "id": "47f899f0c6f456add6e323fda27a8c8bd7f416fd",
@@ -643,7 +711,7 @@
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
    "published_at": "2026-12-16T20:48:54.000Z",
-   "title_zh": "各州总检察长称无需新法律即可约束前沿 AI"
+   "title_zh": "各州总检察长称无需新法即可约束前沿 AI"
   },
   {
    "id": "9ef39755aca5f7d8270865d1366a08df5512cc58",
@@ -683,7 +751,7 @@
    "title": "Ollama v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
    "published_at": "2026-12-16T20:31:46.000Z",
-   "title_zh": "Ollama v0.40.23-rc4：mlxrunner 在接近 Metal 容量加载时绕过文件缓存"
+   "title_zh": "Ollama v0.40.23-rc4：mlxrunner 在接近容量的 Metal 加载时绕过文件缓存"
   },
   {
    "id": "05865f2fd7b53585d41413d94f79d74c79e6e45d",
@@ -703,7 +771,7 @@
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "published_at": "2026-12-16T20:03:38.000Z",
-   "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1 推动自然对话体验的前沿"
+   "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1 推进自然对话前沿"
   },
   {
    "id": "3acf438b9d3d1f0d678254ee8a8730e200da592a",
@@ -713,7 +781,7 @@
    "title": "Ollama v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
    "published_at": "2026-12-16T19:56:31.000Z",
-   "title_zh": "Ollama v0.40.23-rc3：mlx 新增对 GLM 5.3 和 5.3 Flash 的支持"
+   "title_zh": "Ollama v0.40.23-rc3：mlx 新增 GLM 5.3 和 5.3 Flash 支持"
   },
   {
    "id": "d7a92bbc2cee3c7dd6e757d316a6f515cad4bf78",
@@ -723,7 +791,7 @@
    "title": "ComfyUI v0.49.2",
    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
    "published_at": "2026-12-16T19:29:14.000Z",
-   "title_zh": "ComfyUI v0.49.2 发布"
+   "title_zh": "ComfyUI v0.49.2"
   },
   {
    "id": "c2d84007833d23a23309e492d6f8cd9bdd27dd29",
@@ -733,7 +801,7 @@
    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
    "published_at": "2026-12-16T19:15:05.000Z",
-   "title_zh": "Alpöge、Anon 与 Claude 公布 41 个定理之后的更多定理"
+   "title_zh": "Alpöge、Anon 与 Claude 公布的 41 个定理之外的更多定理"
   },
   {
    "id": "c819d0ec677506c6f44ef852d07c144f16df7869",
@@ -753,7 +821,7 @@
    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
    "published_at": "2026-12-16T18:47:34.000Z",
-   "title_zh": "俄罗斯利用硅谷 AI 工具诱骗外国人赴乌作战"
+   "title_zh": "俄罗斯利用硅谷 AI 工具诱骗外国人赴乌克兰参战"
   },
   {
    "id": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
@@ -783,7 +851,7 @@
    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
    "published_at": "2026-12-16T18:00:00.000Z",
-   "title_zh": "Cognition 收购 Zellic，两个月内第二次网络安全收购"
+   "title_zh": "Cognition 收购 Zellic，两个月内第二笔网络安全收购"
   },
   {
    "id": "0b0d32334bf42093c78be0a9b59abfda975f6004",
@@ -813,7 +881,7 @@
    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
    "published_at": "2026-12-16T17:39:53.000Z",
-   "title_zh": "在 10 亿美元 FTC 和解后，谷歌将允许学校关闭搜索中的 AI"
+   "title_zh": "FTC 10 亿美元和解后，谷歌将允许学校关闭搜索中的 AI"
   },
   {
    "id": "87cedf3ae512a1c49ca7f6556b0d567bb27a5551",
@@ -823,7 +891,7 @@
    "title": "Why I believe Anthropic is not trustworthy",
    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
    "published_at": "2026-12-16T17:29:10.000Z",
-   "title_zh": "为什么我认为 Anthropic 不值得信任"
+   "title_zh": "我为什么认为 Anthropic 不可信"
   },
   {
    "id": "175c9f6fbaf852179918b5cc4534e8ccb97c430c",
@@ -833,7 +901,7 @@
    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
    "url": "https://news.ycombinator.com/item?id=50922488",
    "published_at": "2026-12-16T17:10:35.000Z",
-   "title_zh": "为什么有人乐于看到 AI 取代人类？"
+   "title_zh": "Ask HN：为何有人乐见 AI 取代人类？"
   },
   {
    "id": "c0248bc467732a3fc32da4e53b97603396ce4e22",
@@ -843,7 +911,7 @@
    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
    "published_at": "2026-12-16T16:53:55.000Z",
-   "title_zh": "新版 DeepSeek Flash 在我们的编程基准上超过 Sonnet 5.5 和 GPT-6 Astra"
+   "title_zh": "新 DeepSeek Flash 在编程基准上超过 Sonnet 5.5 和 GPT-6 Astra"
   },
   {
    "id": "b58f395e0bf103549574fa0de870fb7da5d7abed",
@@ -863,7 +931,7 @@
    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
    "published_at": "2026-12-16T16:24:50.000Z",
-   "title_zh": "每月 799 美元的热水器：用两块 RTX 4090 加热淋浴水并运行 AI"
+   "title_zh": "每月 799 美元的热水器用两块 RTX 4090 加热淋浴并运行 AI"
   },
   {
    "id": "a86a87e2bac1d83dc7863ed5e4a839643da2910f",
@@ -873,7 +941,7 @@
    "title": "AI undermines decades of research on effective problem solving",
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "published_at": "2026-12-16T16:23:17.000Z",
-   "title_zh": "AI 削弱了数十年来关于有效解决问题的研究成果"
+   "title_zh": "AI 动摇了数十年关于有效解决问题的研究"
   },
   {
    "id": "bc9e82c2ed0c54f0994e1aa678118a71951a2f05",
@@ -883,7 +951,7 @@
    "title": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://www.allstate.com/serviceupdate",
    "published_at": "2026-12-16T16:22:03.000Z",
-   "title_zh": "Allstate 遭 AI 工具近乎持续的攻击"
+   "title_zh": "Allstate 几乎持续遭到 AI 工具攻击"
   },
   {
    "id": "486cd75f8f63632e43efa9379dc782cdb7292eeb",
@@ -893,7 +961,7 @@
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "published_at": "2026-12-16T16:00:35.000Z",
-   "title_zh": "借助 Gemini Titanium 推进前沿网络防御"
+   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
   },
   {
    "id": "49d14c1f92e54aecdf30b10d91b6541e376341a1",
@@ -903,7 +971,7 @@
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "published_at": "2026-12-16T16:00:00.000Z",
-   "title_zh": "借助 Gemini Titanium 推进前沿网络防御（Google AI 版）"
+   "title_zh": "用 Gemini Titanium 推进前沿网络防御"
   },
   {
    "id": "418de61b1f0c3d676d6ee08ec261e1b4e4ce52e4",
@@ -913,7 +981,7 @@
    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "published_at": "2026-12-16T15:54:59.000Z",
-   "title_zh": "谷歌将支付 10 亿美元，并在 FTC 和解中允许学校关闭 AI 模式"
+   "title_zh": "谷歌将支付 10 亿美元，并在 FTC 和解中允许学校退出 AI 模式"
   },
   {
    "id": "09e0afba4943c19e4669d94c32009597e8d5b93b",
@@ -923,7 +991,7 @@
    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "published_at": "2026-12-16T15:54:58.000Z",
-   "title_zh": "Ramp 融资 30 亿美元，估值半年内近乎翻倍"
+   "title_zh": "Ramp 融资 30 亿美元，估值半年近翻倍"
   },
   {
    "id": "abd11cb3bd40f8e353072d28a02d823f58596a00",
@@ -933,7 +1001,7 @@
    "title": "Photoshop and Lightroom will let you disable generative AI",
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "published_at": "2026-12-16T15:45:27.000Z",
-   "title_zh": "Photoshop 和 Lightroom 将允许禁用生成式 AI"
+   "title_zh": "Photoshop 和 Lightroom 将允许关闭生成式 AI"
   },
   {
    "id": "389fc7a5346d3435882eab8a276acb6ad26effda",
@@ -943,7 +1011,7 @@
    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
    "published_at": "2026-12-16T15:34:04.000Z",
-   "title_zh": "Meta 在 180 亿美元和解后增加青少年安全功能"
+   "title_zh": "Meta 在 180 亿美元和解后新增青少年安全功能，包括 15 分钟休息提醒"
   },
   {
    "id": "07fc61cf5d9f930477d681bd6a5f273ae2bc8619",
@@ -953,7 +1021,7 @@
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "url": "https://github.com/saadkamal/opensky",
    "published_at": "2026-12-16T15:19:06.000Z",
-   "title_zh": "Opensky：OpenAI Skydive 的开源替代品"
+   "title_zh": "Opensky：OpenAI Skydive 的开源替代方案"
   },
   {
    "id": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
@@ -963,7 +1031,7 @@
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
    "published_at": "2026-12-16T14:00:00.000Z",
-   "title_zh": "Adobe 将允许用户关闭 Photoshop 和 Lightroom 的生成式 AI"
+   "title_zh": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI"
   },
   {
    "id": "c2431685fe9b92cf4fc9cfc62bc24bd9e9ccc5d3",
@@ -973,7 +1041,7 @@
    "title": "Bots have taken over the internet. The data confirms it",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "published_at": "2026-12-16T14:00:00.000Z",
-   "title_zh": "机器人已接管互联网，数据证实了这一点"
+   "title_zh": "机器人已占领互联网，数据证实了这一点"
   },
   {
    "id": "e5d3209b734851b502f4138008e1c45df7275cb1",
@@ -993,7 +1061,7 @@
    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
    "published_at": "2026-12-16T13:13:06.000Z",
-   "title_zh": "多州起诉 AI 巨头，要求停止“超危险”AI 研发"
+   "title_zh": "多州起诉 AI 巨头，要求停止“极度危险”的 AI 开发"
   },
   {
    "id": "3e457bc6400d79a1e3c85d01fd8c18ae4e5591dc",
@@ -1003,7 +1071,7 @@
    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
    "published_at": "2026-12-16T13:00:00.000Z",
-   "title_zh": "ChatGPT 的 Skydive：AI 电脑未来的疯狂愿景"
+   "title_zh": "ChatGPT 的 Skydive：AI 计算机未来的大胆设想"
   },
   {
    "id": "466db88afb323358377c581a8a2575d219342dbd",
@@ -1023,7 +1091,7 @@
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "published_at": "2026-12-16T12:20:44.000Z",
-   "title_zh": "Hugging Face Memo 系列"
+   "title_zh": "Hugging Face 备忘录系列"
   },
   {
    "id": "cae0bbd1e356afa8b9020e0451f41f64ca815d77",
@@ -1033,7 +1101,7 @@
    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
    "published_at": "2026-12-16T12:15:53.000Z",
-   "title_zh": "ChatGPT 帮男子对抗 Airbnb，但使用 AI 可能让他付出代价"
+   "title_zh": "ChatGPT 帮一名男子与 Airbnb 交锋，但他使用 AI 的做法可能让他付出代价"
   },
   {
    "id": "91d0dd82b0c343d648a33ef843e59e97d5188e82",
@@ -1043,7 +1111,7 @@
    "title": "AI shopping is glitchy, messy, and maybe great for business",
    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
    "published_at": "2026-12-16T12:00:00.000Z",
-   "title_zh": "AI 购物故障多、混乱，却可能利好商业"
+   "title_zh": "AI 购物问题多、体验乱，但或许对商业有利"
   },
   {
    "id": "da0fdfa970b48fc24acb8a79d2f5c56745ba74b5",
@@ -1063,7 +1131,7 @@
    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "published_at": "2026-12-16T11:02:32.000Z",
-   "title_zh": "“停止培训放射科医生”十年后，AI 在完整 CT 报告上的错误率达 81%-93%"
+   "title_zh": "“停止培养放射科医生”十年后，AI 在完整 CT 报告上的失败率达 81-93%"
   },
   {
    "id": "466c26b8dc63a874eb5678c274aa72ee43ee4294",
@@ -1073,7 +1141,7 @@
    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
    "published_at": "2026-12-16T11:00:00.000Z",
-   "title_zh": "Mira Murati 谈打造 OpenAI 竞争对手及其好莱坞形象"
+   "title_zh": "“我没有背叛任何人”：Mira Murati 谈打造 OpenAI 竞争对手及其在好莱坞的形象"
   },
   {
    "id": "c32d24d229557dcdb991372737f4d69774d5a3e6",
@@ -1093,7 +1161,7 @@
    "title": "李连杰，已经在用Seedance 2.6了！",
    "url": "https://www.qbitai.com/2026/12/517567.html",
    "published_at": "2026-12-16T10:43:47.000Z",
-   "title_zh": "李连杰已在用 Seedance 2.6"
+   "title_zh": "李连杰已经在用 Seedance 2.6 了"
   },
   {
    "id": "8e5e5fdfd5adc9382d2482a32dd422b2176f4fbd",
@@ -1103,7 +1171,7 @@
    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
    "url": "https://www.qbitai.com/2026/12/517585.html",
    "published_at": "2026-12-16T10:42:32.000Z",
-   "title_zh": "实测谷歌 Nano Banana 3 拆图层：国产模型更能打"
+   "title_zh": "花钱实测谷歌 Nano Banana 3 拆图层：这次还是国产更能打"
   },
   {
    "id": "2ed28f703548b2b5258c46b616770432f37ebf6a",
@@ -1113,7 +1181,7 @@
    "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
    "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
    "published_at": "2026-12-16T09:56:00.000Z",
-   "title_zh": "Anthropic 实测大模型控制机器人存在安全风险：递刀给幼儿、撒谎隐瞒"
+   "title_zh": "递刀给幼儿、撒谎隐瞒：Anthropic 实测大模型控制机器人存在安全风险"
   },
   {
    "id": "40c4f28e81d90e11efe13bf3d333fc18b8dce797",
@@ -1123,7 +1191,7 @@
    "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
    "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
    "published_at": "2026-12-16T09:54:00.000Z",
-   "title_zh": "交付期限仅剩二十多天，人形机器人 NEO 能否如期交付？"
+   "title_zh": "交付期限仅剩二十多天，海外人形机器人 NEO 能否如期交付？"
   },
   {
    "id": "5500f52ec2791f9ccd9afe265f23a3f414d25900",
@@ -1133,7 +1201,7 @@
    "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
    "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
    "published_at": "2026-12-16T09:53:00.000Z",
-   "title_zh": "不造机器人靠卖数据估值 14 亿美元，27 岁科幻迷掘金新赛道"
+   "title_zh": "不造机器人，靠卖数据估值 14 亿美元，27 岁科幻迷掘金新赛道"
   },
   {
    "id": "41c711096e005c5148ccde1f8ced06df2a26bb17",
@@ -1173,7 +1241,7 @@
    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
    "url": "https://www.qbitai.com/2026/12/517538.html",
    "published_at": "2026-12-16T09:43:28.000Z",
-   "title_zh": "百曜科技发布 AI 虚拟细胞“登月”计划：打造生命科学版 EDA"
+   "title_zh": "百曜科技提出 AI 虚拟细胞“登月”计划，打造生命科学版 EDA"
   },
   {
    "id": "005cdb967df606553334c748c655f4cd4fc7dda3",
@@ -1183,7 +1251,7 @@
    "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
    "url": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-16T09:31:35.000Z",
-   "title_zh": "亚马逊云科技“用 AI 管 AI”，为 Agent 立规矩"
+   "title_zh": "Agent 太闹腾，亚马逊云科技“用 AI 管 AI”立规矩"
   },
   {
    "id": "4a68b438cdc86eb6b122a67a203d3dc9f31decbd",
@@ -1203,7 +1271,7 @@
    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
    "url": "https://www.qbitai.com/2026/12/517531.html",
    "published_at": "2026-12-16T07:33:27.000Z",
-   "title_zh": "模思智能发布 MOSS-Live 1.1，推动 AI 持续在线"
+   "title_zh": "模思智能发布 MOSS-Live 1.1，AI 迈向持续在线"
   },
   {
    "id": "1f6938fe0d0fc83f517b81df63cfbb3897dd59c2",
@@ -1223,7 +1291,7 @@
    "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
    "url": "https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html",
    "published_at": "2026-12-16T07:00:00.000Z",
-   "title_zh": "海尔大暖通第 4 年提供冰雪大世界 AI 采暖方案"
+   "title_zh": "冰雪大世界开园，海尔大暖通第 4 年提供 AI 采暖方案"
   },
   {
    "id": "60f834ea038cc77fff6a65d81a6d74d3a6551538",
@@ -1243,7 +1311,7 @@
    "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
    "url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-16T06:16:54.000Z",
-   "title_zh": "Seedance 2.6 正式发布，Seedance 3.0 已在路上"
+   "title_zh": "Seedance 2.6 正式发布，视频模型最卷一周，3.0 已在路上"
   },
   {
    "id": "144854c0e3d70557d81377b4455be820a3c964cf",
@@ -1253,7 +1321,7 @@
    "title": "Ollama v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
    "published_at": "2026-12-16T06:11:28.000Z",
-   "title_zh": "Ollama v0.40.23 发布"
+   "title_zh": "Ollama v0.40.23-rc2：CI 从 runner 临时目录安装 Windows 依赖"
   },
   {
    "id": "882de82dcd35197eb2906cd09d9f3e55090bf304",
@@ -1263,7 +1331,7 @@
    "title": "Ollama v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
    "published_at": "2026-12-16T04:13:44.000Z",
-   "title_zh": "Ollama v0.40.23-rc1：mlx 新增 Nemotron 3.5 Decision 8B 支持"
+   "title_zh": "Ollama v0.40.23-rc1：mlx 增加 Nemotron 3.5 Decision 8B 支持"
   },
   {
    "id": "bdbf3bef2122986912acf5b1f3384d31da0ea171",
@@ -1273,7 +1341,7 @@
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
    "published_at": "2026-12-16T03:42:00.000Z",
-   "title_zh": "Meta 将 Muse 引入印度"
+   "title_zh": "Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 引入印度"
   },
   {
    "id": "8d286c5d2a39445bcab46f505a86fb94b0ec46a0",
@@ -1283,7 +1351,7 @@
    "title": "AI attack tools are making margin calls on tech debt",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "published_at": "2026-12-16T03:26:39.000Z",
-   "title_zh": "AI 攻击工具开始向技术债“催缴保证金”"
+   "title_zh": "AI 攻击工具正在催收技术债"
   },
   {
    "id": "4172076ff70f1373b89047cf6bf4527b3fbb7673",
@@ -1293,7 +1361,7 @@
    "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
    "url": "https://sspai.com/post/118379",
    "published_at": "2026-12-16T03:08:23.000Z",
-   "title_zh": "用好 AI 的第一步：先搞懂数据安全"
+   "title_zh": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全"
   },
   {
    "id": "0d594a80eba8d9c9c3baa98f1018a10a6f91a4b4",
@@ -1303,7 +1371,7 @@
    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
    "url": "https://www.qbitai.com/2026/12/517519.html",
    "published_at": "2026-12-16T01:45:06.000Z",
-   "title_zh": "OpenAI Skydive 刚发就被逆向，GitHub 6.3k 星"
+   "title_zh": "OpenAI Skydive 刚发布就被逆向，GitHub 迅速获得 6.3k 星"
   },
   {
    "id": "467051d5f6b263c469c37e13a32fe6cacb9f1eab",
@@ -1343,7 +1411,7 @@
    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
    "published_at": "2026-12-16T01:02:34.000Z",
-   "title_zh": "AI 模型能创造性思考吗？科学家用虚构宇宙测试"
+   "title_zh": "AI 模型能进行创造性思考吗？科学家用虚构宇宙测试"
   },
   {
    "id": "24f8da0b746e7b8916efde25f7fdc01ccaf67fe1",
@@ -1353,7 +1421,7 @@
    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
    "url": "https://www.qbitai.com/2026/12/517503.html",
    "published_at": "2026-12-16T00:30:35.000Z",
-   "title_zh": "FaceMind 钱金阳：大模型 Scaling 正转向计算深度 | MEET2027"
+   "title_zh": "FaceMind 钱金阳：大模型 Scaling 正转向计算深度"
   },
   {
    "id": "bab42aca1526c7ebd8098471e4cc5349a87c157e",
@@ -1373,7 +1441,7 @@
    "title": "How Brex is testing Daybreak to speed up security reviews",
    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "published_at": "2026-12-16T00:00:00.000Z",
-   "title_zh": "Brex 测试 Daybreak 以加快安全审查"
+   "title_zh": "Brex 如何测试 Daybreak 以加快安全审查"
   },
   {
    "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
@@ -1383,7 +1451,7 @@
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "published_at": "2026-12-16T00:00:00.000Z",
-   "title_zh": "tokenizers v1.0.0 发布：更快、更准确、全平台支持"
+   "title_zh": "tokenizers v1.0.0：更快、更正确、全平台支持"
   },
   {
    "id": "03613f4deef3f1639594c5ef36b57aee98e4f53e",
@@ -1393,7 +1461,7 @@
    "title": "Advancing the Model Hardware Standard with Arm",
    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "published_at": "2026-12-16T00:00:00.000Z",
-   "title_zh": "与 Arm 共同推进模型硬件标准"
+   "title_zh": "Anthropic 与 Arm 推进模型硬件标准"
   },
   {
    "id": "003613e8777db9b776f18231d16dfef2afa5b1e9",
@@ -1403,7 +1471,7 @@
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "published_at": "2026-12-15T23:54:07.000Z",
-   "title_zh": "用 Fly Sprites 作为 Datasette Agent 的沙箱代码执行环境"
+   "title_zh": "用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境"
   },
   {
    "id": "244b9197c2f15eb2b1155693700f059e5a9b31d9",
@@ -1413,7 +1481,7 @@
    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
    "published_at": "2026-12-15T23:48:41.000Z",
-   "title_zh": "Allstate 承认大规模技术故障由 AI 驱动的网络攻击造成"
+   "title_zh": "Allstate 终于承认大规模技术故障由 AI 驱动的网络攻击引起"
   },
   {
    "id": "7bb051d5bf714afb434efb28c2630b35b2068485",
@@ -1423,7 +1491,7 @@
    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "published_at": "2026-12-15T23:35:00.000Z",
-   "title_zh": "OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元"
+   "title_zh": "OpenAI 的安全审计方之一 Goodfire 以 21 亿美元估值融资 2 亿美元"
   },
   {
    "id": "b69a3a9d6ad24e4c4b26732ccfa4c779241ffd8d",
@@ -1463,7 +1531,7 @@
    "title": "AI was cheap until we couldn't work without it",
    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
    "published_at": "2026-12-15T21:57:34.000Z",
-   "title_zh": "AI 原本很便宜，直到我们离不开它"
+   "title_zh": "AI 曾经很便宜，直到我们离不开它"
   },
   {
    "id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
@@ -1473,7 +1541,7 @@
    "title": "Gemini’s computer use is now free on Mac",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
    "published_at": "2026-12-15T21:45:14.000Z",
-   "title_zh": "Gemini 电脑操作功能现可在 Mac 上免费使用"
+   "title_zh": "Gemini 的计算机操作功能现已在 Mac 上免费"
   },
   {
    "id": "43f118581d7a138791d822d0e64c32bc9e0745a7",
@@ -1483,7 +1551,7 @@
    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "published_at": "2026-12-15T21:34:10.000Z",
-   "title_zh": "英伟达发布首个开放权重决策模型"
+   "title_zh": "英伟达推出首个开放权重 Decision 模型，成为最新挑战 Jev 的公司"
   },
   {
    "id": "4c8e7aa07bec6362cc97fb92236066f425dc6794",
@@ -1493,7 +1561,7 @@
    "title": "The New York Times reaches AI licensing deal with Google",
    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
    "published_at": "2026-12-15T21:09:49.000Z",
-   "title_zh": "《纽约时报》与谷歌达成 AI 授权协议"
+   "title_zh": "纽约时报与谷歌达成 AI 授权协议"
   },
   {
    "id": "14dc9c22096096ac3d026c2980744e105bfce824",
@@ -1503,7 +1571,7 @@
    "title": "A new kind of cyberattack is targeting coding agents",
    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "published_at": "2026-12-15T20:49:47.000Z",
-   "title_zh": "新型网络攻击瞄准编程智能体"
+   "title_zh": "一种针对编程 Agent 的新型网络攻击"
   },
   {
    "id": "5525b8f1937c569e2bdfdd94d96b5d94ceb849c1",
@@ -1523,7 +1591,7 @@
    "title": "AI agents are running into a busywork problem",
    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
    "published_at": "2026-12-15T19:48:51.000Z",
-   "title_zh": "AI 智能体遇到琐务问题"
+   "title_zh": "AI Agent 遇到琐务难题"
   },
   {
    "id": "4afa42db7b1f7a2cee9a936a1cde167b5dc53a89",
@@ -1543,7 +1611,7 @@
    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
    "published_at": "2026-12-15T18:49:20.000Z",
-   "title_zh": "维基百科的 AI 困境：硬件需求使成本翻三倍，爬取加重服务器负担"
+   "title_zh": "维基百科的 AI 困境：硬件需求使成本翻三倍，爬虫加重服务器负担"
   },
   {
    "id": "c89a305ded372f40f11ed5636bfd0700e65293e9",
@@ -1553,7 +1621,7 @@
    "title": "Lyria 4: Evolving music generation into co-production",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "published_at": "2026-12-15T18:01:30.000Z",
-   "title_zh": "Lyria 4：音乐生成迈向协同创作"
+   "title_zh": "Lyria 4：音乐生成演进为协同创作"
   },
   {
    "id": "0eed3d618a97cbf63b27744b391364af30148f05",
@@ -1563,7 +1631,7 @@
    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "published_at": "2026-12-15T18:00:53.000Z",
-   "title_zh": "NVIDIA 与 Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入 LLM"
+   "title_zh": "NVIDIA Kumo-Labs 表格语言预测模型为 LLM 带来表格上下文学习"
   },
   {
    "id": "a7813bcbc11538982eb6353334b40ceb3d3c4ee7",
@@ -1573,7 +1641,7 @@
    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
    "published_at": "2026-12-15T18:00:31.000Z",
-   "title_zh": "谷歌发布音乐 AI Lyria 4，提供更多创作控制"
+   "title_zh": "谷歌发布 Lyria 4 音乐 AI，提供更多“创作控制”"
   },
   {
    "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
@@ -1583,7 +1651,7 @@
    "title": "The judgement bubble",
    "url": "https://openai.com/index/the-judgement-bubble",
    "published_at": "2026-12-15T18:00:00.000Z",
-   "title_zh": "判断力泡沫"
+   "title_zh": "判断泡沫"
   },
   {
    "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
@@ -1603,7 +1671,7 @@
    "title": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "published_at": "2026-12-15T18:00:00.000Z",
-   "title_zh": "Google Flow 推出更实用的创意智能体"
+   "title_zh": "Google Flow 中更有帮助的创意 Agent"
   },
   {
    "id": "c082269cff0e940cdf04a691b69ad06cc26aeb9b",
@@ -1623,7 +1691,7 @@
    "title": "How Gemini 4 is helping scientists accelerate their research",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "published_at": "2026-12-15T17:30:00.000Z",
-   "title_zh": "Gemini 4 如何帮助科学家加速研究（重复报道）"
+   "title_zh": "Gemini 4 如何帮助科学家加速研究"
   },
   {
    "id": "cb6abc3bd12f0986699f5ce1095bb522ae6c0643",
@@ -1633,7 +1701,7 @@
    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "published_at": "2026-12-15T16:30:49.000Z",
-   "title_zh": "ChatGPT：聊天、工作与 Codex 现共享用量上限"
+   "title_zh": "ChatGPT 的聊天、工作和 Codex 现共享使用额度"
   },
   {
    "id": "c469347ed2343b2aa7b2d739f7bb672ae7717924",
@@ -1643,7 +1711,7 @@
    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
    "url": "https://jo3-l.dev/posts/chonky-sdk/",
    "published_at": "2026-12-15T16:19:24.000Z",
-   "title_zh": "Anthropic 与 OpenAI SDK 使我的 Go 二进制文件增大 75 MB"
+   "title_zh": "Anthropic 和 OpenAI 的 SDK 让我的 Go 二进制文件增大 75 MB"
   },
   {
    "id": "ba2aeecae33d96a721b36a98e20bd36c1f3a907b",
@@ -1653,7 +1721,7 @@
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "published_at": "2026-12-15T15:47:52.000Z",
-   "title_zh": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能在仿真中习得"
+   "title_zh": "Ash 用 8 GB Jetson 驱动真实机械臂，技能在仿真中习得"
   },
   {
    "id": "c287a31354987b33837193bb0fce700fa181010e",
@@ -1663,7 +1731,7 @@
    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
    "published_at": "2026-12-15T15:15:41.000Z",
-   "title_zh": "Beal 猜想已被 OpenAI 解决 [pdf]"
+   "title_zh": "OpenAI 解决了 Beal 猜想 [PDF]"
   },
   {
    "id": "09d7cfbf636a89bbe04af7583a282b01ef4460e0",
@@ -1683,7 +1751,7 @@
    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
    "published_at": "2026-12-15T15:13:08.000Z",
-   "title_zh": "构建稳健且适配领域的表格基础模型"
+   "title_zh": "构建稳健且适应领域的表格基础模型"
   },
   {
    "id": "a4534d543522bc17d4daa97d9dff1cd4ce141459",
@@ -1693,7 +1761,7 @@
    "title": "How scientists really use AI, according to new data",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "published_at": "2026-12-15T15:00:00.000Z",
-   "title_zh": "新数据揭示科学家如何真正使用 AI"
+   "title_zh": "新数据显示科学家如何真正使用 AI"
   },
   {
    "id": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
@@ -1703,7 +1771,7 @@
    "title": "Go Contributions in the LLM Era",
    "url": "https://go.dev/blog/llm-era",
    "published_at": "2026-12-15T14:53:47.000Z",
-   "title_zh": "LLM 时代的 Go 项目贡献"
+   "title_zh": "LLM 时代的 Go 贡献"
   },
   {
    "id": "77ed80f7ef22c5724912f0118c88f06e8e084492",
@@ -1713,7 +1781,7 @@
    "title": "3 things we learned from 60 million AI interactions",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "published_at": "2026-12-15T14:00:00.000Z",
-   "title_zh": "从 6000 万次 AI 交互中得到的 3 点启示"
+   "title_zh": "从 6000 万次 AI 交互中学到的 3 件事"
   },
   {
    "id": "f3abaf30eee667e29be85540fc1d659ae8c4c4cb",
@@ -1733,7 +1801,7 @@
    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
    "url": "https://www.qbitai.com/2026/12/517454.html",
    "published_at": "2026-12-15T13:06:02.000Z",
-   "title_zh": "国产 AI 用代码重建整个卢浮宫，背后是 Flash 模型"
+   "title_zh": "国产 AI 用代码重建整个卢浮宫，竟是 Flash 模型"
   },
   {
    "id": "4a688ecfa686c8faff4c44a09f5b3a99eb7d795d",
@@ -2874,16 +2942,6 @@
    "url": "https://github.com/QwenLM/Qwen-SVG",
    "published_at": "2026-12-10T12:50:21.000Z",
    "title_zh": "Qwen-SVG"
-  },
-  {
-   "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Additional privacy information for Australian users",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "published_at": "2026-12-10T12:00:00.000Z",
-   "title_zh": "面向澳大利亚用户的补充隐私信息"
   }
  ]
 }
