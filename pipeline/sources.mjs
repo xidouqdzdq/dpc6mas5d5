@@ -1,5 +1,5 @@
 // 自建新闻采集：只抓官方源（12-11 用户定：不用第三方聚合接口），输出和旧上游 latest-7d.json 同形的 { generated_at, items }
-// 加源 = 在 SOURCES 加一行；没有 RSS 的（Anthropic、DeepSeek、Meta）以后再抓列表页
+// 加源 = 在 SOURCES 加一行；没有 RSS 的（Meta、智谱、Kimi、字节官网）以后再抓列表页
 import { createHash } from 'node:crypto';
 
 const UA = 'Mozilla/5.0 (compatible; news-bot/0.1)';
@@ -15,6 +15,20 @@ export const SOURCES = [
   ['mistral', 'Mistral AI', 'https://mistral.ai/rss.xml', 'rss'],
   ['qwen', '通义千问', 'https://qwen.ai/research/rss', 'rss'],
   ['deepseek', 'DeepSeek', 'https://api-docs.deepseek.com/sitemap.xml', 'deepseek'],
+  ['anthropic', 'Anthropic', 'https://www.anthropic.com/news', 'anthropic'],
+  ['msr', 'Microsoft Research', 'https://www.microsoft.com/en-us/research/feed/', 'rss'],
+  // 12-17 加科技媒体（用户嫌资讯单一）：AI 专栏的 RSS 全收；综合科技站（rss-ai）只留标题和 AI 相关的
+  ['qbitai', '量子位', 'https://www.qbitai.com/feed', 'rss'],
+  ['ithome', 'IT之家', 'https://www.ithome.com/rss/', 'rss-ai'],
+  ['ifanr', '爱范儿', 'https://www.ifanr.com/feed', 'rss-ai'],
+  ['leiphone', '雷峰网', 'https://www.leiphone.com/feed', 'rss-ai'],
+  ['sspai', '少数派', 'https://sspai.com/feed', 'rss-ai'],
+  ['techcrunch', 'TechCrunch', 'https://techcrunch.com/category/artificial-intelligence/feed/', 'rss'],
+  ['verge', 'The Verge', 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', 'rss'],
+  ['wired', 'Wired', 'https://www.wired.com/feed/tag/ai/latest/rss', 'rss-ai'],
+  ['ars', 'Ars Technica', 'https://arstechnica.com/ai/feed/', 'rss'],
+  ['mittr', 'MIT Technology Review', 'https://www.technologyreview.com/topic/artificial-intelligence/feed', 'rss'],
+  ['simonw', 'Simon Willison', 'https://simonwillison.net/atom/everything/', 'rss-ai'],
   // 国内厂商官网大多没 RSS、列表页是前端渲染；发新模型都会传 Hugging Face，用官方 Hub API 看各家账号的新仓库
   ...[
     ['deepseek-ai', 'DeepSeek'], ['Qwen', '通义千问'], ['zai-org', '智谱'], ['moonshotai', 'Kimi'], ['MiniMaxAI', 'MiniMax'],
@@ -25,11 +39,15 @@ export const SOURCES = [
   ['gh-vllm', 'vLLM', 'https://github.com/vllm-project/vllm/releases.atom', 'release'],
   ['gh-transformers', 'Transformers', 'https://github.com/huggingface/transformers/releases.atom', 'release'],
   ['gh-comfyui', 'ComfyUI', 'https://github.com/comfyanonymous/ComfyUI/releases.atom', 'release'],
-  ['hn', 'Hacker News', 'https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=1000&numericFilters=points%3E100,created_at_i%3E', 'hn'],
+  ['hn', 'Hacker News', 'https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=1000&numericFilters=points%3E60,created_at_i%3E', 'hn'],
 ];
 
 // HN 什么都有，只留 AI 相关标题
 const AI_RE = /\b(AI|A\.I\.|LLMs?|GPT[-\w.]*|ChatGPT|OpenAI|Anthropic|Claude|Gemini|DeepMind|Llama|Mistral|DeepSeek|Qwen|Grok|xAI|Copilot|Cursor|agents?|agentic|transformers?|diffusion|neural|machine learning|deep learning|inference|fine-?tun\w*|embeddings?|RAG|MCP|Hugging ?Face|Ollama|vLLM|Nvidia|GPU)\b/i;
+
+// 综合科技媒体（IT之家、爱范儿等）的中文标题再加一组关键词
+const AI_ZH_RE = /人工智能|大模型|模型|智能体|算力|机器人|具身|生成式|AIGC|英伟达|豆包|千问|通义|文心|混元|元宝|Kimi|智谱|月之暗面|DeepSeek|深度求索|MiniMax|阶跃|Sora|Midjourney|Copilot|ChatGPT|Gemini|Claude/i;
+export const isAI = (t) => AI_RE.test(t) || AI_ZH_RE.test(t);
 
 // 同一模型的量化、精度、草稿模型变体不单独成条
 const HF_VARIANT_RE = /GGUF|AWQ|GPTQ|MLX|EXL2|[-_](BF16|FP16|FP8|FP4|NVFP4|MXFP\d|INT[48]|W\d+A\d+|\d+bit)\b|^eagle/i;
@@ -95,8 +113,16 @@ export async function fetchSource([siteId, name, url, kind], now = Date.now()) {
     const locs = [...(await get(url)).matchAll(/<loc>(https:\/\/api-docs\.deepseek\.com\/news\/news(\d{2})(\d{2})(\d{2})\/?)<\/loc>/g)];
     const fresh = locs.map(([, u, y, m, d]) => ({ url: u, time: iso(`20${y}-${m}-${d}T00:00:00+08:00`) })).filter((r) => r.time && now - Date.parse(r.time) < WINDOW_MS);
     rows = await Promise.all(fresh.map(async (r) => ({ ...r, title: tag(await get(r.url), 'title').replace(/\s*\|\s*DeepSeek.*$/i, '') })));
+  } else if (kind === 'anthropic') {
+    // 新闻页是服务端渲染的卡片：<time>日期</time> 后面紧跟 <a href><h3>标题</h3>
+    rows = [...(await get(url)).matchAll(/<time[^>]*>([^<]+)<\/time>[\s\S]{0,400}?<a[^>]*href="([^"]+)"[^>]*>\s*<h\d[^>]*>([\s\S]*?)<\/h\d>/g)].map(([, d, href, t]) => ({
+      title: decode(t.replace(/<[^>]*>/g, '')).trim(),
+      url: new URL(decode(href), url).href,
+      time: iso(d),
+    }));
   } else {
     rows = parseFeed(await get(url));
+    if (kind === 'rss-ai') rows = rows.filter((r) => isAI(r.title));
     // Release 标题常是版本号，补上项目名
     if (kind === 'release') rows = rows.map((r) => ({ ...r, title: r.title.toLowerCase().includes(name.toLowerCase()) ? r.title : `${name} ${r.title}` }));
   }

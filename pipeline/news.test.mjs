@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { htmlToText, keep, parseJson, scoreOf } from './news.mjs';
-import { groupSizes, parseFeed } from './sources.mjs';
+import { htmlToText, keep, mergeFeed, parseJson, scoreOf } from './news.mjs';
+import { groupSizes, isAI, parseFeed } from './sources.mjs';
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
   const ok = { id: '8ba908e15d8f54860462cf69a731522b94c04fbe', url: 'https://www.qbitai.com/2026/12/1.html', title: 'OpenAI 发布新模型' };
@@ -52,4 +52,15 @@ test('groupSizes 把同一天、只差参数量的模型并成一条', () => {
   const m = (id, d = '2026-12-07') => ({ id, createdAt: `${d}T08:00:00Z` });
   const out = groupSizes([m('t/WeMM-Omni-35B-A3B'), m('t/WeMM-Omni-9B'), m('t/WeMM-Omni-0.9B'), m('t/Other-9B'), m('t/WeMM-Omni-4B', '2026-12-08')]);
   assert.deepEqual(out.map(([x, n]) => [x.id, n]), [['t/WeMM-Omni-35B-A3B', 3], ['t/Other-9B', 1], ['t/WeMM-Omni-4B', 1]]);
+});
+
+test('mergeFeed 保留窗口内的旧条目、去重、按时间倒序', () => {
+  const now = Date.parse('2026-12-17T00:00:00Z'), w = 7 * 864e5;
+  const a = { id: 'a', published_at: '2026-12-16T00:00:00Z' }, b = { id: 'b', published_at: '2026-12-15T00:00:00Z' }, old = { id: 'c', published_at: '2026-12-01T00:00:00Z' };
+  assert.deepEqual(mergeFeed([b], [a, { ...b, title: '旧' }, old], w, now).map((x) => x.id), ['a', 'b']);
+});
+
+test('isAI 认中英文 AI 标题，放过普通科技新闻', () => {
+  for (const t of ['腾讯混元发布新版本', 'OpenAI launches GPT-6', '字节具身机器人亮相', 'Claude Code 更新']) assert.equal(isAI(t), true, t);
+  for (const t of ['LG 预告 OLED 显示器 45GX950C', '小米汽车 12 月交付破 4 万']) assert.equal(isAI(t), false, t);
 });

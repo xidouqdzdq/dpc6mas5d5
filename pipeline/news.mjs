@@ -71,6 +71,12 @@ export function scoreOf(v) {
   return [Math.min(10, Math.max(0, Math.round(Number(s)) || 0)), typeof zh === 'string' ? zh.trim().slice(0, 120) : ''];
 }
 
+// 新抓的在前；旧条目没过期、没重复的补进来，按时间倒序
+export function mergeFeed(fresh, old = [], windowMs, now = Date.now()) {
+  const ids = new Set(fresh.map((it) => it.id));
+  return [...fresh, ...old.filter((it) => !ids.has(it.id) && now - Date.parse(it.published_at) < windowMs)].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+}
+
 const titleOf = (it) => it.title_zh || it.title || '';
 const day = (t) => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' });
 
@@ -170,6 +176,8 @@ async function main() {
   cache.items ??= {};
   const feed = await collectNews();
   for (const f of feed.failed) console.warn(`新闻源拉取失败：${f}`);
+  // 12-17：上一次的条目在 7 天窗口内继续保留。IT之家这类 RSS 只列最新几十条，不累积的话滚出去就从站上消失了
+  feed.items = mergeFeed(feed.items, existsSync(`${DIR}/feed.json`) ? JSON.parse(readFileSync(`${DIR}/feed.json`, 'utf8')).items : [], feed.window_hours * 3600e3);
   feed.items = feed.items.filter(keep);
   const recent = feed.items.filter((it) => Date.now() - Date.parse(it.published_at) < RECENT_MS);
 
@@ -212,7 +220,7 @@ async function main() {
   writeFileSync(`${DIR}/scores.json`, json({ updated_at: feed.generated_at, scale: '0-10，8 分以上值得读', method: 'news/METHOD.md', count: scored.length, items: scored }));
   writeFileSync(
     `${DIR}/METHOD.md`,
-    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。8 分以上的条目会抓原文写 2～4 句摘要。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
+    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。8 分以上的条目会抓原文写 2～4 句摘要。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
   );
   console.log(`新闻 ${feed.items.length} 条，已打分 ${scored.length} 条，摘要累计 ${Object.keys(cache.items).length} 条${llmDown ? '（模型不可用，本次没打分）' : ''}`);
 }
