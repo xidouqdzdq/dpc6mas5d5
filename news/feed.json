@@ -1,17 +1,169 @@
 {
- "generated_at": "2026-12-17T22:11:59.721Z",
+ "generated_at": "2026-12-18T01:30:28.024Z",
  "window_hours": 168,
- "failed": [],
+ "failed": [
+  "雷峰网：The operation was aborted due to timeout"
+ ],
  "items": [
   {
-   "id": "1466a801955020a7e67326a69bacaadb000a1a4a",
+   "id": "0c2ea7c49ea287e613faf08c45940d7d2aecea53",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "开发者推出 reflex2warp 项目，任何支持 DLSS 的 DX12 单机游戏都有机会用上英伟达 Reflex 2 Frame Warp 功能",
+   "url": "https://www.ithome.com/1/043/831.htm",
+   "published_at": "2026-12-18T01:22:44.000Z",
+   "title_zh": "开发者推出 reflex2warp 项目，支持 DLSS 的 DX12 单机游戏有望用上英伟达 Reflex 2 Frame Warp"
+  },
+  {
+   "id": "b1747b1e3a2f4ee7f12dc980283a99f941a9af20",
    "site_id": "gh-ollama",
    "site_name": "Ollama",
    "source": "Ollama",
    "title": "Ollama v0.40.24",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-   "published_at": "2026-12-17T22:05:01.000Z",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+   "published_at": "2026-12-18T01:20:09.000Z",
    "title_zh": "Ollama v0.40.24"
+  },
+  {
+   "id": "437c327b098beaa0d56e8c107677e0cd82bedbaa",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
+   "url": "https://www.ithome.com/1/043/827.htm",
+   "published_at": "2026-12-18T01:19:52.000Z",
+   "title_zh": "人形机器人最全面国家标准将至，工信部等九部门印发指南"
+  },
+  {
+   "id": "0654b1fd4613aa3784415580afbee379f77ef48f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "游戏帧率 15 → 200 FPS！开发者重构英伟达 PhysX 底层，支持最高 32 线程火力全开",
+   "url": "https://www.ithome.com/1/043/825.htm",
+   "published_at": "2026-12-18T01:18:40.000Z",
+   "title_zh": "游戏帧率从 15 提升到 200 FPS，开发者重构英伟达 PhysX 底层，最高支持 32 线程"
+  },
+  {
+   "id": "47288c5b370a09cfa72968f41e427b8a9f6ccf91",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "曝英伟达提出新商业模式：每块 GPU 每小时租金先拿走约 5 美元",
+   "url": "https://www.ithome.com/1/043/823.htm",
+   "published_at": "2026-12-18T01:07:55.000Z",
+   "title_zh": "曝英伟达提出新商业模式：每块 GPU 每小时租金先抽取约 5 美元"
+  },
+  {
+   "id": "7496165dde4f4fbb4b01c2abf8a7588f059c1b97",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "published_at": "2026-12-18T01:02:00.000Z",
+   "title_zh": "印度深科技雄心与风投风险偏好相冲突"
+  },
+  {
+   "id": "2beafdd3466aadde0b07f6b8fec9bde6fc80943b",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+   "url": "https://www.ithome.com/1/043/817.htm",
+   "published_at": "2026-12-18T00:35:17.000Z",
+   "title_zh": "安卓版 OpenAI Skydive 登场：0.1 秒理解指令，AI 可看菜单找最便宜的拉面"
+  },
+  {
+   "id": "b5c03d858e66ec0536658b7600ed3a49d334de0c",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "开发者成功在苹果 iPhone SE 上运行 iOS 6.1.4：支持 GPU Metal 加速、已放出快捷安装工具",
+   "url": "https://www.ithome.com/1/043/812.htm",
+   "published_at": "2026-12-18T00:18:11.000Z",
+   "title_zh": "开发者在 iPhone SE 上运行 iOS 6.1.4，支持 GPU Metal 加速并放出快捷安装工具"
+  },
+  {
+   "id": "0c0d388bda524703b2a9df3c40825995d4935211",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
+   "url": "https://www.ithome.com/1/043/810.htm",
+   "published_at": "2026-12-18T00:06:56.000Z",
+   "title_zh": "曝谷歌曾试图以激进手段向儿童推广 Gemini，要求员工不做“乖孩子”“老好人”"
+  },
+  {
+   "id": "3b1dd7c63d0e25f11e73fcd9d3eafc3edf8b0302",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
+   "url": "https://www.ithome.com/1/043/809.htm",
+   "published_at": "2026-12-18T00:04:21.000Z",
+   "title_zh": "消息称因开发延期和供应链问题，OpenAI 智能音箱推迟至明年 3 月后发布"
+  },
+  {
+   "id": "e5ed1b6d497f80a16bad8de5c4808b1f593281b7",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+   "url": "https://www.ithome.com/1/043/806.htm",
+   "published_at": "2026-12-17T23:51:33.000Z",
+   "title_zh": "英伟达近 130 亿美元收购 Hugging Face 引疑虑，承诺维持其中立性"
+  },
+  {
+   "id": "542ea6cf14b41192aa5bd72c5f2ca0412ce4d626",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+   "url": "https://www.ithome.com/1/043/805.htm",
+   "published_at": "2026-12-17T23:46:54.000Z",
+   "title_zh": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校和家长关闭学生 AI 搜索权限"
+  },
+  {
+   "id": "f18929decbde92884bad935184e12750a1ba805b",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+   "url": "https://www.ithome.com/1/043/803.htm",
+   "published_at": "2026-12-17T23:41:15.000Z",
+   "title_zh": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；快手因幽灵外卖被罚没 4.17 亿"
+  },
+  {
+   "id": "cecbf06acb16856a7b97a0045f03eba070b73267",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+   "url": "https://www.ithome.com/1/043/801.htm",
+   "published_at": "2026-12-17T23:24:32.000Z",
+   "title_zh": "本地运行大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔打通全平台 AI 算力"
+  },
+  {
+   "id": "59f1bf3e6f68d02625bf10eac006310d822650c9",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "published_at": "2026-12-17T22:51:03.000Z",
+   "title_zh": "微调 NVIDIA Nemotron 3.5 Decision，用于智能体中的模型交接"
+  },
+  {
+   "id": "7557cda0620750f037c710a278bf7bf6567c960f",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "published_at": "2026-12-17T22:16:36.000Z",
+   "title_zh": "诉讼称 Grok 向赌博输光积蓄的男子提供自杀建议"
   },
   {
    "id": "cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b",
@@ -32,6 +184,16 @@
    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
    "published_at": "2026-12-17T21:45:45.000Z",
    "title_zh": "据报道 OpenAI 推迟智能音箱，正考虑商用场景"
+  },
+  {
+   "id": "1501d4588131e70c8670ee33e7f6c21e2b5aa04f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI companies said the quiet part out loud",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "published_at": "2026-12-17T21:33:07.000Z",
+   "title_zh": "AI 公司把心里话说了出来"
   },
   {
    "id": "7e162bc130f5147a4c38f0ff424a1398227ccbec",
@@ -62,6 +224,16 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "published_at": "2026-12-17T20:52:29.000Z",
    "title_zh": "Lutnick 力挺深陷风波的英伟达 CEO 黄仁勋"
+  },
+  {
+   "id": "1466a801955020a7e67326a69bacaadb000a1a4a",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+   "published_at": "2026-12-17T20:00:19.000Z",
+   "title_zh": "Ollama v0.40.24"
   },
   {
    "id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
@@ -2254,16 +2426,6 @@
    "title_zh": "谷歌发布 Lyria 4 音乐 AI，提供更多“创作控制”"
   },
   {
-   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "title_zh": "判断泡沫"
-  },
-  {
    "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -2272,6 +2434,16 @@
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published_at": "2026-12-15T18:00:00.000Z",
    "title_zh": "动态怪异机器编程"
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "title_zh": "判断泡沫"
   },
   {
    "id": "cfa097ca476c487407429c81070827cd3e256aa9",
@@ -2877,14 +3049,14 @@
    "title_zh": "年轻观众对 AI 生成内容的兴趣正在下降"
   },
   {
-   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
    "site_id": "openai",
    "site_name": "OpenAI",
    "source": "OpenAI",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
+   "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
   },
   {
    "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
@@ -2897,14 +3069,14 @@
    "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
   },
   {
-   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
+   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
    "site_id": "openai",
    "site_name": "OpenAI",
    "source": "OpenAI",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
+   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
   },
   {
    "id": "01e948f56401a282926b3a2bafe2542edb0a0432",
@@ -3269,56 +3441,6 @@
    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
    "published_at": "2026-12-11T02:00:19.000Z"
-  },
-  {
-   "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Artex: AI autonomous penetration testing system",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "published_at": "2026-12-11T00:31:36.000Z",
-   "title_zh": "Artex：AI 自主渗透测试系统"
-  },
-  {
-   "id": "e9e709dd7903baffc97296bfc97292ec790ab5e7",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "published_at": "2026-12-11T00:00:00.000Z",
-   "title_zh": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞"
-  },
-  {
-   "id": "51f2b3cffcab07e4486df932d91b07cafdba0363",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "published_at": "2026-12-11T00:00:00.000Z",
-   "title_zh": "Swarms、Solos、Messageboards 与 Artifactory：何时让智能体群相互通信有益？"
-  },
-  {
-   "id": "347d71f1c41d10e80103545562950fa39b0d3aad",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "published_at": "2026-12-11T00:00:00.000Z",
-   "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制"
-  },
-  {
-   "id": "be013e536936bd1067dee1c513b78c11870be3c5",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
-   "published_at": "2026-12-10T23:47:56.000Z",
-   "title_zh": "Ollama v0.40.22-rc2：mlx 过期清理未使用的磁盘缓存并明确磁盘限制"
   }
  ]
 }

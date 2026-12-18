@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T22:11:59.721Z",
+ "updated_at": "2026-12-18T01:30:28.024Z",
  "min_mentions": 3,
- "count": 14,
+ "count": 15,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 34
+   "mentions_7d": 36
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 27
+   "mentions_7d": 30
   },
   {
    "name": "Anthropic",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 13
+   "mentions_7d": 19
   },
   {
    "name": "Meta",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 7
+   "mentions_7d": 8
   },
   {
    "name": "Ollama",
@@ -86,7 +86,7 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 6
+   "mentions_7d": 7
   },
   {
    "name": "Hugging Face",
@@ -100,7 +100,7 @@
    "domain": "huggingface.co",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 5
+   "mentions_7d": 6
   },
   {
    "name": "Mistral AI",
@@ -126,6 +126,20 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
+   "mentions_7d": 4
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
    "mentions_7d": 4
   },
   {
