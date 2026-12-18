@@ -29,6 +29,9 @@ export const SOURCES = [
   ['ars', 'Ars Technica', 'https://arstechnica.com/ai/feed/', 'rss'],
   ['mittr', 'MIT Technology Review', 'https://www.technologyreview.com/topic/artificial-intelligence/feed', 'rss'],
   ['simonw', 'Simon Willison', 'https://simonwillison.net/atom/everything/', 'rss-ai'],
+  // 12-18 用户：别只看 IT之家，多些全球英文源（流水线会译成中文）
+  ['decoder', 'The Decoder', 'https://the-decoder.com/feed/', 'rss'],
+  ['marktechpost', 'MarkTechPost', 'https://www.marktechpost.com/feed/', 'rss'],
   // 国内厂商官网大多没 RSS、列表页是前端渲染；发新模型都会传 Hugging Face，用官方 Hub API 看各家账号的新仓库
   ...[
     ['deepseek-ai', 'DeepSeek'], ['Qwen', '通义千问'], ['zai-org', '智谱'], ['moonshotai', 'Kimi'], ['MiniMaxAI', 'MiniMax'],
