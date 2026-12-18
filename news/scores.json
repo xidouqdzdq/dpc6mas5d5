@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T06:01:47.064Z",
+ "updated_at": "2026-12-18T06:19:44.627Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 342,
+ "count": 359,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -146,6 +146,30 @@
    "source": "雷峰网",
    "source_url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
    "published_at": "2026-12-17T15:57:00.000Z",
+   "score": 7
+  },
+  {
+   "id": "7842febc9e89b8ec49a2ee382d8cde03b07713a3",
+   "title": "Physical Intelligence 发布新机器人模型 π1，任务时长接近七分钟",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "published_at": "2026-12-17T15:06:45.000Z",
+   "score": 7
+  },
+  {
+   "id": "747d94317bcda00bb151879a1e070f973b061267",
+   "title": "Perplexity 发布 Hydra 1 Flash：3210 亿参数开放权重研究模型",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+   "published_at": "2026-12-17T14:14:33.000Z",
+   "score": 7
+  },
+  {
+   "id": "d34f3a94bc8976fe57fd60a7a0a5239f36763059",
+   "title": "GPT-6.3 Astra 协助清华研究者构建针对常用网络与比特币加密的理论攻击",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "published_at": "2026-12-17T12:47:00.000Z",
    "score": 7
   },
   {
@@ -381,11 +405,27 @@
    "score": 6
   },
   {
+   "id": "eb2ab897672328d3112caa0492c4317bb5c92fde",
+   "title": "疑似 AI 驱动的网络攻击持续袭击美国私营部门和政府",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "published_at": "2026-12-17T19:25:53.000Z",
+   "score": 6
+  },
+  {
    "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
    "title": "为 vLLM 上的 Molmo 3 添加分割和无文字指向功能",
    "source": "Hugging Face",
    "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "published_at": "2026-12-17T19:24:18.000Z",
+   "score": 6
+  },
+  {
+   "id": "177994699de4b1b4e71e7c30c8bce9ac03ec9a26",
+   "title": "Anthropic 公布数百条由 AI 生成的生物学假设",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+   "published_at": "2026-12-17T18:39:41.000Z",
    "score": 6
   },
   {
@@ -402,6 +442,14 @@
    "source": "TechCrunch",
    "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "published_at": "2026-12-17T18:09:35.000Z",
+   "score": 6
+  },
+  {
+   "id": "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b",
+   "title": "Arm 与 Anthropic 希望为机器人和工业领域的 AI 智能体建立统一标准",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "published_at": "2026-12-17T17:41:20.000Z",
    "score": 6
   },
   {
@@ -450,6 +498,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/732.htm",
    "published_at": "2026-12-17T12:35:22.000Z",
+   "score": 6
+  },
+  {
+   "id": "2ab8cde1678891d31a1a5392e723ce11810e3df2",
+   "title": "OpenAI 的“动态怪异机器编程”可让 AI 实时调整网络攻击",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "published_at": "2026-12-17T12:03:01.000Z",
    "score": 6
   },
   {
@@ -562,6 +618,14 @@
    "source": "Google DeepMind",
    "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "published_at": "2026-12-16T16:00:35.000Z",
+   "score": 6
+  },
+  {
+   "id": "f4ffbb6ad48d129fa8c755c600aef5c715e93214",
+   "title": "Google 发布音乐模型 Lyria 4，支持分轨编辑和 5 分钟歌曲",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+   "published_at": "2026-12-16T15:27:54.000Z",
    "score": 6
   },
   {
@@ -821,6 +885,14 @@
    "score": 5
   },
   {
+   "id": "f6b630bb46eb110ec2a823aed5e4c04676617fa9",
+   "title": "Claude 新增 Quick Write 功能，可在几乎任何桌面应用中语音输入",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "published_at": "2026-12-17T20:02:05.000Z",
+   "score": 5
+  },
+  {
    "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
    "title": "网友用 GPT-6.3 Astra 打造监控工具并走红",
    "source": "The Verge",
@@ -866,6 +938,22 @@
    "source": "Wired",
    "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "published_at": "2026-12-17T17:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "f8177dcc2278e6aafd819a921ec2c680bf7c5640",
+   "title": "据报道，OpenAI 甜甜圈形 AI 音箱因供应链问题推迟至 3 月或 4 月",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "published_at": "2026-12-17T16:53:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "b6aa872a9a0bc554d09d532737204e1c7177bd1c",
+   "title": "AI 模型在数字化法律记录中发现 1593 年莎士比亚最早的法庭文件",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "published_at": "2026-12-17T15:19:58.000Z",
    "score": 5
   },
   {
@@ -1021,6 +1109,14 @@
    "score": 5
   },
   {
+   "id": "3a470a77fb9149c1dbc6977f48e67042cc8017e3",
+   "title": "Google 发布多模态模型 Gemini Decision 2，AA 得分 79",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+   "published_at": "2026-12-17T01:08:19.000Z",
+   "score": 5
+  },
+  {
    "id": "7bb2313676f1310b69bc747b1fa5f8710ea3cf7b",
    "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
    "source": "少数派",
@@ -1146,6 +1242,14 @@
    "source": "The Verge",
    "source_url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
    "published_at": "2026-12-16T12:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "45a35627bc7aa615044a18e665dd9d6ce0843ebe",
+   "title": "NVIDIA 发布面向 AI 智能体的开放 8B 模型 Nemotron 3.5 Decision",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+   "published_at": "2026-12-16T11:04:07.000Z",
    "score": 5
   },
   {
@@ -1405,14 +1509,6 @@
    "score": 5
   },
   {
-   "id": "abb26cd63179f9f930685525f3c27433add7301f",
-   "title": "如何用 AI 制作真正的像素风游戏",
-   "source": "Hacker News",
-   "source_url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "published_at": "2026-12-11T06:19:26.000Z",
-   "score": 5
-  },
-  {
    "id": "d80876c358c2dac93b7ec24da44e7cff935efd20",
    "title": "ChatGPT 智能体 Dots 登陆 Apple Watch",
    "source": "IT之家",
@@ -1498,6 +1594,14 @@
    "source": "TechCrunch",
    "source_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
    "published_at": "2026-12-17T17:42:57.000Z",
+   "score": 4
+  },
+  {
+   "id": "f3dbced320f5f4f17ff885f1ef1efb04d2d60410",
+   "title": "Google Finance 登陆 iPhone，提供关于投资组合的 AI 问答",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+   "published_at": "2026-12-17T17:00:48.000Z",
    "score": 4
   },
   {
@@ -1618,6 +1722,14 @@
    "source": "少数派",
    "source_url": "https://sspai.com/post/120090",
    "published_at": "2026-12-17T06:16:18.000Z",
+   "score": 4
+  },
+  {
+   "id": "43bc8488a56b5637a41d3d93fedf74332f8465be",
+   "title": "Perplexity AI 发布用于安全检测的决策模型 Guardian 1 Decider",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+   "published_at": "2026-12-17T05:25:14.000Z",
    "score": 4
   },
   {
@@ -2101,6 +2213,14 @@
    "score": 3
   },
   {
+   "id": "84574dbde8cf7ef73171b70369d66553988ec1d7",
+   "title": "CopilotKit 发布 OpenBot：面向企业的免费 Grok Bot 替代方案",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "published_at": "2026-12-18T02:26:21.000Z",
+   "score": 3
+  },
+  {
    "id": "16892feec3fa376e48ec7f7e5325334e27ef841a",
    "title": "调查显示：AI 用得越顺手，打工人越怕被认为“没本事”",
    "source": "IT之家",
@@ -2109,19 +2229,19 @@
    "score": 3
   },
   {
-   "id": "a19e11d8a29ba4004a1e25fe9f057c493fd2c362",
-   "title": "Ollama v0.40.24",
-   "source": "Ollama",
-   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
-   "published_at": "2026-12-18T02:19:08.000Z",
-   "score": 3
-  },
-  {
    "id": "990bbdb3da006a3fca29a39c442e7a63c25a5e93",
    "title": "LG 推出内置 AI 的 45 英寸 5K2K 显示器，游戏中可直接问攻略",
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/849.htm",
    "published_at": "2026-12-18T02:12:14.000Z",
+   "score": 3
+  },
+  {
+   "id": "a19e11d8a29ba4004a1e25fe9f057c493fd2c362",
+   "title": "Ollama v0.40.24",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+   "published_at": "2026-12-18T01:35:11.000Z",
    "score": 3
   },
   {
@@ -2213,6 +2333,14 @@
    "score": 3
   },
   {
+   "id": "0883dc9eba5e9318623191b122246e1a42c5cffa",
+   "title": "TypeSafe AI 发布 Jev 1.16 决策模型，提供 24 个月支持",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+   "published_at": "2026-12-17T09:25:17.000Z",
+   "score": 3
+  },
+  {
    "id": "bc75c34dc6930696b20be9c24f869cc4374e52ef",
    "title": "三星 Galaxy S26 国行版推送 One UI 9.0，升级 Galaxy AI、三星健康、Bixby 等功能",
    "source": "IT之家",
@@ -2290,6 +2418,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/310.htm",
    "published_at": "2026-12-17T03:20:50.000Z",
+   "score": 3
+  },
+  {
+   "id": "1e5f1687cb0d36f40b71e2d88b2bc89363d7152b",
+   "title": "2026 年最佳 AI 决策模型：10 款模型排名与对比",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+   "published_at": "2026-12-17T02:26:09.000Z",
    "score": 3
   },
   {
@@ -2705,7 +2841,7 @@
    "title": "Ollama v0.40.24",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-   "published_at": "2026-12-18T01:35:11.000Z",
+   "published_at": "2026-12-18T06:08:01.000Z",
    "score": 1
   },
   {

@@ -11,7 +11,6 @@
   "c1f06581091989c27351ba35e694274420f0c8ff": 6,
   "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c": 7,
   "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982": 6,
-  "abb26cd63179f9f930685525f3c27433add7301f": 5,
   "baf7193e75c1452912f925acf07cfb8f6b107f88": 4,
   "d59d804c32f9a5133efccae54e12b6fc0fb97b96": 5,
   "2ad5f6db6efd4a70302668f0695d0fcb53e83cff": 0,
@@ -341,7 +340,25 @@
   "f6d284ec76f006a75218f7487d8277f791466bae": 1,
   "6b211ce89637d7e538210d905a46ed0b891cda28": 2,
   "1a224a75b8ca06eb7cec6b7eaafa4e740b14211f": 2,
-  "1fd9096066a5613b9ee31adafa6214a9e6571f0b": 8
+  "1fd9096066a5613b9ee31adafa6214a9e6571f0b": 8,
+  "84574dbde8cf7ef73171b70369d66553988ec1d7": 3,
+  "f6b630bb46eb110ec2a823aed5e4c04676617fa9": 5,
+  "eb2ab897672328d3112caa0492c4317bb5c92fde": 6,
+  "177994699de4b1b4e71e7c30c8bce9ac03ec9a26": 6,
+  "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b": 6,
+  "f3dbced320f5f4f17ff885f1ef1efb04d2d60410": 4,
+  "f8177dcc2278e6aafd819a921ec2c680bf7c5640": 5,
+  "b6aa872a9a0bc554d09d532737204e1c7177bd1c": 5,
+  "7842febc9e89b8ec49a2ee382d8cde03b07713a3": 7,
+  "747d94317bcda00bb151879a1e070f973b061267": 7,
+  "d34f3a94bc8976fe57fd60a7a0a5239f36763059": 7,
+  "2ab8cde1678891d31a1a5392e723ce11810e3df2": 6,
+  "0883dc9eba5e9318623191b122246e1a42c5cffa": 3,
+  "43bc8488a56b5637a41d3d93fedf74332f8465be": 4,
+  "1e5f1687cb0d36f40b71e2d88b2bc89363d7152b": 3,
+  "3a470a77fb9149c1dbc6977f48e67042cc8017e3": 5,
+  "f4ffbb6ad48d129fa8c755c600aef5c715e93214": 6,
+  "45a35627bc7aa615044a18e665dd9d6ce0843ebe": 5
  },
  "zh": {
   "8176e92ea46f9b60f10b884c47055de60e12b484": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
@@ -355,7 +372,6 @@
   "c1f06581091989c27351ba35e694274420f0c8ff": "Dario Amodei 想借 TRACE 法案扼杀开源大模型？",
   "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c": "更新 8 月风险报告中的对齐与 AI 研发风险评估",
   "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982": "OpenFace：开源 AI 模型的永久存档库",
-  "abb26cd63179f9f930685525f3c27433add7301f": "如何用 AI 制作真正的像素风游戏",
   "baf7193e75c1452912f925acf07cfb8f6b107f88": "Into the Omniverse：开发者如何借助前沿 AI 智能体把想法变成仿真",
   "d59d804c32f9a5133efccae54e12b6fc0fb97b96": "搜索走私：AI 操纵自己的研究过程以证明既定观点",
   "2ad5f6db6efd4a70302668f0695d0fcb53e83cff": "OpenAI 声称证明了 Schanuel 猜想（PDF）",
@@ -685,7 +701,25 @@
   "f6d284ec76f006a75218f7487d8277f791466bae": "Ollama v0.40.24",
   "6b211ce89637d7e538210d905a46ed0b891cda28": "工信部：加强电话卡入网风控与渠道管理，强化终端反诈防护，加快推进 AI 赋能反诈治理",
   "1a224a75b8ca06eb7cec6b7eaafa4e740b14211f": "明天考研首日：教育部呼吁诚信考试，严防利用 AI 大模型作弊",
-  "1fd9096066a5613b9ee31adafa6214a9e6571f0b": "Thinking Machines 实时 AI 模型开启限量预览，距首次展示约七个月"
+  "1fd9096066a5613b9ee31adafa6214a9e6571f0b": "Thinking Machines 实时 AI 模型开启限量预览，距首次展示约七个月",
+  "84574dbde8cf7ef73171b70369d66553988ec1d7": "CopilotKit 发布 OpenBot：面向企业的免费 Grok Bot 替代方案",
+  "f6b630bb46eb110ec2a823aed5e4c04676617fa9": "Claude 新增 Quick Write 功能，可在几乎任何桌面应用中语音输入",
+  "eb2ab897672328d3112caa0492c4317bb5c92fde": "疑似 AI 驱动的网络攻击持续袭击美国私营部门和政府",
+  "177994699de4b1b4e71e7c30c8bce9ac03ec9a26": "Anthropic 公布数百条由 AI 生成的生物学假设",
+  "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b": "Arm 与 Anthropic 希望为机器人和工业领域的 AI 智能体建立统一标准",
+  "f3dbced320f5f4f17ff885f1ef1efb04d2d60410": "Google Finance 登陆 iPhone，提供关于投资组合的 AI 问答",
+  "f8177dcc2278e6aafd819a921ec2c680bf7c5640": "据报道，OpenAI 甜甜圈形 AI 音箱因供应链问题推迟至 3 月或 4 月",
+  "b6aa872a9a0bc554d09d532737204e1c7177bd1c": "AI 模型在数字化法律记录中发现 1593 年莎士比亚最早的法庭文件",
+  "7842febc9e89b8ec49a2ee382d8cde03b07713a3": "Physical Intelligence 发布新机器人模型 π1，任务时长接近七分钟",
+  "747d94317bcda00bb151879a1e070f973b061267": "Perplexity 发布 Hydra 1 Flash：3210 亿参数开放权重研究模型",
+  "d34f3a94bc8976fe57fd60a7a0a5239f36763059": "GPT-6.3 Astra 协助清华研究者构建针对常用网络与比特币加密的理论攻击",
+  "2ab8cde1678891d31a1a5392e723ce11810e3df2": "OpenAI 的“动态怪异机器编程”可让 AI 实时调整网络攻击",
+  "0883dc9eba5e9318623191b122246e1a42c5cffa": "TypeSafe AI 发布 Jev 1.16 决策模型，提供 24 个月支持",
+  "43bc8488a56b5637a41d3d93fedf74332f8465be": "Perplexity AI 发布用于安全检测的决策模型 Guardian 1 Decider",
+  "1e5f1687cb0d36f40b71e2d88b2bc89363d7152b": "2026 年最佳 AI 决策模型：10 款模型排名与对比",
+  "3a470a77fb9149c1dbc6977f48e67042cc8017e3": "Google 发布多模态模型 Gemini Decision 2，AA 得分 79",
+  "f4ffbb6ad48d129fa8c755c600aef5c715e93214": "Google 发布音乐模型 Lyria 4，支持分轨编辑和 5 分钟歌曲",
+  "45a35627bc7aa615044a18e665dd9d6ce0843ebe": "NVIDIA 发布面向 AI 智能体的开放 8B 模型 Nemotron 3.5 Decision"
  },
  "items": {
   "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
@@ -2807,6 +2841,86 @@
    "source": "爱范儿",
    "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
    "time": "2026-12-18T03:07:10.000Z"
+  },
+  "d34f3a94bc8976fe57fd60a7a0a5239f36763059": {
+   "title": "GPT-6.3 Astra 协助清华研究者构建针对常用网络与比特币加密的理论攻击",
+   "summary": "清华大学数学家张开一称借助 OpenAI 的 GPT-6.3 Astra 构建了针对椭圆曲线密码的理论攻击思路，但其方法在 256 位曲线上尚不优于现有方法，也还不能用于实际攻击。",
+   "body": "数学家张开一（Kaiyi Zhang）表示，他借助 OpenAI 的新模型 GPT-6.3 Astra 提出了一种针对椭圆曲线密码的理论攻击。这位清华大学研究者在 OpenAI 的 Codex 中使用该模型，构建了一种用于求解椭圆曲线离散对数问题的经典算法。\n\n椭圆曲线密码广泛用于保护比特币、网页通信以及部分即时通讯应用等。张开一在一篇预印本论文中描述了这一方法，但他认为该方法目前仍然过慢，无法用于现实攻击，在 256 位曲线上也不优于现有方法。他在论文中写道，这些预印本的大部分内容由 AI 生成，目前没有任何人对其中任何部分进行过核验或真正理解。\n\n## 专家观点\n\n密歇根大学的克里斯·佩克特（Chris Peikert）对英国《金融时报》表示，这一成果在理论上非常有力，但他警告，AI 可能帮助优化该方法，使其走向实际攻击。\n\n## 背景\n\n此前，OpenAI 和 Anthropic 都曾提及各自模型的数学能力，美国国家安全局（NSA）为此发出过警告。OpenAI 表示，向后量子密码迁移正变得日益紧迫。张开一也建议尽快完成这一转换。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "time": "2026-12-17T12:47:00.000Z"
+  },
+  "eb2ab897672328d3112caa0492c4317bb5c92fde": {
+   "title": "疑似AI驱动的网络攻击持续冲击美国私营部门和政府",
+   "summary": "保险公司Allstate称数周IT中断系因疑似AI驱动的攻击所致，美国国务院部分系统也因安全事件被迫离线，约80个联邦机构受到微软IIS漏洞相关入侵波及。",
+   "body": "一波由AI驱动的网络攻击仍在持续。美国保险公司Allstate表示，其数周来的IT系统中断可能是疑似AI驱动的攻击造成的。该公司在12月15日向美国证券交易委员会（SEC）提交的文件中称，它于11月18日首次发现可疑活动。Allstate为此关闭了多个应用程序并临时限制了访问权限，这导致客户服务、代理人支持和新业务办理受到影响。目前尚不清楚攻击者使用了什么工具、攻击者是谁，也不清楚他们是否获取了客户数据。目前也没有独立的取证分析结果公布。\n\n与此同时，美国国务院周四因“潜在安全事件”将部分系统下线，这一信息来自路透社看到的一份内部备忘录。国务院的网络事件响应团队正在调查。路透社报道称，事件的原因和影响范围仍不明确。\n\n## 微软IIS漏洞引发的入侵潮\n\n此次事件发生在一连串入侵之中，这些入侵利用了微软Internet Information Services（IIS）中的一个漏洞，该漏洞于12月9日披露。据路透社引述的信息，约80个政府机构遭到入侵，其中包括NASA、能源部和美国专利商标局。周三，美国司法部也确认自己曾成为攻击目标。\n\n## 开源模型降低攻击门槛\n\n原文认为，攻击者可能因一个因素而占得便利：较新的开源模型，例如Deepseek的最新版本，可以用来实施攻击，其效果至少与约六个月前西方前沿模型相当，而成本则低得多。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "time": "2026-12-17T19:25:53.000Z"
+  },
+  "f8177dcc2278e6aafd819a921ec2c680bf7c5640": {
+   "title": "OpenAI 甜甜圈形 AI 音箱据报道因供应链问题推迟至 3 月或 4 月",
+   "summary": "据报道，OpenAI 的首款硬件产品甜甜圈形 AI 音箱售价超过 300 美元，发布时间由 2 月推迟至 3 月甚至 4 月，同时公司计划将其更多面向企业客户。",
+   "body": "据The Information报道，OpenAI的首款硬件产品进度落后于计划，公司现在打算让这款产品更偏向企业客户。OpenAI此前曾希望成为人工智能时代的苹果，但这一目标短期内看来难以实现。\n\n这款甜甜圈形AI音箱预计售价超过300美元。知情人士称，其发布时间已从2月推迟到3月at the earliest，也可能是4月。消息来源之一将延期归因于供应链问题。\n\n不过，据另一位消息人士透露，首席执行官Sam Altman和总裁Greg Brockman正在推动硬件团队加快进度，以便尽早获得客户的反馈。据报道，Brockman还要求开发者至少加入一个商业应用场景。此举的目的是让这款设备更好地契合OpenAI向企业客户转型的战略方向。\n\n## 研发进展与竞争压力\n\n据报道，OpenAI已经为此研发了一系列原型机一年多，但开发过程并不顺利。与此同时，Anthropic凭借其在企业市场和编程领域的重点布局，以及率先上市，给OpenAI带来了巨大压力。OpenAI最初的设想是打造智能手机的某种继任产品，并开创一个全新的产品品类，类似苹果当年将多点触控智能手机推向大众的做法。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "time": "2026-12-17T16:53:32.000Z"
+  },
+  "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b": {
+   "title": "Arm 与 Anthropic 推动机器人与工业 AI 智能体统一标准",
+   "summary": "Arm 与 Anthropic 联合推动一项连接 AI 智能体与物理设备的开放标准 Model Hardware Standard（MHS），计划将其从研究实验室扩展到机器人和工业自动化领域，Arm 将于 2027 年上半年公布更多细节。",
+   "body": "Arm 与 Anthropic 正在合作，共同推动一项用于将 AI 智能体连接到物理设备的统一标准。Arm 表示，它正与 Anthropic 以及 HHMI Janelia Research Campus（霍华德·休斯医学研究所珍莉亚研究园区）合作，把 Model Hardware Standard（MHS）从研究实验室推广到机器人和工业自动化领域。\n\nMHS 与具体模型无关，可让 AI 智能体在网络中发现来自不同厂商的设备、协调它们的工作，并向其发送指令。该标准利用自然语言描述生成一份参考文件，告诉智能体某个陌生设备能做什么、不能做什么。\n\n这意味着开发者不必再为每一种设备单独开发集成方案。Arm 将贡献 Device Connect 组件，设备运营方可借此指定哪些智能体可以接入，以及它们被允许下达哪些指令。Arm 称，安全限制由设备本身强制执行。\n\n## 早期合作伙伴\n\n多家早期合作方已在使用或测试 MHS，包括 AWS（其正将 MHS 集成到 Strands Agents 工具包中）、英飞凌（用于其芯片）以及 Universal Robots（用于其机器人控制系统）。该标准计划以开源形式发布，Arm 计划在 2027 年上半年分享更多细节。\n\n## 与 Anthropic 的整体布局\n\n此举与 Anthropic 的整体思路相契合。该公司的重点并非打造自家的机器人模型，而是推动 AI 智能体与物理硬件连接方式的标准化。与此同时，Anthropic 也在内部推进让其 Claude 模型应用于物理世界的工作。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "time": "2026-12-17T17:41:20.000Z"
+  },
+  "2ab8cde1678891d31a1a5392e723ce11810e3df2": {
+   "title": "OpenAI 提出动态怪异机器编程技术，让 AI 在攻击过程中实时调整漏洞利用方式",
+   "summary": "OpenAI 披露一种名为“动态怪异机器编程”的新技术，可让 AI 模型在攻击进行时根据目标系统内存状态调整利用代码，在测试中对 NGINX 漏洞的每次尝试都取得成功。",
+   "body": "OpenAI 介绍了一项名为“动态怪异机器编程”（Dynamic Weird Machine Programming）的新技术，使 AI 模型能够在攻击进行过程中，根据目标系统的状态调整漏洞利用方式。\n\n## 传统脚本的局限\n\n繁忙服务器的内存内容处于持续变化之中。在 OpenAI 的测试中，一段写死的漏洞利用脚本每次遇到内存中出现意外字节时都会停止运行，以避免导致系统崩溃。\n\n## 新技术的工作方式\n\n据研究员 Dave Aitel 在 OpenAI 博客文章中的说明，GPT-6 Cyber 的做法有所不同。它会实时读取内存内容，将所见与源代码进行比对，并在遇到阻碍时切换到另一个内存对象，从而找到继续推进的路径。\n\nOpenAI 用 NGINX 的一个漏洞对该技术进行了测试，该漏洞编号为 CVE-2026-123007，由 Ikotas Labs 利用 Codex 发现。在相同条件下导致传统脚本失败的情形中，该模型在 OpenAI 观察到的每一次试验中都获得成功。\n\n## 对安全团队的影响\n\n这意味着，攻击者可能比此前预想的更可靠地利用某些漏洞，包括过去被认为难以利用的漏洞。OpenAI 建议安全团队在人类专家指导下，借助 AI 重新评估漏洞风险。为此，OpenAI 提供其 Daybreak 网络安全计划。此外，Anthropic 推出了 Glasswing，Google 则有 Fairwind 项目，向经过审核的客户提供工具访问权限，其中包括其近期发布的网络安全模型 Gemini Titanium。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "time": "2026-12-17T12:03:01.000Z"
+  },
+  "f6b630bb46eb110ec2a823aed5e4c04676617fa9": {
+   "title": "Claude 推出 Quick Write 功能，可在几乎所有桌面应用中语音输入",
+   "summary": "Anthropic 为 Claude 桌面应用推出测试版语音听写功能 Quick Write，支持 60 种语言，并同步扩展语音模式和移动端功能。",
+   "body": "Anthropic 为 Claude 桌面应用推出了名为 \"Quick Write\" 的听写功能，目前处于测试版阶段。该功能在 Mac、Windows 和 Linux 系统上可用，用户通过键盘快捷键，就能在几乎任何应用或网站中直接用语音输入文字。Anthropic 表示，Claude 会自动对用户说的话进行整理和润色。\n\n另有一个快捷键，可用于起草回复，或者编辑用户选中的文字。\n\n## 隐私与数据\n\nAnthropic 称，Quick Write 只在用户按住按键时才监听，不截取屏幕截图；在读取用户未选中的文字之前，会先征求许可。公司还表示，Claude 不会存储音频，但会以文本形式保存请求内容和整理后的听写结果。\n\n## 适用范围\n\nQuick Write 面向 Free、Pro、Max 和 Ultra 套餐用户开放，Team 和 Enterprise 套餐暂不提供。该功能无法在终端和密码输入框中使用。\n\n## 其他语音功能更新\n\nAnthropic 表示，听写功能现在支持 60 种语言，所有套餐均可使用，此前为 23 种；语音模式支持的语言则从 15 种增加到 50 种。\n\n在 iPhone 和 Android 上，Pro、Max 和 Ultra 用户可以试用一项测试版功能：当两人共用一部手机时，它能将对话实时翻译出来并朗读。\n\n在语音模式下，Claude 还能在用户持续说话的同时处理创建演示文稿、文档或电子表格等任务，该能力向 Pro、Max、Ultra 和 Team 用户开放。此外，用户还可以通过 Apple Watch 和 CarPlay 以语音方式使用 Claude。\n\n就在本周早些时候，Claude Code 也在网页端和桌面端推出了功能更完善的测试版对话模式。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "time": "2026-12-17T20:02:05.000Z"
+  },
+  "7842febc9e89b8ec49a2ee382d8cde03b07713a3": {
+   "title": "Physical Intelligence 发布机器人模型 π1，任务时长接近七分钟",
+   "summary": "机器人创业公司 Physical Intelligence 发布基础模型 π1，内部测试中模型可完成的任务时长增至近七分钟。",
+   "body": "机器人创业公司 Physical Intelligence 发布了新的机器人模型 π1。该公司在训练时，将机器人的动作数据与语言、图像和视频一同用于模型训练。在内部测试中，π1 的任务时长增至近七分钟。\n\n到目前为止，多数机器人 AI 只能掌握单一任务，例如叠衣服或削蔬菜。Physical Intelligence 希望通过 π1 这一基础模型，处理更长、由多个步骤组成的任务，例如整理购物物品、做饭，或组装线束。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "time": "2026-12-17T15:06:45.000Z"
+  },
+  "177994699de4b1b4e71e7c30c8bce9ac03ec9a26": {
+   "title": "Anthropic 公布数百条 AI 生成的生物学假设并邀请研究人员验证",
+   "summary": "Anthropic 通过“Claude Conjectures”项目公开数百条由 AI 智能体生成的生物学假设，并提供 12 万美元奖金，邀请研究人员验证。",
+   "body": "Anthropic 公布了数百条由 AI 智能体生成的生物学假设，并邀请研究人员对这些假设进行检验。这些内容通过该公司的“Claude Conjectures”项目发布，涵盖珊瑚中不寻常的性状、一种可能存在的新氨基酸，以及基因编辑的新方法等早期研究思路。Anthropic 为成功检验这些假设的研究人员提供总计 12 万美元的奖金。\n\n为了提出这些假设，AI 智能体会梳理科学论文和公开的原始数据，分析长达 64,000 个碱基对的 DNA 序列，并比较蛋白质的三维结构。Anthropic 称，其智能体能够独立提出研究思路，并参与研究过程的每个阶段。\n\n这一说法较为大胆。批评者经常指出，缺乏原创想法是当前 AI 最大的弱点之一。他们认为，模型主要依赖训练数据，最多只能重新组合已有方法，而科研往往需要全新的思维方式。\n\n不过，Anthropic 引述的科学家态度较为乐观。他们认为，AI 能够在大型数据集中发现被忽视的规律，能够针对科学家通常研究的少数模式生物之外的生物提出新问题，并为实验提供可行的出发点。他们同时指出，并非每个发现都令人惊讶，其背后的机制仍需在实验室中加以证实。\n\nStanford 大学生物工程教授 Michael Fischbach 表示：“人们回顾时会把这一刻视为某些重要事情发生改变的时间点。关于 AI 的一个常见质疑是它无法产生新想法。这些猜想挑战了这一前提，它们表明科学家现在有了一个能够产生值得研究的想法的新伙伴。”\n\n芝加哥大学生物学家 Amy Herbert 指出，就目前而言，科学家规划、准备和开展实验的方式不会改变。她说，与数学不同，生物学中检验假设需要大量费力的实验室工作。Anthropic 的生物学团队还通过播客对该项目做了更详细的介绍。\n\n## Anthropic 持续深入生命科学领域\n\nAnthropic 此前在医学和生物学领域的布局涵盖多个方面，包括医疗应用、自动化蛋白质设计以及自有实验室基础设施。2026 年 1 月，公司推出了 Claude for Healthcare。Anthropic 称，该工具符合 HIPAA 要求，并可接入美国的医疗资源，例如 Medicare 数据、ICD-10 编码和 PubMed。美国的 Pro 或 Max 套餐用户还可以通过 HealthEx 和 Function Health 授权 Claude 访问其个人健康数据。\n\n2026 年 8 月，Anthropic 利用 Claude 实现了药物开发中蛋白质设计的自动化。该模型独立调度 AlphaFold、RFdiffusion 和 BindCraft 等开源科学工具，在设计决策上没有人工输入。\n\n为了让 AI 辅助药物开发超越计算机模拟，Anthropic 正在旧金山地区建设自有生物实验室，以开展实体实验。据报道，Claude 将在那里指导机器人运行实验，且基本无需人工干预。这一项目标志着 Anthropic 从纯软件公司向拥有湿实验室的生物科技企业转变。在硬件方面，Anthropic 近期还与 Arm 合作，共同制定将 AI 智能体连接到机器人和工业硬件的通用标准。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+   "time": "2026-12-17T18:39:41.000Z"
+  },
+  "b6aa872a9a0bc554d09d532737204e1c7177bd1c": {
+   "title": "AI 模型在数字化法律记录中发现 1593 年莎士比亚最早的法庭文件",
+   "summary": "一名研究者借助 Claude Fable 5.2 和 GPT-Astra 在数字化档案库中找到一份 1593 年的法庭文件，将莎士比亚与演员理查德·伯比奇的已知最早关联提前了约一年半。",
+   "body": "一名研究者利用 AI 模型 Claude Fable 5.2 和 GPT-Astra，在数字化数据库 Glyph Machina 中发现了一份此前未知的、涉及威廉·莎士比亚的 1593 年法庭文件。这一发现已发表在 Res Obscura 上，它把莎士比亚与演员理查德·伯比奇之间已知最早的关联提前了一年半。两人当时因欠款 40 英镑被起诉，原因可能是瘟疫导致剧院关闭。\n\n## 数据库与搜索难题\n\nGlyph Machina 在古英语法律档案之上叠加了可搜索的 OCR 文字，并且专门为大语言模型访问而设计。由于历史手写体会产生大量乱码，普通搜索常常失效。AI 通过 Claude Code 等工具编写自己的代码，检查了数百种姓名变体（例如 \"Scakespere\"），并在一小时内将 54,132 行文本缩小到 39 处匹配结果，同时还翻译了其中的拉丁文内容。\n\n## 核实与其他发现\n\n加州大学伯克利分校、福尔杰莎士比亚图书馆和英国国家档案馆的研究人员与档案管理人员确认了这一发现。此外，AI 还找出了一份 1594 年的诉讼记录，而这份记录已有两位英国莎士比亚学者在调查之中。\n\n作者强调，AI 可以大幅加快数据检索速度，但人类的专业知识仍然不可替代。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "time": "2026-12-17T15:19:58.000Z"
+  },
+  "f3dbced320f5f4f17ff885f1ef1efb04d2d60410": {
+   "title": "Google Finance 登陆 iPhone，推出投资组合 AI 问答",
+   "summary": "Google 在全球推出 iOS 版 Google Finance 应用，内置 AI 可回答股票、市场走势和用户投资组合相关问题，该应用距安卓版全球发布约six个月。",
+   "body": "Google 为 iPhone 用户推出了独立的 Google Finance 应用，用户可以在其中查看市场行情和自己的投资组合。iOS 版在全球同步上线，距离安卓版全球发布约六个月。应用内置 AI，可以回答关于股票、市场趋势或用户投资组合的问题，并附上相关网站的链接。\n\n## 主要功能\n\n应用提供实时市场数据、突发新闻和自定义自选列表。互动图表会标出关键时刻，帮助解释股价变动的原因。用户可以创建和编辑投资组合，数据会在应用和网页版之间同步。概览页面则按资产配置、集中度风险和当日涨跌等维度进行拆解。\n\n## 与 Google 其他产品的关系\n\nGoogle Finance 自 2025 年 6 月起就为 Google 搜索 AI 模式中的图表和表格提供数据。2025 年 8 月，Google 开始测试财经网站本身的 AI 版本，并于 2026 年 6 月结束测试阶段。\n\n## 其他公司的同类动向\n\nOpenAI 和 Anthropic 也在把各自的聊天机器人发展为理财助手。ChatGPT 和 Claude 在用户主动授权的情况下，可以分析已关联的银行账户，但目前仅在美国提供。据一项由劳埃德银行（Lloyds Bank）开展的调查，受访英国人中有过半数会借助 AI 处理个人理财问题。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+   "time": "2026-12-17T17:00:48.000Z"
   }
  },
  "fail": {
@@ -2834,7 +2948,15 @@
   "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2": 1,
   "4412a47eb9d5d630683557fcb841dd9c9b731873": 1,
   "59f1bf3e6f68d02625bf10eac006310d822650c9": 1,
-  "e86c773126ef292af9428f79143c171dee444f14": 1
+  "e86c773126ef292af9428f79143c171dee444f14": 1,
+  "747d94317bcda00bb151879a1e070f973b061267": 1,
+  "f4ffbb6ad48d129fa8c755c600aef5c715e93214": 1,
+  "45a35627bc7aa615044a18e665dd9d6ce0843ebe": 1,
+  "1e5f1687cb0d36f40b71e2d88b2bc89363d7152b": 1,
+  "3a470a77fb9149c1dbc6977f48e67042cc8017e3": 1,
+  "84574dbde8cf7ef73171b70369d66553988ec1d7": 1,
+  "43bc8488a56b5637a41d3d93fedf74332f8465be": 1,
+  "0883dc9eba5e9318623191b122246e1a42c5cffa": 1
  },
  "co": {
   "82b4cc9627bfeb53b0c30cd045a41b0c20f9d629": [],
@@ -3580,6 +3702,55 @@
   "1a224a75b8ca06eb7cec6b7eaafa4e740b14211f": [],
   "1fd9096066a5613b9ee31adafa6214a9e6571f0b": [
    "Thinking Machines Lab"
+  ],
+  "84574dbde8cf7ef73171b70369d66553988ec1d7": [
+   "CopilotKit"
+  ],
+  "f6b630bb46eb110ec2a823aed5e4c04676617fa9": [
+   "Anthropic"
+  ],
+  "eb2ab897672328d3112caa0492c4317bb5c92fde": [],
+  "177994699de4b1b4e71e7c30c8bce9ac03ec9a26": [
+   "Anthropic"
+  ],
+  "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b": [
+   "Arm",
+   "Anthropic"
+  ],
+  "f3dbced320f5f4f17ff885f1ef1efb04d2d60410": [
+   "Google"
+  ],
+  "f8177dcc2278e6aafd819a921ec2c680bf7c5640": [
+   "OpenAI"
+  ],
+  "b6aa872a9a0bc554d09d532737204e1c7177bd1c": [],
+  "7842febc9e89b8ec49a2ee382d8cde03b07713a3": [
+   "Physical Intelligence"
+  ],
+  "747d94317bcda00bb151879a1e070f973b061267": [
+   "Perplexity"
+  ],
+  "d34f3a94bc8976fe57fd60a7a0a5239f36763059": [
+   "OpenAI"
+  ],
+  "2ab8cde1678891d31a1a5392e723ce11810e3df2": [
+   "OpenAI"
+  ],
+  "0883dc9eba5e9318623191b122246e1a42c5cffa": [
+   "TypeSafe AI"
+  ],
+  "43bc8488a56b5637a41d3d93fedf74332f8465be": [
+   "Perplexity"
+  ],
+  "1e5f1687cb0d36f40b71e2d88b2bc89363d7152b": [],
+  "3a470a77fb9149c1dbc6977f48e67042cc8017e3": [
+   "Google"
+  ],
+  "f4ffbb6ad48d129fa8c755c600aef5c715e93214": [
+   "Google"
+  ],
+  "45a35627bc7aa615044a18e665dd9d6ce0843ebe": [
+   "NVIDIA"
   ]
  },
  "profiles": {
@@ -3756,6 +3927,31 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null
+  },
+  "NVIDIA": {
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA"
+  },
+  "Arm": {
+   "zh": "Arm",
+   "aliases": [
+    "Arm",
+    "ARM",
+    "Arm Holdings",
+    "安谋",
+    "安谋控股"
+   ],
+   "domain": "arm.com",
+   "cc": "GB",
+   "ticker": "ARM"
   }
  }
 }

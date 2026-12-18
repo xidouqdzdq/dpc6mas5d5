@@ -1,8 +1,18 @@
 {
- "generated_at": "2026-12-18T06:01:47.064Z",
+ "generated_at": "2026-12-18T06:19:44.627Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "f6d284ec76f006a75218f7487d8277f791466bae",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.24",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+   "published_at": "2026-12-18T06:08:01.000Z",
+   "title_zh": "Ollama v0.40.24"
+  },
   {
    "id": "562fba82b36da93a54d4b04bda71b8607f3ec5ca",
    "site_id": "ithome",
@@ -184,6 +194,16 @@
    "title_zh": "地平线余凯：智驾行业过度营销算力正在透支用户信任，呼吁算力回归真实"
   },
   {
+   "id": "84574dbde8cf7ef73171b70369d66553988ec1d7",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+   "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "published_at": "2026-12-18T02:26:21.000Z",
+   "title_zh": "CopilotKit 发布 OpenBot：面向企业的免费 Grok Bot 替代方案"
+  },
+  {
    "id": "16892feec3fa376e48ec7f7e5325334e27ef841a",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -192,16 +212,6 @@
    "url": "https://www.ithome.com/1/043/867.htm",
    "published_at": "2026-12-18T02:21:52.000Z",
    "title_zh": "调查显示：AI 用得越顺手，打工人越怕被认为“没本事”"
-  },
-  {
-   "id": "a19e11d8a29ba4004a1e25fe9f057c493fd2c362",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.24",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
-   "published_at": "2026-12-18T02:19:08.000Z",
-   "title_zh": "Ollama v0.40.24"
   },
   {
    "id": "b9ddab6f0e0b794ba5d60bb28486b4705d301e04",
@@ -254,12 +264,12 @@
    "title_zh": "Meta 发布语音对语音模型 Muse Realtime Voice，支持中文，每小时 1.41 美元"
   },
   {
-   "id": "f6d284ec76f006a75218f7487d8277f791466bae",
+   "id": "a19e11d8a29ba4004a1e25fe9f057c493fd2c362",
    "site_id": "gh-ollama",
    "site_name": "Ollama",
    "source": "Ollama",
-   "title": "Ollama v0.40.24",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+   "title": "Ollama v0.40.24-rc2",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
    "published_at": "2026-12-18T01:35:11.000Z",
    "title_zh": "Ollama v0.40.24"
   },
@@ -514,6 +524,16 @@
    "title_zh": "Lutnick 力挺深陷风波的英伟达 CEO 黄仁勋"
   },
   {
+   "id": "f6b630bb46eb110ec2a823aed5e4c04676617fa9",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "published_at": "2026-12-17T20:02:05.000Z",
+   "title_zh": "Claude 新增 Quick Write 功能，可在几乎任何桌面应用中语音输入"
+  },
+  {
    "id": "1466a801955020a7e67326a69bacaadb000a1a4a",
    "site_id": "gh-ollama",
    "site_name": "Ollama",
@@ -542,6 +562,16 @@
    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "published_at": "2026-12-17T19:30:32.000Z",
    "title_zh": "小型管道或成大生意，前提是 Autofac 能将其自动化"
+  },
+  {
+   "id": "eb2ab897672328d3112caa0492c4317bb5c92fde",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "published_at": "2026-12-17T19:25:53.000Z",
+   "title_zh": "疑似 AI 驱动的网络攻击持续袭击美国私营部门和政府"
   },
   {
    "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
@@ -582,6 +612,16 @@
    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
    "published_at": "2026-12-17T18:42:51.000Z",
    "title_zh": "Mistral 认为其新开源权重模型足够便宜，可超越中国模型"
+  },
+  {
+   "id": "177994699de4b1b4e71e7c30c8bce9ac03ec9a26",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+   "published_at": "2026-12-17T18:39:41.000Z",
+   "title_zh": "Anthropic 公布数百条由 AI 生成的生物学假设"
   },
   {
    "id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
@@ -674,6 +714,26 @@
    "title_zh": "英伟达董事会被要求明年就芯片走私公开作证"
   },
   {
+   "id": "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "published_at": "2026-12-17T17:41:20.000Z",
+   "title_zh": "Arm 与 Anthropic 希望为机器人和工业领域的 AI 智能体建立统一标准"
+  },
+  {
+   "id": "f3dbced320f5f4f17ff885f1ef1efb04d2d60410",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+   "published_at": "2026-12-17T17:00:48.000Z",
+   "title_zh": "Google Finance 登陆 iPhone，提供关于投资组合的 AI 问答"
+  },
+  {
    "id": "baf7193e75c1452912f925acf07cfb8f6b107f88",
    "site_id": "nvidia",
    "site_name": "NVIDIA",
@@ -732,6 +792,16 @@
    "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "published_at": "2026-12-17T17:00:00.000Z",
    "title_zh": "Anthropic 想攻克生物学，需要科学家帮忙"
+  },
+  {
+   "id": "f8177dcc2278e6aafd819a921ec2c680bf7c5640",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "published_at": "2026-12-17T16:53:32.000Z",
+   "title_zh": "据报道，OpenAI 甜甜圈形 AI 音箱因供应链问题推迟至 3 月或 4 月"
   },
   {
    "id": "773bfe3304b7d92fdfeb1064fbafd3d540d4e44e",
@@ -804,6 +874,16 @@
    "title_zh": "前沿实验室不向用户开放 AI 聊天机器人的安全测试"
   },
   {
+   "id": "b6aa872a9a0bc554d09d532737204e1c7177bd1c",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "published_at": "2026-12-17T15:19:58.000Z",
+   "title_zh": "AI 模型在数字化法律记录中发现 1593 年莎士比亚最早的法庭文件"
+  },
+  {
    "id": "27970fc42d518ada7a21f6316ede30522e056465",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -812,6 +892,16 @@
    "url": "https://www.ithome.com/1/043/776.htm",
    "published_at": "2026-12-17T15:08:34.000Z",
    "title_zh": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月"
+  },
+  {
+   "id": "7842febc9e89b8ec49a2ee382d8cde03b07713a3",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "published_at": "2026-12-17T15:06:45.000Z",
+   "title_zh": "Physical Intelligence 发布新机器人模型 π1，任务时长接近七分钟"
   },
   {
    "id": "0fefa541990cf9bd05fb54cdaaf214e673776c26",
@@ -864,6 +954,16 @@
    "title_zh": "Lutnick 就 Megaspeed 延迟作证，参议员追问“谁在何时知情”"
   },
   {
+   "id": "747d94317bcda00bb151879a1e070f973b061267",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+   "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+   "published_at": "2026-12-17T14:14:33.000Z",
+   "title_zh": "Perplexity 发布 Hydra 1 Flash：3210 亿参数开放权重研究模型"
+  },
+  {
    "id": "9536f9f14d7960b741f49b5093ef96bba59b21bb",
    "site_id": "google-ai",
    "site_name": "Google AI",
@@ -894,6 +994,16 @@
    "title_zh": "AI 智能体动用你的钱，谁来负责？目前无人说得清"
   },
   {
+   "id": "d34f3a94bc8976fe57fd60a7a0a5239f36763059",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "published_at": "2026-12-17T12:47:00.000Z",
+   "title_zh": "GPT-6.3 Astra 协助清华研究者构建针对常用网络与比特币加密的理论攻击"
+  },
+  {
    "id": "e5acea4fc05a8f0e210c06076839819e00003e5f",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -912,6 +1022,16 @@
    "url": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-17T12:21:05.000Z",
    "title_zh": "为什么模型总在“大智”与“大傻”之间反复横跳？"
+  },
+  {
+   "id": "2ab8cde1678891d31a1a5392e723ce11810e3df2",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "published_at": "2026-12-17T12:03:01.000Z",
+   "title_zh": "OpenAI 的“动态怪异机器编程”可让 AI 实时调整网络攻击"
   },
   {
    "id": "ec20de4376eeaa1d276bd4be793f8c14a241b1da",
@@ -1102,6 +1222,16 @@
    "url": "https://www.ithome.com/1/043/583.htm",
    "published_at": "2026-12-17T09:29:15.000Z",
    "title_zh": "数学家联名谴责 Anthropic 故意混淆证明代码，但 41 个猜想均通过验证"
+  },
+  {
+   "id": "0883dc9eba5e9318623191b122246e1a42c5cffa",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+   "published_at": "2026-12-17T09:25:17.000Z",
+   "title_zh": "TypeSafe AI 发布 Jev 1.16 决策模型，提供 24 个月支持"
   },
   {
    "id": "bc75c34dc6930696b20be9c24f869cc4374e52ef",
@@ -1344,6 +1474,16 @@
    "title_zh": "AnySearch 升级代码搜索，覆盖 2.5 亿+真实源码"
   },
   {
+   "id": "43bc8488a56b5637a41d3d93fedf74332f8465be",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+   "published_at": "2026-12-17T05:25:14.000Z",
+   "title_zh": "Perplexity AI 发布用于安全检测的决策模型 Guardian 1 Decider"
+  },
+  {
    "id": "a0954449b5fa6b512a646d33b593aff59b3bea8b",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -1544,6 +1684,16 @@
    "title_zh": "前思科 CEO 钱伯斯警告：未来五年半数 AI 企业恐倒闭"
   },
   {
+   "id": "1e5f1687cb0d36f40b71e2d88b2bc89363d7152b",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+   "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+   "published_at": "2026-12-17T02:26:09.000Z",
+   "title_zh": "2026 年最佳 AI 决策模型：10 款模型排名与对比"
+  },
+  {
    "id": "e33927e60ea682a172a21c4272766f2c63d12ab1",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -1622,6 +1772,16 @@
    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
    "published_at": "2026-12-17T01:09:22.000Z",
    "title_zh": "Meta 的 Muse 现可生成图像和视频"
+  },
+  {
+   "id": "3a470a77fb9149c1dbc6977f48e67042cc8017e3",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+   "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+   "published_at": "2026-12-17T01:08:19.000Z",
+   "title_zh": "Google 发布多模态模型 Gemini Decision 2，AA 得分 79"
   },
   {
    "id": "8856a7348ad70ed955f028fe0388dba439786b94",
@@ -2084,6 +2244,16 @@
    "title_zh": "Meta 在 180 亿美元和解后新增青少年安全功能，包括 15 分钟休息提醒"
   },
   {
+   "id": "f4ffbb6ad48d129fa8c755c600aef5c715e93214",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+   "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+   "published_at": "2026-12-16T15:27:54.000Z",
+   "title_zh": "Google 发布音乐模型 Lyria 4，支持分轨编辑和 5 分钟歌曲"
+  },
+  {
    "id": "07fc61cf5d9f930477d681bd6a5f273ae2bc8619",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -2192,6 +2362,16 @@
    "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
    "published_at": "2026-12-16T11:39:00.000Z",
    "title_zh": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？"
+  },
+  {
+   "id": "45a35627bc7aa615044a18e665dd9d6ce0843ebe",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+   "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+   "published_at": "2026-12-16T11:04:07.000Z",
+   "title_zh": "NVIDIA 发布面向 AI 智能体的开放 8B 模型 Nemotron 3.5 Decision"
   },
   {
    "id": "7f51f50a057ed584062375b9df9251545828ea09",
@@ -2434,6 +2614,15 @@
    "title_zh": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全"
   },
   {
+   "id": "08dca12ebae5d27e7e6ae4b9dcbcc0dbb6ca055a",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+   "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+   "published_at": "2026-12-16T02:12:42.000Z"
+  },
+  {
    "id": "0d594a80eba8d9c9c3baa98f1018a10a6f91a4b4",
    "site_id": "qbitai",
    "site_name": "量子位",
@@ -2472,6 +2661,15 @@
    "url": "https://www.qbitai.com/2026/12/517511.html",
    "published_at": "2026-12-16T01:18:27.000Z",
    "title_zh": "OpenAI 自研芯片推理性能超过英伟达，GPT 参与研发"
+  },
+  {
+   "id": "59e8352edf03351b365b191cd72ad0fe21dc74f5",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "published_at": "2026-12-16T01:13:58.000Z"
   },
   {
    "id": "1cdae8f4375c6f595be8de1611ac4813b0f776b2",
@@ -3700,16 +3898,6 @@
    "url": "https://openface.co/",
    "published_at": "2026-12-11T08:57:01.000Z",
    "title_zh": "OpenFace：开源 AI 模型的永久存档库"
-  },
-  {
-   "id": "abb26cd63179f9f930685525f3c27433add7301f",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "How to make real pixel art games with AI",
-   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "published_at": "2026-12-11T06:19:26.000Z",
-   "title_zh": "如何用 AI 制作真正的像素风游戏"
   }
  ]
 }

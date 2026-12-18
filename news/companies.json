@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-18T06:01:47.064Z",
+ "updated_at": "2026-12-18T06:19:44.627Z",
  "min_mentions": 3,
- "count": 16,
+ "count": 18,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 38
+   "mentions_7d": 41
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 30
+   "mentions_7d": 33
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 21
+   "mentions_7d": 24
   },
   {
    "name": "Nvidia",
@@ -207,6 +207,35 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Arm",
+   "zh": "Arm",
+   "aliases": [
+    "Arm",
+    "ARM",
+    "Arm Holdings",
+    "安谋",
+    "安谋控股"
+   ],
+   "domain": "arm.com",
+   "cc": "GB",
+   "ticker": "ARM",
    "mentions_7d": 3
   }
  ]
