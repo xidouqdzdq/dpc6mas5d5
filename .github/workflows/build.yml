@@ -1,7 +1,10 @@
 name: build
 on:
   schedule:
-    - cron: '40 22 * * *' # 每天一次；避开整点，GitHub 整点排队久
+    - cron: '40 22 * * *' # 每天兜底一次；避开整点，GitHub 整点排队久
+  workflow_run: # 新闻每 2 小时抓完就重建一次，快讯跟着更新
+    workflows: [news]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,6 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
