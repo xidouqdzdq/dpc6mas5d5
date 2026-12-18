@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:19:44.627Z",
+ "updated_at": "2026-12-18T08:24:27.941Z",
  "min_mentions": 3,
  "count": 18,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 41
+   "mentions_7d": 43
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 24
+   "mentions_7d": 27
   },
   {
    "name": "Nvidia",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 9
+   "mentions_7d": 10
   },
   {
    "name": "Ollama",
@@ -116,6 +116,32 @@
    "mentions_7d": 6
   },
   {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 5
+  },
+  {
    "name": "Apple",
    "zh": "苹果",
    "aliases": [
@@ -143,19 +169,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 4
-  },
-  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -180,19 +193,6 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
    "mentions_7d": 3
   },
   {

@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T06:19:44.627Z",
+ "updated_at": "2026-12-18T08:24:27.941Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 359,
+ "count": 373,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -83,6 +83,22 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "e2db61192279ba991445ea41a9cb994c8db3d737",
+   "title": "CounterPoint：2026 年 Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/058.htm",
+   "published_at": "2026-12-18T07:26:54.000Z",
+   "score": 7
+  },
+  {
+   "id": "ea9227481756406ae442308b4846110d88616503",
+   "title": "《科学》2026 十大突破：AI 变革数学居首，中国两项成果入选",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/998.htm",
+   "published_at": "2026-12-18T06:22:39.000Z",
+   "score": 7
   },
   {
    "id": "9496a457a1c60ba4c662004394200e7968f76a39",
@@ -315,6 +331,22 @@
    "source_url": "https://www.anthropic.com/news/risk-report-updates",
    "published_at": "2026-12-11T09:13:04.000Z",
    "score": 7
+  },
+  {
+   "id": "49811fed7dcd936f01240b326ee6bdd354be77a3",
+   "title": "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/024.htm",
+   "published_at": "2026-12-18T07:09:44.000Z",
+   "score": 6
+  },
+  {
+   "id": "e84ebf04e03fc681691577dbeb22cc9774fbdeea",
+   "title": "摩根士丹利预计 AI 举债潮明年再创新高，今年数千亿美元还不是终点",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/000.htm",
+   "published_at": "2026-12-18T06:31:23.000Z",
+   "score": 6
   },
   {
    "id": "184ac7c0fb3591d23edb43ea11b60baa69a50077",
@@ -787,6 +819,38 @@
    "source_url": "https://openface.co/",
    "published_at": "2026-12-11T08:57:01.000Z",
    "score": 6
+  },
+  {
+   "id": "d33d1a03cba4687a7c4bcab0bc523b1d17df1468",
+   "title": "Anthropic 探讨 AI 福利：Claude 若具备意识，是否该发工资、开银行账户",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/148.htm",
+   "published_at": "2026-12-18T08:12:19.000Z",
+   "score": 5
+  },
+  {
+   "id": "06c03e282c22cc1b1c274dd89d1c7adc396909b3",
+   "title": "中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/013.htm",
+   "published_at": "2026-12-18T06:59:35.000Z",
+   "score": 5
+  },
+  {
+   "id": "08508e341ade83423fa05bd0476e5f82dd2442c8",
+   "title": "美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/011.htm",
+   "published_at": "2026-12-18T06:56:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "3ab554f1a872e427a36a6b098334bb65843e0917",
+   "title": "《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/004.htm",
+   "published_at": "2026-12-18T06:39:23.000Z",
+   "score": 5
   },
   {
    "id": "562fba82b36da93a54d4b04bda71b8607f3ec5ca",
@@ -1509,6 +1573,22 @@
    "score": 5
   },
   {
+   "id": "b43338747ac40408d4f6227efc8467b658f98a38",
+   "title": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/070.htm",
+   "published_at": "2026-12-18T07:33:15.000Z",
+   "score": 4
+  },
+  {
+   "id": "75dcf071e3ca634a59c0a37da7114f5a0f197f97",
+   "title": "开源约 30 MB 的 Go 语言 OpenAI Skydive 替代品",
+   "source": "Hacker News",
+   "source_url": "https://github.com/web-casa/divemakeup",
+   "published_at": "2026-12-18T05:30:04.000Z",
+   "score": 4
+  },
+  {
    "id": "d80876c358c2dac93b7ec24da44e7cff935efd20",
    "title": "ChatGPT 智能体 Dots 登陆 Apple Watch",
    "source": "IT之家",
@@ -1666,6 +1746,14 @@
    "source": "Wired",
    "source_url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
    "published_at": "2026-12-17T11:45:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "556da37f3c2ccf839eaf65021ad00dd952a68007",
+   "title": "腾讯在 Hugging Face 开源 Qwen4-35B-A3B-DSpine2-b8",
+   "source": "腾讯",
+   "source_url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+   "published_at": "2026-12-17T11:44:28.000Z",
    "score": 4
   },
   {
@@ -1922,6 +2010,14 @@
    "source": "TechCrunch",
    "source_url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
    "published_at": "2026-12-16T15:34:04.000Z",
+   "score": 4
+  },
+  {
+   "id": "65e299c53bc26b35d87b4b75144cb5f8ebfac3af",
+   "title": "股票下跌氛围灯自动变绿，赛豆 AIVA ME7 首秀，豆包将整个生态带入座舱",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702442?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-16T13:56:01.000Z",
    "score": 4
   },
   {
@@ -2189,6 +2285,14 @@
    "score": 4
   },
   {
+   "id": "f85ea63c67752538374434b0f30fe925ee099d2d",
+   "title": "llm-openai-via-codex 0.1a1",
+   "source": "Simon Willison",
+   "source_url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "published_at": "2026-12-18T07:10:13.000Z",
+   "score": 3
+  },
+  {
    "id": "449e0ebd82cd1b3379216a45c3ba179181ddb5be",
    "title": "本·阿弗莱克认为 AI 并无意识：本质只是浮点运算和线性代数",
    "source": "IT之家",
@@ -2250,6 +2354,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/812.htm",
    "published_at": "2026-12-18T00:18:11.000Z",
+   "score": 3
+  },
+  {
+   "id": "d44bede5593b68dd5b5d5f740117a4bced7f0375",
+   "title": "Show HN：我的 DeepSeek Harness 插件：看板、交接、Sidecar、YAML 工作流",
+   "source": "Hacker News",
+   "source_url": "https://lukstei.com/dsh-plugins/",
+   "published_at": "2026-12-17T22:30:17.000Z",
    "score": 3
   },
   {
@@ -2841,7 +2953,7 @@
    "title": "Ollama v0.40.24",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-   "published_at": "2026-12-18T06:08:01.000Z",
+   "published_at": "2026-12-18T06:35:52.000Z",
    "score": 1
   },
   {
