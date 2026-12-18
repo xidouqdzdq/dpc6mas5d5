@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:19:40.916Z",
+ "updated_at": "2026-12-18T22:06:20.764Z",
  "min_mentions": 3,
  "count": 19,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 48
+   "mentions_7d": 53
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 34
+   "mentions_7d": 42
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 29
+   "mentions_7d": 32
   },
   {
    "name": "Nvidia",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 12
+   "mentions_7d": 13
   },
   {
    "name": "DeepSeek",
@@ -99,7 +99,7 @@
    "domain": "mistral.ai",
    "cc": "FR",
    "ticker": null,
-   "mentions_7d": 8
+   "mentions_7d": 9
   },
   {
    "name": "ByteDance",

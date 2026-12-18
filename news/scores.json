@@ -1,17 +1,9 @@
 {
- "updated_at": "2026-12-18T16:19:40.916Z",
+ "updated_at": "2026-12-18T22:06:20.764Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 403,
+ "count": 426,
  "items": [
-  {
-   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
-   "title": "OpenAI 发布 GPT‑6.3 Astra",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published_at": "2026-12-11T19:00:00.000Z",
-   "score": 9
-  },
   {
    "id": "9a9d591df1ef06161a22bdfc09868fbdd96cf775",
    "title": "Mistral 5 Flash 在 Intelligence Index 得 40 分，成为中国以外最强开源模型",
@@ -107,6 +99,22 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "a377a07b8ee697856764a45a48bdf3907db02c67",
+   "title": "谷歌推出 Gemini Helium，面向日常工作和 AI 智能体的快速新模型",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "published_at": "2026-12-18T18:34:29.000Z",
+   "score": 7
+  },
+  {
+   "id": "f77cb564e22423ac662ffb90bbab260aa0561a71",
+   "title": "GPT-Live-1.2 让 ChatGPT 能同时看、听和说",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "published_at": "2026-12-18T17:43:37.000Z",
+   "score": 7
   },
   {
    "id": "df1b30486ee02f10f34a37a4c8428da597381b0b",
@@ -365,20 +373,28 @@
    "score": 7
   },
   {
-   "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
-   "title": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍",
-   "source": "Hacker News",
-   "source_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "published_at": "2026-12-11T21:12:51.000Z",
-   "score": 7
+   "id": "d62a01499d2c9a79505d277c42f8a6e25afc52a3",
+   "title": "Anthropic 想放慢 AI 发展节奏，华尔街却押注加速",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published_at": "2026-12-18T20:48:26.000Z",
+   "score": 6
   },
   {
-   "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
-   "title": "大规模进化策略：超越强化学习的 LLM 微调方法",
-   "source": "Hacker News",
-   "source_url": "https://arxiv.org/abs/2509.24372",
-   "published_at": "2026-12-11T17:12:56.000Z",
-   "score": 7
+   "id": "5dff4c69c91a52968b3ff5d119c993e89526e9c6",
+   "title": "微软因 AI 风险将抗量子加密期限提前至 2027 年底",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "published_at": "2026-12-18T19:14:55.000Z",
+   "score": 6
+  },
+  {
+   "id": "99ff0e09c1b39f6920aac26bb3a10c11683e2324",
+   "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最高达 2 倍",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/345.htm",
+   "published_at": "2026-12-18T16:46:18.000Z",
+   "score": 6
   },
   {
    "id": "2eef5e54d0f9770dd0da74479c6b0f7cea670fb6",
@@ -429,6 +445,14 @@
    "score": 6
   },
   {
+   "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+   "title": "保持在环：衡量智能体参与的 AI 研究中的人类监督",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published_at": "2026-12-18T11:30:00.000Z",
+   "score": 6
+  },
+  {
    "id": "96be222ad6542194bcca81697f5d85f1798d79de",
    "title": "Meta 新语音模型边说话边由文本模型承担主要推理",
    "source": "The Decoder",
@@ -450,6 +474,14 @@
    "source": "The Decoder",
    "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "published_at": "2026-12-18T08:55:23.000Z",
+   "score": 6
+  },
+  {
+   "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+   "title": "我们如何构建 ChatGPT 中的智能 UI",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published_at": "2026-12-18T08:00:00.000Z",
    "score": 6
   },
   {
@@ -925,6 +957,70 @@
    "score": 6
   },
   {
+   "id": "153fb1ae792cb662b3694a1150389747410395c2",
+   "title": "母亲起诉谷歌，称 Gemini 怂恿其未成年女儿离家出走",
+   "source": "Ars Technica",
+   "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published_at": "2026-12-18T21:59:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "4dd9438ca94195048d3578b0ddbee0739b98f4e8",
+   "title": "Show HN：单张 RTX 3090 上运行 Mistral 5 Nano（95B）达 107.9 tok/s（chonk.cpp）",
+   "source": "Hacker News",
+   "source_url": "https://github.com/V3sr/chonk.cpp",
+   "published_at": "2026-12-18T19:57:18.000Z",
+   "score": 5
+  },
+  {
+   "id": "056f282c45abfa791d1a0ff0ff14e872ea11ba8a",
+   "title": "消费者测试发现问题后，美国主要零售商下架 AI 聊天机器人玩具",
+   "source": "Hacker News",
+   "source_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "published_at": "2026-12-18T18:16:57.000Z",
+   "score": 5
+  },
+  {
+   "id": "4d8bcf20ed7b286760afb0ee23a3be7c6f12d2c3",
+   "title": "Anthropic 想要攻克生物学，需要科学家的帮助",
+   "source": "Ars Technica",
+   "source_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published_at": "2026-12-18T17:00:22.000Z",
+   "score": 5
+  },
+  {
+   "id": "a733323c217d5fddfaa41115c585facace96f833",
+   "title": "Gemini Helium 今日上线，取代发布仅一个月的 Gemini 4 Hydrogen",
+   "source": "Ars Technica",
+   "source_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published_at": "2026-12-18T16:33:45.000Z",
+   "score": 5
+  },
+  {
+   "id": "f6a07373e18d2f1ffa9c1c71d6ddc3591f4d8545",
+   "title": "支持全双工视频的 GPT-Live-1.2",
+   "source": "Hacker News",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "published_at": "2026-12-18T16:04:39.000Z",
+   "score": 5
+  },
+  {
+   "id": "2311d667b1478598ef1e434a0e20694c4fb3aca6",
+   "title": "谷歌 2026 年度回顾：迈向智能体时代的研究突破",
+   "source": "Google AI",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published_at": "2026-12-18T16:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "cb926cb8e6fe39a39f1fe5151577381ba802de0b",
+   "title": "MiniMax 发布金融 AI 评测，40 位专家共同参与",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517972.html",
+   "published_at": "2026-12-18T13:33:17.000Z",
+   "score": 5
+  },
+  {
    "id": "de7814dd6243ee7c33449286b3bbea662bf31345",
    "title": "Duolingo 转向“AI 优先”，部分重度用户愤而弃用",
    "source": "Wired",
@@ -938,6 +1034,14 @@
    "source": "The Decoder",
    "source_url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
    "published_at": "2026-12-18T10:03:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "4c9bc0c69cfdf8408c5481003edffe8c41f713c8",
+   "title": "传谷歌 Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517864.html",
+   "published_at": "2026-12-18T09:32:41.000Z",
    "score": 5
   },
   {
@@ -1693,6 +1797,30 @@
    "score": 5
   },
   {
+   "id": "964c096dc9832df6a2968d9315faa25068c2e8b1",
+   "title": "无人机群像海豚一样通信，在猎潜时隐藏军事通信",
+   "source": "Ars Technica",
+   "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "published_at": "2026-12-18T17:59:32.000Z",
+   "score": 4
+  },
+  {
+   "id": "30be574f6391ccf3cb944ac67c55750dfde061c3",
+   "title": "Gemini Helium",
+   "source": "Hacker News",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "published_at": "2026-12-18T16:33:12.000Z",
+   "score": 4
+  },
+  {
+   "id": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+   "title": "Anthropic 的 Rattle 语言",
+   "source": "Hacker News",
+   "source_url": "https://github.com/anthropics/rattle",
+   "published_at": "2026-12-18T16:15:01.000Z",
+   "score": 4
+  },
+  {
    "id": "f19bd7edf277f57a2a94212a8a838866e5cf0948",
    "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
    "source": "IT之家",
@@ -1738,6 +1866,14 @@
    "source": "MarkTechPost",
    "source_url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
    "published_at": "2026-12-18T11:58:44.000Z",
+   "score": 4
+  },
+  {
+   "id": "ad1e27588cb5f2950a48c3b6aeeca2c9a711ca3e",
+   "title": "美军应用 AI 后，平民死亡人数上升",
+   "source": "Hacker News",
+   "source_url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "published_at": "2026-12-18T09:50:47.000Z",
    "score": 4
   },
   {
@@ -2461,12 +2597,12 @@
    "score": 4
   },
   {
-   "id": "622c21d527f954ad103dd91d6350b0e677704059",
-   "title": "GPT-6.3 Astra",
+   "id": "fddb1fea5de4abeb72120a78674e496f22382d8a",
+   "title": "Ask HN：AI 时代 LICENCE 文件还有什么意义？",
    "source": "Hacker News",
-   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "published_at": "2026-12-11T18:57:48.000Z",
-   "score": 4
+   "source_url": "https://news.ycombinator.com/item?id=50954030",
+   "published_at": "2026-12-18T16:59:32.000Z",
+   "score": 3
   },
   {
    "id": "32ae91be092d260a24cb42897685140d6cd66b35",
@@ -2490,6 +2626,22 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/044/253.htm",
    "published_at": "2026-12-18T10:39:30.000Z",
+   "score": 3
+  },
+  {
+   "id": "db3aa1a0537c59106dad2b0c9c8d20a34e291a30",
+   "title": "两位 Meta 华人研究员模拟 RSI 创业，机器人《献给爱丽丝》获上万点赞",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517873.html",
+   "published_at": "2026-12-18T09:38:37.000Z",
+   "score": 3
+  },
+  {
+   "id": "568fe487d6c9f635ffd9956361c1b711cfb1f7c4",
+   "title": "对话陈安妮：即使破产也要做仿生 Agent",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517876.html",
+   "published_at": "2026-12-18T09:38:27.000Z",
    "score": 3
   },
   {
@@ -2885,18 +3037,18 @@
    "score": 3
   },
   {
-   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-   "title": "判断泡沫",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/index/the-judgement-bubble",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
    "title": "动态怪异机器编程",
    "source": "OpenAI",
    "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "title": "判断泡沫",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/the-judgement-bubble",
    "published_at": "2026-12-15T18:00:00.000Z",
    "score": 3
   },
@@ -2949,12 +3101,20 @@
    "score": 3
   },
   {
-   "id": "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77",
-   "title": "Ask HN：Anthropic 为什么不推出软件工厂？",
+   "id": "5e43f9478c3a7f32f34a07e8de5d4e33e7354b16",
+   "title": "ComfyUI v0.49.3",
+   "source": "ComfyUI",
+   "source_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
+   "published_at": "2026-12-18T19:03:43.000Z",
+   "score": 2
+  },
+  {
+   "id": "84bf6798836c418da056f7e5aebbc90d1fc01145",
+   "title": "Gemini Helium",
    "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/item?id=50859956",
-   "published_at": "2026-12-11T22:04:24.000Z",
-   "score": 3
+   "source_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "published_at": "2026-12-18T16:24:46.000Z",
+   "score": 2
   },
   {
    "id": "7c78df112222c9b1660de53ece55a54a86da29bb",
@@ -3026,6 +3186,14 @@
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
    "published_at": "2026-12-18T00:39:27.000Z",
+   "score": 2
+  },
+  {
+   "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
+   "title": "Market beyond your means",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/market-beyond-your-means",
+   "published_at": "2026-12-18T00:00:00.000Z",
    "score": 2
   },
   {
@@ -3189,11 +3357,27 @@
    "score": 2
   },
   {
+   "id": "d9ee6f1891c2d10f57f5d88b872ddcf673218d6f",
+   "title": "腾势 Z 量产电车刷新纽北圈速第一",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517984.html",
+   "published_at": "2026-12-18T14:40:25.000Z",
+   "score": 1
+  },
+  {
    "id": "f6d284ec76f006a75218f7487d8277f791466bae",
    "title": "Ollama v0.40.24",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
    "published_at": "2026-12-18T06:35:52.000Z",
+   "score": 1
+  },
+  {
+   "id": "c631d7ed25795c0ceff0117e9ad1c451e78705d9",
+   "title": "智己最新旗舰 31.98 万元起，L3 级硬件成标配，智驾和 Token 终身免费",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/517852.html",
+   "published_at": "2026-12-18T00:55:23.000Z",
    "score": 1
   },
   {

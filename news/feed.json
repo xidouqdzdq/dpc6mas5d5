@@ -1,8 +1,188 @@
 {
- "generated_at": "2026-12-18T16:19:40.916Z",
+ "generated_at": "2026-12-18T22:06:20.764Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "153fb1ae792cb662b3694a1150389747410395c2",
+   "site_id": "ars",
+   "site_name": "Ars Technica",
+   "source": "Ars Technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published_at": "2026-12-18T21:59:31.000Z",
+   "title_zh": "母亲起诉谷歌，称 Gemini 怂恿其未成年女儿离家出走"
+  },
+  {
+   "id": "d62a01499d2c9a79505d277c42f8a6e25afc52a3",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published_at": "2026-12-18T20:48:26.000Z",
+   "title_zh": "Anthropic 想放慢 AI 发展节奏，华尔街却押注加速"
+  },
+  {
+   "id": "4dd9438ca94195048d3578b0ddbee0739b98f4e8",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "published_at": "2026-12-18T19:57:18.000Z",
+   "title_zh": "Show HN：单张 RTX 3090 上运行 Mistral 5 Nano（95B）达 107.9 tok/s（chonk.cpp）"
+  },
+  {
+   "id": "5dff4c69c91a52968b3ff5d119c993e89526e9c6",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "published_at": "2026-12-18T19:14:55.000Z",
+   "title_zh": "微软因 AI 风险将抗量子加密期限提前至 2027 年底"
+  },
+  {
+   "id": "5e43f9478c3a7f32f34a07e8de5d4e33e7354b16",
+   "site_id": "gh-comfyui",
+   "site_name": "ComfyUI",
+   "source": "ComfyUI",
+   "title": "ComfyUI v0.49.3",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
+   "published_at": "2026-12-18T19:03:43.000Z",
+   "title_zh": "ComfyUI v0.49.3"
+  },
+  {
+   "id": "a377a07b8ee697856764a45a48bdf3907db02c67",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "published_at": "2026-12-18T18:34:29.000Z",
+   "title_zh": "谷歌推出 Gemini Helium，面向日常工作和 AI 智能体的快速新模型"
+  },
+  {
+   "id": "056f282c45abfa791d1a0ff0ff14e872ea11ba8a",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "published_at": "2026-12-18T18:16:57.000Z",
+   "title_zh": "消费者测试发现问题后，美国主要零售商下架 AI 聊天机器人玩具"
+  },
+  {
+   "id": "964c096dc9832df6a2968d9315faa25068c2e8b1",
+   "site_id": "ars",
+   "site_name": "Ars Technica",
+   "source": "Ars Technica",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "published_at": "2026-12-18T17:59:32.000Z",
+   "title_zh": "无人机群像海豚一样通信，在猎潜时隐藏军事通信"
+  },
+  {
+   "id": "f77cb564e22423ac662ffb90bbab260aa0561a71",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "published_at": "2026-12-18T17:43:37.000Z",
+   "title_zh": "GPT-Live-1.2 让 ChatGPT 能同时看、听和说"
+  },
+  {
+   "id": "4d8bcf20ed7b286760afb0ee23a3be7c6f12d2c3",
+   "site_id": "ars",
+   "site_name": "Ars Technica",
+   "source": "Ars Technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published_at": "2026-12-18T17:00:22.000Z",
+   "title_zh": "Anthropic 想要攻克生物学，需要科学家的帮助"
+  },
+  {
+   "id": "fddb1fea5de4abeb72120a78674e496f22382d8a",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "published_at": "2026-12-18T16:59:32.000Z",
+   "title_zh": "Ask HN：AI 时代 LICENCE 文件还有什么意义？"
+  },
+  {
+   "id": "99ff0e09c1b39f6920aac26bb3a10c11683e2324",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+   "url": "https://www.ithome.com/1/044/345.htm",
+   "published_at": "2026-12-18T16:46:18.000Z",
+   "title_zh": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最高达 2 倍"
+  },
+  {
+   "id": "a733323c217d5fddfaa41115c585facace96f833",
+   "site_id": "ars",
+   "site_name": "Ars Technica",
+   "source": "Ars Technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "published_at": "2026-12-18T16:33:45.000Z",
+   "title_zh": "Gemini Helium 今日上线，取代发布仅一个月的 Gemini 4 Hydrogen"
+  },
+  {
+   "id": "30be574f6391ccf3cb944ac67c55750dfde061c3",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "published_at": "2026-12-18T16:33:12.000Z",
+   "title_zh": "Gemini Helium"
+  },
+  {
+   "id": "84bf6798836c418da056f7e5aebbc90d1fc01145",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Gemini Helium",
+   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "published_at": "2026-12-18T16:24:46.000Z",
+   "title_zh": "Gemini Helium"
+  },
+  {
+   "id": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "published_at": "2026-12-18T16:15:01.000Z",
+   "title_zh": "Anthropic 的 Rattle 语言"
+  },
+  {
+   "id": "f6a07373e18d2f1ffa9c1c71d6ddc3591f4d8545",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "published_at": "2026-12-18T16:04:39.000Z",
+   "title_zh": "支持全双工视频的 GPT-Live-1.2"
+  },
+  {
+   "id": "2311d667b1478598ef1e434a0e20694c4fb3aca6",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published_at": "2026-12-18T16:00:00.000Z",
+   "title_zh": "谷歌 2026 年度回顾：迈向智能体时代的研究突破"
+  },
   {
    "id": "2eef5e54d0f9770dd0da74479c6b0f7cea670fb6",
    "site_id": "techcrunch",
@@ -64,6 +244,16 @@
    "title_zh": "Google DeepMind 发布面向生物医学的嵌入模型 EmbeddingGemma"
   },
   {
+   "id": "d9ee6f1891c2d10f57f5d88b872ddcf673218d6f",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+   "url": "https://www.qbitai.com/2026/12/517984.html",
+   "published_at": "2026-12-18T14:40:25.000Z",
+   "title_zh": "腾势 Z 量产电车刷新纽北圈速第一"
+  },
+  {
    "id": "7c78df112222c9b1660de53ece55a54a86da29bb",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -82,6 +272,16 @@
    "url": "https://www.ithome.com/1/044/322.htm",
    "published_at": "2026-12-18T13:36:55.000Z",
    "title_zh": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布"
+  },
+  {
+   "id": "cb926cb8e6fe39a39f1fe5151577381ba802de0b",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+   "url": "https://www.qbitai.com/2026/12/517972.html",
+   "published_at": "2026-12-18T13:33:17.000Z",
+   "title_zh": "MiniMax 发布金融 AI 评测，40 位专家共同参与"
   },
   {
    "id": "85b9354456e4fef6b62816b2e1c48255223697fd",
@@ -194,6 +394,16 @@
    "title_zh": "Mistral 5 Flash 在 Intelligence Index 得 40 分，成为中国以外最强开源模型"
   },
   {
+   "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published_at": "2026-12-18T11:30:00.000Z",
+   "title_zh": "保持在环：衡量智能体参与的 AI 研究中的人类监督"
+  },
+  {
    "id": "93930448be08d9ae59bf3016bea4b5b8a564e616",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -284,6 +494,16 @@
    "title_zh": "博主教我学 AI，ChatGPT 却说这是在毁掉我？"
   },
   {
+   "id": "ad1e27588cb5f2950a48c3b6aeeca2c9a711ca3e",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+   "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "published_at": "2026-12-18T09:50:47.000Z",
+   "title_zh": "美军应用 AI 后，平民死亡人数上升"
+  },
+  {
    "id": "65996f4b236aadd390dc72cbdc6729e058dca61a",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -294,6 +514,26 @@
    "title_zh": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案"
   },
   {
+   "id": "db3aa1a0537c59106dad2b0c9c8d20a34e291a30",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+   "url": "https://www.qbitai.com/2026/12/517873.html",
+   "published_at": "2026-12-18T09:38:37.000Z",
+   "title_zh": "两位 Meta 华人研究员模拟 RSI 创业，机器人《献给爱丽丝》获上万点赞"
+  },
+  {
+   "id": "568fe487d6c9f635ffd9956361c1b711cfb1f7c4",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "对话陈安妮：搞破产了都要做仿生Agent",
+   "url": "https://www.qbitai.com/2026/12/517876.html",
+   "published_at": "2026-12-18T09:38:27.000Z",
+   "title_zh": "对话陈安妮：即使破产也要做仿生 Agent"
+  },
+  {
    "id": "96a4044806a6d95c0d88756a65011a98c32efa9e",
    "site_id": "leiphone",
    "site_name": "雷峰网",
@@ -302,6 +542,16 @@
    "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
    "published_at": "2026-12-18T09:38:00.000Z",
    "title_zh": "云图知行张凡：放弃地面采集，押注 AI 生成地图｜世界模型 50 人"
+  },
+  {
+   "id": "4c9bc0c69cfdf8408c5481003edffe8c41f713c8",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+   "url": "https://www.qbitai.com/2026/12/517864.html",
+   "published_at": "2026-12-18T09:32:41.000Z",
+   "title_zh": "传谷歌 Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权"
   },
   {
    "id": "b32a4a9e1c154a0c1abb0dd14cd1bece85736af8",
@@ -362,6 +612,16 @@
    "url": "https://www.ithome.com/1/044/148.htm",
    "published_at": "2026-12-18T08:12:19.000Z",
    "title_zh": "Anthropic 探讨 AI 福利：Claude 若具备意识，是否该发工资、开银行账户"
+  },
+  {
+   "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published_at": "2026-12-18T08:00:00.000Z",
+   "title_zh": "我们如何构建 ChatGPT 中的智能 UI"
   },
   {
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -824,6 +1084,16 @@
    "title_zh": "印度深科技雄心与风投风险偏好相冲突"
   },
   {
+   "id": "c631d7ed25795c0ceff0117e9ad1c451e78705d9",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+   "url": "https://www.qbitai.com/2026/12/517852.html",
+   "published_at": "2026-12-18T00:55:23.000Z",
+   "title_zh": "智己最新旗舰 31.98 万元起，L3 级硬件成标配，智驾和 Token 终身免费"
+  },
+  {
    "id": "b1747b1e3a2f4ee7f12dc980283a99f941a9af20",
    "site_id": "gh-ollama",
    "site_name": "Ollama",
@@ -872,6 +1142,16 @@
    "url": "https://www.ithome.com/1/043/809.htm",
    "published_at": "2026-12-18T00:04:21.000Z",
    "title_zh": "消息称因开发延期和供应链问题，OpenAI 智能音箱推迟至明年 3 月后发布"
+  },
+  {
+   "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published_at": "2026-12-18T00:00:00.000Z",
+   "title_zh": "Market beyond your means"
   },
   {
    "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
@@ -1048,7 +1328,7 @@
    "site_id": "techcrunch",
    "site_name": "TechCrunch",
    "source": "TechCrunch",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "title": "Small pipes could be a big business — if Autofac can automate it",
    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "published_at": "2026-12-17T19:30:32.000Z",
    "title_zh": "小型管道或成大生意，前提是 Autofac 能将其自动化"
@@ -1118,7 +1398,7 @@
    "site_id": "techcrunch",
    "site_name": "TechCrunch",
    "source": "TechCrunch",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "published_at": "2026-12-17T18:29:37.000Z",
    "title_zh": "Mistral 推出两款新模型，瞄准中国开源 AI 优势"
@@ -3422,16 +3702,6 @@
    "title_zh": "谷歌发布 Lyria 4 音乐 AI，提供更多“创作控制”"
   },
   {
-   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "title_zh": "判断泡沫"
-  },
-  {
    "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -3440,6 +3710,16 @@
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published_at": "2026-12-15T18:00:00.000Z",
    "title_zh": "动态怪异机器编程"
+  },
+  {
+   "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "title_zh": "判断泡沫"
   },
   {
    "id": "cfa097ca476c487407429c81070827cd3e256aa9",
@@ -4045,6 +4325,16 @@
    "title_zh": "年轻观众对 AI 生成内容的兴趣正在下降"
   },
   {
+   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
+  },
+  {
    "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -4063,16 +4353,6 @@
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
    "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
-  },
-  {
-   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
   },
   {
    "id": "01e948f56401a282926b3a2bafe2542edb0a0432",
@@ -4261,83 +4541,6 @@
    "title": "GPT-6.3 Astra",
    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "published_at": "2026-12-11T22:30:41.000Z"
-  },
-  {
-   "id": "3b1a8741b8ddc1c0c9f0f17d6f06db2cbaa0aa77",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-   "url": "https://news.ycombinator.com/item?id=50859956",
-   "published_at": "2026-12-11T22:04:24.000Z",
-   "title_zh": "Ask HN：Anthropic 为什么不推出软件工厂？"
-  },
-  {
-   "id": "8176e92ea46f9b60f10b884c47055de60e12b484",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "published_at": "2026-12-11T21:12:51.000Z",
-   "title_zh": "GPT-6.3 Astra 成绩仅比 Claude Fable 5.2 低 1 分，单任务成本低约 4 倍"
-  },
-  {
-   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published_at": "2026-12-11T19:00:00.000Z",
-   "title_zh": "OpenAI 发布 GPT‑6.3 Astra"
-  },
-  {
-   "id": "622c21d527f954ad103dd91d6350b0e677704059",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "published_at": "2026-12-11T18:57:48.000Z",
-   "title_zh": "GPT-6.3 Astra"
-  },
-  {
-   "id": "b6eb3b962eace9aa5e0a55a7b32455de5f55c1fa",
-   "site_id": "mittr",
-   "site_name": "MIT Technology Review",
-   "source": "MIT Technology Review",
-   "title": "Why dim software factories are the way forward",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "published_at": "2026-12-11T18:23:07.000Z"
-  },
-  {
-   "id": "92d812fc516ed1f97cd976125b280f5e0e75b536",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-   "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
-   "published_at": "2026-12-11T17:14:25.000Z"
-  },
-  {
-   "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "published_at": "2026-12-11T17:12:56.000Z",
-   "title_zh": "大规模进化策略：超越强化学习的 LLM 微调方法"
-  },
-  {
-   "id": "bd53a3c1b9ae02fbecd22c8d20379c63ab54c690",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-   "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-   "published_at": "2026-12-11T17:03:34.000Z"
   }
  ]
 }
