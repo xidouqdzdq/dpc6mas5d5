@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T01:30:28.024Z",
+ "updated_at": "2026-12-18T06:01:47.064Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 314,
+ "count": 342,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -11,6 +11,22 @@
    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "published_at": "2026-12-11T19:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "d8730e9dce215d29882d5c59ddebd01cfba4ef29",
+   "title": "Anthropic 投入 1 亿美元，动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 供人类做实验验证",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/850.htm",
+   "published_at": "2026-12-18T02:13:43.000Z",
+   "score": 8
+  },
+  {
+   "id": "1fd9096066a5613b9ee31adafa6214a9e6571f0b",
+   "title": "Thinking Machines 实时 AI 模型开启限量预览，距首次展示约七个月",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "published_at": "2026-12-18T01:32:25.000Z",
+   "score": 8
   },
   {
    "id": "e5ed1b6d497f80a16bad8de5c4808b1f593281b7",
@@ -67,6 +83,22 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "9496a457a1c60ba4c662004394200e7968f76a39",
+   "title": "英伟达与云服务商探索新的收入分成模式，股价大涨 11.75%",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/912.htm",
+   "published_at": "2026-12-18T02:49:56.000Z",
+   "score": 7
+  },
+  {
+   "id": "c5839e0c958d323b547b5725c096ed69033637ab",
+   "title": "Meta 发布语音对语音模型 Muse Realtime Voice，支持中文，每小时 1.41 美元",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/840.htm",
+   "published_at": "2026-12-18T01:52:14.000Z",
+   "score": 7
   },
   {
    "id": "2beafdd3466aadde0b07f6b8fec9bde6fc80943b",
@@ -259,6 +291,46 @@
    "source_url": "https://www.anthropic.com/news/risk-report-updates",
    "published_at": "2026-12-11T09:13:04.000Z",
    "score": 7
+  },
+  {
+   "id": "184ac7c0fb3591d23edb43ea11b60baa69a50077",
+   "title": "开源 AI 编程工具 OpenCode 桌面版告别 Electron，转投 Rust 技术栈，性能最高提升 100 倍",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/988.htm",
+   "published_at": "2026-12-18T05:38:23.000Z",
+   "score": 6
+  },
+  {
+   "id": "7ad0ee68769d69034bf33557e6e45709bf2e62f7",
+   "title": "Mistral 预览与 DeepSeek V4.1 Flash 1214 同档的模型，欧洲重回开源前沿竞争",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/930.htm",
+   "published_at": "2026-12-18T03:26:05.000Z",
+   "score": 6
+  },
+  {
+   "id": "dc7d22f606a34e74bda29b62a50fad31391d5166",
+   "title": "美国男子听信 Grok 赌博建议输光积蓄后自杀，遗属起诉 xAI",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/929.htm",
+   "published_at": "2026-12-18T03:25:59.000Z",
+   "score": 6
+  },
+  {
+   "id": "83c9265d0e28156bcc798ecf38cbe603d91234f3",
+   "title": "国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/914.htm",
+   "published_at": "2026-12-18T02:50:05.000Z",
+   "score": 6
+  },
+  {
+   "id": "b9ddab6f0e0b794ba5d60bb28486b4705d301e04",
+   "title": "“星际之门”迎关键进展：甲骨文为 OpenAI 建设的千亿美元级数据中心，配套天然气管道获批",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/853.htm",
+   "published_at": "2026-12-18T02:16:03.000Z",
+   "score": 6
   },
   {
    "id": "437c327b098beaa0d56e8c107677e0cd82bedbaa",
@@ -651,6 +723,46 @@
    "source_url": "https://openface.co/",
    "published_at": "2026-12-11T08:57:01.000Z",
    "score": 6
+  },
+  {
+   "id": "562fba82b36da93a54d4b04bda71b8607f3ec5ca",
+   "title": "“软件工程师”要成历史？微软 Copilot AI 负责人称内部正酝酿新职称",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/990.htm",
+   "published_at": "2026-12-18T05:50:30.000Z",
+   "score": 5
+  },
+  {
+   "id": "d52c087af3e68bec45b3f23314071c7e9c7563cd",
+   "title": "Grok 将迎来密集更新：马斯克预告三项新功能，4.8 版本下周登场",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/981.htm",
+   "published_at": "2026-12-18T05:10:06.000Z",
+   "score": 5
+  },
+  {
+   "id": "e86c773126ef292af9428f79143c171dee444f14",
+   "title": "使用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音识别：提示语言为何重要",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published_at": "2026-12-18T05:00:13.000Z",
+   "score": 5
+  },
+  {
+   "id": "7b6a68bd3570754e4cface0755c6dbf8fac8e2f4",
+   "title": "曾因使用 AI 遭差评的 Paradox 在内部强推 AI，称拒绝使用会有后果",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/906.htm",
+   "published_at": "2026-12-18T02:43:42.000Z",
+   "score": 5
+  },
+  {
+   "id": "51ece29d8d93b4585cd01f245a41afb70e05f98a",
+   "title": "Meta 的大型 AI 数据中心，将考验国会新通过的许可法",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "published_at": "2026-12-18T02:01:55.000Z",
+   "score": 5
   },
   {
    "id": "0c2ea7c49ea287e613faf08c45940d7d2aecea53",
@@ -1301,6 +1413,46 @@
    "score": 5
   },
   {
+   "id": "d80876c358c2dac93b7ec24da44e7cff935efd20",
+   "title": "ChatGPT 智能体 Dots 登陆 Apple Watch",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/973.htm",
+   "published_at": "2026-12-18T04:11:31.000Z",
+   "score": 4
+  },
+  {
+   "id": "fc63d621ccb049a5570f1700bf2a0492b4fd539f",
+   "title": "iPhone 版 Skydive AI 智能体 Poki 上线，可语音操作刷小红书",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/939.htm",
+   "published_at": "2026-12-18T03:52:01.000Z",
+   "score": 4
+  },
+  {
+   "id": "ae05e47f60d41ad32a31cc8eb0aea7fdca5d5814",
+   "title": "赛力斯赛豆科技 AIVA ME7 官宣：首款搭载豆包的车型，12 月 21 日举办“生命进化日”活动",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/936.htm",
+   "published_at": "2026-12-18T03:45:33.000Z",
+   "score": 4
+  },
+  {
+   "id": "1eed7befbd81d5a53ab17a68ceda272e7f1ff0aa",
+   "title": "页问 Tabbit 深度体验：外观出色、功能全面的 AI 工作台",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-18T03:00:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "53eb4422e115aa6313bdc26e722795356fbcb55c",
+   "title": "地平线余凯：智驾行业过度营销算力正在透支用户信任，呼吁算力回归真实",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/877.htm",
+   "published_at": "2026-12-18T02:30:32.000Z",
+   "score": 4
+  },
+  {
    "id": "7496165dde4f4fbb4b01c2abf8a7588f059c1b97",
    "title": "印度深科技雄心与风投风险偏好相冲突",
    "source": "TechCrunch",
@@ -1925,6 +2077,54 @@
    "score": 4
   },
   {
+   "id": "449e0ebd82cd1b3379216a45c3ba179181ddb5be",
+   "title": "本·阿弗莱克认为 AI 并无意识：本质只是浮点运算和线性代数",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/940.htm",
+   "published_at": "2026-12-18T03:53:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "7c3fd96f6bbf95f1058a97e9a510e9deb0999f9d",
+   "title": "iPhone 版 Skydive 上线，可让 AI 语音操作自动加购星巴克",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/927.htm",
+   "published_at": "2026-12-18T03:23:15.000Z",
+   "score": 3
+  },
+  {
+   "id": "933fb6313fcc364fc181321ab7207e75a87b6067",
+   "title": "2026 年度单词：AI 时代，我们更需要“能动性”",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-18T03:07:10.000Z",
+   "score": 3
+  },
+  {
+   "id": "16892feec3fa376e48ec7f7e5325334e27ef841a",
+   "title": "调查显示：AI 用得越顺手，打工人越怕被认为“没本事”",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/867.htm",
+   "published_at": "2026-12-18T02:21:52.000Z",
+   "score": 3
+  },
+  {
+   "id": "a19e11d8a29ba4004a1e25fe9f057c493fd2c362",
+   "title": "Ollama v0.40.24",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+   "published_at": "2026-12-18T02:19:08.000Z",
+   "score": 3
+  },
+  {
+   "id": "990bbdb3da006a3fca29a39c442e7a63c25a5e93",
+   "title": "LG 推出内置 AI 的 45 英寸 5K2K 显示器，游戏中可直接问攻略",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/849.htm",
+   "published_at": "2026-12-18T02:12:14.000Z",
+   "score": 3
+  },
+  {
    "id": "b5c03d858e66ec0536658b7600ed3a49d334de0c",
    "title": "开发者在 iPhone SE 上运行 iOS 6.1.4，支持 GPU Metal 加速并放出快捷安装工具",
    "source": "IT之家",
@@ -2229,18 +2429,18 @@
    "score": 3
   },
   {
-   "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
-   "title": "动态怪异机器编程",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
    "title": "判断泡沫",
    "source": "OpenAI",
    "source_url": "https://openai.com/index/the-judgement-bubble",
+   "published_at": "2026-12-15T18:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
+   "title": "动态怪异机器编程",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published_at": "2026-12-15T18:00:00.000Z",
    "score": 3
   },
@@ -2277,18 +2477,18 @@
    "score": 3
   },
   {
-   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
-   "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
    "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
    "source": "OpenAI",
    "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
+   "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 3
   },
@@ -2309,19 +2509,35 @@
    "score": 3
   },
   {
-   "id": "f41254cd83eb90aba2cebe96e98f87eb34182e71",
-   "title": "你的儿子是开源 AI 黑客吗？",
-   "source": "Hacker News",
-   "source_url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "published_at": "2026-12-11T05:00:21.000Z",
-   "score": 3
+   "id": "1950b2133af615efe0c12314e6790bfaaab766d5",
+   "title": "湖北整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号被依法处罚",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/946.htm",
+   "published_at": "2026-12-18T03:55:17.000Z",
+   "score": 2
+  },
+  {
+   "id": "6b211ce89637d7e538210d905a46ed0b891cda28",
+   "title": "工信部：加强电话卡入网风控与渠道管理，强化终端反诈防护，加快推进 AI 赋能反诈治理",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/837.htm",
+   "published_at": "2026-12-18T01:35:04.000Z",
+   "score": 2
+  },
+  {
+   "id": "1a224a75b8ca06eb7cec6b7eaafa4e740b14211f",
+   "title": "明天考研首日：教育部呼吁诚信考试，严防利用 AI 大模型作弊",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/043/835.htm",
+   "published_at": "2026-12-18T01:33:55.000Z",
+   "score": 2
   },
   {
    "id": "b1747b1e3a2f4ee7f12dc980283a99f941a9af20",
    "title": "Ollama v0.40.24",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
-   "published_at": "2026-12-18T01:20:09.000Z",
+   "published_at": "2026-12-18T00:39:27.000Z",
    "score": 2
   },
   {
@@ -2483,6 +2699,14 @@
    "source_url": "https://openai.com/index/norad-tracks-santa-2026",
    "published_at": "2026-12-14T20:00:00.000Z",
    "score": 2
+  },
+  {
+   "id": "f6d284ec76f006a75218f7487d8277f791466bae",
+   "title": "Ollama v0.40.24",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+   "published_at": "2026-12-18T01:35:11.000Z",
+   "score": 1
   },
   {
    "id": "e5ac85daed42a3b6ac8a7560531b456edf07e565",

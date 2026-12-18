@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-18T01:30:28.024Z",
+ "updated_at": "2026-12-18T06:01:47.064Z",
  "min_mentions": 3,
- "count": 15,
+ "count": 16,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 36
+   "mentions_7d": 38
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 20
+   "mentions_7d": 21
   },
   {
    "name": "Nvidia",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 9
+   "mentions_7d": 11
   },
   {
    "name": "DeepSeek",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 8
+   "mentions_7d": 9
   },
   {
    "name": "Ollama",
@@ -86,7 +86,7 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 7
+   "mentions_7d": 9
   },
   {
    "name": "Hugging Face",
@@ -113,6 +113,20 @@
    "domain": "mistral.ai",
    "cc": "FR",
    "ticker": null,
+   "mentions_7d": 6
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
    "mentions_7d": 5
   },
   {
@@ -129,17 +143,16 @@
    "mentions_7d": 4
   },
   {
-   "name": "Apple",
-   "zh": "苹果",
+   "name": "ByteDance",
+   "zh": "字节跳动",
    "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
+    "字节跳动",
+    "字节",
+    "ByteDance"
    ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 4
   },
   {
@@ -154,19 +167,6 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 3
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 3
   },
   {
@@ -193,6 +193,20 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
+   "mentions_7d": 3
+  },
+  {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 3
   }
  ]
