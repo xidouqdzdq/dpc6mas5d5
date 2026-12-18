@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T08:24:27.941Z",
+ "updated_at": "2026-12-18T16:19:40.916Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 373,
+ "count": 403,
  "items": [
   {
    "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
@@ -11,6 +11,30 @@
    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "published_at": "2026-12-11T19:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "9a9d591df1ef06161a22bdfc09868fbdd96cf775",
+   "title": "Mistral 5 Flash 在 Intelligence Index 得 40 分，成为中国以外最强开源模型",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+   "published_at": "2026-12-18T11:49:29.000Z",
+   "score": 8
+  },
+  {
+   "id": "0e93a504389bdb38e885debff5168a9c659180c6",
+   "title": "Mistral AI 发布开源权重 MoE 模型 Mistral 5 Flash 与 Nano",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+   "published_at": "2026-12-18T08:24:50.000Z",
+   "score": 8
+  },
+  {
+   "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
+   "title": "OpenAI 发布支持全双工视频的 GPT-Live-1.2",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published_at": "2026-12-18T08:00:00.000Z",
+   "score": 8
   },
   {
    "id": "d8730e9dce215d29882d5c59ddebd01cfba4ef29",
@@ -83,6 +107,38 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "df1b30486ee02f10f34a37a4c8428da597381b0b",
+   "title": "B站基于华为昇腾 NPU 完成 IndexTTS 2.5 语音模型原生训练",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/341.htm",
+   "published_at": "2026-12-18T15:16:18.000Z",
+   "score": 7
+  },
+  {
+   "id": "d718f1f208d7ca3191ed6c49647e972e8c74fac5",
+   "title": "RTX 4060 8GB 跑 350 亿参数大模型：伯克利推出 FreeToken，RTX 5090 达 83 Token/s",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/304.htm",
+   "published_at": "2026-12-18T12:07:54.000Z",
+   "score": 7
+  },
+  {
+   "id": "d988c0b629998394332cc68e393a17977013bff2",
+   "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/301.htm",
+   "published_at": "2026-12-18T11:56:00.000Z",
+   "score": 7
+  },
+  {
+   "id": "65996f4b236aadd390dc72cbdc6729e058dca61a",
+   "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/217.htm",
+   "published_at": "2026-12-18T09:46:58.000Z",
+   "score": 7
   },
   {
    "id": "e2db61192279ba991445ea41a9cb994c8db3d737",
@@ -325,12 +381,76 @@
    "score": 7
   },
   {
-   "id": "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c",
-   "title": "更新 8 月风险报告中的对齐与 AI 研发风险评估",
-   "source": "Hacker News",
-   "source_url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": "2026-12-11T09:13:04.000Z",
-   "score": 7
+   "id": "2eef5e54d0f9770dd0da74479c6b0f7cea670fb6",
+   "title": "OpenAI 为 ChatGPT 增加实时视频聊天",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published_at": "2026-12-18T16:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "f1023e593836bfb3195cf330e5bd7acc35b6c8b2",
+   "title": "AI 芯片的“终止开关”是一场安全噩梦",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "published_at": "2026-12-18T16:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "49167c4c1b3f201df629b3c7a76a7c416aefbf2d",
+   "title": "Google DeepMind 发布面向生物医学的嵌入模型 EmbeddingGemma",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+   "published_at": "2026-12-18T14:43:28.000Z",
+   "score": 6
+  },
+  {
+   "id": "85b9354456e4fef6b62816b2e1c48255223697fd",
+   "title": "Scale Labs 新基准 PSI Bench 显示个人 AI 智能体在社交线索和诚实性上表现欠佳",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "published_at": "2026-12-18T13:22:46.000Z",
+   "score": 6
+  },
+  {
+   "id": "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
+   "title": "Anthropic 希望科学家检验 Claude 的数千项生物学“发现”",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published_at": "2026-12-18T13:00:03.000Z",
+   "score": 6
+  },
+  {
+   "id": "abd5bdfb8b20464006a1a2c28aa6695006d30d25",
+   "title": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应：客户可自由切换模型，坚持开放合作",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/311.htm",
+   "published_at": "2026-12-18T12:47:06.000Z",
+   "score": 6
+  },
+  {
+   "id": "96be222ad6542194bcca81697f5d85f1798d79de",
+   "title": "Meta 新语音模型边说话边由文本模型承担主要推理",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "published_at": "2026-12-18T11:05:32.000Z",
+   "score": 6
+  },
+  {
+   "id": "0b44f1a2cdb86542a475464309c08e6f4fe503fb",
+   "title": "Perplexity 推出不绑定模型的智能体，加入 AI 编程之争",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "published_at": "2026-12-18T10:39:24.000Z",
+   "score": 6
+  },
+  {
+   "id": "2a115ce16c311872a3a72cf547771ec4a1f8b2f9",
+   "title": "Google 将自 2027 年 1 月起禁止 AI 智能体访问其广告平台",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "published_at": "2026-12-18T08:55:23.000Z",
+   "score": 6
   },
   {
    "id": "49811fed7dcd936f01240b326ee6bdd354be77a3",
@@ -418,6 +538,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/809.htm",
    "published_at": "2026-12-18T00:04:21.000Z",
+   "score": 6
+  },
+  {
+   "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
+   "title": "最佳 Qwen4 harness 适配器：单个 LoRA 适配器实现各推理级别下的高效智能体编程",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published_at": "2026-12-18T00:00:00.000Z",
    "score": 6
   },
   {
@@ -797,28 +925,28 @@
    "score": 6
   },
   {
-   "id": "34019ad7991090f08b79ae9364d358d35b8f614d",
-   "title": "Google DeepMind：缓解电网拥堵",
-   "source": "Google DeepMind",
-   "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "published_at": "2026-12-11T14:59:34.000Z",
-   "score": 6
+   "id": "de7814dd6243ee7c33449286b3bbea662bf31345",
+   "title": "Duolingo 转向“AI 优先”，部分重度用户愤而弃用",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+   "published_at": "2026-12-18T12:00:00.000Z",
+   "score": 5
   },
   {
-   "id": "c1f06581091989c27351ba35e694274420f0c8ff",
-   "title": "Dario Amodei 想借 TRACE 法案扼杀开源大模型？",
-   "source": "Hacker News",
-   "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "published_at": "2026-12-11T12:28:05.000Z",
-   "score": 6
+   "id": "721ecb317152d797cb19e4966c41fdd7962a3fc3",
+   "title": "Nous Research 推出 iPhone 和 Android 版 Hermes Mobile，应用商店订阅价格约贵 50%",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "published_at": "2026-12-18T10:03:32.000Z",
+   "score": 5
   },
   {
-   "id": "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982",
-   "title": "OpenFace：开源 AI 模型的永久存档库",
+   "id": "d7ed07e784d4c4f75d447355112dc66bfdbebef4",
+   "title": "谎言、该死的谎言与 AI 基准测试",
    "source": "Hacker News",
-   "source_url": "https://openface.co/",
-   "published_at": "2026-12-11T08:57:01.000Z",
-   "score": 6
+   "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+   "published_at": "2026-12-18T08:44:07.000Z",
+   "score": 5
   },
   {
    "id": "d33d1a03cba4687a7c4bcab0bc523b1d17df1468",
@@ -1565,12 +1693,76 @@
    "score": 5
   },
   {
-   "id": "5758a8c4ecfd623eebb12eb437205ac8b9c1c4e6",
-   "title": "Ollama v0.40.22 发布",
-   "source": "Ollama",
-   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-   "published_at": "2026-12-11T15:53:01.000Z",
-   "score": 5
+   "id": "f19bd7edf277f57a2a94212a8a838866e5cf0948",
+   "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/340.htm",
+   "published_at": "2026-12-18T15:13:06.000Z",
+   "score": 4
+  },
+  {
+   "id": "a7b44e68e32c3ae35059b8f9624740871442d51c",
+   "title": "英国议会不放过 Anthropic，继续追问被涂黑的 METR 报告",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+   "published_at": "2026-12-18T15:10:36.000Z",
+   "score": 4
+  },
+  {
+   "id": "39536ca85f029e1797ae5a550aeca5e0fcb6ce3d",
+   "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/322.htm",
+   "published_at": "2026-12-18T13:36:55.000Z",
+   "score": 4
+  },
+  {
+   "id": "7888e8526e565ff0815d6368a4bfad9da20cd4d6",
+   "title": "vLLM v0.36.0rc1 发布",
+   "source": "vLLM",
+   "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+   "published_at": "2026-12-18T13:18:22.000Z",
+   "score": 4
+  },
+  {
+   "id": "a07bb36b124984e74b4191406a258ae5768bdc67",
+   "title": "新一代梅赛德斯-奔驰 S 级上市，搭载 Momenta R7 世界模型，101.60 万元起",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/309.htm",
+   "published_at": "2026-12-18T12:35:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "49d4de9caf16240aa862ee26dea41e4df70b5815",
+   "title": "离开 Kilo Code？开发者正在转向的 5 款 AI 编程智能体",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+   "published_at": "2026-12-18T11:58:44.000Z",
+   "score": 4
+  },
+  {
+   "id": "96a4044806a6d95c0d88756a65011a98c32efa9e",
+   "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图｜世界模型 50 人",
+   "source": "雷峰网",
+   "source_url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+   "published_at": "2026-12-18T09:38:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "b32a4a9e1c154a0c1abb0dd14cd1bece85736af8",
+   "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
+   "source": "雷峰网",
+   "source_url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
+   "published_at": "2026-12-18T09:23:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "455c91626022e604f93a636195c55051d8a5d9b1",
+   "title": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，交易额或超 300 亿日元",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/190.htm",
+   "published_at": "2026-12-18T09:11:57.000Z",
+   "score": 4
   },
   {
    "id": "b43338747ac40408d4f6227efc8467b658f98a38",
@@ -2277,12 +2469,28 @@
    "score": 4
   },
   {
-   "id": "d4124553ab7690c4fb6fd968363562be450f64f8",
-   "title": "Transformers 补丁版本 v5.27.1 发布",
-   "source": "Transformers",
-   "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-   "published_at": "2026-12-11T15:39:17.000Z",
-   "score": 4
+   "id": "32ae91be092d260a24cb42897685140d6cd66b35",
+   "title": "AI 助理帮我们做了很多，但让我们更自由了吗？2026 明日产品榜单年度对话",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-18T12:16:11.000Z",
+   "score": 3
+  },
+  {
+   "id": "4559a2bcb754da7bd6a3c4da8ca17d4995a6f8c0",
+   "title": "特朗普称美国不卖中国也很快能造出好芯片；某酒企因 AI 全员年涨薪 6000 元；长安汽车暂缓阿维塔 10% 股权转让",
+   "source": "雷峰网",
+   "source_url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+   "published_at": "2026-12-18T10:48:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "28e2bbf50559a31194c4f45a36b0aab49b7a716f",
+   "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/253.htm",
+   "published_at": "2026-12-18T10:39:30.000Z",
+   "score": 3
   },
   {
    "id": "f85ea63c67752538374434b0f30fe925ee099d2d",
@@ -2749,12 +2957,44 @@
    "score": 3
   },
   {
-   "id": "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9",
-   "title": "Ask HN：有哪些学习 AI 的技术书籍推荐？",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/item?id=50854831",
-   "published_at": "2026-12-11T15:57:15.000Z",
-   "score": 3
+   "id": "7c78df112222c9b1660de53ece55a54a86da29bb",
+   "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股奖励，购买价每股 0.1 元",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/332.htm",
+   "published_at": "2026-12-18T14:35:47.000Z",
+   "score": 2
+  },
+  {
+   "id": "93930448be08d9ae59bf3016bea4b5b8a564e616",
+   "title": "英伟达 GeForce NOW 将于 2027 上半年率先支持 HDR10+ GAMING",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/260.htm",
+   "published_at": "2026-12-18T11:09:27.000Z",
+   "score": 2
+  },
+  {
+   "id": "c4be057011c7db3a48de4970a6521c909cf0ac43",
+   "title": "WIRED 编辑推荐：20 本关于科技、AI 与科幻的好书",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+   "published_at": "2026-12-18T11:00:00.000Z",
+   "score": 2
+  },
+  {
+   "id": "af77ba4bda447271819b7cff13ef6305a720c8f4",
+   "title": "专家称：多元伴侣关系者也能成为持绝密许可的 AI 研究员",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+   "published_at": "2026-12-18T10:30:00.000Z",
+   "score": 2
+  },
+  {
+   "id": "dc7554188da8f43ab717aba9a3ef2b1489fe72a3",
+   "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-18T10:03:05.000Z",
+   "score": 2
   },
   {
    "id": "1950b2133af615efe0c12314e6790bfaaab766d5",

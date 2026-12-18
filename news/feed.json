@@ -1,8 +1,358 @@
 {
- "generated_at": "2026-12-18T08:24:27.941Z",
+ "generated_at": "2026-12-18T16:19:40.916Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "2eef5e54d0f9770dd0da74479c6b0f7cea670fb6",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published_at": "2026-12-18T16:00:00.000Z",
+   "title_zh": "OpenAI 为 ChatGPT 增加实时视频聊天"
+  },
+  {
+   "id": "f1023e593836bfb3195cf330e5bd7acc35b6c8b2",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "published_at": "2026-12-18T16:00:00.000Z",
+   "title_zh": "AI 芯片的“终止开关”是一场安全噩梦"
+  },
+  {
+   "id": "df1b30486ee02f10f34a37a4c8428da597381b0b",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+   "url": "https://www.ithome.com/1/044/341.htm",
+   "published_at": "2026-12-18T15:16:18.000Z",
+   "title_zh": "B站基于华为昇腾 NPU 完成 IndexTTS 2.5 语音模型原生训练"
+  },
+  {
+   "id": "f19bd7edf277f57a2a94212a8a838866e5cf0948",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+   "url": "https://www.ithome.com/1/044/340.htm",
+   "published_at": "2026-12-18T15:13:06.000Z",
+   "title_zh": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度"
+  },
+  {
+   "id": "a7b44e68e32c3ae35059b8f9624740871442d51c",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+   "published_at": "2026-12-18T15:10:36.000Z",
+   "title_zh": "英国议会不放过 Anthropic，继续追问被涂黑的 METR 报告"
+  },
+  {
+   "id": "49167c4c1b3f201df629b3c7a76a7c416aefbf2d",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+   "published_at": "2026-12-18T14:43:28.000Z",
+   "title_zh": "Google DeepMind 发布面向生物医学的嵌入模型 EmbeddingGemma"
+  },
+  {
+   "id": "7c78df112222c9b1660de53ece55a54a86da29bb",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+   "url": "https://www.ithome.com/1/044/332.htm",
+   "published_at": "2026-12-18T14:35:47.000Z",
+   "title_zh": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股奖励，购买价每股 0.1 元"
+  },
+  {
+   "id": "39536ca85f029e1797ae5a550aeca5e0fcb6ce3d",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+   "url": "https://www.ithome.com/1/044/322.htm",
+   "published_at": "2026-12-18T13:36:55.000Z",
+   "title_zh": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布"
+  },
+  {
+   "id": "85b9354456e4fef6b62816b2e1c48255223697fd",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "published_at": "2026-12-18T13:22:46.000Z",
+   "title_zh": "Scale Labs 新基准 PSI Bench 显示个人 AI 智能体在社交线索和诚实性上表现欠佳"
+  },
+  {
+   "id": "7888e8526e565ff0815d6368a4bfad9da20cd4d6",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "vLLM v0.36.0rc1",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+   "published_at": "2026-12-18T13:18:22.000Z",
+   "title_zh": "vLLM v0.36.0rc1 发布"
+  },
+  {
+   "id": "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published_at": "2026-12-18T13:00:03.000Z",
+   "title_zh": "Anthropic 希望科学家检验 Claude 的数千项生物学“发现”"
+  },
+  {
+   "id": "abd5bdfb8b20464006a1a2c28aa6695006d30d25",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应称客户可自由切换模型、坚持开放合作",
+   "url": "https://www.ithome.com/1/044/311.htm",
+   "published_at": "2026-12-18T12:47:06.000Z",
+   "title_zh": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应：客户可自由切换模型，坚持开放合作"
+  },
+  {
+   "id": "a07bb36b124984e74b4191406a258ae5768bdc67",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起",
+   "url": "https://www.ithome.com/1/044/309.htm",
+   "published_at": "2026-12-18T12:35:11.000Z",
+   "title_zh": "新一代梅赛德斯-奔驰 S 级上市，搭载 Momenta R7 世界模型，101.60 万元起"
+  },
+  {
+   "id": "32ae91be092d260a24cb42897685140d6cd66b35",
+   "site_id": "ifanr",
+   "site_name": "爱范儿",
+   "source": "爱范儿",
+   "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+   "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-18T12:16:11.000Z",
+   "title_zh": "AI 助理帮我们做了很多，但让我们更自由了吗？2026 明日产品榜单年度对话"
+  },
+  {
+   "id": "d718f1f208d7ca3191ed6c49647e972e8c74fac5",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
+   "url": "https://www.ithome.com/1/044/304.htm",
+   "published_at": "2026-12-18T12:07:54.000Z",
+   "title_zh": "RTX 4060 8GB 跑 350 亿参数大模型：伯克利推出 FreeToken，RTX 5090 达 83 Token/s"
+  },
+  {
+   "id": "de7814dd6243ee7c33449286b3bbea662bf31345",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+   "published_at": "2026-12-18T12:00:00.000Z",
+   "title_zh": "Duolingo 转向“AI 优先”，部分重度用户愤而弃用"
+  },
+  {
+   "id": "49d4de9caf16240aa862ee26dea41e4df70b5815",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+   "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+   "published_at": "2026-12-18T11:58:44.000Z",
+   "title_zh": "离开 Kilo Code？开发者正在转向的 5 款 AI 编程智能体"
+  },
+  {
+   "id": "d988c0b629998394332cc68e393a17977013bff2",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
+   "url": "https://www.ithome.com/1/044/301.htm",
+   "published_at": "2026-12-18T11:56:00.000Z",
+   "title_zh": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注"
+  },
+  {
+   "id": "9a9d591df1ef06161a22bdfc09868fbdd96cf775",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+   "published_at": "2026-12-18T11:49:29.000Z",
+   "title_zh": "Mistral 5 Flash 在 Intelligence Index 得 40 分，成为中国以外最强开源模型"
+  },
+  {
+   "id": "93930448be08d9ae59bf3016bea4b5b8a564e616",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "英伟达 GeForce NOW 将于 2027H1 率先支持 HDR10+ GAMING 特性",
+   "url": "https://www.ithome.com/1/044/260.htm",
+   "published_at": "2026-12-18T11:09:27.000Z",
+   "title_zh": "英伟达 GeForce NOW 将于 2027 上半年率先支持 HDR10+ GAMING"
+  },
+  {
+   "id": "96be222ad6542194bcca81697f5d85f1798d79de",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "published_at": "2026-12-18T11:05:32.000Z",
+   "title_zh": "Meta 新语音模型边说话边由文本模型承担主要推理"
+  },
+  {
+   "id": "c4be057011c7db3a48de4970a6521c909cf0ac43",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+   "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+   "published_at": "2026-12-18T11:00:00.000Z",
+   "title_zh": "WIRED 编辑推荐：20 本关于科技、AI 与科幻的好书"
+  },
+  {
+   "id": "4559a2bcb754da7bd6a3c4da8ca17d4995a6f8c0",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+   "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+   "published_at": "2026-12-18T10:48:00.000Z",
+   "title_zh": "特朗普称美国不卖中国也很快能造出好芯片；某酒企因 AI 全员年涨薪 6000 元；长安汽车暂缓阿维塔 10% 股权转让"
+  },
+  {
+   "id": "28e2bbf50559a31194c4f45a36b0aab49b7a716f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
+   "url": "https://www.ithome.com/1/044/253.htm",
+   "published_at": "2026-12-18T10:39:30.000Z",
+   "title_zh": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS"
+  },
+  {
+   "id": "0b44f1a2cdb86542a475464309c08e6f4fe503fb",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "published_at": "2026-12-18T10:39:24.000Z",
+   "title_zh": "Perplexity 推出不绑定模型的智能体，加入 AI 编程之争"
+  },
+  {
+   "id": "af77ba4bda447271819b7cff13ef6305a720c8f4",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+   "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+   "published_at": "2026-12-18T10:30:00.000Z",
+   "title_zh": "专家称：多元伴侣关系者也能成为持绝密许可的 AI 研究员"
+  },
+  {
+   "id": "721ecb317152d797cb19e4966c41fdd7962a3fc3",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "published_at": "2026-12-18T10:03:32.000Z",
+   "title_zh": "Nous Research 推出 iPhone 和 Android 版 Hermes Mobile，应用商店订阅价格约贵 50%"
+  },
+  {
+   "id": "dc7554188da8f43ab717aba9a3ef2b1489fe72a3",
+   "site_id": "ifanr",
+   "site_name": "爱范儿",
+   "source": "爱范儿",
+   "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+   "url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-18T10:03:05.000Z",
+   "title_zh": "博主教我学 AI，ChatGPT 却说这是在毁掉我？"
+  },
+  {
+   "id": "65996f4b236aadd390dc72cbdc6729e058dca61a",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+   "url": "https://www.ithome.com/1/044/217.htm",
+   "published_at": "2026-12-18T09:46:58.000Z",
+   "title_zh": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案"
+  },
+  {
+   "id": "96a4044806a6d95c0d88756a65011a98c32efa9e",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+   "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+   "published_at": "2026-12-18T09:38:00.000Z",
+   "title_zh": "云图知行张凡：放弃地面采集，押注 AI 生成地图｜世界模型 50 人"
+  },
+  {
+   "id": "b32a4a9e1c154a0c1abb0dd14cd1bece85736af8",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
+   "url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
+   "published_at": "2026-12-18T09:23:00.000Z",
+   "title_zh": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会"
+  },
+  {
+   "id": "455c91626022e604f93a636195c55051d8a5d9b1",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，消息称交易额超 300 亿日元",
+   "url": "https://www.ithome.com/1/044/190.htm",
+   "published_at": "2026-12-18T09:11:57.000Z",
+   "title_zh": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，交易额或超 300 亿日元"
+  },
+  {
+   "id": "2a115ce16c311872a3a72cf547771ec4a1f8b2f9",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "published_at": "2026-12-18T08:55:23.000Z",
+   "title_zh": "Google 将自 2027 年 1 月起禁止 AI 智能体访问其广告平台"
+  },
+  {
+   "id": "d7ed07e784d4c4f75d447355112dc66bfdbebef4",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "published_at": "2026-12-18T08:44:07.000Z",
+   "title_zh": "谎言、该死的谎言与 AI 基准测试"
+  },
+  {
+   "id": "0e93a504389bdb38e885debff5168a9c659180c6",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+   "published_at": "2026-12-18T08:24:50.000Z",
+   "title_zh": "Mistral AI 发布开源权重 MoE 模型 Mistral 5 Flash 与 Nano"
+  },
   {
    "id": "d33d1a03cba4687a7c4bcab0bc523b1d17df1468",
    "site_id": "ithome",
@@ -12,6 +362,16 @@
    "url": "https://www.ithome.com/1/044/148.htm",
    "published_at": "2026-12-18T08:12:19.000Z",
    "title_zh": "Anthropic 探讨 AI 福利：Claude 若具备意识，是否该发工资、开银行账户"
+  },
+  {
+   "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published_at": "2026-12-18T08:00:00.000Z",
+   "title_zh": "OpenAI 发布支持全双工视频的 GPT-Live-1.2"
   },
   {
    "id": "b43338747ac40408d4f6227efc8467b658f98a38",
@@ -408,7 +768,7 @@
    "site_id": "techcrunch",
    "site_name": "TechCrunch",
    "source": "TechCrunch",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "published_at": "2026-12-18T01:32:25.000Z",
    "title_zh": "Thinking Machines 实时 AI 模型开启限量预览，距首次展示约七个月"
@@ -512,6 +872,16 @@
    "url": "https://www.ithome.com/1/043/809.htm",
    "published_at": "2026-12-18T00:04:21.000Z",
    "title_zh": "消息称因开发延期和供应链问题，OpenAI 智能音箱推迟至明年 3 月后发布"
+  },
+  {
+   "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published_at": "2026-12-18T00:00:00.000Z",
+   "title_zh": "最佳 Qwen4 harness 适配器：单个 LoRA 适配器实现各推理级别下的高效智能体编程"
   },
   {
    "id": "e5ed1b6d497f80a16bad8de5c4808b1f593281b7",
@@ -3675,16 +4045,6 @@
    "title_zh": "年轻观众对 AI 生成内容的兴趣正在下降"
   },
   {
-   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
-  },
-  {
    "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -3703,6 +4063,16 @@
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
    "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
+  },
+  {
+   "id": "b14c2b6f4293d599347b49d5a14092e98c6f1391",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "MIXI 各团队如何用 Codex 构建软件"
   },
   {
    "id": "01e948f56401a282926b3a2bafe2542edb0a0432",
@@ -3968,76 +4338,6 @@
    "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
    "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
    "published_at": "2026-12-11T17:03:34.000Z"
-  },
-  {
-   "id": "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: Technical books for learning AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "published_at": "2026-12-11T15:57:15.000Z",
-   "title_zh": "Ask HN：有哪些学习 AI 的技术书籍推荐？"
-  },
-  {
-   "id": "5758a8c4ecfd623eebb12eb437205ac8b9c1c4e6",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.22",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-   "published_at": "2026-12-11T15:53:01.000Z",
-   "title_zh": "Ollama v0.40.22 发布"
-  },
-  {
-   "id": "d4124553ab7690c4fb6fd968363562be450f64f8",
-   "site_id": "gh-transformers",
-   "site_name": "Transformers",
-   "source": "Transformers",
-   "title": "Transformers Patch release v5.27.1",
-   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-   "published_at": "2026-12-11T15:39:17.000Z",
-   "title_zh": "Transformers 补丁版本 v5.27.1 发布"
-  },
-  {
-   "id": "34019ad7991090f08b79ae9364d358d35b8f614d",
-   "site_id": "deepmind",
-   "site_name": "Google DeepMind",
-   "source": "Google DeepMind",
-   "title": "Easing power grid congestion",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "published_at": "2026-12-11T14:59:34.000Z",
-   "title_zh": "Google DeepMind：缓解电网拥堵"
-  },
-  {
-   "id": "c1f06581091989c27351ba35e694274420f0c8ff",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "published_at": "2026-12-11T12:28:05.000Z",
-   "title_zh": "Dario Amodei 想借 TRACE 法案扼杀开源大模型？"
-  },
-  {
-   "id": "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published_at": "2026-12-11T09:13:04.000Z",
-   "title_zh": "更新 8 月风险报告中的对齐与 AI 研发风险评估"
-  },
-  {
-   "id": "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
-   "published_at": "2026-12-11T08:57:01.000Z",
-   "title_zh": "OpenFace：开源 AI 模型的永久存档库"
   }
  ]
 }
