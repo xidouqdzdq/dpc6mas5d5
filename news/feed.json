@@ -1,8 +1,138 @@
 {
- "generated_at": "2026-12-18T22:06:20.764Z",
+ "generated_at": "2026-12-19T01:23:01.011Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "aef92b84a19f92d65e60310be9c2aa55886d2762",
+   "site_id": "ifanr",
+   "site_name": "爱范儿",
+   "source": "爱范儿",
+   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+   "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-19T00:50:02.000Z",
+   "title_zh": "Gemini 推出面向所有人的新模型，再次刷新 AI 能力上限"
+  },
+  {
+   "id": "20e5fb005cc64c18b05229f7da9d4927f042a0f2",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”",
+   "url": "https://www.ithome.com/1/044/374.htm",
+   "published_at": "2026-12-19T00:47:17.000Z",
+   "title_zh": "Anthropic CEO 阿莫迪向同行开炮：有的 CEO 凌驾于法律之上"
+  },
+  {
+   "id": "fc0a7c3590f2ad2d90a490f7dd08eac621023f96",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+   "url": "https://www.ithome.com/1/044/372.htm",
+   "published_at": "2026-12-19T00:24:38.000Z",
+   "title_zh": "美国国家安全局警告 AI 威胁后，微软宣布加速部署后量子加密技术"
+  },
+  {
+   "id": "2cdcfbd5f187b6d6ecb16291f97dded65da42c9d",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published_at": "2026-12-18T23:43:27.000Z",
+   "title_zh": "a16z 的 Martin Casado：为什么我们不必担心 AI 安全末日"
+  },
+  {
+   "id": "05c011eb194ee24c03dd157487af84b938e0cc35",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+   "url": "https://www.ithome.com/1/044/362.htm",
+   "published_at": "2026-12-18T23:40:22.000Z",
+   "title_zh": "OpenAI 出题测试内部研究人员能否判断 AI 的关键决策，正确率仅刚过半"
+  },
+  {
+   "id": "cd4902867cd48a5768af32d56979095d31b4205f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+   "url": "https://www.ithome.com/1/044/361.htm",
+   "published_at": "2026-12-18T23:39:50.000Z",
+   "title_zh": "IT早报 1219：123 云盘免费用户基础服务保留；Anthropic 市值破 2 万亿美元等"
+  },
+  {
+   "id": "9b7fd07a99f8b1dbb5f00d8a0d3098dfcbfc8f99",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+   "url": "https://www.ithome.com/1/044/356.htm",
+   "published_at": "2026-12-18T23:20:46.000Z",
+   "title_zh": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人"
+  },
+  {
+   "id": "3cb3ef82214d06f84ee31f5ae32c7d98b52b8eb9",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "published_at": "2026-12-18T23:17:24.000Z",
+   "title_zh": "Anthropic 已验证的 Rattle 解析器中的三个漏洞"
+  },
+  {
+   "id": "2fe628f83eba969fa66464b849053e1454add39a",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published_at": "2026-12-18T23:04:08.000Z",
+   "title_zh": "ChatGPT 的 Skydive 语音控制功能登陆 Windows"
+  },
+  {
+   "id": "15ce303eeb7441406ed456e2a4f09dcc8b752bc2",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+   "url": "https://www.ithome.com/1/044/347.htm",
+   "published_at": "2026-12-18T22:54:36.000Z",
+   "title_zh": "OpenAI 内部自曝：AI 做科研开始自作主张，一半关键操作未告知人类"
+  },
+  {
+   "id": "e22fa6bccc87b4a9fba21b2268833e4530bed0ef",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+   "url": "https://www.ithome.com/1/044/349.htm",
+   "published_at": "2026-12-18T22:43:42.000Z",
+   "title_zh": "股价暴涨 12% 创新高：Anthropic 市值突破 2 万亿美元，成为全球第七大上市公司"
+  },
+  {
+   "id": "d2f963af8d6bf8f74da0861fe4daabdf86577f5e",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published_at": "2026-12-18T22:37:33.000Z",
+   "title_zh": "FTC 与司法部称反向收购式招揽人才需接受反垄断审查"
+  },
+  {
+   "id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published_at": "2026-12-18T22:19:44.000Z",
+   "title_zh": "EFF 呼吁谷歌允许所有人关闭搜索中的 AI，并推出 AI 移除扩展"
+  },
   {
    "id": "153fb1ae792cb662b3694a1150389747410395c2",
    "site_id": "ars",
@@ -28,7 +158,7 @@
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
    "url": "https://github.com/V3sr/chonk.cpp",
    "published_at": "2026-12-18T19:57:18.000Z",
    "title_zh": "Show HN：单张 RTX 3090 上运行 Mistral 5 Nano（95B）达 107.9 tok/s（chonk.cpp）"
@@ -92,6 +222,16 @@
    "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
    "published_at": "2026-12-18T17:43:37.000Z",
    "title_zh": "GPT-Live-1.2 让 ChatGPT 能同时看、听和说"
+  },
+  {
+   "id": "469760adb17b849cf9c916ed443617848c80a985",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
+   "url": "https://www.ithome.com/1/044/346.htm",
+   "published_at": "2026-12-18T17:00:45.000Z",
+   "title_zh": "OpenAI 发布可同时听、说、看的 GPT-Live-1.2 语音模型"
   },
   {
    "id": "4d8bcf20ed7b286760afb0ee23a3be7c6f12d2c3",
@@ -1144,6 +1284,26 @@
    "title_zh": "消息称因开发延期和供应链问题，OpenAI 智能音箱推迟至明年 3 月后发布"
   },
   {
+   "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published_at": "2026-12-18T00:00:00.000Z",
+   "title_zh": "一家小型财富管理公司如何使用 ChatGPT、Codex 和 dots"
+  },
+  {
+   "id": "d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published_at": "2026-12-18T00:00:00.000Z",
+   "title_zh": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%"
+  },
+  {
    "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -1152,6 +1312,16 @@
    "url": "https://openai.com/index/market-beyond-your-means",
    "published_at": "2026-12-18T00:00:00.000Z",
    "title_zh": "Market beyond your means"
+  },
+  {
+   "id": "d89c0cd582d77935a1811798049babc5e338cea2",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published_at": "2026-12-18T00:00:00.000Z",
+   "title_zh": "从更好的模型到更快的推理：Etched 的实践"
   },
   {
    "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
@@ -4335,16 +4505,6 @@
    "title_zh": "MIXI 各团队如何用 Codex 构建软件"
   },
   {
-   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
-  },
-  {
    "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -4353,6 +4513,16 @@
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published_at": "2026-12-14T00:00:00.000Z",
    "title_zh": "Ollive AI 借助 Decisions API 与 Codex 约束智能体"
+  },
+  {
+   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+   "site_id": "openai",
+   "site_name": "OpenAI",
+   "source": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "title_zh": "CodeRabbit 的设计师用 Codex 把想法变成软件"
   },
   {
    "id": "01e948f56401a282926b3a2bafe2542edb0a0432",
@@ -4514,33 +4684,6 @@
    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
    "url": "https://eraofai.org/",
    "published_at": "2026-12-12T01:34:36.000Z"
-  },
-  {
-   "id": "9d66665f419c7889bf5ef3b3d01a23e836ee5e54",
-   "site_id": "simonw",
-   "site_name": "Simon Willison",
-   "source": "Simon Willison",
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "published_at": "2026-12-11T23:52:35.000Z"
-  },
-  {
-   "id": "43cc46385e1857f0d88cfeeaea9a6b84ceedad09",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "AI is about to bestow income inequality we've never seen before",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "published_at": "2026-12-11T22:36:40.000Z"
-  },
-  {
-   "id": "cdb713280ca99257211832ec780dc6d14098d9e7",
-   "site_id": "simonw",
-   "site_name": "Simon Willison",
-   "source": "Simon Willison",
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "published_at": "2026-12-11T22:30:41.000Z"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-18T22:06:20.764Z",
+ "updated_at": "2026-12-19T01:23:01.011Z",
  "min_mentions": 3,
- "count": 19,
+ "count": 20,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 53
+   "mentions_7d": 61
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 42
+   "mentions_7d": 44
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 32
+   "mentions_7d": 37
   },
   {
    "name": "Nvidia",
@@ -249,6 +249,19 @@
    "domain": "perplexity.ai",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
    "mentions_7d": 3
   }
  ]

@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-18T22:06:20.764Z",
+ "updated_at": "2026-12-19T01:23:01.011Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 426,
+ "count": 443,
  "items": [
+  {
+   "id": "469760adb17b849cf9c916ed443617848c80a985",
+   "title": "OpenAI 发布可同时听、说、看的 GPT-Live-1.2 语音模型",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/346.htm",
+   "published_at": "2026-12-18T17:00:45.000Z",
+   "score": 8
+  },
   {
    "id": "9a9d591df1ef06161a22bdfc09868fbdd96cf775",
    "title": "Mistral 5 Flash 在 Intelligence Index 得 40 分，成为中国以外最强开源模型",
@@ -99,6 +107,30 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "aef92b84a19f92d65e60310be9c2aa55886d2762",
+   "title": "Gemini 推出面向所有人的新模型，再次刷新 AI 能力上限",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-19T00:50:02.000Z",
+   "score": 7
+  },
+  {
+   "id": "05c011eb194ee24c03dd157487af84b938e0cc35",
+   "title": "OpenAI 出题测试内部研究人员能否判断 AI 的关键决策，正确率仅刚过半",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/362.htm",
+   "published_at": "2026-12-18T23:40:22.000Z",
+   "score": 7
+  },
+  {
+   "id": "e22fa6bccc87b4a9fba21b2268833e4530bed0ef",
+   "title": "股价暴涨 12% 创新高：Anthropic 市值突破 2 万亿美元，成为全球第七大上市公司",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/349.htm",
+   "published_at": "2026-12-18T22:43:42.000Z",
+   "score": 7
   },
   {
    "id": "a377a07b8ee697856764a45a48bdf3907db02c67",
@@ -371,6 +403,14 @@
    "source_url": "https://www.air.security/blog-posts/ai-hulud",
    "published_at": "2026-12-13T18:47:49.000Z",
    "score": 7
+  },
+  {
+   "id": "15ce303eeb7441406ed456e2a4f09dcc8b752bc2",
+   "title": "OpenAI 内部自曝：AI 做科研开始自作主张，一半关键操作未告知人类",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/347.htm",
+   "published_at": "2026-12-18T22:54:36.000Z",
+   "score": 6
   },
   {
    "id": "d62a01499d2c9a79505d277c42f8a6e25afc52a3",
@@ -955,6 +995,54 @@
    "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
    "published_at": "2026-12-12T21:00:02.000Z",
    "score": 6
+  },
+  {
+   "id": "20e5fb005cc64c18b05229f7da9d4927f042a0f2",
+   "title": "Anthropic CEO 阿莫迪向同行开炮：有的 CEO 凌驾于法律之上",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/374.htm",
+   "published_at": "2026-12-19T00:47:17.000Z",
+   "score": 5
+  },
+  {
+   "id": "fc0a7c3590f2ad2d90a490f7dd08eac621023f96",
+   "title": "美国国家安全局警告 AI 威胁后，微软宣布加速部署后量子加密技术",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/372.htm",
+   "published_at": "2026-12-19T00:24:38.000Z",
+   "score": 5
+  },
+  {
+   "id": "2cdcfbd5f187b6d6ecb16291f97dded65da42c9d",
+   "title": "a16z 的 Martin Casado：为什么我们不必担心 AI 安全末日",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published_at": "2026-12-18T23:43:27.000Z",
+   "score": 5
+  },
+  {
+   "id": "3cb3ef82214d06f84ee31f5ae32c7d98b52b8eb9",
+   "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
+   "source": "Hacker News",
+   "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "published_at": "2026-12-18T23:17:24.000Z",
+   "score": 5
+  },
+  {
+   "id": "d2f963af8d6bf8f74da0861fe4daabdf86577f5e",
+   "title": "FTC 与司法部称反向收购式招揽人才需接受反垄断审查",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published_at": "2026-12-18T22:37:33.000Z",
+   "score": 5
+  },
+  {
+   "id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc",
+   "title": "EFF 呼吁谷歌允许所有人关闭搜索中的 AI，并推出 AI 移除扩展",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published_at": "2026-12-18T22:19:44.000Z",
+   "score": 5
   },
   {
    "id": "153fb1ae792cb662b3694a1150389747410395c2",
@@ -1797,6 +1885,22 @@
    "score": 5
   },
   {
+   "id": "9b7fd07a99f8b1dbb5f00d8a0d3098dfcbfc8f99",
+   "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/356.htm",
+   "published_at": "2026-12-18T23:20:46.000Z",
+   "score": 4
+  },
+  {
+   "id": "2fe628f83eba969fa66464b849053e1454add39a",
+   "title": "ChatGPT 的 Skydive 语音控制功能登陆 Windows",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published_at": "2026-12-18T23:04:08.000Z",
+   "score": 4
+  },
+  {
    "id": "964c096dc9832df6a2968d9315faa25068c2e8b1",
    "title": "无人机群像海豚一样通信，在猎潜时隐藏军事通信",
    "source": "Ars Technica",
@@ -1962,6 +2066,22 @@
    "source": "TechCrunch",
    "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
    "published_at": "2026-12-18T01:02:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967",
+   "title": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/qodo",
+   "published_at": "2026-12-18T00:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "d89c0cd582d77935a1811798049babc5e338cea2",
+   "title": "从更好的模型到更快的推理：Etched 的实践",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/faster-inference-with-etched",
+   "published_at": "2026-12-18T00:00:00.000Z",
    "score": 4
   },
   {
@@ -2597,6 +2717,14 @@
    "score": 4
   },
   {
+   "id": "cd4902867cd48a5768af32d56979095d31b4205f",
+   "title": "IT早报 1219：123 云盘免费用户基础服务保留；Anthropic 市值破 2 万亿美元等",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/361.htm",
+   "published_at": "2026-12-18T23:39:50.000Z",
+   "score": 3
+  },
+  {
    "id": "fddb1fea5de4abeb72120a78674e496f22382d8a",
    "title": "Ask HN：AI 时代 LICENCE 文件还有什么意义？",
    "source": "Hacker News",
@@ -2714,6 +2842,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/812.htm",
    "published_at": "2026-12-18T00:18:11.000Z",
+   "score": 3
+  },
+  {
+   "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
+   "title": "一家小型财富管理公司如何使用 ChatGPT、Codex 和 dots",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published_at": "2026-12-18T00:00:00.000Z",
    "score": 3
   },
   {
@@ -3085,18 +3221,18 @@
    "score": 3
   },
   {
-   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
-   "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "e7d1442e165695bf50ff8ef68f5b51a99841d7bc",
    "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
    "source": "OpenAI",
    "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
+   "title": "CodeRabbit 的设计师用 Codex 把想法变成软件",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 3
   },
