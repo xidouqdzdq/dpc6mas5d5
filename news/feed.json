@@ -1,8 +1,80 @@
 {
- "generated_at": "2026-12-19T18:36:35.841Z",
+ "generated_at": "2026-12-19T23:08:01.620Z",
  "window_hours": 168,
- "failed": [],
+ "failed": [
+  "NVIDIA：HTTP 403"
+ ],
  "items": [
+  {
+   "id": "7bbd39d1de256f50c2e662214d4cebb004ed7b7c",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Don't Pay Claude API Rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "published_at": "2026-12-19T22:47:07.000Z",
+   "title_zh": "别按 Claude API 标价付费"
+  },
+  {
+   "id": "23904829fbf7a2e6afee86374c0ea1ba515370ab",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "published_at": "2026-12-19T21:29:21.000Z",
+   "title_zh": "取消 Claude 订阅，保持 AI 研究开放"
+  },
+  {
+   "id": "f185a6907ff39945ad64dcc90e77d4d6eda0fa2d",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.25",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+   "published_at": "2026-12-19T21:04:12.000Z",
+   "title_zh": "Ollama v0.40.25 发布"
+  },
+  {
+   "id": "ec58ed4a7e9cc211d44fec85aece39d35ebefc41",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "published_at": "2026-12-19T20:43:28.000Z",
+   "title_zh": "FAA 举报人称 AI 部署让空管员感到困惑和沮丧"
+  },
+  {
+   "id": "a064e7997338f178ed8617a61d3ce1b3d359eb59",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published_at": "2026-12-19T20:05:57.000Z",
+   "title_zh": "Anthropic 限制 AI 研究是出于安全，还是为了打压竞争对手？"
+  },
+  {
+   "id": "f06dbd23f18916e14d545e42dca28f6531ce8caa",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "published_at": "2026-12-19T19:11:05.000Z",
+   "title_zh": "混合专家模型详解：1.1T 参数模型为何只激活 55B 参数"
+  },
+  {
+   "id": "4417cffe31076c8f17589f386e0ca5ff9f580c98",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "published_at": "2026-12-19T18:46:58.000Z",
+   "title_zh": "OpenAI 的 AI 智能体承担更多研究决策，人类逐渐失去掌控"
+  },
   {
    "id": "3a6f364700794d739f3b47192f7a906954fe6c6c",
    "site_id": "marktechpost",
@@ -14,11 +86,21 @@
    "title_zh": "Inworld AI 发布实时语音转文字模型 STT-1.5：延迟 58 毫秒，每小时 0.10 美元"
   },
   {
+   "id": "51792dbb71571bf7d3aa92a1239184dc62058ad4",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "published_at": "2026-12-19T16:58:16.000Z",
+   "title_zh": "Google 开源工具，可减少编程智能体的 token 用量"
+  },
+  {
    "id": "d608a5b0482f64b60d75318c8a6389ace8de9e9e",
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "url": "https://github.com/the-shop/mitnc",
    "published_at": "2026-12-19T16:14:51.000Z",
    "title_zh": "Mitnc：除 Anthropic 外人人可用的 MIT 许可证"
@@ -304,16 +386,6 @@
    "title_zh": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴"
   },
   {
-   "id": "f8600e70c73f2bb93bb30de012677803eced33e5",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.25",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
-   "published_at": "2026-12-19T09:09:59.000Z",
-   "title_zh": "Ollama v0.40.25"
-  },
-  {
    "id": "a66c2eff5397066de2fa751c8d02073bf8523540",
    "site_id": "decoder",
    "site_name": "The Decoder",
@@ -332,6 +404,16 @@
    "url": "https://www.ithome.com/1/044/525.htm",
    "published_at": "2026-12-19T08:23:02.000Z",
    "title_zh": "全球首例：众擎量产版人形机器人 T800 完成三周空翻"
+  },
+  {
+   "id": "f8600e70c73f2bb93bb30de012677803eced33e5",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+   "published_at": "2026-12-19T07:55:59.000Z",
+   "title_zh": "Ollama v0.40.25"
   },
   {
    "id": "bdd126b079eeb32e26ecdfbc8fd9d44f8e5b087d",
@@ -5240,63 +5322,6 @@
    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
    "published_at": "2026-12-13T11:30:00.000Z"
-  },
-  {
-   "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "published_at": "2026-12-12T21:35:37.000Z",
-   "title_zh": "OpenAI 声称证明了 Schanuel 猜想（PDF）"
-  },
-  {
-   "id": "42116994348513f68110b91802da3e6c91bb6761",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "published_at": "2026-12-12T21:18:38.000Z",
-   "title_zh": "AI 智能体利用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密"
-  },
-  {
-   "id": "e321464927af05f81d7bf96361b35dc44f3a6bc5",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-   "url": "https://100toolkit.com/blog/uvb-76/",
-   "published_at": "2026-12-12T21:12:56.000Z"
-  },
-  {
-   "id": "eb3bbaf1174cb25795a78719f313ae6c5996a013",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude Ultra Plan now only 10x Pro",
-   "url": "https://claude.com/pricing",
-   "published_at": "2026-12-12T21:12:15.000Z"
-  },
-  {
-   "id": "838f173754f37c1bb7a2396cd5cb8bef77cef40e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "published_at": "2026-12-12T21:00:02.000Z",
-   "title_zh": "据报道 OpenAI 收入增速大幅放缓"
-  },
-  {
-   "id": "1ef8b3daf4d5f40b31a64bc4382671f40611727d",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-   "published_at": "2026-12-12T18:43:23.000Z"
   }
  ]
 }

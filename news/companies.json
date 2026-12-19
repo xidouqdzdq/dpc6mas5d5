@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T18:36:35.841Z",
+ "updated_at": "2026-12-19T23:08:01.620Z",
  "min_mentions": 3,
  "count": 22,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 71
+   "mentions_7d": 72
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 54
+   "mentions_7d": 57
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 48
+   "mentions_7d": 49
   },
   {
    "name": "Nvidia",
@@ -86,7 +86,7 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 10
+   "mentions_7d": 11
   },
   {
    "name": "Mistral AI",

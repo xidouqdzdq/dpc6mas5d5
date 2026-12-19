@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-19T18:36:35.841Z",
+ "updated_at": "2026-12-19T23:08:01.620Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 507,
+ "count": 512,
  "items": [
   {
    "id": "bdaa23fd0d047ba7cb734e5540e031d0d09a5371",
@@ -123,6 +123,22 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "4417cffe31076c8f17589f386e0ca5ff9f580c98",
+   "title": "OpenAI 的 AI 智能体承担更多研究决策，人类逐渐失去掌控",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "published_at": "2026-12-19T18:46:58.000Z",
+   "score": 7
+  },
+  {
+   "id": "51792dbb71571bf7d3aa92a1239184dc62058ad4",
+   "title": "Google 开源工具，可减少编程智能体的 token 用量",
+   "source": "Hacker News",
+   "source_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "published_at": "2026-12-19T16:58:16.000Z",
+   "score": 7
   },
   {
    "id": "b7ec5f09b0d671c272e7ccd97b6aa73a150cb7c3",
@@ -483,6 +499,22 @@
    "source_url": "https://www.air.security/blog-posts/ai-hulud",
    "published_at": "2026-12-13T18:47:49.000Z",
    "score": 7
+  },
+  {
+   "id": "a064e7997338f178ed8617a61d3ce1b3d359eb59",
+   "title": "Anthropic 限制 AI 研究是出于安全，还是为了打压竞争对手？",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published_at": "2026-12-19T20:05:57.000Z",
+   "score": 6
+  },
+  {
+   "id": "f06dbd23f18916e14d545e42dca28f6531ce8caa",
+   "title": "混合专家模型详解：1.1T 参数模型为何只激活 55B 参数",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "published_at": "2026-12-19T19:11:05.000Z",
+   "score": 6
   },
   {
    "id": "3a6f364700794d739f3b47192f7a906954fe6c6c",
@@ -1165,20 +1197,12 @@
    "score": 6
   },
   {
-   "id": "42116994348513f68110b91802da3e6c91bb6761",
-   "title": "AI 智能体利用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
-   "source": "Hacker News",
-   "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "published_at": "2026-12-12T21:18:38.000Z",
-   "score": 6
-  },
-  {
-   "id": "838f173754f37c1bb7a2396cd5cb8bef77cef40e",
-   "title": "据报道 OpenAI 收入增速大幅放缓",
-   "source": "Hacker News",
-   "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "published_at": "2026-12-12T21:00:02.000Z",
-   "score": 6
+   "id": "ec58ed4a7e9cc211d44fec85aece39d35ebefc41",
+   "title": "FAA 举报人称 AI 部署让空管员感到困惑和沮丧",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "published_at": "2026-12-19T20:43:28.000Z",
+   "score": 5
   },
   {
    "id": "b02263a62ba67d913dc4641cda8496cee850d3ff",
@@ -2149,6 +2173,22 @@
    "score": 5
   },
   {
+   "id": "7bbd39d1de256f50c2e662214d4cebb004ed7b7c",
+   "title": "别按 Claude API 标价付费",
+   "source": "Hacker News",
+   "source_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "published_at": "2026-12-19T22:47:07.000Z",
+   "score": 4
+  },
+  {
+   "id": "23904829fbf7a2e6afee86374c0ea1ba515370ab",
+   "title": "取消 Claude 订阅，保持 AI 研究开放",
+   "source": "Hacker News",
+   "source_url": "https://dumpclaude.com/",
+   "published_at": "2026-12-19T21:29:21.000Z",
+   "score": 4
+  },
+  {
    "id": "cca2f26da5c2efa5fc724472def8e41c1477d235",
    "title": "OpenAI GPT-6.3 Astra 学会汽修，听声就能修",
    "source": "IT之家",
@@ -3101,6 +3141,14 @@
    "score": 4
   },
   {
+   "id": "f185a6907ff39945ad64dcc90e77d4d6eda0fa2d",
+   "title": "Ollama v0.40.25 发布",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+   "published_at": "2026-12-19T21:04:12.000Z",
+   "score": 3
+  },
+  {
    "id": "d608a5b0482f64b60d75318c8a6389ace8de9e9e",
    "title": "Mitnc：除 Anthropic 外人人可用的 MIT 许可证",
    "source": "Hacker News",
@@ -3145,7 +3193,7 @@
    "title": "Ollama v0.40.25",
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
-   "published_at": "2026-12-19T09:09:59.000Z",
+   "published_at": "2026-12-19T07:55:59.000Z",
    "score": 3
   },
   {
@@ -4050,14 +4098,6 @@
    "source": "Hacker News",
    "source_url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
    "published_at": "2026-12-14T16:45:03.000Z",
-   "score": 0
-  },
-  {
-   "id": "2ad5f6db6efd4a70302668f0695d0fcb53e83cff",
-   "title": "OpenAI 声称证明了 Schanuel 猜想（PDF）",
-   "source": "Hacker News",
-   "source_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "published_at": "2026-12-12T21:35:37.000Z",
    "score": 0
   }
  ]
