@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-19T01:23:01.011Z",
+ "updated_at": "2026-12-19T07:59:39.136Z",
  "min_mentions": 3,
- "count": 20,
+ "count": 21,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 61
+   "mentions_7d": 64
   },
   {
    "name": "Google",
@@ -25,7 +25,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 44
+   "mentions_7d": 46
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 37
+   "mentions_7d": 45
   },
   {
    "name": "Nvidia",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 13
+   "mentions_7d": 15
   },
   {
    "name": "DeepSeek",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 10
+   "mentions_7d": 13
   },
   {
    "name": "Ollama",
@@ -100,6 +100,19 @@
    "cc": "FR",
    "ticker": null,
    "mentions_7d": 9
+  },
+  {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 7
   },
   {
    "name": "ByteDance",
@@ -129,19 +142,6 @@
    "mentions_7d": 7
   },
   {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 5
-  },
-  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -152,7 +152,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 5
+   "mentions_7d": 6
   },
   {
    "name": "Apple",
@@ -179,6 +179,19 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
    "mentions_7d": 4
   },
   {
@@ -252,16 +265,17 @@
    "mentions_7d": 3
   },
   {
-   "name": "Microsoft",
-   "zh": "微软",
+   "name": "Horizon Robotics",
+   "zh": "地平线",
    "aliases": [
-    "微软",
-    "Microsoft",
-    "MSFT"
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
    ],
-   "domain": "microsoft.com",
-   "cc": "US",
-   "ticker": "MSFT",
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
    "mentions_7d": 3
   }
  ]
