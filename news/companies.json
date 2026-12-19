@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-19T07:59:39.136Z",
+ "updated_at": "2026-12-19T14:16:27.155Z",
  "min_mentions": 3,
- "count": 21,
+ "count": 22,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,18 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 64
+   "mentions_7d": 67
+  },
+  {
+   "name": "Anthropic",
+   "zh": "Anthropic",
+   "aliases": [
+    "Anthropic"
+   ],
+   "domain": "anthropic.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 49
   },
   {
    "name": "Google",
@@ -25,18 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 46
-  },
-  {
-   "name": "Anthropic",
-   "zh": "Anthropic",
-   "aliases": [
-    "Anthropic"
-   ],
-   "domain": "anthropic.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 45
+   "mentions_7d": 47
   },
   {
    "name": "Nvidia",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 15
+   "mentions_7d": 16
   },
   {
    "name": "DeepSeek",
@@ -86,7 +86,7 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 9
+   "mentions_7d": 10
   },
   {
    "name": "Mistral AI",
@@ -195,6 +195,20 @@
    "mentions_7d": 4
   },
   {
+   "name": "Horizon Robotics",
+   "zh": "地平线",
+   "aliases": [
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
+   ],
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
+   "mentions_7d": 4
+  },
+  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -265,17 +279,18 @@
    "mentions_7d": 3
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
+   "name": "Google DeepMind",
+   "zh": "谷歌DeepMind",
    "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
+    "谷歌DeepMind",
+    "谷歌 DeepMind",
+    "DeepMind",
+    "Google DeepMind",
+    "Google Deepmind"
    ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
+   "domain": "deepmind.google",
+   "cc": "GB",
+   "ticker": null,
    "mentions_7d": 3
   }
  ]

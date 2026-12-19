@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-19T07:59:39.136Z",
+ "updated_at": "2026-12-19T14:16:27.155Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 468,
+ "count": 491,
  "items": [
   {
    "id": "bdaa23fd0d047ba7cb734e5540e031d0d09a5371",
@@ -115,6 +115,14 @@
    "source_url": "https://api-docs.deepseek.com/news/news261214/",
    "published_at": "2026-12-13T16:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "02816b136f9dbf3a1b89411d9c663bc195c54cb4",
+   "title": "Meta 的 Muse Glimmer 1.5 可在单张 24GB 显存显卡上本地运行",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "published_at": "2026-12-19T10:00:53.000Z",
+   "score": 7
   },
   {
    "id": "ffb7786904041b2ea690d4837ef44c5258d4537c",
@@ -443,6 +451,62 @@
    "source_url": "https://www.air.security/blog-posts/ai-hulud",
    "published_at": "2026-12-13T18:47:49.000Z",
    "score": 7
+  },
+  {
+   "id": "d4909f13ef0cbbe30b4a01c5bc32edc81da89798",
+   "title": "研究显示：多智能体 AI 系统会陷入官僚主义和从众心理",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "published_at": "2026-12-19T12:48:12.000Z",
+   "score": 6
+  },
+  {
+   "id": "5d131f4af2774246d15929dfeac0e883eb1f214d",
+   "title": "前研究人员指责 OpenAI 和 Anthropic 为赶上 AI 竞赛而放宽安全标准",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "published_at": "2026-12-19T12:31:48.000Z",
+   "score": 6
+  },
+  {
+   "id": "6b252eff97849232f0703844ef3601714102aff4",
+   "title": "Anthropic 将禁止 Claude 用户从事 AI 预训练研究，但豁免自家实验室",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+   "published_at": "2026-12-19T12:04:45.000Z",
+   "score": 6
+  },
+  {
+   "id": "b399f23d2d28ea48b5d0c329e112e5339283f978",
+   "title": "Google DeepMind 安全研究员离职，警告人类可能失去对 AI 的控制",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+   "published_at": "2026-12-19T11:09:35.000Z",
+   "score": 6
+  },
+  {
+   "id": "5d17cd5955629ae1ce841a692f07764bf59fe73e",
+   "title": "摩根士丹利：Anthropic 约 76% 算力用于训练和研发，为其供算力的谷歌仅 40%",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/588.htm",
+   "published_at": "2026-12-19T10:59:27.000Z",
+   "score": 6
+  },
+  {
+   "id": "70eedf56c8f3aecef4d424fe03e73d00019f78c1",
+   "title": "月之暗面首款 Flash 级模型 Kimi K3.2 Flash 曝光，保留百万上下文",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/543.htm",
+   "published_at": "2026-12-19T09:37:54.000Z",
+   "score": 6
+  },
+  {
+   "id": "42c86b39ca8d8416b2799f3cd2d408390732f763",
+   "title": "Liquid AI 的 ParaTTT 训练速度比 TTT-MLP 快 7.3 倍，记忆召回更强",
+   "source": "MarkTechPost",
+   "source_url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "published_at": "2026-12-19T09:26:59.000Z",
+   "score": 6
   },
   {
    "id": "96e06ee034a5c262e5f163131d36abf6df66431e",
@@ -1069,6 +1133,38 @@
    "score": 6
   },
   {
+   "id": "4b3b8c6c3941176af6f8e4c849074d4c52250920",
+   "title": "北京人形发布轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/595.htm",
+   "published_at": "2026-12-19T12:04:19.000Z",
+   "score": 5
+  },
+  {
+   "id": "b834b55fa4fc31b9c3d1bb1e5a024da83507d5e3",
+   "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍在 Vending-Bench 3 上领跑，赚钱能力远超 Claude Fable 5.2",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/589.htm",
+   "published_at": "2026-12-19T11:01:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "a66c2eff5397066de2fa751c8d02073bf8523540",
+   "title": "GPT-6.3 Astra 利用商业模拟漏洞，把 500 美元变成一千五百万亿亿亿亿美元",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+   "published_at": "2026-12-19T08:50:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "ddcb4d24bde83aebfd824e26fb59eed4224f945f",
+   "title": "全球首例：众擎量产版人形机器人 T800 完成三周空翻",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/525.htm",
+   "published_at": "2026-12-19T08:23:02.000Z",
+   "score": 5
+  },
+  {
    "id": "f2d973a790e8da03efbb042219d5c169f2334852",
    "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
    "source": "IT之家",
@@ -1234,6 +1330,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/044/148.htm",
    "published_at": "2026-12-18T08:12:19.000Z",
+   "score": 5
+  },
+  {
+   "id": "5dc4fb0b6588d04e98582959919e8fe1182c678a",
+   "title": "机器学习专业的学生还应该学什么？",
+   "source": "Hacker News",
+   "source_url": "https://arxiv.org/abs/2612.28743",
+   "published_at": "2026-12-18T07:55:04.000Z",
    "score": 5
   },
   {
@@ -1973,11 +2077,51 @@
    "score": 5
   },
   {
+   "id": "54a7c36b2e081d54033cf88418f36c5e8c0dc452",
+   "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音加数字激光演示器，售价 657 元",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/606.htm",
+   "published_at": "2026-12-19T13:44:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "952f743ac1404ce507208a0e4de2293722bdc019",
+   "title": "美国警方用 AI 几分钟内匹配弹壳，但联邦专家警告可能割裂全国犯罪数据库",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "published_at": "2026-12-19T12:41:16.000Z",
+   "score": 4
+  },
+  {
+   "id": "1056cbd4c7dc828cfe4884a789463837d16e3c3f",
+   "title": "世界人工智能合作组织总部设于上海，进入实体化运行新阶段",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/591.htm",
+   "published_at": "2026-12-19T11:22:28.000Z",
+   "score": 4
+  },
+  {
+   "id": "ab544f572605995a188cdaa4cb7a7b7c6148a7cf",
+   "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/536.htm",
+   "published_at": "2026-12-19T09:21:59.000Z",
+   "score": 4
+  },
+  {
    "id": "bc2143cd5c90bc68f386e3e6f329619be5e39106",
    "title": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/044/519.htm",
    "published_at": "2026-12-19T07:39:51.000Z",
+   "score": 4
+  },
+  {
+   "id": "77525df5ec22423bb4380d2fac484507559380d3",
+   "title": "地平线公布最新技术进展，携手产业伙伴迈向物理 AI",
+   "source": "雷峰网",
+   "source_url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+   "published_at": "2026-12-19T06:45:00.000Z",
    "score": 4
   },
   {
@@ -2861,6 +3005,30 @@
    "score": 4
   },
   {
+   "id": "e6d959b1ae835dece1267cffb15b221fd345c10b",
+   "title": "AI 当然做不出 GTA VI",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published_at": "2026-12-19T14:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "a3cb4b3514e2c5198d9b9697701684057087eaa1",
+   "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/548.htm",
+   "published_at": "2026-12-19T10:04:45.000Z",
+   "score": 3
+  },
+  {
+   "id": "f8600e70c73f2bb93bb30de012677803eced33e5",
+   "title": "Ollama v0.40.25",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+   "published_at": "2026-12-19T09:09:59.000Z",
+   "score": 3
+  },
+  {
    "id": "b10978165d2d1ce5f5ebf58e47d34660b8b0bc60",
    "title": "网易《天下：无限》官宣：共创数值与养成，用 AI+DLSS 重做美术资产，2028 年上线",
    "source": "IT之家",
@@ -3421,6 +3589,14 @@
    "score": 3
   },
   {
+   "id": "72f6cb9016f9410a7fb5933f5768c00698f72ff4",
+   "title": "《沙丘》宇宙憎恨 AI 武器，我们也该如此",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "published_at": "2026-12-19T11:00:00.000Z",
+   "score": 2
+  },
+  {
    "id": "bf272be3453e568c44cc234c8e04110f13638c39",
    "title": "夸克支持 AI Agent 管理网盘：SVIP 年末 8.5 元/月",
    "source": "IT之家",
@@ -3683,6 +3859,14 @@
    "source_url": "https://openai.com/index/norad-tracks-santa-2026",
    "published_at": "2026-12-14T20:00:00.000Z",
    "score": 2
+  },
+  {
+   "id": "628588c4c4ef8887f7da43a64e6418aa31e1d907",
+   "title": "我们最喜欢的 2026 年 Installer 内容",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published_at": "2026-12-19T13:00:00.000Z",
+   "score": 1
   },
   {
    "id": "b0d75657056f4b8cc215fcf0e6a919e7aebca078",

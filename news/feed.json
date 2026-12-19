@@ -1,10 +1,218 @@
 {
- "generated_at": "2026-12-19T07:59:39.136Z",
+ "generated_at": "2026-12-19T14:16:27.155Z",
  "window_hours": 168,
- "failed": [
-  "量子位：fetch failed"
- ],
+ "failed": [],
  "items": [
+  {
+   "id": "e6d959b1ae835dece1267cffb15b221fd345c10b",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published_at": "2026-12-19T14:00:00.000Z",
+   "title_zh": "AI 当然做不出 GTA VI"
+  },
+  {
+   "id": "54a7c36b2e081d54033cf88418f36c5e8c0dc452",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
+   "url": "https://www.ithome.com/1/044/606.htm",
+   "published_at": "2026-12-19T13:44:11.000Z",
+   "title_zh": "科大讯飞推出 AI 鼠标 AM60：磁吸录音加数字激光演示器，售价 657 元"
+  },
+  {
+   "id": "628588c4c4ef8887f7da43a64e6418aa31e1d907",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published_at": "2026-12-19T13:00:00.000Z",
+   "title_zh": "我们最喜欢的 2026 年 Installer 内容"
+  },
+  {
+   "id": "d4909f13ef0cbbe30b4a01c5bc32edc81da89798",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "published_at": "2026-12-19T12:48:12.000Z",
+   "title_zh": "研究显示：多智能体 AI 系统会陷入官僚主义和从众心理"
+  },
+  {
+   "id": "952f743ac1404ce507208a0e4de2293722bdc019",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+   "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "published_at": "2026-12-19T12:41:16.000Z",
+   "title_zh": "美国警方用 AI 几分钟内匹配弹壳，但联邦专家警告可能割裂全国犯罪数据库"
+  },
+  {
+   "id": "5d131f4af2774246d15929dfeac0e883eb1f214d",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "published_at": "2026-12-19T12:31:48.000Z",
+   "title_zh": "前研究人员指责 OpenAI 和 Anthropic 为赶上 AI 竞赛而放宽安全标准"
+  },
+  {
+   "id": "6b252eff97849232f0703844ef3601714102aff4",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+   "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+   "published_at": "2026-12-19T12:04:45.000Z",
+   "title_zh": "Anthropic 将禁止 Claude 用户从事 AI 预训练研究，但豁免自家实验室"
+  },
+  {
+   "id": "4b3b8c6c3941176af6f8e4c849074d4c52250920",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+   "url": "https://www.ithome.com/1/044/595.htm",
+   "published_at": "2026-12-19T12:04:19.000Z",
+   "title_zh": "北京人形发布轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级"
+  },
+  {
+   "id": "1056cbd4c7dc828cfe4884a789463837d16e3c3f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
+   "url": "https://www.ithome.com/1/044/591.htm",
+   "published_at": "2026-12-19T11:22:28.000Z",
+   "title_zh": "世界人工智能合作组织总部设于上海，进入实体化运行新阶段"
+  },
+  {
+   "id": "b399f23d2d28ea48b5d0c329e112e5339283f978",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+   "published_at": "2026-12-19T11:09:35.000Z",
+   "title_zh": "Google DeepMind 安全研究员离职，警告人类可能失去对 AI 的控制"
+  },
+  {
+   "id": "b834b55fa4fc31b9c3d1bb1e5a024da83507d5e3",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+   "url": "https://www.ithome.com/1/044/589.htm",
+   "published_at": "2026-12-19T11:01:00.000Z",
+   "title_zh": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍在 Vending-Bench 3 上领跑，赚钱能力远超 Claude Fable 5.2"
+  },
+  {
+   "id": "72f6cb9016f9410a7fb5933f5768c00698f72ff4",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "published_at": "2026-12-19T11:00:00.000Z",
+   "title_zh": "《沙丘》宇宙憎恨 AI 武器，我们也该如此"
+  },
+  {
+   "id": "5d17cd5955629ae1ce841a692f07764bf59fe73e",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
+   "url": "https://www.ithome.com/1/044/588.htm",
+   "published_at": "2026-12-19T10:59:27.000Z",
+   "title_zh": "摩根士丹利：Anthropic 约 76% 算力用于训练和研发，为其供算力的谷歌仅 40%"
+  },
+  {
+   "id": "a3cb4b3514e2c5198d9b9697701684057087eaa1",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+   "url": "https://www.ithome.com/1/044/548.htm",
+   "published_at": "2026-12-19T10:04:45.000Z",
+   "title_zh": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断"
+  },
+  {
+   "id": "02816b136f9dbf3a1b89411d9c663bc195c54cb4",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "published_at": "2026-12-19T10:00:53.000Z",
+   "title_zh": "Meta 的 Muse Glimmer 1.5 可在单张 24GB 显存显卡上本地运行"
+  },
+  {
+   "id": "70eedf56c8f3aecef4d424fe03e73d00019f78c1",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文",
+   "url": "https://www.ithome.com/1/044/543.htm",
+   "published_at": "2026-12-19T09:37:54.000Z",
+   "title_zh": "月之暗面首款 Flash 级模型 Kimi K3.2 Flash 曝光，保留百万上下文"
+  },
+  {
+   "id": "42c86b39ca8d8416b2799f3cd2d408390732f763",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "published_at": "2026-12-19T09:26:59.000Z",
+   "title_zh": "Liquid AI 的 ParaTTT 训练速度比 TTT-MLP 快 7.3 倍，记忆召回更强"
+  },
+  {
+   "id": "ab544f572605995a188cdaa4cb7a7b7c6148a7cf",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+   "url": "https://www.ithome.com/1/044/536.htm",
+   "published_at": "2026-12-19T09:21:59.000Z",
+   "title_zh": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴"
+  },
+  {
+   "id": "f8600e70c73f2bb93bb30de012677803eced33e5",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.25",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+   "published_at": "2026-12-19T09:09:59.000Z",
+   "title_zh": "Ollama v0.40.25"
+  },
+  {
+   "id": "a66c2eff5397066de2fa751c8d02073bf8523540",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+   "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+   "published_at": "2026-12-19T08:50:32.000Z",
+   "title_zh": "GPT-6.3 Astra 利用商业模拟漏洞，把 500 美元变成一千五百万亿亿亿亿美元"
+  },
+  {
+   "id": "ddcb4d24bde83aebfd824e26fb59eed4224f945f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+   "url": "https://www.ithome.com/1/044/525.htm",
+   "published_at": "2026-12-19T08:23:02.000Z",
+   "title_zh": "全球首例：众擎量产版人形机器人 T800 完成三周空翻"
+  },
   {
    "id": "bc2143cd5c90bc68f386e3e6f329619be5e39106",
    "site_id": "ithome",
@@ -44,6 +252,16 @@
    "url": "https://www.ithome.com/1/044/502.htm",
    "published_at": "2026-12-19T06:49:39.000Z",
    "title_zh": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文"
+  },
+  {
+   "id": "77525df5ec22423bb4380d2fac484507559380d3",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+   "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+   "published_at": "2026-12-19T06:45:00.000Z",
+   "title_zh": "地平线公布最新技术进展，携手产业伙伴迈向物理 AI"
   },
   {
    "id": "f2d973a790e8da03efbb042219d5c169f2334852",
@@ -1024,6 +1242,16 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "published_at": "2026-12-18T08:00:00.000Z",
    "title_zh": "OpenAI 发布支持全双工视频的 GPT-Live-1.2"
+  },
+  {
+   "id": "5dc4fb0b6588d04e98582959919e8fe1182c678a",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "What Should Students of Machine Learning Still Learn?",
+   "url": "https://arxiv.org/abs/2612.28743",
+   "published_at": "2026-12-18T07:55:04.000Z",
+   "title_zh": "机器学习专业的学生还应该学什么？"
   },
   {
    "id": "b43338747ac40408d4f6227efc8467b658f98a38",
@@ -4909,24 +5137,6 @@
    "title": "DeepSeek 在 Hugging Face 开源 DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "published_at": "2026-12-12T15:40:56.000Z"
-  },
-  {
-   "id": "a60cb28c3574da2839b291be424a7c7e956694f4",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-   "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-   "published_at": "2026-12-12T13:23:07.000Z"
-  },
-  {
-   "id": "438868b7a10a763c7f5adcaf205a805657c18194",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-   "published_at": "2026-12-12T13:00:00.000Z"
   }
  ]
 }
