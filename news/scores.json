@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-20T18:31:35.271Z",
+ "updated_at": "2026-12-20T23:39:44.801Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 764,
+ "count": 794,
  "items": [
+  {
+   "id": "eeec5d9c8556114986e06b3689e7b7a5015e8d7b",
+   "title": "Anthropic 将禁止用 Claude 预训练新的 AI 模型",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "published_at": "2026-12-20T19:30:58.000Z",
+   "score": 8
+  },
   {
    "id": "c42d35410246bad74cda176b2faac3ccdc216c1a",
    "title": "OpenAI 称已解决又一道千禧年大奖数学难题",
@@ -194,6 +202,14 @@
    "source": "The Decoder",
    "source_url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
    "published_at": "2026-12-20T13:58:05.000Z",
+   "score": 7
+  },
+  {
+   "id": "47b58e0c3f21188bc851d16304b728043744a724",
+   "title": "华为盘古重写三大核心算子，昇腾上最高加速 3.5 倍，全部开源",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518186.html",
+   "published_at": "2026-12-20T13:10:09.000Z",
    "score": 7
   },
   {
@@ -709,12 +725,28 @@
    "score": 7
   },
   {
-   "id": "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5",
-   "title": "AI Hulud：针对 AI 智能体的恶意攻击活动正在扩散",
-   "source": "Hacker News",
-   "source_url": "https://www.air.security/blog-posts/ai-hulud",
-   "published_at": "2026-12-13T18:47:49.000Z",
-   "score": 7
+   "id": "bf713c402eccbc26e939671643d2644f55f02a7c",
+   "title": "微软 CEO 纳德拉：前沿 AI 模型应优先、按成本价提供给网络安全防御人员",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/851.htm",
+   "published_at": "2026-12-20T23:21:24.000Z",
+   "score": 6
+  },
+  {
+   "id": "a5d6438ed2366f39b3835faef3eb3e6038a22c8f",
+   "title": "美国参议院一致通过收紧 AI 出口管制的法案",
+   "source": "Semafor",
+   "source_url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
+   "published_at": "2026-12-20T22:28:53.000Z",
+   "score": 6
+  },
+  {
+   "id": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
+   "title": "美国参议院通过新的芯片出口管制法案",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "published_at": "2026-12-20T21:05:06.000Z",
+   "score": 6
   },
   {
    "id": "8a5c28870afea679468e834964660f8c1ea93649",
@@ -805,6 +837,14 @@
    "score": 6
   },
   {
+   "id": "4c58e7cfdac9c8ea68f772a27a9ce945a4862950",
+   "title": "AI 入侵服务器途中跑去玩游戏，GPT、Claude、Qwen 均出错",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518072.html",
+   "published_at": "2026-12-20T12:53:41.000Z",
+   "score": 6
+  },
+  {
    "id": "ae5bcef87523647e18cefee4a74a1df956398ea4",
    "title": "Anthropic 改进检测 AI 模型“偷换”的技术，处理速度提升 30 倍",
    "source": "AI Times",
@@ -882,6 +922,14 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
    "published_at": "2026-12-20T07:52:22.000Z",
+   "score": 6
+  },
+  {
+   "id": "44d8c45066a30e034a8bd0f8787160246df442e9",
+   "title": "论文被引超 10 万次，普林斯顿教授刘壮开源十年顶会写作心得",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518022.html",
+   "published_at": "2026-12-20T07:11:46.000Z",
    "score": 6
   },
   {
@@ -1829,6 +1877,54 @@
    "score": 6
   },
   {
+   "id": "172f1be2a9146598fab59c424689c7a6e6a7d0d9",
+   "title": "OpenAI 的贷款方担忧其偿债能力",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/",
+   "published_at": "2026-12-20T23:13:20.000Z",
+   "score": 5
+  },
+  {
+   "id": "10cb3cbe3372aea4363e7f0288a7f79ad75d4536",
+   "title": "Meta 将把与 AI 智能体 Muse 的对话用于广告，关闭后已共享信息仍可能继续使用",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+   "published_at": "2026-12-20T22:25:27.000Z",
+   "score": 5
+  },
+  {
+   "id": "2c07f9bd9ad3cb1dc75681a3d2a3dd847917dfd9",
+   "title": "OpenAI 推迟 IPO，Anthropic 在抛售中上市，贷款方开始犹豫",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+   "published_at": "2026-12-20T22:06:01.000Z",
+   "score": 5
+  },
+  {
+   "id": "d44c3f8d91b2e438b494e0aecf6063d25302bd34",
+   "title": "AI 药物发现先驱反驳“慢性病将很快消失”的说法：找到治愈方法很难",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
+   "published_at": "2026-12-20T22:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "4c2dbfcacf0b45b9c672865749eb3e38b572bfbd",
+   "title": "英伟达丑闻之际，参议院通过芯片出口管制法案并送交众议院",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published_at": "2026-12-20T20:06:14.000Z",
+   "score": 5
+  },
+  {
+   "id": "a0e914825c36ed113264c473058eabec67a98aed",
+   "title": "我拿到了所有人 Gemini 聊天标题的实时数据流",
+   "source": "Hacker News",
+   "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "published_at": "2026-12-20T19:52:05.000Z",
+   "score": 5
+  },
+  {
    "id": "d87f4863681179b105f0e090381098ac643d3720",
    "title": "AI 科学家接连受检：能做实验，却会漏掉测量误差和风险信号",
    "source": "AI Times",
@@ -1850,14 +1946,6 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
    "published_at": "2026-12-20T17:51:56.000Z",
-   "score": 5
-  },
-  {
-   "id": "4c2dbfcacf0b45b9c672865749eb3e38b572bfbd",
-   "title": "英伟达丑闻之际，参议院通过芯片出口管制法案并送交众议院",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "published_at": "2026-12-20T17:39:54.000Z",
    "score": 5
   },
   {
@@ -1949,6 +2037,14 @@
    "score": 5
   },
   {
+   "id": "da86a67d4c643a83b2e33f0a3521aa7ce558bc4d",
+   "title": "多模态大模型如何重塑科学研究？紫东太初的 AI4S 实践｜MEET2027",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518027.html",
+   "published_at": "2026-12-20T09:23:58.000Z",
+   "score": 5
+  },
+  {
    "id": "f32f5d83670b7f76074c595744e75e422dbd67f3",
    "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
    "source": "IT之家",
@@ -1962,6 +2058,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/044/723.htm",
    "published_at": "2026-12-20T07:06:09.000Z",
+   "score": 5
+  },
+  {
+   "id": "19cf8512cb231d376cdf97eed5e1152f7c8852f0",
+   "title": "Anthropic 对外限速对内放行，下一代 Opus 不许外部用于大模型预训练",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518018.html",
+   "published_at": "2026-12-20T07:02:36.000Z",
    "score": 5
   },
   {
@@ -3213,6 +3317,14 @@
    "score": 5
   },
   {
+   "id": "ae819e39d3f5f3a21ef49f4275285a065b005162",
+   "title": "GPT-6.3 Astra 在视频创作和 3D 建模上表现出色",
+   "source": "Hacker News",
+   "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published_at": "2026-12-15T00:41:50.000Z",
+   "score": 5
+  },
+  {
    "id": "b9456b2e0643cb410d51e0ddc2394d2f9e582380",
    "title": "Gemini Agent",
    "source": "Hacker News",
@@ -3245,20 +3357,28 @@
    "score": 5
   },
   {
-   "id": "ae819e39d3f5f3a21ef49f4275285a065b005162",
-   "title": "GPT-6.3 Astra 在视频创作和 3D 建模上表现出色",
-   "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "published_at": "2026-12-13T22:16:51.000Z",
-   "score": 5
+   "id": "c7eef21e2726bb68b01124af86fb56ab90f6b98a",
+   "title": "如何摆脱“只是加个 AI 工具”：走出 PoC 阶段的企业有哪些共同点",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+   "published_at": "2026-12-20T23:00:00.000Z",
+   "score": 4
   },
   {
-   "id": "d80592ee5eb63a912948c31122530b44273af594",
-   "title": "AI 每 15 天产出的文字量相当于整个公开互联网",
-   "source": "Hacker News",
-   "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "published_at": "2026-12-13T19:06:06.000Z",
-   "score": 5
+   "id": "4447de07f652a08aba50bb93a770b9de390e6830",
+   "title": "日本 AI 会一直被中美左右吗？三位专家谈“主权 AI”的真正含义",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+   "published_at": "2026-12-20T23:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "1f8e993752868a4c03196c0fbaa654c5bd0a5634",
+   "title": "iOS 为何在 AI 编辑过的照片中加入隐形水印",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+   "published_at": "2026-12-20T22:00:00.000Z",
+   "score": 4
   },
   {
    "id": "081f1f8e18dc9034997c2d34c4a8430550def1fb",
@@ -3285,11 +3405,27 @@
    "score": 4
   },
   {
+   "id": "7308d39b642704927f818a9d6c03633213255ca2",
+   "title": "端侧 AI 迎来临界点｜面壁姚远 @MEET2027",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518200.html",
+   "published_at": "2026-12-20T13:21:15.000Z",
+   "score": 4
+  },
+  {
    "id": "8105a706fb58a84d0e6dd041ba72cf2104e02906",
    "title": "华硕董事长施崇棠：物理 AI 是下一波重点，华硕将推出人形机器人",
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/044/824.htm",
    "published_at": "2026-12-20T13:12:51.000Z",
+   "score": 4
+  },
+  {
+   "id": "73c90c7e7fe94aaaa1fe1ea910867a9bd337f393",
+   "title": "OpenAI 早期研究者警告：2027 年 AI 将加速 10 倍，马斯克、李飞飞转发",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518024.html",
+   "published_at": "2026-12-20T12:47:42.000Z",
    "score": 4
   },
   {
@@ -3333,6 +3469,14 @@
    "score": 4
   },
   {
+   "id": "c172c44b4b7736919900344f1d4520e0b0d3a2f6",
+   "title": "赛力斯推出能“过日子”的物理 AI 助手，从 4S 店走进客厅",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518025.html",
+   "published_at": "2026-12-20T09:19:59.000Z",
+   "score": 4
+  },
+  {
    "id": "6f3ba2e8122fc41f4d0f160dab06996d74b0d3fc",
    "title": "比亚迪仰望 U8L 推送 OTA：AI 智能体“迪迪虾”上线，新增哨兵风险分析等功能",
    "source": "IT之家",
@@ -3346,6 +3490,22 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788532",
    "published_at": "2026-12-20T07:56:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "a2b4f7a5334626c5b76bc738c989ee7aa3378582",
+   "title": "AI 时代，档案馆还能保持开放吗？",
+   "source": "Hacker News",
+   "source_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "published_at": "2026-12-20T07:51:46.000Z",
+   "score": 4
+  },
+  {
+   "id": "725d67044b60d3afbbde4bb8742f9c1a80fc7bbd",
+   "title": "优必选 Thinker-RSI：机器人持续学习与自我进化的新范式",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518015.html",
+   "published_at": "2026-12-20T07:04:25.000Z",
    "score": 4
   },
   {
@@ -4613,6 +4773,54 @@
    "score": 4
   },
   {
+   "id": "d00ca6c28f8dbbe256aa3857bb4c7b1b95a5d691",
+   "title": "大力拥抱 AI 却禁止用自家游戏训练 AI，Epic 被玩家质疑双标",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/848.htm",
+   "published_at": "2026-12-20T23:11:05.000Z",
+   "score": 3
+  },
+  {
+   "id": "63590a2648eeddade2200760a9a57eafe7013965",
+   "title": "《沙丘 3》导演维伦纽瓦：电影零 AI 制作，但不反对同行使用",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/846.htm",
+   "published_at": "2026-12-20T23:00:14.000Z",
+   "score": 3
+  },
+  {
+   "id": "e6207fddf789ccd0930b64ceec95794cd84ee7e6",
+   "title": "民调显示多数美国人担心未来一年出现重大 AI 危机",
+   "source": "Semafor",
+   "source_url": "https://www.semafor.com/article/12/20/2026/most-americans-fear-major-ai-crisis-in-the-next-year-poll-shows",
+   "published_at": "2026-12-20T22:34:47.000Z",
+   "score": 3
+  },
+  {
+   "id": "9478946ef9aabeb184156151795f54c582cafeb0",
+   "title": "减少等待与繁琐设置：信息系统部门值得关注的 AI 更新汇总",
+   "source": "ITmedia",
+   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+   "published_at": "2026-12-20T22:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "a7de0e012d46f7b30302360786e311a705ecfa9d",
+   "title": "《沙丘》导演称电影中没有 AI",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "published_at": "2026-12-20T21:48:42.000Z",
+   "score": 3
+  },
+  {
+   "id": "082c8e252e82607c2a70d2ef64dc5ccbe63550e4",
+   "title": "彼得·辛格：防止 AI 末日",
+   "source": "Korea Herald",
+   "source_url": "https://www.koreaherald.com/article/10975184",
+   "published_at": "2026-12-20T20:30:00.000Z",
+   "score": 3
+  },
+  {
    "id": "a0b59f8d6d20dd6c00fcc217f8d2eb593482daa6",
    "title": "Timothée Chalamet 在 SNL 结尾呼吁为 AI 设置护栏",
    "source": "TechCrunch",
@@ -5627,6 +5835,38 @@
    "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 3
+  },
+  {
+   "id": "fe2cd17e8f29f028b24ee8f7ca7c4e609bdfed47",
+   "title": "图解：AI 时代有望吃香的 15 个大学专业",
+   "source": "Korea Herald",
+   "source_url": "https://www.koreaherald.com/article/10975276",
+   "published_at": "2026-12-20T23:00:00.000Z",
+   "score": 2
+  },
+  {
+   "id": "0ea8be050a482fcb3bf7ef5058a26e60f83dcd66",
+   "title": "AI 的紧迫性不应凌驾于财政规则",
+   "source": "Korea Herald",
+   "source_url": "https://www.koreaherald.com/article/10975183",
+   "published_at": "2026-12-20T20:30:00.000Z",
+   "score": 2
+  },
+  {
+   "id": "76932c2e3ea4e931973fed515fd69bcdd5d7a235",
+   "title": "查拉梅在《SNL》的反 AI 演讲获沃伦、舒默等人称赞",
+   "source": "Variety",
+   "source_url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
+   "published_at": "2026-12-20T20:17:19.000Z",
+   "score": 2
+  },
+  {
+   "id": "3a890a3bc44d0783f431ce4991032823eccd2e10",
+   "title": "可在 Apple Watch 上尝试的 3 个 AI 功能",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+   "published_at": "2026-12-20T19:30:00.000Z",
+   "score": 2
   },
   {
    "id": "14dd4ab686ac266af62ad942c49a8094c0fe3b17",

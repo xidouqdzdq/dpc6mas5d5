@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T18:31:35.271Z",
+ "updated_at": "2026-12-20T23:39:44.801Z",
  "min_mentions": 3,
- "count": 28,
+ "count": 29,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 118
+   "mentions_7d": 122
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 87
+   "mentions_7d": 91
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 70
+   "mentions_7d": 71
   },
   {
    "name": "Nvidia",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 23
+   "mentions_7d": 24
   },
   {
    "name": "DeepSeek",
@@ -88,7 +88,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 13
+   "mentions_7d": 14
   },
   {
    "name": "Ollama",
@@ -126,7 +126,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 9
+   "mentions_7d": 11
   },
   {
    "name": "Alibaba",
@@ -139,7 +139,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 8
+   "mentions_7d": 9
   },
   {
    "name": "Horizon Robotics",
@@ -197,6 +197,19 @@
    "mentions_7d": 7
   },
   {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -223,19 +236,6 @@
    "cc": "GB",
    "ticker": null,
    "mentions_7d": 6
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 5
   },
   {
    "name": "Perplexity",
@@ -375,6 +375,21 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Seres",
+   "zh": "赛力斯",
+   "aliases": [
+    "赛力斯",
+    "Seres",
+    "Seres Group",
+    "赛力斯集团",
+    "SERES"
+   ],
+   "domain": "seres.cn",
+   "cc": "CN",
+   "ticker": "601127.SS",
    "mentions_7d": 3
   }
  ]
