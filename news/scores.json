@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-20T10:58:50.617Z",
+ "updated_at": "2026-12-20T12:29:32.830Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 721,
+ "count": 731,
  "items": [
+  {
+   "id": "c42d35410246bad74cda176b2faac3ccdc216c1a",
+   "title": "OpenAI 称已解决又一道千禧年大奖数学难题",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published_at": "2026-12-20T11:59:15.000Z",
+   "score": 8
+  },
   {
    "id": "c08ac82d61a5552ef8fca697d2df9c74d3e433e2",
    "title": "Google 公开可最多节省 50% AI 编程 token 的技术，支持 Claude Code 与 Codex",
@@ -698,6 +706,22 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
    "published_at": "2026-12-20T12:35:59.000Z",
+   "score": 6
+  },
+  {
+   "id": "5b9f3a3d4ff34da037fc285200a06691e5848d75",
+   "title": "报道：OpenAI 遭贷款方收紧融资条件，芯片抵押贷款期限最短缩至三年",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788540",
+   "published_at": "2026-12-20T12:17:55.000Z",
+   "score": 6
+  },
+  {
+   "id": "a5b95e5ef7eb251383b361934eff6b9ad3df999c",
+   "title": "AI 模型 Token 价格量价齐升：闭源模型均价不到一个月上涨 35%，复杂 AI 任务推高付费意愿",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788541",
+   "published_at": "2026-12-20T11:54:59.000Z",
    "score": 6
   },
   {
@@ -1722,6 +1746,22 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
    "published_at": "2026-12-20T17:51:56.000Z",
+   "score": 5
+  },
+  {
+   "id": "c22b18277aa4eb622d5ccaa5e772d810474b3df3",
+   "title": "Grist 报告：美国 130 座 AI 数据中心燃气电厂的排放可能媲美加拿大 2024 年全年排放",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
+   "published_at": "2026-12-20T11:50:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "ffe45c804f4e0bf2df81ce2337ca0633f744520a",
+   "title": "打造 AI 的竞赛正变成管控 AI 的竞赛",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
+   "published_at": "2026-12-20T11:00:00.000Z",
    "score": 5
   },
   {
@@ -3069,6 +3109,30 @@
    "score": 5
   },
   {
+   "id": "c718253c5c43805a3051118f924b8c70d6ee1d6c",
+   "title": "FT 报道：OpenAI 面临贷款方更苛刻的要求",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936",
+   "published_at": "2026-12-20T12:03:22.000Z",
+   "score": 4
+  },
+  {
+   "id": "f108f9c7e53bc321318ef1b8e6929d2d1ae99a12",
+   "title": "OpenAI 被曝面临更严苛融资条件，贷款期限由 5 年缩短至 3 年",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/808.htm",
+   "published_at": "2026-12-20T11:19:40.000Z",
+   "score": 4
+  },
+  {
+   "id": "65b7fe875bc30392dbe835152b4951788108c1bd",
+   "title": "6G 工业场景技术试验在湖北武汉启动，让产线机械臂和机器人摆脱有线连接",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/806.htm",
+   "published_at": "2026-12-20T10:57:00.000Z",
+   "score": 4
+  },
+  {
    "id": "6f3ba2e8122fc41f4d0f160dab06996d74b0d3fc",
    "title": "比亚迪仰望 U8L 推送 OTA：AI 智能体“迪迪虾”上线，新增哨兵风险分析等功能",
    "source": "IT之家",
@@ -4347,6 +4411,22 @@
    "source_url": "https://openai.com/business/customer-stories/mixi-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 4
+  },
+  {
+   "id": "9bba2466ef25d830adc77d8af3dd2984f3d859e9",
+   "title": "Flipper Zero 可用作 Linux 用户的实时 GPU 监视器",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
+   "published_at": "2026-12-20T12:25:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "d12783a6c12fb6553b1ab40685db5d845933e895",
+   "title": "LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本，16 英寸机型不足 1kg",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/812.htm",
+   "published_at": "2026-12-20T11:39:23.000Z",
+   "score": 3
   },
   {
    "id": "3acde42f6d385865e865230567575ff37333edde",

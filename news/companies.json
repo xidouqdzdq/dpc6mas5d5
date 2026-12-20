@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T10:58:50.617Z",
+ "updated_at": "2026-12-20T12:29:32.830Z",
  "min_mentions": 3,
- "count": 26,
+ "count": 27,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 109
+   "mentions_7d": 113
   },
   {
    "name": "Anthropic",
@@ -345,6 +345,22 @@
    "domain": "character.ai",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "LG",
+   "zh": "乐金",
+   "aliases": [
+    "LG",
+    "LG集团",
+    "乐金",
+    "LG Group",
+    "LG Corp",
+    "LG AI Research"
+   ],
+   "domain": "lg.com",
+   "cc": "KR",
+   "ticker": "003550.KS",
    "mentions_7d": 3
   }
  ]
