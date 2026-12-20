@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { htmlToText, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
+import { htmlToText, isZh, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
 import { groupSizes, isAI, parseFeed } from './sources.mjs';
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
@@ -82,4 +82,9 @@ test('takeExpired 把出窗口的文章连正文、分数搬走，按北京日�
   const cache = { scores: { a: 7, b: 5 }, ind: { a: ['game'] }, items: { a: { title: '旧', body: '正文', time: '2026-12-10T17:00:00Z' }, b: { title: '新', body: '正文', time: '2026-12-19T00:00:00Z' } } };
   assert.deepEqual(takeExpired(cache, new Set(['b'])), { '2026-12-11': { a: { title: '旧', body: '正文', time: '2026-12-10T17:00:00Z', score: 7, ind: ['game'] } } });
   assert.deepEqual(Object.keys(cache.items), ['b']);
+});
+
+test('isZh：日文、韩文、德文不算中文，夹英文名的中文算', () => {
+  for (const t of ['Google DeepMind・AI安全性研究責任者のニール・ナンダ氏が退社', '구글, AI 코딩 에이전트 토큰 최대 50% 절감', 'KI-Agenten als Angreifer', '']) assert.equal(isZh(t), false, t);
+  for (const t of ['OpenAI 撤销研究与安全团队合并，五个月后重回首席研究官直属', 'Mistral 发布 Mistral 5 Nano 与 Flash 开源模型预览版', 'datasette-agent-sandbox 0.1a0 发布，为 Datasette Agent 增加沙箱']) assert.equal(isZh(t), true, t);
 });

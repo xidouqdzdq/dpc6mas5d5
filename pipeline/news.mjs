@@ -153,10 +153,19 @@ const companyPrompt = (names) => `下面是最近 AI 新闻里反复出现的公
 
 ${names.join('\n')}`;
 
+// 日、韩、德文原文时写稿模型偶尔不译、直接用原文语言写（12-20 出过 14 篇），写完都要过这一关
+export const isZh = (t) => {
+  const s = String(t || ''), n = (re) => (s.match(re) || []).length;
+  const han = n(/[\u4e00-\u9fff]/g), kana = n(/[\u3041-\u30fa\uac00-\ud7af]/g);
+  return han >= 2 && han >= n(/[a-zà-ÿ][\w.-]*/gi) && kana <= han * 0.1; // 英文按词数比，免得产品名多的中文被误判
+};
+const zhArticle = (v) => isZh(v.summary) && (!v.body || isZh(v.body));
+
 const summaryPrompt = (it, text) => `下面是一篇新闻网页的文字，可能夹杂导航、广告等无关内容。
 原标题：${titleOf(it)}
 来源：${it.site_name || it.source || ''}
 
+不管原文是英文、日文、韩文、德文还是别的语言，title、summary、body 一律用简体中文写。
 输出一个 JSON 对象：{"title":"中文标题","summary":"一句话导读","body":"中文正文"}
 - title：准确简洁的中文标题，不用感叹号和标题党词汇
 - summary：一句话导读，说清谁做了什么、最关键的数字
@@ -201,14 +210,18 @@ async function summarize(it, cache) {
     cache.fail[it.id] = 1;
     return;
   }
-  const out = await ask(summaryPrompt(it, text), WRITE_MODEL);
-  if (out === null) return; // 模型不可用，下次再试
-  const r = parseJson(out);
-  if (!r?.summary) {
+  let r;
+  for (let n = 0; n < 2; n++) {
+    const out = await ask(summaryPrompt(it, text) + (n ? '\n\n上一次没有用中文写。这次 title、summary、body 必须全部是简体中文。' : ''), WRITE_MODEL);
+    if (out === null) return; // 模型不可用，下次再试
+    r = parseJson(out);
+    if (!r?.summary || zhArticle(r)) break;
+  }
+  if (!r?.summary || !zhArticle(r)) {
     cache.fail[it.id] = 1;
     return;
   }
-  cache.items[it.id] = { title: String(r.title || titleOf(it)), summary: String(r.summary), body: String(r.body || ''), source: it.site_name || it.source || '', url: it.url, time: it.published_at };
+  cache.items[it.id] = { title: String(isZh(r.title) ? r.title : titleOf(it)), summary: String(r.summary), body: String(r.body || ''), source: it.site_name || it.source || '', url: it.url, time: it.published_at };
 }
 
 async function main() {
@@ -221,6 +234,7 @@ async function main() {
   cache.co ??= {};
   cache.ind ??= {};
   cache.profiles ??= {};
+  for (const [id, v] of Object.entries(cache.items)) if (!zhArticle(v)) delete cache.items[id]; // 没译成中文的丢掉，48 小时内的会重写
   const feed = await collectNews();
   for (const f of feed.failed) console.warn(`新闻源拉取失败：${f}`);
   // 12-17：上一次的条目在 7 天窗口内继续保留。IT之家这类 RSS 只列最新几十条，不累积的话滚出去就从站上消失了
