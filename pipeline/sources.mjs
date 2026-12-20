@@ -31,7 +31,33 @@ export const SOURCES = [
   ['simonw', 'Simon Willison', 'https://simonwillison.net/atom/everything/', 'rss-ai'],
   // 12-18 用户：别只看 IT之家，多些全球英文源（流水线会译成中文）
   ['decoder', 'The Decoder', 'https://the-decoder.com/feed/', 'rss'],
-  ['marktechpost', 'MarkTechPost', 'https://www.marktechpost.com/feed/', 'rss'],
+  // 12-20 加国际媒体（用户要全球新闻，译成中文重写）：英、欧、日、韩、印、新加坡 + 综合大媒体。只收能正常抓到正文的；拒绝抓取的（卫报、Axios、纽约时报、MarkTechPost 等返回 403）不加
+  ['bbc', 'BBC', 'https://feeds.bbci.co.uk/news/technology/rss.xml', 'rss-ai'],
+  ['tnw', 'The Next Web', 'https://thenextweb.com/feed', 'rss-ai'],
+  ['techeu', 'Tech.eu', 'https://tech.eu/feed/', 'rss-ai'],
+  ['heise', 'heise', 'https://www.heise.de/thema/Kuenstliche-Intelligenz.xml', 'rss-ai'],
+  ['france24', 'France 24', 'https://www.france24.com/en/business-tech/rss', 'rss-ai'],
+  ['dw', 'DW', 'https://rss.dw.com/rdf/rss-en-all', 'rss-ai'],
+  ['itmedia', 'ITmedia', 'https://rss.itmedia.co.jp/rss/2.0/aiplus.xml', 'rss-ai'],
+  ['aitimes-kr', 'AI Times', 'https://www.aitimes.com/rss/allArticle.xml', 'rss-ai'],
+  ['koreaherald', 'Korea Herald', 'https://www.koreaherald.com/rss/newsAll', 'rss-ai'],
+  ['aim', 'Analytics India Magazine', 'https://analyticsindiamag.com/feed/', 'rss-ai'],
+  ['ettech', 'Economic Times', 'https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms', 'rss-ai'],
+  ['cna', 'CNA', 'https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936', 'rss-ai'],
+  ['restofworld', 'Rest of World', 'https://restofworld.org/feed/latest/', 'rss-ai'],
+  ['cnbc', 'CNBC', 'https://www.cnbc.com/id/19854910/device/rss/rss.html', 'rss-ai'],
+  ['fortune', 'Fortune', 'https://fortune.com/feed/', 'rss-ai'],
+  ['semafor', 'Semafor', 'https://www.semafor.com/rss.xml', 'rss-ai'],
+  ['siliconangle', 'SiliconANGLE', 'https://siliconangle.com/category/ai/feed/', 'rss-ai'],
+  ['zdnet', 'ZDNet', 'https://www.zdnet.com/topic/artificial-intelligence/rss.xml', 'rss-ai'],
+  ['engadget', 'Engadget', 'https://www.engadget.com/rss.xml', 'rss-ai'],
+  ['tomshardware', "Tom's Hardware", 'https://www.tomshardware.com/feeds/all', 'rss-ai'],
+  ['404media', '404 Media', 'https://www.404media.co/rss/', 'rss-ai'],
+  ['bleeping', 'BleepingComputer', 'https://www.bleepingcomputer.com/feed/', 'rss-ai'],
+  ['ieee', 'IEEE Spectrum', 'https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss', 'rss-ai'],
+  ['google-research', 'Google Research', 'https://research.google/blog/rss/', 'rss'],
+  ['import-ai', 'Import AI', 'https://jack-clark.net/feed/', 'rss'],
+  ['nature', 'Nature', 'https://www.nature.com/nature.rss', 'rss-ai'],
   // 12-20 加行业媒体（用户要按“我是做哪行的”看新闻）：都是行业站，只留标题和 AI 相关的
   ['gamesindustry', 'GamesIndustry', 'https://www.gamesindustry.biz/feed', 'rss-ai'],
   ['pcgamer', 'PC Gamer', 'https://www.pcgamer.com/rss/', 'rss-ai'],
@@ -72,7 +98,13 @@ const AI_RE = /\b(AI|A\.I\.|LLMs?|GPT[-\w.]*|ChatGPT|OpenAI|Anthropic|Claude|Gem
 
 // 综合科技媒体（IT之家、爱范儿等）的中文标题再加一组关键词
 const AI_ZH_RE = /人工智能|大模型|模型|智能体|算力|机器人|具身|生成式|AIGC|英伟达|豆包|千问|通义|文心|混元|元宝|Kimi|智谱|月之暗面|DeepSeek|深度求索|MiniMax|阶跃|Sora|Midjourney|Copilot|ChatGPT|Gemini|Claude/i;
-export const isAI = (t) => AI_RE.test(t) || AI_ZH_RE.test(t);
+// 德、韩写法；综合媒体里的“自由球员 / 联邦探员 / 房产中介”也叫 agent，先去掉再判断
+const AI_INTL_RE = /\bKI\b|\bKI-|Künstliche Intelligenz|인공지능|생성형|챗봇|人工知能/i;
+const NOT_AGENT_RE = /\b(?:free|federal|ICE|FBI|DEA|CIA|border|patrol|customs|travel|estate|talent|secret service)[\s-]+agen(?:ts?|cy|cies)\b/gi;
+export const isAI = (t) => {
+  const s = t.replace(NOT_AGENT_RE, ' ');
+  return AI_RE.test(s) || AI_ZH_RE.test(s) || AI_INTL_RE.test(s);
+};
 
 // 同一模型的量化、精度、草稿模型变体不单独成条
 const HF_VARIANT_RE = /GGUF|AWQ|GPTQ|MLX|EXL2|[-_](BF16|FP16|FP8|FP4|NVFP4|MXFP\d|INT[48]|W\d+A\d+|\d+bit)\b|^eagle/i;

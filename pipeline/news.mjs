@@ -13,7 +13,7 @@ const UA = 'Mozilla/5.0 (compatible; news-bot/0.1)';
 const MODEL = process.env.ANTHROPIC_MODEL || 'claude-opus-5-5';
 // 12-17 用户：每条新闻都在站内有完整中文正文（点了不跳别人网站），正文用便宜的 Haiku 写；打分仍用 MODEL
 const WRITE_MODEL = process.env.WRITE_MODEL || 'claude-haiku-5-5';
-const DAILY_MAX = 150; // 每天最多写 150 篇，封顶模型费用
+const DAILY_MAX = 250; // 每天最多写 250 篇，封顶模型费用（12-20 加国际媒体，150 → 250）
 const RECENT_MS = 48 * 3600e3;
 const CO_MIN = 3; // 7 天内被 3 条以上新闻提到的公司才建档，免得一次性提到的小公司刷进公司表 // 只处理 48 小时内的新闻，首次运行不回填整周
 
@@ -138,7 +138,7 @@ export const SCORE_PROMPT = `你是中文 AI 资讯站的编辑。下面每行�
 - 7-8：值得一读，如有信息量的技术进展、实用工具、深度分析
 - 4-6：一般
 - 0-3：标题党、广告软文、活动招聘、和 AI 关系不大
-同一事件有多条报道时，只给信息最全的一条高分。要严格：通常只有约 5% 的新闻该得 8 分以上。
+同一事件有多条报道时，只给信息最全的一条高分；信息量相当时给官方原文或国际媒体那条，不给转述的。要严格：通常只有约 5% 的新闻该得 8 分以上。
 同时把标题译成准确简洁的中文（已是中文的照抄，产品名、型号保留原文，不加感叹号和标题党词汇）。
 再列出标题里提到的公司（只要公司，不要产品、人名、媒体；用公司常用英文名，如 Alibaba、ByteDance、Samsung；产品要换成它的公司，如 ChatGPT 写 OpenAI；没有就给空数组）。
 再标出这条新闻主要写给哪些行业的人看，最多 2 个，只能用这些代号：${Object.entries(INDUSTRIES).map(([k, n]) => `${k}=${n}`).join('、')}。要这个行业的人真用得上才标；只是模型发布、公司动态、融资这类通用 AI 新闻给空数组。
@@ -290,7 +290,7 @@ async function main() {
   writeFileSync(`${DIR}/scores.json`, json({ updated_at: feed.generated_at, scale: '0-10，8 分以上值得读', method: 'news/METHOD.md', count: scored.length, items: scored }));
   writeFileSync(
     `${DIR}/METHOD.md`,
-    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、游戏 / 金融 / 教育 / 医疗 / 法律 / 营销等行业媒体、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`archive/<日期>.json\`：满 7 天的文章，按北京日期一天一个文件，长期保留\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
+    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、国际媒体（BBC、CNBC、heise、ITmedia、AI Times 等）、游戏 / 金融 / 教育 / 医疗 / 法律 / 营销等行业媒体、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`archive/<日期>.json\`：满 7 天的文章，按北京日期一天一个文件，长期保留\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
   );
   console.log(`新闻 ${feed.items.length} 条，已打分 ${scored.length} 条，摘要累计 ${Object.keys(cache.items).length} 条${llmDown ? '（模型不可用，本次没打分）' : ''}`);
 }

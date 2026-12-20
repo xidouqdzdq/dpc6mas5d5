@@ -61,8 +61,8 @@ test('mergeFeed 保留窗口内的旧条目、去重、按时间倒序', () => {
 });
 
 test('isAI 认中英文 AI 标题，放过普通科技新闻', () => {
-  for (const t of ['腾讯混元发布新版本', 'OpenAI launches GPT-6', '字节具身机器人亮相', 'Claude Code 更新']) assert.equal(isAI(t), true, t);
-  for (const t of ['LG 预告 OLED 显示器 45GX950C', '小米汽车 12 月交付破 4 万']) assert.equal(isAI(t), false, t);
+  for (const t of ['腾讯混元发布新版本', 'OpenAI launches GPT-6', '字节具身机器人亮相', 'Claude Code 更新', 'Neue KI-Verordnung der EU', '생성형 검색 개편', 'AIの安全性研究責任者が退社']) assert.equal(isAI(t), true, t);
+  for (const t of ['LG 预告 OLED 显示器 45GX950C', '小米汽车 12 月交付破 4 万', 'Heroes sign free agent outfielder', 'Federal agents raid warehouse']) assert.equal(isAI(t), false, t);
 });
 
 test('scoreOf 读第三项公司列表，去重限长', () => {
