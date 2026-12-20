@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:08:01.620Z",
+ "updated_at": "2026-12-20T02:58:27.112Z",
  "min_mentions": 3,
  "count": 22,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 72
+   "mentions_7d": 81
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 57
+   "mentions_7d": 66
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 49
+   "mentions_7d": 52
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 21
+   "mentions_7d": 22
   },
   {
    "name": "Meta",
@@ -166,7 +166,20 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 5
+   "mentions_7d": 6
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
+   "mentions_7d": 6
   },
   {
    "name": "Horizon Robotics",
@@ -180,7 +193,21 @@
    "domain": "horizonrobotics.com",
    "cc": "CN",
    "ticker": "9660.HK",
-   "mentions_7d": 5
+   "mentions_7d": 6
+  },
+  {
+   "name": "Samsung",
+   "zh": "三星",
+   "aliases": [
+    "三星",
+    "三星电子",
+    "Samsung",
+    "Samsung Electronics"
+   ],
+   "domain": "samsung.com",
+   "cc": "KR",
+   "ticker": "005930.KS",
+   "mentions_7d": 4
   },
   {
    "name": "Huawei",
@@ -196,33 +223,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Microsoft",
-   "zh": "微软",
-   "aliases": [
-    "微软",
-    "Microsoft",
-    "MSFT"
-   ],
-   "domain": "microsoft.com",
-   "cc": "US",
-   "ticker": "MSFT",
-   "mentions_7d": 4
-  },
-  {
-   "name": "Samsung",
-   "zh": "三星",
-   "aliases": [
-    "三星",
-    "三星电子",
-    "Samsung",
-    "Samsung Electronics"
-   ],
-   "domain": "samsung.com",
-   "cc": "KR",
-   "ticker": "005930.KS",
-   "mentions_7d": 3
-  },
-  {
    "name": "xAI",
    "zh": "xAI",
    "aliases": [
@@ -234,7 +234,35 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 3
+   "mentions_7d": 4
+  },
+  {
+   "name": "Perplexity",
+   "zh": "Perplexity",
+   "aliases": [
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
+   ],
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Google DeepMind",
+   "zh": "谷歌DeepMind",
+   "aliases": [
+    "谷歌DeepMind",
+    "谷歌 DeepMind",
+    "DeepMind",
+    "Google DeepMind",
+    "Google Deepmind"
+   ],
+   "domain": "deepmind.google",
+   "cc": "GB",
+   "ticker": null,
+   "mentions_7d": 4
   },
   {
    "name": "NVIDIA",
@@ -263,34 +291,6 @@
    "domain": "arm.com",
    "cc": "GB",
    "ticker": "ARM",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Perplexity",
-   "zh": "Perplexity",
-   "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
-   ],
-   "domain": "perplexity.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Google DeepMind",
-   "zh": "谷歌DeepMind",
-   "aliases": [
-    "谷歌DeepMind",
-    "谷歌 DeepMind",
-    "DeepMind",
-    "Google DeepMind",
-    "Google Deepmind"
-   ],
-   "domain": "deepmind.google",
-   "cc": "GB",
-   "ticker": null,
    "mentions_7d": 3
   }
  ]
