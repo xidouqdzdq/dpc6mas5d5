@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { htmlToText, keep, mergeFeed, parseJson, profileOf, scoreOf } from './news.mjs';
+import { htmlToText, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
 import { groupSizes, isAI, parseFeed } from './sources.mjs';
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
@@ -76,4 +76,10 @@ test('profileOf 清洗公司资料，坏字段置空，缺名字整条丢掉', (
   assert.deepEqual(profileOf({ zh: '某', aliases: ['某公司'], domain: 'evil.com/<x>', cc: 'kr', ticker: null }), { zh: '某', aliases: ['某公司'], domain: null, cc: null, ticker: null });
   assert.equal(profileOf(null), null);
   assert.equal(profileOf({ zh: '', aliases: ['a b'] }), null);
+});
+
+test('takeExpired 把出窗口的文章连正文、分数搬走，按北京日期分组', () => {
+  const cache = { scores: { a: 7, b: 5 }, ind: { a: ['game'] }, items: { a: { title: '旧', body: '正文', time: '2026-12-10T17:00:00Z' }, b: { title: '新', body: '正文', time: '2026-12-19T00:00:00Z' } } };
+  assert.deepEqual(takeExpired(cache, new Set(['b'])), { '2026-12-11': { a: { title: '旧', body: '正文', time: '2026-12-10T17:00:00Z', score: 7, ind: ['game'] } } });
+  assert.deepEqual(Object.keys(cache.items), ['b']);
 });

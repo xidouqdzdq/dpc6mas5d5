@@ -21,6 +21,10 @@ jobs:
         with:
           repository: ${{ secrets.SITE_REPO }}
           token: ${{ secrets.SITE_TOKEN }}
+      - uses: actions/checkout@v4 # 文章存档
+        with:
+          path: opendata
+          sparse-checkout: news/archive
       - uses: actions/setup-node@v4
         with:
           node-version: 24

@@ -97,6 +97,17 @@ export function profileOf(v) {
   return { zh, aliases, domain: str(v.domain, /^[a-z0-9-]+(\.[a-z0-9-]+)+$/i)?.toLowerCase() || null, cc: str(v.cc, /^[A-Z]{2}$/), ticker: str(v.ticker, /^[A-Z0-9.]{1,12}$/) };
 }
 
+// 把不在窗口里的文章从 cache 里取出来，按北京日期分组：{ "2026-12-11": { id: {title, summary, body, time, …, score, ind} } }
+export function takeExpired(cache, live) {
+  const out = {};
+  for (const [id, v] of Object.entries(cache.items)) {
+    if (live.has(id)) continue;
+    (out[day(v.time)] ??= {})[id] = { ...v, score: cache.scores[id] ?? null, ind: cache.ind?.[id] ?? null };
+    delete cache.items[id];
+  }
+  return out;
+}
+
 const titleOf = (it) => it.title_zh || it.title || '';
 const day = (t) => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' });
 
@@ -252,11 +263,16 @@ async function main() {
     .filter((it) => (perDay[day(it.published_at)] = (perDay[day(it.published_at)] || 0) + 1) <= DAILY_MAX);
   for (let i = 0; i < hot.length && !llmDown; i += 10) await Promise.all(hot.slice(i, i + 10).map((it) => summarize(it, cache)));
 
-  // 分数只留还在窗口里的（有源拉失败时不清，免得下次全部重打）；导读永久保留，正文出窗口就删（站内页也只出 7 天内的），免得 cache.json 越涨越大
-  if (feed.items.length && !feed.failed.length) {
+  // 出了 7 天窗口的文章连正文、分数搬进 archive/<日期>.json 长期保留（12-20），cache.json 只留窗口里的，免得越涨越大。
+  // 源拉失败也照常清：mergeFeed 会留住窗口里的旧条目，不会误搬
+  if (feed.items.length) {
     const live = new Set(feed.items.map((it) => it.id));
+    mkdirSync(`${DIR}/archive`, { recursive: true });
+    for (const [d, items] of Object.entries(takeExpired(cache, live))) {
+      const f = `${DIR}/archive/${d}.json`;
+      writeFileSync(f, `${JSON.stringify({ ...(existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {}), ...items }, null, 1)}\n`);
+    }
     for (const k of ['scores', 'zh', 'fail', 'co', 'ind']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
-    for (const [id, v] of Object.entries(cache.items)) if (!live.has(id)) delete v.body;
   }
 
   const json = (o) => `${JSON.stringify(o, null, 1)}\n`;
@@ -274,7 +290,7 @@ async function main() {
   writeFileSync(`${DIR}/scores.json`, json({ updated_at: feed.generated_at, scale: '0-10，8 分以上值得读', method: 'news/METHOD.md', count: scored.length, items: scored }));
   writeFileSync(
     `${DIR}/METHOD.md`,
-    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、游戏 / 金融 / 教育 / 医疗 / 法律 / 营销等行业媒体、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
+    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、游戏 / 金融 / 教育 / 医疗 / 法律 / 营销等行业媒体、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`archive/<日期>.json\`：满 7 天的文章，按北京日期一天一个文件，长期保留\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
   );
   console.log(`新闻 ${feed.items.length} 条，已打分 ${scored.length} 条，摘要累计 ${Object.keys(cache.items).length} 条${llmDown ? '（模型不可用，本次没打分）' : ''}`);
 }
