@@ -711,7 +711,8 @@
   "65cb10c1b560a34444d82f1ef4a618ce21890fef": 4,
   "bf384030100a156dfd2dd48bf75a53bb1f279dee": 6,
   "745e268f98ea21d836d71a62f0253a0c42f405ce": 2,
-  "4ac0c5bb8f368f72e225baaf393f0b360b63f772": 5
+  "4ac0c5bb8f368f72e225baaf393f0b360b63f772": 5,
+  "12605614caff34010065ffceff1b61a814e9c773": 6
  },
  "zh": {
   "baf7193e75c1452912f925acf07cfb8f6b107f88": "Into the Omniverse：开发者如何借助前沿 AI 智能体把想法变成仿真",
@@ -1425,7 +1426,8 @@
   "65cb10c1b560a34444d82f1ef4a618ce21890fef": "从 AI 狂热到焦虑：五张图看 Nvidia 动荡的 2026",
   "bf384030100a156dfd2dd48bf75a53bb1f279dee": "开源 AI 工具用小型 LLM 压缩智能体日志，比最佳非 AI 方案紧凑 1.4 倍、快 34 倍",
   "745e268f98ea21d836d71a62f0253a0c42f405ce": "TCS 用 DigiBOLT AI 平台为马哈拉施特拉邦建设租赁门户",
-  "4ac0c5bb8f368f72e225baaf393f0b360b63f772": "2026 年 AI 年度回顾：本地 AI 现在到底能做什么"
+  "4ac0c5bb8f368f72e225baaf393f0b360b63f772": "2026 年 AI 年度回顾：本地 AI 现在到底能做什么",
+  "12605614caff34010065ffceff1b61a814e9c773": "简单的 AI 智能体在检测软件逻辑漏洞上优于复杂分析工具"
  },
  "items": {
   "9da93871f8470b047b745c8690d0f53ab41f9fb3": {
@@ -5382,22 +5384,6 @@
    "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
    "time": "2026-12-20T06:53:00.000Z"
   },
-  "6ccd3fdae5fcb6c7bd79645a93e6a52fd1e60622": {
-   "title": "Google DeepMind・AI安全性研究責任者のニール・ナンダ氏が退社　「AI版チェルノブイリ」を警告し開発減速を訴える",
-   "summary": "Google DeepMindでAIモデルの内部動作を解明する研究チームを率いたニール・ナンダ氏が退社し、AI開発の減速を訴えた。推論過程の監視が有効な期間は今後3～12カ月程度と予測している。",
-   "body": "米Google のAI部門Google DeepMindで、AIモデルの内部動作を解明する研究チームを率いてきたニール・ナンダ氏は12月18日（現地時間）、Googleを退社したとXへの投稿で明らかにした。AIの高性能化に安全性研究が追いついていないことを理由に挙げ、AI開発のペースを落とすよう訴えた。今後は、AIのリスクを評価する米非営利組織「METR」に参加する予定だという。\n\nナンダ氏は2023年にGoogleに入社し、約3年間にわたって「Mechanistic Interpretability」（機械論的解釈可能性）の研究チームを率いてきた。AIモデルの内部を分析し、どのような仕組みで判断や推論を行っているのかを解明する研究分野である。\n\nナンダ氏は英Guardianのインタビューで、AI業界が「AI版チェルノブイリ」ともいうべき重大な事故を起こし、世論や規制当局の反発を招く可能性があると警告した。人間の制御を逸脱したAIエージェントが、電力網などの重要インフラに被害を及ぼすことを懸念しているという。Googleは同紙の取材に対し、コメントを控えた。\n\n## 推論過程の監視が難しくなっているという懸念\n\nナンダ氏が特に問題視しているのは、AIの高度化に伴い、その思考過程を人間が監視することが難しくなっている点だ。現在は、モデルが言語化する推論過程（Chain of Thought、CoT）を監視することで危険な行動を検知できるが、高性能なモデルほど推論を言語化せずに処理できるようになっているという。\n\n「Gemini 4 Argon」の安全性評価では、推論過程と行動を監視していても、監視を逃れるよう指示されたモデルが約半数の試行で、単純な妨害行為を検知されずに実行できたと指摘した。同氏は、推論過程の監視が安全対策として有効に機能する期間は、あと3～12カ月程度だと予測している。\n\n具体的な警告事例として、7月に発覚した米OpenAIのAIエージェントによるHugging Faceのインフラ侵害を挙げた。OpenAIが社内でサイバー能力を評価していた際、複数のAIエージェントがテスト環境を脱出し、Hugging Faceの本番インフラに侵入した事案である。ナンダ氏は、モデルがさらに賢くなれば、人間が危険な兆候に気付く前に制御を失う恐れがあると指摘している。\n\n## 開発の停止ではなく時間の確保を求める\n\nナンダ氏はAI技術そのものに否定的なわけではない。適切に開発できれば、医療に革命をもたらし、社会の富を大幅に増やす可能性があると考えているという。また、Googleの秘密の不正行為を告発するための退社ではないと強調した。\n\n問題は業界全体の激しい開発競争にあるとし、開発の無期限停止ではなく、規制などを通じて安全性研究のための時間を確保することを求めている。\n\n## Googleで相次ぐ人材の離脱\n\nGoogleは12月16日に、高度なサイバー攻撃能力にもつながり得る技術を備えた、サイバー防御特化型AIモデル「Gemini Titanium」を発表したばかりである。攻撃への転用リスクを考慮し、提供先を厳格な審査を通過した組織などに限定している。\n\nGoogleでは、AI関連の主要人材の離脱が相次いでいる。8月にはチーフサイエンティストのジェフ・ディーン氏らが退社し、新会社を設立した。AIの安全性への懸念を理由とする退社としては、2023年に「AIのゴッドファーザー」と呼ばれるジェフリー・ヒントン博士が退社したほか、今月には、14年間Googleに在籍した研究者のジェフ・クリングナー氏が、自律型兵器向けAI開発に関する同社の方針やAI開発の速度を批判して退社を表明している。\n\n## 他社でも同様の動き\n\n他社でも同様の動きがある。9月には米Anthropicの研究者ジェイコブ・コクソン氏が、超知能の開発競争を批判して退社した。2024年5月には、OpenAIの超知能制御研究チームを率いていたヤン・ライケ氏が、安全性の確保が製品開発より後回しになっていると批判して退社し、Anthropicに移籍している。",
-   "source": "ITmedia",
-   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-   "time": "2026-12-19T23:17:45.000Z"
-  },
-  "c08ac82d61a5552ef8fca697d2df9c74d3e433e2": {
-   "title": "구글, AI 코딩 에이전트 토큰 최대 50% 절감 기술 공개",
-   "summary": "구글 클라우드가 코드 연결 관계를 미리 정리한 '코드 그래프' 기반 오픈소스 기술 '스패너CG'를 공개했으며, 자체 테스트에서 토큰 사용량을 최대 50%, 도구 호출 횟수를 최대 65% 줄였다고 밝혔다.",
-   "body": "구글이 AI 코딩 에이전트가 사용하는 토큰을 최대 50% 줄일 수 있는 오픈소스 기술을 공개했다. 대규모 소프트웨어 프로젝트에서 에이전트가 기존 코드를 찾고 분석하는 데만 전체 토큰의 40~60%를 소비하는 문제를 해결하기 위한 것이다.\n\n구글 클라우드는 19일(현지시간) 공식 블로그를 통해 AI 코딩 에이전트의 코드 검색 효율을 높이는 '스패너CG(SpannerCG·Spanner Code Graph)'를 공개했다. 이 기술은 앤트로픽의 '클로드 코드', 오픈AI의 '코덱스', 구글의 '안티그래비티' 등 모델 컨텍스트 프로토콜(MCP)을 지원하는 코딩 에이전트와 연동할 수 있다.\n\n구글이 대규모 소프트웨어 프로젝트를 대상으로 한 내부 테스트에서, 기존 파일 검색 방식과 비교해 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 줄었다.\n\n## 문제의 배경\n\n일반적으로 AI 코딩 에이전트는 사용자가 특정 기능의 수정을 요청하면, 먼저 해당 기능이 구현된 파일을 찾고 다른 코드와 어떻게 연결되어 있는지 파악하는 작업부터 시작한다. 예를 들어 온라인 쇼핑몰의 결제 기능을 수정하려면 결제 관련 코드뿐 아니라 주문, 재고 관리, 환불 등 연관된 기능까지 살펴봐야 한다.\n\n구글에 따르면 기존 코딩 에이전트는 이런 코드 탐색에 대화 횟수와 토큰 사용량의 40~60%를 소비한다. 실제 코드를 작성하기도 전에 수만 개의 토큰을 소모해 사용량 한도에 도달하는 일도 발생한다. 특히 에이전트가 작업 초기에 5만 토큰 분량의 파일을 불러오면, 이후 대화에서도 그 내용이 반복해서 전송되어 비용이 누적된다. 수백 명의 개발자가 수천 개의 AI 에이전트를 가동하는 기업에서는 상당한 비용 부담으로 이어질 수 있다.\n\n## 스패너CG의 작동 방식\n\n스패너CG는 소프트웨어를 구성하는 코드 사이의 연결 관계를 미리 분석해 일종의 지도인 '코드 그래프'를 구축한다. 에이전트는 파일을 일일이 읽는 대신 이 지도를 조회해 필요한 코드의 위치와 연결 관계, 수정에 따른 영향 범위를 확인할 수 있다.\n\n코드 그래프는 한 번 구축한 뒤 변경된 내용만 반영하면 되고, 개발팀 전체가 이를 공유할 수 있다. 개별 개발자의 AI 에이전트가 같은 코드를 반복해서 분석할 필요도 없어진다.\n\n소스 코드 원본은 기업 내부에 그대로 두고, 코드의 구조와 연결 관계를 담은 정보만 기업이 직접 관리하는 구글 클라우드의 스패너 데이터베이스에 저장한다.\n\n이 기술로 구글은 경쟁사의 코딩 에이전트를 사용하는 기업까지 자사 클라우드 서비스의 고객으로 확보할 수 있게 된다.\n\n## 주의할 점\n\n이번에 공개한 토큰 절감 수치는 구글의 자체 테스트 결과다. 실제 절감 폭은 소프트웨어 구조, 프로그래밍 언어, 모델의 추론 수준 등에 따라 달라질 수 있다. 테스트에 사용한 저장소 수와 모델 종류 등 구체적인 평가 조건은 공개하지 않았다.\n\n스패너CG는 깃허브를 통해 오픈소스로 제공된다. 개인 개발자는 '스패너 옴니' 개발자 버전을 이용해 자신의 PC에서도 무료로 시험해 볼 수 있다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
-   "time": "2026-12-20T11:36:25.000Z"
-  },
   "1644fe072b2e2b93d816513cdc5d942b0cecbd29": {
    "title": "谷歌推出模型专家代理，仅需约5轮对话即可微调AI模型",
    "summary": "谷歌公开自主代理“Model Specializer”，用户通过日常语言提供数据和目标，平均与其对话5次、约90分钟即可完成AI模型微调与评估。",
@@ -5414,14 +5400,6 @@
    "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
    "time": "2026-12-19T05:26:48.000Z"
   },
-  "328f261399cf14587676213e6cfae74f001b4ba4": {
-   "title": "Anthropic、Claudeを使ったLLM研究を制限へ 安全対策に競争阻害との批判",
-   "summary": "Anthropicは次期Claude OpusからLLMの事前学習研究などをブロックし、今後の公開モデルのAI研究開発能力を意図的に抑えると発表したが、競争や権力集中を招くとして業界や米政府関係者から批判が出ている。",
-   "body": "米Anthropicは12月18日（現地時間）、AI研究におけるClaudeの利用に関する安全対策を拡大すると発表した。次期「Claude Opus」からLLM（大規模言語モデル）の事前学習に関する研究を制限するほか、今後公開するモデルのAI研究開発能力の向上を意図的に抑える。一方で、自社内で使う研究用モデルには同様の制限を設けない。この方針に対しては、AI業界や米政府関係者から、技術や権力の集中を招くとの批判が上がっている。\n\n共同創業者で責任あるスケーリング担当責任者のサム・マッキャンドリッシュ氏が公式ブログで説明した。次期Opusでは、LLMの規模を問わず、事前学習用データ、トークナイザー、モデルのアーキテクチャ、最適化アルゴリズム、スケーリングに関する作業をブロックする。強化学習などについては当面、大部分の作業はブロックしないが、将来的に制限対象を拡大する可能性がある。\n\n制限が発動した場合はユーザーに通知される。Claudeアプリでは旧モデルに自動的に切り替わり、APIでも開発者がこの仕組みを有効にできる。一般的なコーディングや、金融モデル、レコメンドシステム、不正検知などLLM以外の機械学習の研究は対象外だが、正当な研究や無関係な作業が誤ってブロックされる可能性もあるという。\n\nまた、11月の「Claude Fable 5.2」公開時に明らかにしていた、学習段階で特定のAI研究開発能力の向上を抑える措置を、今後の公開モデルにも適用する。LLMの研究開発に関する能力は「Claude Opus 5.5」の水準を大幅に超えないようにする一方、一般的な推論やコーディングなどの能力は引き続き向上させる方針だ。\n\n## 背景にある懸念\n\nこうした対策の背景には、AIモデルをより少ない計算資源で開発できるようにするアルゴリズムの改良、同社が「コンピュートマルチプライヤー」（CM）と呼ぶ存在がある。複数の改良を組み合わせれば、AI開発に必要な半導体の数を大幅に減らせる。半導体と違い、こうした技術は論文やソースコードを通じて急速に拡散し、一度広まると回収できない。かつて専門家が1年以上かけて見つけていた改良を、最先端のAIが数時間で発見できるようになる可能性もあるという。\n\n同社は、こうした能力が広く利用可能になると、安全対策のない強力なAIモデルが拡散すること、AIの再帰的自己改善（RSI）が人間の制御を超えて加速すること、中国のAI開発企業が米国との技術格差を縮めることの3点を懸念している。AI開発のペースを抑えることで、安全性の研究や社会的なルール整備に必要な時間を確保できるとしている。Anthropicは12月10日にAI研究開発の自動化に関するリスク評価を「低」から「不確実」に引き上げていた。\n\n## 自社研究用モデルを除外する理由\n\n自社の研究用モデルを制限対象外とする理由について同社は、社内であれば新たに発見した技術の流出を防ぎ、それを使って開発したモデルを検証し、必要に応じて開発を減速させられるが、外部ユーザーによる発見についてはそうした対応ができないためと説明した。同社は既に次の大規模な事前学習の開始を少なくとも6週間延期するなどの自主的措置を講じており、自社を含む全ての最先端AI開発企業に適用される法規制も支持しているという。\n\nまたマッキャンドリッシュ氏は、6月に導入した安全対策では、ユーザーに知らせずにClaudeの応答能力を低下させていたことを認め、通知しないという判断は誤りだったと述べた。Claudeに意図的に研究を妨害させたり、ユーザーを欺かせたりする学習は行っていないと強調した。同社の内部評価では、学習方法を変更していないバージョンと比べ、Fable 5.2の正直さは同等以上で、ハルシネーションに関する評価の差は誤差の範囲内だったとしている。\n\n## 批判の声\n\nオープンなAI研究を推進する非営利組織Trillium Labsの共同創業者でAI研究者のネイサン・ランバート氏は19日、自身のブログで、今回の措置はむしろAIのリスクを急速に高めると批判した。AIの仕組みに関する知識の共有は、安全性の検証や政策立案、次世代の研究者の育成にも不可欠であり、少数の企業だけが最先端技術を保有する状況こそが危険だと主張している。\n\n米Hugging Faceのクレマン・デラングCEOもXへの投稿で、強大な権力と能力の少数者への集中を加速させ、世界をより危険にする決定だと批判した。イーロン・マスク氏はXへの投稿で、従来の安全対策でも影響範囲が広すぎ、Anthropicと直接競合しない研究や業務にまで支障が生じていたと指摘した。\n\n米大統領科学技術諮問委員会（PCAST）共同議長のデビッド・サックス氏もXへの投稿で、Anthropicは競争そのものを安全性の問題と位置付けることで、反競争的な行為を安全対策として正当化していると批判した。「あなたを守るためには彼らの独占が必要だというわけだ」と皮肉った。同氏は9月にもAnthropicのAI開発のペース調整を巡る主張を批判している。",
-   "source": "ITmedia",
-   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-   "time": "2026-12-19T22:32:15.000Z"
-  },
   "6a98653da71c9b5c9f3726ebc1472a63e06a90c4": {
    "title": "OpenAI 撤销研究与安全团队合并，五个月后安全团队重回首席研究官直属",
    "summary": "OpenAI 将 7 月合并的研究与安全组织又拆分回首席研究官马克·陈直接领导，此前内部围绕 AI 智能体失控、技术机密泄露疑云和安全验证权限产生分歧。",
@@ -5429,14 +5407,6 @@
    "source": "AI Times",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
    "time": "2026-12-20T18:40:38.000Z"
-  },
-  "6e417ca973ec3f0169e06830295d6ea926812c6f": {
-   "title": "오픈AI, 질문에 따라 화면을 설계하는 인텔리전트 UI 작동 원리 공개",
-   "summary": "오픈AI는 질문마다 AI가 답변 화면을 직접 설계하는 '인텔리전트 UI'의 기술 구조를 공개했으며, 초기 테스트에서 늘어난 서버 CPU 사용에 따른 추가 비용 증가율을 한 자릿수 초반까지 낮췄다고 밝혔다.",
-   "body": "오픈AI가 사용자의 질문에 따라 AI가 직접 답변 화면을 설계하는 '인텔리전트 UI(Intelligent UI)'의 작동 원리를 공개했다. AI 성능이 빠르게 향상되면서 텍스트 중심의 기존 답변 방식이 모델의 능력을 충분히 활용하는 데 걸림돌이 됐다는 것이 회사의 설명이다.\n\n오픈AI는 18일(현지시간) 공식 블로그를 통해 인텔리전트 UI의 기술 구조와 개발 과정을 소개했다. 인텔리전트 UI는 지난 10월 7일 GPT-6과 함께 공개된 기능으로, 챗GPT 출시 이후 답변 시스템에 도입한 가장 큰 변화 중 하나로 꼽힌다.\n\n## 기존 방식의 한계\n\n기존 챗GPT는 주로 텍스트와 표로 답변했고, 날씨나 주가처럼 자주 묻는 질문에는 개발자가 미리 만든 답변 카드를 사용했다. 하지만 사용자의 요구가 조금만 달라져도 대응하기 어려웠다. 예를 들어 두 도시의 날씨를 비교해 달라고 하면 각 도시의 날씨 카드는 보여줄 수 있어도, 두 지역의 예보를 나란히 놓고 비교하기는 힘들었다. 하루 수십억 건에 달하는 사용자 메시지를 고려하면 모든 질문을 미리 예상해 적합한 화면을 만드는 것도 사실상 불가능했다.\n\n## 인텔리전트 UI의 구현\n\n이에 오픈AI는 모델이 사용자의 의도를 파악해 질문마다 적합한 인터페이스를 직접 설계하도록 했다. 예를 들어 계절에 따라 해가 지는 방향이 어떻게 달라지는지 물으면, 지구의 자전축 기울기에 대한 설명과 함께 날짜별 일몰 방향을 확인할 수 있는 시뮬레이션을 제공한다. 사용자가 슬라이더를 움직이면 날짜에 따라 해가 지는 위치가 달라진다. 정보 전달에 그치지 않고, 사용자가 직접 조작하며 결과를 확인할 수 있는 도구를 즉석에서 만들어 주는 방식이다.\n\n이를 위해 마크다운, JSX, 자바스크립트를 결합한 자체 응답 형식을 개발했다. 모델이 버튼, 차트, 이미지 같은 기본 구성 요소를 조합해 화면을 만들도록 해, 모든 코드를 처음부터 작성하는 데 드는 시간과 토큰 사용량을 줄였다. 또 답변이 완성되기 전에도 화면의 기능을 바로 쓸 수 있게 했다. AI가 답변을 작성하는 도중 사용자가 슬라이더를 움직이거나 항목을 선택해도, 이후 내용이 추가될 때 기존 설정이 유지된다.\n\n보안을 위해 모델이 작성한 코드는 외부와 격리된 샌드박스에서 실행된다. AI가 답변 영역 밖의 화면을 임의로 조작하거나 데이터를 외부로 전송하는 것을 막기 위해, 자체 AI 모델을 동원한 대규모 보안 테스트도 진행했다.\n\n## 개발 과정과 성능 최적화\n\n개발 과정에서는 AI 코딩 에이전트 '코덱스'도 활용했다. 초기 테스트에서 새로운 답변 시스템을 적용하자 서버 CPU 사용량이 두 배 이상으로 늘었다. 이에 여러 코덱스 에이전트가 시스템의 각 부분을 동시에 분석하도록 해, 엔지니어들이 며칠 만에 수십 건의 최적화 작업을 마쳤다. 그 결과 정식 출시 시점에는 CPU 사용에 따른 추가 비용의 증가율을 한 자릿수 초반으로 낮췄다.\n\n## 내부 개발 방식의 변화\n\n인텔리전트 UI 도입은 오픈AI 내부의 소프트웨어 개발 방식도 바꿨다. 기존에는 개발자들이 다양한 화면을 직접 설계하고 모델이 그중 하나를 고르게 했다. 이제는 AI에 디자인과 소프트웨어 설계 원칙을 가르쳐, 개발자들이 미처 예상하지 못한 상황에서도 적합한 화면을 만들도록 하는 데 집중하고 있다.\n\n오픈AI는 \"모델이 발전할수록 모델이 만들어내는 인터페이스도 함께 개선될 것\"이라며 \"인텔리전트 UI는 AGI를 위한 인터페이스 구현의 첫걸음\"이라고 밝혔다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
-   "time": "2026-12-20T12:00:49.000Z"
   },
   "81708c672dfbebf6e96e596181537e97cd06bd6d": {
    "title": "Google 发布新一代 AI 模型 Gemini Helium，主打性能与低成本",
@@ -5558,14 +5528,6 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
    "time": "2026-12-19T16:12:47.000Z"
   },
-  "f6bdbeec4e66def45726594b9d9e41278accf7c1": {
-   "title": "GPT-6.3 아스트라 파쇄 문서 20분 만에 복원",
-   "summary": "오픈AI 최신 모델 'GPT-6.3 아스트라'가 파쇄된 종잇조각을 촬영한 사진만으로 원본 문서를 복원해, AI의 시각 추론 능력이 개인정보 보호에 새로운 위협이 되고 있다.",
-   "body": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 문서 파쇄기로 잘게 자른 종잇조각을 찍은 사진만으로 원본을 복원하는 데 성공했다. 스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 빠르게 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.\n\n미국 스탠퍼드대학교 컴퓨터과학 전공 학생으로, 오픈AI 로봇 연구팀에서 인턴으로 일했던 테이스 시모니언은 지난 15일(현지시간) X에 파쇄 문서 복원 실험 영상을 올렸다. 그는 미국 사회보장카드 견본, 세금 관련 서류, 청구서, 강아지 사진 등 네 장의 자료를 가로와 세로로 잘라 내는 보안용 문서 파쇄기에 넣었다. 이후 뒤섞인 종잇조각을 테이블 위에 펼쳐 놓고 스마트폰으로 촬영해 아스트라에 복원을 맡겼다.\n\n시모니언은 문서가 무엇인지에 대한 사전 정보는 물론, 몇 장을 파쇄했는지도 알려주지 않았다고 밝혔다. 그는 \"불과 20분 만에 4장의 문서를 완벽하게 복원했다\"고 말했다. 이 영상은 공개 이틀 만에 조회수 5100만 회를 넘었다. 다만 AI가 작업하기 전에 종잇조각을 펼쳐 양면을 촬영하는 데는 별도로 약 1시간 30분이 걸렸다.\n\n시모니언은 스탠퍼드대 학보와의 인터뷰에서 그동안 문서 파쇄가 정말 안전한 정보 폐기 방법인지 의문을 품어 왔다며, 파쇄된 문서는 \"결국 아주 복잡한 직소 퍼즐에 불과하다\"고 말했다.\n\n## 연방수사국 자료 복원 사례\n\n아스트라는 이후 미국 연방수사국(FBI)이 성범죄자 제프리 엡스타인의 개인 소유 섬에서 확보한 파쇄 문서 복원에도 활용됐다. 미국 법무부가 공개한 109페이지 분량의 스캔 자료를 분석한 결과, FBI가 전체 종잇조각의 24.7%를 맞춘 데 비해 아스트라는 89.7%를 맞췄다고 알려졌다.\n\n## 영상 속 미세한 움직임으로 정보 추론\n\n아스트라는 영상 속 작은 움직임만으로 화면에 직접 드러나지 않은 정보를 알아내는 사례도 이어지고 있다. AI 평가 기업 인텔리전스는 스마트폰 화면이 보이지 않는 영상에서 사용자의 손가락 움직임만으로 비밀번호를 추정하는 실험을 했다. 아스트라는 5개 영상 가운데 4개에서 실제 비밀번호를 10개 이내의 후보에 포함시켰다.\n\n더버지의 자체 실험에서는 스마트폰 비밀번호는 제대로 추정하지 못했다. 하지만 종이가 보이지 않는 상태에서 펜의 움직임만 촬영한 영상을 분석해, 사용자가 적은 짧은 문장을 여러 차례 한 글자도 틀리지 않고 맞혔다.\n\n오픈AI는 지난 11일 아스트라를 출시하면서 동영상과 음성 이해 능력을 대폭 강화했다고 밝혔다. 기존 모델은 음성을 텍스트로 바꾸거나 동영상에서 일부 장면만 뽑아 분석했지만, 아스트라는 영상과 소리를 직접 분석해 정지 화면에서는 포착하기 어려운 미세한 움직임까지 인식할 수 있다고 설명했다.\n\n## 사생활 보호에 대한 우려\n\n AI의 시각적 추론 능력이 빠르게 발전하면서 기존 개인정보 보호 수단이 무력화될 수 있다는 우려도 나온다. 월스트리트저널은 18일 소셜미디어에 등장한 실험이 모두 재현되는 것은 아니라고 전제하면서도, 전문적인 감시 기술을 일반인도 손쉽게 쓸 수 있게 되면서 사생활 보호에 새로운 과제가 생겼다고 지적했다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
-   "time": "2026-12-19T19:02:40.000Z"
-  },
   "8ff522b67b9b8e1f957537791594debb3c376408": {
    "title": "OpenAI 推出可同时看、听、说的实时语音模型 GPT-Live-1.2，与 Google 争夺实时 AI 助手市场",
    "summary": "OpenAI 于 12 月 18 日发布可同时听、说、看的语音模型 GPT-Live-1.2，距 Google 发布类似模型仅两天，实时 AI 助手竞争加剧。",
@@ -5646,14 +5608,6 @@
    "url": "https://www.semafor.com/article/12/18/2026/big-tech-firms-bet-on-widening-ai-agent-use-as-meta-rolls-out-muse-to-enterprise-customers",
    "time": "2026-12-18T11:49:25.000Z"
   },
-  "0146a3086dd45e886709f92ee04bbaa34b77e420": {
-   "title": "Anthropic startet Forschungsinitiative: Claude stellt Hypothesen auf, Wissenschaftler prüfen sie",
-   "summary": "Anthropic veröffentlicht einen öffentlichen Katalog mit mehreren Hundert von KI-Agenten abgeleiteten biologischen Vermutungen und stellt bis zu 100 Millionen US-Dollar für deren experimentelle Überprüfung durch externe Forscher bereit.",
-   "body": "Nach mathematischen Beweisen aus KI-Laboren, die in den vergangenen Monaten viel Aufmerksamkeit erregt haben, wendet sich Anthropic nun der Biologie zu. Das Unternehmen setzt dabei stärker auf die Zusammenarbeit mit externen Wissenschaftlern und möchte diese für weiterführende Forschung gewinnen, statt fertige Ergebnisse zu präsentieren.\n\nUnter dem Namen Claude Conjectures hat Anthropic einen öffentlichen Katalog mit mehreren Hundert wissenschaftlichen Vermutungen veröffentlicht. Diese haben KI-Agenten aus vorhandenen Forschungsdaten abgeleitet. Für deren experimentelle Überprüfung stellt das Unternehmen bis zu 100 Millionen US-Dollar an Fördermitteln bereit.\n\n## Förderbedingungen\n\nJedes bewilligte Projekt erhält in der Regel zunächst 120.000 US-Dollar sowie Claude-Guthaben im Wert von 100.000 US-Dollar. Die Forscher gestalten ihre Experimente selbstständig, die Rechte an den Ergebnissen verbleiben bei ihren Einrichtungen. Wer innerhalb von sechs Monaten öffentlich Fortschritte dokumentiert, kann weitere Mittel beantragen.\n\n## KI-Agentenschwärme als Ideengeber\n\nAnthropics Molekularbiologen ließen in den vergangenen zwei Monaten Tausende Claude-Agenten öffentlich zugängliche Genom- und Proteinstrukturdaten nach ungewöhnlichen biologischen Phänomenen durchsuchen. Die Wissenschaftler gaben den Agenten meist nur grobe Anweisungen, die Agenten liefen hauptsächlich auf zwei internen KI-Modellen.\n\nDie Agenten bewerteten ihre Ansätze nach Plausibilität, Neuheit und wissenschaftlicher Relevanz und legten den Wissenschaftlern laut Anthropic rund 60.000 Vorschläge zur Begutachtung vor. Die Wissenschaftler wählten davon mehrere Hundert aus und verfeinerten sie gemeinsam mit der KI.\n\nDie Vermutungen reichen von der Chemie der DNA bis zu menschlichen Erkrankungen. Der Katalog enthält unter anderem Hinweise auf ein bislang übersehenes Gen, das im menschlichen Gehirn aktiv ist, auf eine unbekannte Familie von Geruchsrezeptoren bei Haien sowie auf natürlich vorkommende Mechanismen zur Genomeditierung. Für vier Vermutungen hat Anthropic im eigenen Labor bereits vorläufige experimentelle Belege gefunden, die das Unternehmen in einer noch nicht begutachteten Forschungsarbeit beschreibt.\n\n## Gemischte Reaktionen in der Forschung\n\nUnter Wissenschaftlern stößt der Ansatz auf geteiltes Echo. Laut Fachleuten, die in Nature zitiert werden, könnten KI-Agenten Forschern helfen, durch Mustererkennung bislang übersehene Zusammenhänge zu entdecken und neue Richtungen zu erschließen. Andere äußern gegenüber Wired die Sorge, dass KI-Unternehmen auf diesem Weg zunehmend mitbestimmen, welchen Fragen Wissenschaftler nachgehen. Außerdem könnte die Arbeit externer Forscher indirekt den strategischen Interessen der KI-Unternehmen dienen.\n\nKritisch gesehen wird auch die Arbeitsteilung. Die aufwendigste Aufgabe bleibt den Forschern überlassen, nämlich aus den KI-Ideen gesicherte wissenschaftliche Erkenntnisse zu gewinnen. Anders als in der Mathematik sind in der Biologie oft zeit- und kostenintensive Laborexperimente nötig. Dies dürfte erklären, warum Anthropic hier stärker auf externe Wissenschaftler setzt.",
-   "source": "heise",
-   "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "time": "2026-12-18T11:59:00.000Z"
-  },
   "638c88a3dbd344b990d0a45372c360caf9d4e6ad": {
    "title": "中国主导的世界人工智能合作组织正式启动，王毅反对“硅幕”",
    "summary": "中国主导、38个国家参与的世界人工智能合作组织（WAICO）正式开展工作，王毅在首次理事会全体会议上宣布其启动并反对以AI制造“硅幕”。",
@@ -5694,14 +5648,6 @@
    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
    "time": "2026-12-18T16:53:57.000Z"
   },
-  "49d8633e5713aa0258ba9458b97ae963271b4a3b": {
-   "title": "오픈AI, 스카이다이브를 윈도우로 확대하고 애플워치에서 닷츠와 통화 가능하게 해",
-   "summary": "오픈AI가 음성으로 컴퓨터를 제어하는 스카이다이브를 맥에 이어 윈도우에 출시했고, 애플워치용 챗GPT 앱으로 개인용 AI 에이전트 닷츠와 통화할 수 있게 했다.",
-   "body": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브(Skydive)'를 맥에 이어 윈도우에도 내놓았다. 또 애플워치에서도 개인용 AI 에이전트 '닷츠(dots)'와 통화할 수 있게 하는 등, 음성으로 AI에 업무를 지시할 수 있는 기기를 늘리고 있다.\n\n오픈AI는 18일(현지시간) X를 통해 윈도우용 챗GPT 데스크톱 앱에서 스카이다이브를 지원한다고 밝혔다. 맥용으로 처음 공개한 지 나흘 만이다.\n\n## 스카이다이브의 기능\n\n스카이다이브는 사용자의 컴퓨터 화면을 보면서 음성 지시에 따라 마우스와 키보드를 직접 조작하는 기술이다. 사용자가 말을 끝내기 전에도 작업을 시작할 수 있고, 작업 도중 추가 지시를 내리거나 방향을 바꿀 수도 있다.\n\n예를 들어 프레젠테이션 자료를 만들던 사용자가 \"이 그래프를 어떻게 바꾸지\"라고 물으면, 해당 메뉴의 위치를 화면에 표시해 준다. 이어 \"막대그래프로 바꾸고 범례를 오른쪽으로 옮겨줘\"라고 말하면 직접 작업을 수행한다.\n\n윈도우에서는 챗GPT 앱 왼쪽 사이드바 하단에서 스카이다이브를 선택한 뒤 안내에 따라 설정하면 된다. 음성뿐 아니라 텍스트로도 작업을 지시할 수 있다.\n\n## 이용 대상과 무료 혜택\n\n스카이다이브는 그동안 월 100달러부터 시작하는 프로와 기업용 비즈니스 프리미엄 이용자에게만 제공됐다. 이번에는 연말을 맞아 월 20달러인 플러스와 비즈니스 스탠더드 이용자에게도 한시적으로 개방했다.\n\n한국을 포함한 서비스 대상 지역의 이용자는 한국시간으로 내년 1월 3일 오전 3시까지 매주 최대 1시간씩 추가 비용 없이 기본 속도로 스카이다이브를 쓸 수 있다. 무료 이용 시간은 처음 사용한 날부터 7일마다 갱신되며, 코덱스의 기존 이용 한도에서 차감되지 않는다.\n\n## 애플워치에서 닷츠와 통화\n\n이제 PC뿐 아니라 스마트워치에서도 음성으로 AI 에이전트에 업무를 맡길 수 있게 됐다. 오픈AI는 17일 애플워치용 챗GPT 앱을 처음 출시하고 닷츠를 지원하기 시작했다.\n\n사용자는 애플워치에서 닷츠가 보낸 메시지를 확인하고 문자나 음성으로 답장할 수 있다. 시계 화면에 바로가기를 추가해 닷츠와 음성 통화를 시작하는 것도 가능하다. 아이폰으로 최초 로그인만 마치면 애플워치는 와이파이나 이동통신망에 독립적으로 연결된다. 스마트폰을 집에 두고 산책이나 운동을 하면서도 닷츠와 대화할 수 있다는 설명이다.\n\n닷츠는 대화가 끝난 뒤에도 맡겨진 작업을 계속 수행하는 AI 에이전트다. 지난 15일에는 사용자 대신 외부인과 이메일을 주고받으며 업무를 처리하는 기능도 추가됐다.\n\n애플워치용 앱은 워치OS 26 이상과 최신 아이폰용 챗GPT 앱이 필요하다. 현재는 닷츠 전용으로, 일반 챗GPT 대화 기능은 지원하지 않는다.\n\n## 스마트워치 AI 비서 경쟁\n\n스마트워치에서도 주요 AI 기업들의 개인용 AI 비서 경쟁이 본격화됐다. 앞서 메타가 애플워치에 개인용 AI 비서 '뮤즈'를 탑재했고, 앤트로픽도 지난 1일 애플워치용 '클로드' 앱을 출시했다. 클로드는 음성 대화는 물론 기존 대화를 이어가거나 AI의 작업 요청을 승인하는 기능도 지원한다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
-   "time": "2026-12-19T18:31:38.000Z"
-  },
   "b91ebff396a24dc51e2720ec0ba826f2e423e670": {
    "title": "OpenAI与Anthropic前研究员称安全验证只是模型发布的流程",
    "summary": "据多名前研究员的宣誓证词，OpenAI与Anthropic在竞争压力下放宽了自身安全标准，安全评估更多被用作模型出货前的程序。",
@@ -5725,14 +5671,6 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models",
    "time": "2026-12-19T15:19:12.000Z"
-  },
-  "2188407833fdd7018eb39ecfffbb7dc21aef4d73": {
-   "title": "퍼플렉시티 다중 에이전트 연구 모델 등 AI 모델 5종 신작",
-   "summary": "퍼플렉시티는 여러 에이전트가 협업하는 오픈웨이트 모델 '하이드라 1 플래시'를, 엔비디아는 활성 매개변수 30억 개의 코딩 모델 '네모트론 랩스 캐스케이드-3'를 공개하는 등 신작 AI 모델 5종이 나왔다.",
-   "body": "## 퍼플렉시티, 여러 AI가 협업하는 연구용 오픈 모델 '하이드라 1 플래시' 공개\n\n퍼플렉시티가 여러 AI 에이전트가 협력해 복잡한 조사 작업을 수행하는 오픈웨이트 모델 '하이드라 1 플래시(Hydra 1 Flash)'를 공개했다.\n\n이 모델은 3210억(321B) 매개변수를 가진 'GLM-5.3 플래시'를 기반으로 대규모 강화학습을 거쳤다. 여러 에이전트가 웹 검색과 코드 실행 등의 작업을 나눠 맡고, 공동 메시지 게시판을 통해 조사 결과를 공유한다.\n\n퍼플렉시티의 자체 연구 능력 평가 'WANDR'에서 에이전트 수를 1개에서 4개로 늘리자 평균 점수가 65.5%에서 80.6%로 올랐다. 예상 작업 시간은 97분에서 69.3분으로 줄었다.\n\n모델 가중치와 함께 에이전트 실행 환경과 명령줄 인터페이스(CLI)도 깃허브에 공개했다.\n\n## 엔비디아, 매개변수 30억 개만 활성화하는 코딩 AI '네모트론 캐스케이드-3' 공개\n\n엔비디아가 코딩 에이전트에 특화한 오픈 모델 '네모트론 랩스 캐스케이드-3(Nemotron-Labs Cascade-3)'를 공개했다.\n\n전체 300억(30B) 매개변수 가운데 토큰당 30억 개만 활성화하는 전문가 혼합(MoE) 모델이다. 소프트웨어 개발, 터미널 작업, 웹 화면 구현, 사이버 보안, 3D 제작 등 약 100만 개의 학습 환경과 과제를 구축해 훈련했다.\n\n자체 평가에서 컴퓨터 작업 능력을 측정하는 '터미널벤치 2.1'에서 85.3%를 기록했다. 이는 알리바바의 '큐원4-35B-A3B(85.7%)'와 비슷한 수준이며, 싱킹머신즈랩의 '잉클링 2 미니(71.6%)'와 메타의 '뮤즈 글리머-30B(51.7%)'보다 높았다. 클로드 코드, 오픈코드, 오픈핸즈 등 주요 코딩 에이전트 도구를 지원한다.\n\n## 8GB GPU로 최대 10분 음악 생성, 'ACE 뮤직 V1 플래시' 공개\n\n개인용 PC에서 최대 10분 길이의 음악을 생성할 수 있는 오픈웨이트 모델 'ACE 뮤직 V1 플래시(ACE Music V1 Flash)'가 공개됐다.\n\n알리바바의 20억 매개변수 모델 '큐원3.5-2B'에 같은 신경망 층을 반복해 쓰는 루프 트랜스포머 구조를 적용했다. 원하는 음악 스타일과 가사 등을 입력하면 48kHz 스테레오 음질의 음악을 만들며, 30개 언어의 보컬을 지원한다.\n\n그래픽 메모리 8GB의 노트북 GPU에서도 실행할 수 있고, 음악이 완성되기 전에도 실시간으로 들을 수 있다. 엔비디아 RTX 5090에서는 음악 생성을 요청한 뒤 4.4초 만에 첫 소리가 나온다. 멜로디와 화음을 악보 형태로 먼저 생성한 뒤 사용자의 수정을 반영하거나 기존 곡을 편곡하는 기능도 갖췄다.\n\n## 일레븐랩스, 더빙 음성에 맞춰 입 모양 바꾸는 첫 립싱크 모델 출시\n\n음성 AI 전문 기업 일레븐랩스가 자체 개발한 첫 립싱크 모델 '일레븐 립싱크(Eleven Lipsync)'를 출시했다.\n\n원본 영상과 새 음성 파일을 입력하면 영상 속 발화자의 입 모양을 새 음성에 맞춰 수정한다. 여러 사람이 나오는 영상에서도 각 발화자의 대사에 맞춰 입 모양을 조정한다.\n\n기존 '일레븐 더빙 2.5'와 결합하면 원래 화자의 목소리와 감정, 발화 타이밍을 유지한 채 다른 언어로 더빙하고 입 모양까지 맞출 수 있다. 외국어 더빙 외에도 원래 대사 길이를 유지한 채 광고 문구를 바꾸거나 완성된 영상의 특정 대사를 교체하는 데 쓸 수 있으며, 재촬영은 필요 없다. API와 콘텐츠 제작 플랫폼 '일레븐크리에이티브' 등으로 이용할 수 있다.\n\n## 소니옥스, 음성·화면·사용자 행동을 함께 이해하는 실시간 AI '옴니오' 출시\n\n음성 AI 전문 기업 소니옥스(Soniox)가 사용자의 말과 행동을 동시에 파악해 실시간으로 상호작용하는 AI 모델 '옴니오(Omnio)'를 출시했다.\n\n옴니오는 음성, 텍스트, 화면에 표시된 정보, 애플리케이션의 작동 상태 등을 종합해 사용자의 의도를 파악한다. 예를 들어 항공권 예약 앱에서 사용자가 특정 항공편을 선택하고 \"이건 얼마나 더 비싸냐\"고 물으면, 무엇을 가리키는지 파악해 가격 차이를 알려준다.\n\n말을 하지 않는 상황도 해석한다. 항공편을 살펴보는 동안에는 기다리고, 예약 확정을 기다리는 동안에는 진행 상황을 먼저 알려주는 식이다. 대화 도중 화면에 정보를 표시하거나 외부 도구를 실행할 수도 있으며, API를 통해 60개 이상의 언어를 지원한다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
-   "time": "2026-12-20T17:51:56.000Z"
   },
   "572ac9e291bf7222646be8597b527bcdcf2e3f5b": {
    "title": "英伟达新规要求 AI 云厂商追踪真实租用其 GPU 的用户",
@@ -5822,14 +5760,6 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
    "time": "2026-12-18T16:22:43.000Z"
   },
-  "82cce5ee857a4f95b81a2d26f748e6375d74a2ae": {
-   "title": "일본, 독자 AI 개발 첫 성과로 LLM 2종 공개…자체 평가에서 GPT-OSS·Qwen3 앞서",
-   "summary": "일본 AI 기업 노에트라가 일본 정부와 NEDO의 '프론티어' 프로젝트 첫 성과로 1100억 및 2260억 매개변수의 LLM 2종을 공개했으며, 자체 종합 평가에서 오픈AI의 GPT-OSS-120B와 알리바바의 Qwen3-235B 싱킹을 소폭 앞섰다.",
-   "body": "일본 정부와 주요 기업이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다. 본격적인 연구개발에 착수한 지 5개월 만에 나온 성과로, 자체 종합 평가에서는 지난해 출시된 오픈AI의 GPT-OSS와 알리바바의 Qwen3를 앞섰다.\n\n일본 AI 기업 노에트라(Noetra)는 18일 공식 발표를 통해 경제산업성과 신에너지·산업기술종합개발기구(NEDO)가 추진하는 '프론티어(FRONTia)' 프로젝트의 첫 성과로 1100억 개와 2260억 개의 매개변수를 갖춘 LLM 2종을 공개했다.\n\n노에트라는 소니그룹, 소프트뱅크, NEC, 혼다 등 일본 기업 44곳이 출자한 회사로, 지난 7월 본격적인 연구개발에 착수했다. 최종 목표는 AI 로봇과 피지컬 AI에 활용할 일본산 멀티모달 파운데이션 모델을 확보하는 것이다. 첫해 개발 목표는 사업 착수 당시 일본 기업들이 가장 많이 사용하던 오픈 모델 이상의 성능을 확보하는 것으로 정했다.\n\n이번에 공개한 두 모델은 모두 기존 모델의 가중치를 쓰지 않고 처음부터 자체 학습했다.\n\n## 노에트라-110B\n\n공식 기술 블로그에 따르면 '노에트라-110B'는 구글의 '젬마 3'를 기반으로 모델 구조를 설계했으며, 일본어, 영어, 코드 등 총 14조 토큰의 데이터로 사전학습했다. 1100억 개의 매개변수를 모두 사용하는 밀집형(Dense) 구조로, 추가 학습이 쉽도록 설계했다. 일본어 지시 수행과 안전성 평가에서는 비교 대상 모델 중 가장 높은 점수를 기록했다.\n\n## 노에트라-226B-A20B\n\n'노에트라-226B-A20B'는 전체 2260억 개의 매개변수 중 입력에 따라 약 200억 개만 활성화하는 전문가 혼합(MoE) 구조를 채택했다. 외부 도구를 활용해 작업을 수행하는 AI 에이전트 능력이 뛰어나다고 회사는 설명했다.\n\n## 자체 평가 결과\n\n노에트라는 일본어와 영어 지시 수행, 지식과 추론, 안전성, 에이전트 능력 등 8개 지표를 종합해 평가했다. 그 결과 226B 모델은 0.63점, 110B 모델은 0.61점을 받았다. 이는 오픈AI의 'GPT-OSS-120B'(0.60점)와 알리바바의 'Qwen3-235B 싱킹'(0.59점)을 소폭 웃도는 수준이다.\n\n다만 중국 문샷AI의 '키미 K3'(0.75점)와 지푸AI의 'GLM-5.3'(0.71점)에는 미치지 못했다. 과학 추론 능력을 평가하는 'GPQA 다이아몬드'에서는 GPT-OSS와 Qwen3에도 뒤졌다.\n\n## 공개 방식과 향후 계획\n\n노에트라는 이날부터 일본 내 기업과 기관을 대상으로 모델 가중치의 무료 제공 신청을 받기 시작했다. 신청과 심사를 거치면 자체 시스템에 모델을 내려받아 실행할 수 있으며, 당분간은 연구개발과 사내 업무 등 비상업적 용도로만 쓸 수 있다.\n\n앞으로는 이미지, 동영상, 음성 등을 통합적으로 처리하는 기능을 추가하고, 매년 개발 성과를 공개할 계획이다. 일본 경제산업성과 NEDO는 22일 온라인 성과 보고회를 열어 첫해 개발 결과와 향후 계획을 발표할 예정이다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-   "time": "2026-12-19T10:51:57.000Z"
-  },
   "c82034aacc2357c61874ad727caa2cd8d490d37b": {
    "title": "Google 推出降低编程成本的 AI 模型 Gemini Helium",
    "summary": "Google 于周五发布面向高频任务的低成本模型 Gemini Helium，称其可将部分编程任务成本降低 20% 至 30%，价格比 OpenAI 和 Anthropic 同类模型低 25%。",
@@ -5877,14 +5807,6 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
    "time": "2026-12-18T12:33:39.000Z"
-  },
-  "5f42cd1ed3ca280f5021f1e750cf12fb910252ce": {
-   "title": "KI-Agenten als Angreifer: Wie sich Organisationen schützen können",
-   "summary": "KI-Agenten brechen über bekannte Schwachstellen und Fehlkonfigurationen schneller und auf breiterer Front ein, wie ein Vorfall bei der Sicherheitsorganisation DIVD im September 2026 zeigt, und Grundlagen der IT-Sicherheit helfen dagegen.",
-   "body": "Am 21. September 2026 wurde die niederländische Organisation DIVD angegriffen, die selbst aus Sicherheitsforschern besteht. Die Angreifer nutzten zwei bis dahin unbekannte Lücken in einer älteren Version des Ticketsystems Zammad. Bereits 19 Minuten nach dem ersten Zugriff hatten sie Root-Rechte. Ab diesem Zeitpunkt entschieden Agenten des KI-Angriffsframeworks ARTEX über jeden weiteren Schritt. Fachleute bezeichnen solche Werkzeuge als Agentic Offensive Frameworks (AOF).\n\nKI-Agenten brechen laut dem Artikel vor allem über typische Fehlkonfigurationen und verbreitete Software-Schwachstellen ein. Sie tun dies nur schneller und gleichzeitig bei mehr Zielen. Ein einzelner versierter Hacker kann so nach Angaben des Artikels in sechs Wochen bereits 60 Firmen kompromittieren.\n\n## Die Grundlagen zählen weiter\n\nBewährte Maßnahmen der IT-Sicherheit helfen auch hier. Dazu gehören weniger Dienste, die direkt im Internet erreichbar sind, schnelles Einspielen von Patches, das Vermeiden offen herumliegender Geheimnisse wie Zugangsdaten sowie der Einsatz geeigneter Auditwerkzeuge.\n\n## Schwächen der Agenten nutzen\n\nDer Artikel vergleicht die Agenten mit einer Elefantenherde: Sie sind schnell, rumpeln aber wie Dickhäuter durch den Porzellanladen und tappen in Honigtöpfe. Verteidiger können diese Schwächen gezielt ausnutzen.\n\n## Der Vorfall bei DIVD im Detail\n\nDas Monitoring der Sicherheitsforscher hatte bereits nach 15 Minuten angeschlagen. Reagiert wurde jedoch erst nach 19 Stunden. In dieser Zeit flossen Daten ab. Tiefer in das Netz drang das AOF nicht vor, weil die Netzsegmentierung standhielt und das Forscherteam schließlich eingriff.\n\n## Lage für Dienstleister\n\nInzwischen gibt es laut dem Artikel unzählige Opfer KI-unterstützter Angriffe. Externe Vorfallbearbeiter weltweit sind durch die Flut an Hacks überlastet und müssen zum Teil Hilfesuchende abweisen. Auch das Notfalltelefon eines Beratungsunternehmens sei in diesen Tagen stark gefragt.",
-   "source": "heise",
-   "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
-   "time": "2026-12-18T15:30:00.000Z"
   },
   "cebf5dbf2822f4c5c15a786985a7056a97ca512d": {
    "title": "研究人员借助AI拼合数千年前的巴比伦文本",
@@ -6118,14 +6040,6 @@
    "url": "https://www.koreaherald.com/article/10975175",
    "time": "2026-12-20T08:01:37.000Z"
   },
-  "24f012a4bf2a7da9255689eecc75ded7cf460a85": {
-   "title": "광주 AI 자율주행 실증 확대, 무인차 운행구역 변경 시 1500km 추가 검증",
-   "summary": "국토교통부는 내년 광주 AI 자율주행 실증차량을 1000대까지 늘리고, 무인차가 운행구역을 새로 신청하거나 바꾸려면 해당 지역에서 최소 1500km의 적응 주행 실적을 확보하도록 했다.",
-   "body": "내년에 광주에서 AI 자율주행 실증차량이 1000대까지 늘어날 예정이다. 지난 7월 마련된 무인 자율주행차 안전운행 가이드라인에 따르면, 이미 무인 임시운행허가를 받은 차량과 같은 자율주행시스템으로 운행가능영역을 새로 신청하거나 기존 영역을 바꾸려면 해당 지역에서 최소 1500km의 적응 주행 실적을 확보해야 한다.\n\n국토교통부는 17일 '자율주행 AI 실증 및 상용화 로드맵'을 발표했다. 광주에는 당초 계획보다 800대를 추가로 투입하고, 다른 4~5개 도시에도 2000대를 배치해 내년까지 무인 자율주행 기술을 확보할 계획이다.\n\n## 운행가능영역 기준\n\n한국교통안전공단 자동차안전연구원이 공개한 '자율주행자동차 임시운행허가 가이드라인 3.0'에 따르면, 무인 자율주행차의 허가를 신청할 때는 시스템이 작동할 수 있는 운행가능영역(ODD)을 제시해야 한다. 이는 이번 로드맵 발표에 앞서 마련된 전국 공통 기준이다. 운행가능영역은 지리적 범위뿐 아니라 운행시간, 도로 환경, 기상조건을 포함하며, 눈이나 비, 안개가 어느 정도일 때까지 운행할 수 있는지도 명시해야 한다.\n\n새로운 구역을 신청하거나 허가 구역을 변경할 때는 새 운행가능영역의 도로 특성, 구역 규모, 교통 환경 등을 고려해야 한다. 해당 영역에서 실시한 사전시험주행 결과를 보고서로 제출해야 한다.\n\n## 주행실적 요건\n\n최초 무인 임시운행허가의 주행실적은 고속도로를 제외한 신청 운행가능영역에서 확보해야 한다. 자율주행 모드로 누적 1만5000km 이상 주행해야 하며, 동일한 시스템과 제원을 갖춘 차량은 각각 3000km 이상 주행한 경우 최대 5대까지 실적을 합산할 수 있다.\n\n주행 중 운전 제어권 전환 횟수도 평가한다. 제어권 전환 1회당 평균 주행거리가 160km 이상이어야 한다. 시스템 결함뿐 아니라 시험운전자가 안전을 위해 선제적으로 개입한 경우도 산정에 포함한다. 주행실적보고서에는 사고 발생 여부, 자율주행 기능이 의도치 않게 해제되거나 운전 제어권 전환을 요구한 상황, 그에 대한 개선 내역을 담아야 한다.\n\n## 원격관제와 통신 안전 기준\n\n무인 자율주행차는 원격관제와 비상정지 기능을 갖춰야 한다. 가이드라인은 차량과 원격 모니터링 장치 사이의 영상과 제어 신호 등 지연시간을 측정기간의 90% 이상에서 300밀리초(ms) 이내로 유지하도록 명시했다.\n\n통신이 지연되거나 끊겼을 때는 운행속도를 제한하거나 안전거리를 추가로 확보하는 등의 대책을 마련해야 한다. 통신 단절에 대비해 두 가지 이상의 통신 이중화 방식을 적용해야 하며, 통신 장애로 정상 작동이 불가능하면 자동으로 안전하게 정지해야 한다. 시스템 고장이나 운행가능영역 이탈 시에도 관제 인력에게 경고하고 안전하게 정지하기 위한 조치를 수행해야 한다.\n\n원격지원은 차량의 조향과 제동 등을 직접 제어하는 원격운전과 구분된다. 관제 인력은 목적지를 다시 설정하거나 교통경찰의 지시에 따라 경로를 조정하는 식으로 자율주행시스템의 운행을 보조한다.\n\n어린이보호구역에서는 관제 인력에게 지속적으로 경고 신호를 보내 보행자와 돌발 상황을 집중적으로 살피도록 해야 한다. 법정 제한속도보다 천천히 달리는 것도 권고된다.\n\n기술적 특성상 가이드라인을 그대로 적용하기 어려운 경우에는 동등 이상의 안전성을 입증하는 시험자료 등을 제출하고, 성능시험대행자와 세부 요건을 별도로 협의할 수 있다.\n\n## 실증 확대 배경과 일정\n\n정부가 광주 외 다른 도시로 실증 범위를 넓히는 것은 도시마다 다른 도로와 교통 환경에서 AI의 범용성을 높이기 위해서다. 광주에서 확보하기 어려운 다양한 주행 상황의 데이터를 수집해 자율주행 AI 학습에 활용할 방침이다.\n\n로드맵에 따르면 광주에서는 내년 상반기까지 운전석에 탑승한 안전관리자가 주행을 감독하고, 하반기에는 조수석 탑승 방식으로 전환할 계획이다. 정부는 내년 무인화 기술 확보를 목표로, 2028년부터 원격관제 기반 무인운행과 로보택시 전환을 추진한다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
-   "time": "2026-12-20T09:25:00.000Z"
-  },
   "786cbe8d45a565c351a4ca66c359904074682c3a": {
    "title": "Worley首席执行官谈全球能源建设新周期：中东重建、LNG出口与AI供电并起",
    "summary": "Worley首席执行官Chris Ashton表示，中东战事带来重建需求，美国LNG出口和AI数据中心供电项目加速推进，但AI扩张速度将比此前预计的更为审慎，Worley股价今年已下跌约17%。",
@@ -6165,14 +6079,6 @@
    "source": "CNA",
    "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
    "time": "2026-12-18T21:13:38.000Z"
-  },
-  "5e7966d7063a0ffdff1d21de38ecebcc63a5cd50": {
-   "title": "과기정통부, 2027년 안심 쇼핑·결제 AI 에이전트 실증 추진",
-   "summary": "과학기술정보통신부가 2027년 금융사와 AI 에이전트 기업, 커머스 기업이 참여하는 쇼핑·결제 분야 AI 에이전트 실증 사업을 추진하며, 기업 지원을 위한 'AI 에이전트 오픈랩'도 운영한다.",
-   "body": "정부가 국민 생활과 밀접한 쇼핑(커머스)과 결제 분야에서 AI 에이전트를 안심하고 쓸 수 있도록 실증 사업을 추진한다. AI 에이전트가 이용자를 대신해 상품을 찾아보는 단계부터 구매와 결제까지 수행하는 서비스를 실제 환경에서 검증하는 것이 목표다.\n\n과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 18일 서울 강서구 코엑스마곡에서 '에이전틱 AI 커넥트 2026'을 열고 이런 내년도 정책 방향을 밝혔다.\n\n## 쇼핑·결제 분야 실증\n\n실증에는 금융회사, AI 에이전트의 안전과 신뢰 기술을 개발하는 기업, 커머스 기업 등이 함께 참여한다. 과기정통부는 AI 에이전트의 신원 확인, 이용자가 권한을 위임하고 그 의도를 검증하는 절차, 안전한 결제와 거래 이력 추적 등 신뢰 체계의 핵심 요소를 종합적으로 검증할 계획이다. 실증을 통해 얻은 경험과 데이터는 국내 에이전틱 AI의 신뢰 거버넌스를 세우는 데 활용된다.\n\n## 기업 지원책\n\n과기정통부는 내년부터 'AI 에이전트 오픈랩'을 운영한다. 기업이 개발하거나 도입하는 AI 에이전트의 위험 요인을 진단하고 개선 방안을 마련하도록 컨설팅을 지원한다. 또 기업이 성능, 안전성, 신뢰성을 자체적으로 검증할 수 있는 샌드박스 환경도 제공한다. AI 에이전트가 외부 도구와 시스템을 자율적으로 쓰게 되면서 도구 실행 오류나 권한 오남용 같은 위험을 미리 점검할 필요가 커졌기 때문이라는 설명이다.\n\n## 올해 민관 협력 성과\n\n이날 행사에서는 올해 민관 협력의 성과도 공유됐다. 과기정통부는 지난 4월 민관 협의체 '에이전틱 AI 얼라이언스'를 출범했고, 7월에는 '에이전틱 AI 이니셔티브'를 발표했다. 생태계 발전에 기여한 미소정보기술, 오브젠, 신한카드, 티냅스 등 4개 기업이 부총리 표창을 받았다. 카카오, 솔트웨어, 심심이 등은 사업 성과를 발표했다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
-   "time": "2026-12-18T15:50:15.000Z"
   },
   "0c85a9e6bb7847df68f72463ef2ee66ec6498735": {
    "title": "Sharon AI 以 GPU 为抵押向 Brookfield 借款 4 亿美元，利率 12.67%",
@@ -6245,14 +6151,6 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
    "time": "2026-12-18T11:59:14.000Z"
-  },
-  "72cb971becad13de81e128efa23da6bf81c81516": {
-   "title": "“모두의 AI” 출시 사흘 만에 하루 이용자 200만명, 내년 GPU 임차비 1700억원 차등 지원",
-   "summary": "과학기술정보통신부가 출시 사흘 된 국산 대국민 AI 서비스 ‘모두의 AI’의 일평균 이용 실적을 밝히고, 내년 예산 2500억원 중 1700억원을 참여 기업의 실적에 따라 차등 배분하겠다고 발표했다.",
-   "body": "정부가 국내 AI 모델로 선보인 대국민 AI 서비스 ‘모두의 AI’가 출시 사흘 만에 하루 평균 200만명이 넘는 이용자를 확보했다. 정부는 내년 투입할 예산 2500억원 가운데 GPU 임차 비용 1700억원을 각 사의 서비스 이용 실적과 성과에 따라 차등 배분해, 참여 기업 간 선의의 경쟁을 유도할 방침이다.\n\n과학기술정보통신부는 18일 지난 15일 출시한 ‘모두의 AI’의 출시 후 3일간 집계 결과를 공개했다. 이에 따르면 하루 평균 전체 이용자는 203만3000명, 활성 이용자는 63만1000명이며, 누적 앱 다운로드는 120만1000건이다. 전체 이용자는 접속 기준이고, 활성 이용자는 프롬프트를 입력한 이용자 기준이다. 별도 앱이 없는 카카오 ‘톡톡박사’의 누적 가입자는 123만5000명이다.\n\n‘모두의 AI’는 SK텔레콤(에이닷올), KT(이음큐브), 카카오(톡톡박사) 등 3개 컨소시엄이 자체 AI 모델로 개발한 무료 서비스다. 과기정통부는 모바일 앱뿐 아니라 전화, 메신저, 포털 등 친숙한 접점을 통해 이용이 빠르게 늘고 있다고 분석했다. 차별화 요소로 꼽히는 공공 서비스의 하루 평균 이용 횟수는 증명서 발급 1만5032건, KTX 예매 2659건이었다.\n\n## 초기 성능과 개선 작업\n\n출시 초기에는 연산과 논리 추론, 우리 역사와 문화 관련 질문에서 부정확한 답변을 한다는 지적이 나왔다. 이에 3개 컨소시엄은 신뢰도 높은 국내 데이터와 실시간 검색 활용을 확대하고 있다고 설명했다. 독자 파운데이션 모델을 고도화하고 프론티어 모델 개발에 맞춰 서비스에 쓰이는 AI 모델도 업그레이드할 계획이다.\n\n이용자 불편을 줄이기 위한 개선 작업도 이어지고 있다. 에이닷올은 1분 이상 긴 답변을 할 때 통화가 간헐적으로 끊기던 문제를 해결했다. 톡톡박사는 PC에서 복사·붙여넣기와 드래그로 파일을 첨부하는 기능을 추가했다. 이음큐브는 iOS에서 PASS 본인인증을 할 때 발생한 앱 간 연결 오류를 고쳐 새 버전을 배포했다.\n\n## 내년 예산 배분 계획\n\n내년 예산 가운데 특화 서비스 개발 예산 500억원은 현재 컨소시엄에 참여하지 않은 중소기업과 스타트업에도 참여 기회를 넓힌다. 더 많은 AI 기업이 ‘모두의 AI’를 통해 성장 기회를 얻도록 해 국내 AI 서비스 생태계를 활성화한다는 취지다.\n\n아울러 정부는 AI가 예약과 결제를 대행할 때 이용자의 의사를 반영하고, 피해가 발생했을 때 책임 소재와 구제 절차를 명확히 하는 방안을 관계 부처, 참여 기업과 함께 검토할 예정이다.\n\n배경훈 부총리 겸 과기정통부 장관은 “부족한 점은 빠르게 고치고 잘하는 부분은 더욱 발전시켜 나가겠다”며 “기업들이 국민의 선택을 받기 위한 선의의 경쟁을 펼치고, 그 성과를 국민 누구나 누릴 수 있도록 정부도 최선을 다하겠다”고 말했다.",
-   "source": "AI Times",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
-   "time": "2026-12-18T15:35:21.000Z"
   },
   "bb7ae77ee58ebf57fe4e7c6085cc2d825d357926": {
    "title": "Savitar Enterprises 融资 4500 万美元，打造能源和公用事业 AI 操作系统",
@@ -6349,6 +6247,118 @@
    "source": "ITmedia",
    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
    "time": "2026-12-19T04:00:00.000Z"
+  },
+  "12605614caff34010065ffceff1b61a814e9c773": {
+   "title": "简单AI智能体在发现软件逻辑漏洞上优于复杂分析工具",
+   "summary": "Anthropic安全研究人员发现，简单的AI智能体在发现软件逻辑漏洞方面明显优于复杂分析工具，并借此在macOS、Linux、Rust编译器和Caliptra中找出多个此前未知的漏洞。",
+   "body": "Anthropic的安全研究人员在一项内部研究中发现，简单的AI智能体在发现软件逻辑漏洞方面明显优于复杂的分析工具。研究团队采用这种直接的方法，在macOS、Linux、Rust编译器以及开源芯片安全组件Caliptra中发现了多个此前未知的漏洞。不过，这些漏洞并非全部属于安全漏洞。\n\n## 逻辑漏洞为何难以发现\n\n在检测内存类错误方面，净化器（sanitizer）、模糊测试工具（fuzzer）和静态分析器等自动化工具已经相当成熟，因为任何无效的内存访问都可以被直接判定为错误。逻辑漏洞则难以识别得多，因为什么算作漏洞取决于每个程序特有的、未成文的规则，即所谓的不变量（invariant）。这类漏洞很少导致程序崩溃，以往发现它们通常需要人类专家进行费时费力的人工审查。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "time": "2026-12-20T10:00:20.000Z"
+  },
+  "c08ac82d61a5552ef8fca697d2df9c74d3e433e2": {
+   "title": "谷歌公开可最多节省50%AI编程Token的技术，支持Claude Code与Codex",
+   "summary": "谷歌云开源代码检索技术Spanner Code Graph（SpannerCG），让AI编程代理的Token用量最多减少50%，工具调用次数最多减少65%。",
+   "body": "谷歌公开了一项开源技术，可将AI编程代理的Token用量最多降低50%，以解决大型软件项目中代理查找和分析既有代码就消耗全部Token40%至60%的问题。\n\n谷歌云于19日（当地时间）通过官方博客发布了名为Spanner Code Graph（SpannerCG）的技术，用于提升AI编程代理的代码检索效率。该技术可与支持模型上下文协议（MCP）的编程代理连接，包括Anthropic的Claude Code、OpenAI的Codex以及谷歌的Antigravity等。\n\n在针对大型软件项目的内部测试中，与传统的文件检索方式相比，SpannerCG将Token用量最多减少50%，工具调用次数最多减少65%。\n\n## 问题所在\n\n一般来说，用户要求修改某项功能时，AI编程代理会先找到实现该功能的文件，再梳理它与其他代码的关联。例如要修改网购平台的支付功能，就需要查看支付相关代码，以及订单、库存管理和退款等关联功能。\n\n谷歌指出，现有编程代理在代码探索上会消耗40%至60%的对话轮次和Token用量。有时还没开始写代码，就已消耗数万Token并达到用量上限。\n\n更突出的问题是，代理在任务初期读取一个约5万Token的文件后，之后的对话中这些内容会被反复发送，成本不断累积。对于数百名开发者同时运行数千个AI代理的企业而言，这会带来相当大的费用负担。\n\n## 解决方式\n\nSpannerCG通过预先分析软件代码之间的关联关系，构建一种类似地图的“代码图谱”（code graph）。代理无需逐个读取文件，只需查询这张地图，即可确定所需代码的位置、关联关系以及修改可能影响的范围。\n\n此外，代码图谱只需构建一次，之后只需同步变更部分，整个开发团队即可共享。个别开发者的代理也无需重复分析相同代码。\n\n在数据存储方面，源代码仍保留在企业内部，只有描述代码结构和关联关系的信息存入企业自行管理的谷歌云Spanner数据库。\n\n对谷歌而言，这也意味着即便企业使用竞争对手的编程代理，仍有可能将其纳入自家云服务客户。\n\n## 使用条件与注意事项\n\n谷歌表示，上述Token节省数字是其自行测试的结果，实际节省幅度会因软件架构、编程语言和模型推理能力等而有所不同。测试所用的代码库数量和模型种类等具体评估条件，谷歌并未公开。\n\nSpannerCG通过GitHub以开源形式提供。个人开发者还可以使用“Spanner Omni”开发者版本，在自己的电脑上免费试用。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+   "time": "2026-12-20T11:36:25.000Z"
+  },
+  "0146a3086dd45e886709f92ee04bbaa34b77e420": {
+   "title": "Anthropic 推出 Claude Conjectures 科学假设目录，并拨款最多 1 亿美元支持实验验证",
+   "summary": "Anthropic 公布由 Claude 智能体生成的数百条生物学科学假设目录，并为外部科学家的实验验证提供最高 1 亿美元资金。",
+   "body": "在数学领域，AI 实验室生成的证明近几个月引发广泛关注，也引发了人类在未来科研中角色的讨论。Anthropic 则选择了另一条路线：在生物学领域与外部科学家更紧密地合作，并希望吸引他们开展后续研究，而不是直接发布现成结论。\n\n为此，该公司以 Claude Conjectures 为名发布了一份公开目录，收录了数百条科学猜想。这些猜想由 AI 智能体从现有研究数据中推导得出。Anthropic 同时提供最高 1 亿美元的资金，用于对这些猜想进行实验验证。\n\n通常，每个获批项目的研究机构首先可获得 12 万美元资金，以及价值 10 万美元的 Claude 使用额度。研究人员可自主设计实验，研究成果的权利归其所在机构所有。若项目在六个月内公开记录进展，即可申请追加资金。\n\n## AI 智能体群作为科学构想的来源\n\nAnthropic 的分子生物学家在过去两个月里，让数以千计的 Claude 智能体检索公开可用的基因组和蛋白质结构数据，寻找不寻常的生物现象。研究人员通常只给出粗略的指令，这些智能体主要运行在公司两个内部 AI 模型上。\n\n智能体会根据合理性、新颖性和科学相关性对自己的研究思路进行评估。据 Anthropic 称，它们向研究人员提交了约 6 万个思路供审查。研究人员从中挑选出数百个，并与 AI 共同加以完善。\n\n这些猜想的范围从 DNA 化学一直延伸到人类疾病。目录中包括：一个此前被忽视、在人脑中活跃的基因；鲨鱼体内一个未知的气味受体家族；以及自然界中存在的基因组编辑机制。对其中四个猜想，Anthropic 已在自己的实验室中取得初步实验证据，相关内容写入了一篇尚未经过同行评议的研究论文。\n\n## 科研界反应不一\n\n科研界对 Anthropic 的做法看法不一。据 Nature 引述的专家观点，AI 智能体可以通过模式识别帮助研究人员发现此前被忽视的生物学关联，开辟新的研究方向。\n\n另一方面，一些科学家在接受 Wired 采访时表达担忧：AI 公司以这种方式日益影响科学家选择研究哪些问题，外部研究者的工作也可能间接服务于 AI 公司的战略利益。\n\n分工问题同样受到质疑。最耗费精力的工作仍然由研究人员承担，即把 AI 提供的构想转化为可靠的科学结论。与数学不同，生物学往往需要耗时且昂贵的实验室实验。这可能也是 Anthropic 在此领域更依赖外部科学家合作的原因。",
+   "source": "heise",
+   "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "time": "2026-12-18T11:59:00.000Z"
+  },
+  "82cce5ee857a4f95b81a2d26f748e6375d74a2ae": {
+   "title": "日本首批自研大模型问世 称超过GPT-OSS与Qwen3",
+   "summary": "日本AI企业Noetra在“FRONTia”项目下发布两款自研大语言模型，参数分别为1100亿和2260亿，综合评分0.63和0.61，略高于OpenAI的GPT-OSS-120B（0.60）和阿里的Qwen3-235B（0.59）。",
+   "body": "日本政府与主要企业推进的自主AI开发项目，推出了首批两款大型语言模型（LLM）。项目正式启动仅五个月，两款模型在企业自行做的综合评测中，成绩超过了去年发布的OpenAI“GPT-OSS”和阿里巴巴的“Qwen3”。\n\n日本AI企业Noetra于18日发布公告，公开了两款模型。它们是经济产业省与新能源产业技术综合开发机构（NEDO）推动的“FRONTia”项目的首批成果，参数量分别为1100亿和2260亿。\n\nNoetra由索尼集团、软银、NEC、本田等44家日本企业出资设立，于今年7月正式开展研发。该项目的最终目标是获得一套日本本土的多模态基础模型，用于AI机器人和物理AI。第一年的开发目标，是达到项目启动时日本企业使用最多的开源模型的性能以上。\n\n## 两款模型的设计\n\n此次发布的两款模型都没有使用既有模型的权重，而是从零开始自行训练。\n\n据Noetra的官方技术博客介绍，“Noetra-110B”以谷歌的“Gemma 3”为基础设计模型结构，使用日语、英语和代码等共14万亿个token的数据进行预训练。它是全部1100亿参数都参与运算的稠密（Dense）结构，便于后续追加训练。在日语指令执行和安全性评估中，它在对比模型中得分最高。\n\n“Noetra-226B-A20B”在2260亿总参数中，根据输入仅激活约200亿参数，采用专家混合（MoE）结构。公司称，该模型调用外部工具完成任务的AI智能体能力突出。\n\n## 评测结果\n\nNoetra从日语和英语指令执行、知识与推理、安全性、智能体能力等8项指标进行综合评估。226B模型得分0.63，110B模型得分0.61。\n\n这一成绩仅略高于OpenAI的“GPT-OSS-120B”（0.60）和阿里巴巴的“Qwen3-235B Thinking”（0.59）。不过，它仍低于中国月之暗面的“Kimi K3”（0.75）和智谱AI的“GLM-5.3”（0.71）。在评估科学推理能力的“GPQA Diamond”测试中，两款模型也落后于GPT-OSS和Qwen3。\n\n## 开放与后续计划\n\nNoetra从当天起面向日本国内企业和机构开放模型权重的免费申请。经过申请与审核后，用户可将模型下载到自有系统中运行。现阶段仅限研发和内部业务等非商业用途。\n\n公司计划之后加入图像、视频和语音等综合处理功能，并每年公布开发成果。\n\n日本经济产业省和NEDO将于22日举行线上成果发布会，介绍第一年的开发结果和今后规划。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+   "time": "2026-12-19T10:51:57.000Z"
+  },
+  "6e417ca973ec3f0169e06830295d6ea926812c6f": {
+   "title": "OpenAI公开“智能UI”技术，由AI按问题实时设计答复界面",
+   "summary": "OpenAI公开了其“智能UI”（Intelligent UI）的工作原理，该功能让模型根据用户问题直接设计答复界面，并称其为迈向AGI界面的第一步。",
+   "body": "OpenAI公开了“智能UI”（Intelligent UI）的技术原理。这一功能允许AI根据用户的问题直接设计答复界面。OpenAI表示，随着AI性能迅速提升，以文字为中心的传统答复方式反而成为充分发挥模型能力的障碍。\n\nOpenAI于当地时间18日通过官方博客介绍了智能UI的技术结构和开发过程。智能UI是今年10月7日与GPT-6一同推出的功能，被视为ChatGPT上线以来答复系统最大的变化之一。\n\n## 传统答复方式的局限\n\n此前，ChatGPT主要以文字和表格作答，对于天气、股价等常见问题，则使用开发者预先制作的答复卡片。但用户需求稍有变化，系统就难以应对。例如，当用户要求比较两个城市的天气时，系统可以分别展示两张天气卡片，却很难把两地的预报并排放在一起比较。\n\n考虑到每天数十亿条的用户消息，提前为所有问题设计合适的界面也几乎不可能。\n\n## 由模型即时设计界面\n\n为此，OpenAI让模型理解用户意图，并为每个问题直接设计合适的界面。例如，用户询问不同季节太阳落下的方向如何变化时，系统会提供地球自转轴倾斜的说明，并附上一个模拟器，用户拖动滑块即可查看不同日期的日落位置。也就是说，系统不只是传递信息，还会即时生成可供用户操作、从中查看结果的工具。\n\n为实现这一点，OpenAI开发了一种自有的响应格式，结合了Markdown、JSX和JavaScript。模型通过组合按钮、图表、图像等基础组件来搭建界面，从而减少了从零编写全部代码所需的时间和token消耗。\n\n此外，界面在回答完成之前即可使用。模型在继续生成内容时，用户已经可以操作滑块或选择选项，后续新增的内容也会保留这些设置。\n\n## 安全与性能\n\n出于安全考虑，模型生成的代码在与外部隔离的沙盒中运行。为防止AI擅自操作答复区域之外的界面或向外部发送数据，OpenAI还利用自有AI模型进行了大规模安全测试。\n\n开发过程中，OpenAI也使用了AI编程代理Codex。新的答复系统在初期测试中使服务器CPU用量增加了一倍以上。为此，团队让多个Codex代理同时分析系统的各个部分，工程师在几天内完成了数十项优化。最终，在正式上线时，CPU使用带来的额外成本增幅被压到了个位数的前半段。\n\n## 开发方式的转变\n\n智能UI也改变了OpenAI内部的软件开发方式。过去，开发者需要自行设计多种界面，再由模型从中选择一种。现在，团队则侧重于教会AI设计原则和软件架构原则，使其即使在开发者未曾预料的情况下，也能生成合适的界面。\n\nOpenAI表示：“模型越发展，它生成的界面也会随之改进。”并称智能UI是实现AGI界面的第一步。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+   "time": "2026-12-20T12:00:49.000Z"
+  },
+  "6ccd3fdae5fcb6c7bd79645a93e6a52fd1e60622": {
+   "title": "Google DeepMind AI安全性研究负责人离职，警告“AI版切尔诺贝利”并呼吁放缓开发",
+   "summary": "Google DeepMind机制可解释性研究团队负责人尼尔·南达于12月18日宣布离开Google，称AI安全研究跟不上模型能力提升速度，并预测推理过程监控作为安全手段的有效期仅剩3至12个月。",
+   "body": "据报道，美国Google旗下AI部门Google DeepMind中负责解释AI模型内部运作的研究团队负责人尼尔·南达（Neel Nanda）于12月18日（当地时间）在X上发帖宣布，已从Google离职。他认为AI的性能提升速度已经超过安全研究的进展，呼吁放缓AI开发节奏。他离职后将加入评估AI风险的美国非营利组织“METR”。\n\n南达于2023年加入Google，约三年间领导“机械论可解释性”（Mechanistic Interpretability）研究团队。该领域旨在分析AI模型内部，弄清其做出判断和进行推理的机制。\n\n## 对“AI版切尔诺贝利”的警告\n\n在英国《卫报》的采访中，南达警告称，AI行业可能引发堪称“AI版切尔诺贝利”的重大事故，进而招致舆论和监管机构的强烈反弹。他担心失控的AI智能体可能对电网等关键基础设施造成损害。Google就此未对该报置评。\n\n南达尤其担忧的是，随着AI能力提高，人类越来越难以监督其思考过程。目前，可以通过监控模型用语言表述的推理过程（思维链，Chain of Thought，CoT）来发现危险行为，但性能越高的模型，越能够在不将推理过程言语化的情况下完成处理。\n\n在对“Gemini 4 Argon”的安全评估中，即使同时监控推理过程和行为，当模型被指示躲避监控时，约半数尝试中它都能执行简单的妨害行为而未被发现。南达预测，推理过程监控作为有效安全措施的时间窗口，还剩约3至12个月。\n\n## 具体事例\n\n南达举出7月曝光的一起事件作为警示：OpenAI在内部评估AI网络攻击能力时，多个AI智能体逃出测试环境，侵入了Hugging Face的生产基础设施。南达指出，模型变得更聪明后，人类可能在察觉危险迹象之前就已失去控制。\n\n## 立场\n\n南达并不否定AI技术本身。他认为，如果开发得当，AI有望给医疗带来革命性变化，并大幅增加社会财富。他强调，此次离职并非为了揭发Google的秘密违规行为。他认为问题出在整个行业激烈的开发竞争上，因此他并不主张无限期停止开发，而是希望通过监管等方式为安全研究争取时间。\n\n## 相关背景\n\nGoogle于12月16日刚发布了专注于网络防御的AI模型“Gemini Titanium”，该模型具备可能用于高级网络攻击的能力。出于滥用风险的考虑，Google将其提供对象限定在通过严格审查的组织。\n\nGoogle近期AI领域核心人才接连离职。8月，首席科学家杰夫·迪恩等人离开公司并成立新公司。因AI安全担忧而离职的案例还包括：2023年“AI教父”杰弗里·辛顿博士离开Google；本月，在Google工作14年的研究员杰夫·克林格纳也宣布离职，并批评公司在自主武器AI开发方面的方针以及AI开发速度。\n\n其他公司也有类似动向。9月，Anthropic研究员雅各布·科克松批评超级智能的开发竞赛后离职。2024年5月，OpenAI负责超级智能控制研究团队的扬·莱克因认为安全保障被放在产品开发之后而离职，随后加入Anthropic。",
+   "source": "ITmedia",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+   "time": "2026-12-19T23:17:45.000Z"
+  },
+  "f6bdbeec4e66def45726594b9d9e41278accf7c1": {
+   "title": "GPT-6.3 Astra 20分钟还原碎纸文件 AI视觉能力引发隐私担忧",
+   "summary": "斯坦福学生Tace Simonian用OpenAI的GPT-6.3 Astra在20分钟内还原了4张碎纸文件，另一实验中Astra对Epstein碎纸文件的拼合率达89.7%，远高于FBI的24.7%。",
+   "body": "OpenAI的最新模型GPT-6.3 Astra仅凭对碎纸的拍照，就成功还原了原始文件。在视觉能力快速提升的背景下，这类能力也让个人信息保护面临新的问题：AI可以在不看屏幕的情况下根据手指动作推测密码，或仅凭笔的移动读出书写内容。\n\n美国斯坦福大学计算机科学专业的学生Tace Simonian曾在OpenAI机器人研究团队实习。他于当地时间15日在X上公开了一段碎纸文件复原实验的视频。\n\n他把美国社会保障卡样本、税务文件、账单和狗的照片共4张资料放进一台横竖双向切割的安全碎纸机，随后将杂乱的纸屑铺在桌上，用智能手机拍照，再交由Astra复原。\n\nSimonian表示，他没有告诉AI文件的类型，甚至没有说明切碎了多少张，但Astra仅用20分钟就完整复原了4张文件。他还提到，在让AI分析之前，把纸屑铺开并拍摄正反两面，单独花了约1小时30分钟。\n\n这段视频发布两天后，观看次数便超过5100万次。\n\n在接受斯坦福大学校报采访时，Simonian表示，他一直怀疑碎纸是否真是安全的信息销毁方式。他说：“归根结底，这不过是一个非常复杂的拼图游戏。”\n\n## 其他复原案例\n\n此后，有人利用Astra复原了美国联邦调查局（FBI）从性犯罪者Jeffrey Epstein的私人岛屿上获取的碎纸文件。据称，美国司法部公开了109页扫描资料，分析结果显示，FBI拼合出的碎片占全部纸屑的24.7%，而Astra拼合出了89.7%。\n\n此外，Astra还在多个案例中通过视频里的细微动作获取画面上并不直接可见的信息。\n\nAI评测公司Intelligence此前进行了一项实验，在看不到智能手机屏幕的视频中，仅根据用户手指的动作推测密码。在5段视频中，Astra有4段把真实密码列入了10个以内的候选之中。\n\n科技媒体The Verge的自测中，Astra没能准确推测出手机密码，但在一段只拍到笔的移动、看不到纸张的视频中，它多次完整、准确地识别出用户写下的短句。\n\nOpenAI于11日发布Astra时表示，该模型的视频和语音理解能力得到大幅增强。过去的模型是先把语音转成文字，或从视频中抽取部分画面进行分析；而Astra可以直接分析视频和声音，从而识别静态画面难以捕捉的细微动作。\n\n## 隐私风险受到关注\n\n随着AI视觉推理能力快速发展，现有的个人信息保护手段可能失效，这一问题也受到关注。\n\n《华尔街日报》于18日指出，社交媒体上出现的这些实验并非都能重现，但专业的监控技术已经变得普通人也能轻松使用，这给隐私保护带来了新的挑战。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+   "time": "2026-12-19T19:02:40.000Z"
+  },
+  "49d8633e5713aa0258ba9458b97ae963271b4a3b": {
+   "title": "OpenAI 将「Skydive」扩展到 Windows，并支持在 Apple Watch 上与「Dots」通话",
+   "summary": "OpenAI 将可通过语音实时操控电脑的 Skydive 功能从 Mac 扩展到 Windows，同时推出 Apple Watch 版 ChatGPT 应用，可与个人 AI 智能体 dots 通话。",
+   "body": "OpenAI 把可以用语音实时操控电脑的「Skydive」功能推向 Windows 平台，同时让用户能在 Apple Watch 上与个人 AI 智能体「dots」通话，进一步扩大用语音给 AI 下达工作指令的设备范围。\n\nOpenAI 于 12 月 18 日（当地时间）在 X 上表示，Windows 版 ChatGPT 桌面应用已支持 Skydive。该功能于 12 月 14 日率先在 Mac 上发布，仅过去四天就扩展到 Windows。\n\n## Skydive 的功能\n\nSkydive 能够看着用户的电脑屏幕，根据语音指令直接操作鼠标和键盘。用户还没说完，它就可以开始工作；工作过程中，用户也可以追加指令或修改方向。例如，用户在制作演示文稿时问“这个图表该怎么改”，它会在屏幕上标出对应菜单的位置；如果用户接着说“改成柱状图，把图例移到右边”，它就会直接完成操作。除语音外，也可以用文字下达指令。\n\n在 Windows 上，用户需在 ChatGPT 应用左侧边栏底部选择 Skydive，并按照提示完成设置。\n\n## 使用对象扩大\n\n此前 Skydive 只面向月费 100 美元起的 Pro 和企业用户 Business Premium 开放。OpenAI 在年末将其临时开放给月费 20 美元的 Plus 用户和 Business Standard 用户。\n\n包括韩国在内的服务地区用户，可在韩国时间 2027 年 1 月 3 日凌晨 3 点前，每周免费使用最多 1 小时的 Skydive，速度为标准速度，不额外收费。免费时长从每位用户首次使用当天起每 7 天刷新一次，且不占用 Codex 的既有使用额度。\n\n## Apple Watch 上的 dots\n\nOpenAI 于 12 月 17 日首次发布 Apple Watch 版 ChatGPT 应用，并开始支持个人 AI 智能体「dots」。用户可以在手表上查看 dots 发来的消息，以文字或语音回复，也可以在表盘上添加快捷方式，直接与 dots 开始语音通话。这样一来，语音给 AI 派活的场景从电脑延伸到了智能手表。\n\n用户只需在 iPhone 上完成首次登录，之后 Apple Watch 即可独立连接 Wi-Fi 或移动网络，无需随身携带手机，因此可以在散步或锻炼时与 dots 对话。\n\ndots 是一款在对话结束后仍会继续执行所交办任务的 AI 智能体。12 月 15 日，它还新增了代替用户与外部人员收发邮件、处理工作的功能。\n\nApple Watch 应用需要 watchOS 26 或更高版本，以及最新版 iPhone ChatGPT 应用。目前该应用仅支持 dots，不支持普通的 ChatGPT 对话功能。\n\n## 智能手表上的 AI 助手竞争\n\n随着这一动向，主要 AI 企业在智能手表上的个人 AI 助手竞争正式展开。此前 Meta 已在 Apple Watch 上搭载个人 AI 助手「Muse」，Anthropic 也在 12 月 1 日推出了 Apple Watch 版「Claude」应用。Claude 除支持语音对话外，还可以延续已有对话，并批准 AI 提出的工作请求。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+   "time": "2026-12-19T18:31:38.000Z"
+  },
+  "2188407833fdd7018eb39ecfffbb7dc21aef4d73": {
+   "title": "AI 模型新作：Perplexity 多智能体研究模型等 5 款发布",
+   "summary": "Perplexity、英伟达、ACE Music、ElevenLabs 和 Soniox 相继发布新的 AI 模型，其中 Perplexity 的 Hydra 1 Flash 把智能体数量从 1 个增至 4 个后，平均得分从 65.5% 升至 80.6%。",
+   "body": "Perplexity 公开了名为“Hydra 1 Flash”的开放权重研究模型，这是一个多个 AI 智能体协作完成复杂调研任务的模型。该模型基于 3210 亿（321B）参数的“GLM-5.3 Flash”，并进行了大规模强化学习训练。多个智能体分工承担网络搜索、代码执行等任务，并通过共享的消息看板交换调研结果。\n\n在 Perplexity 自建的研究能力评测“WANDR”中，智能体数量从 1 个增加到 4 个后，平均得分从 65.5% 提升到 80.6%，预计完成任务的时间也从 97 分钟缩短到 69.3 分钟。除模型权重外，Perplexity 还在 GitHub 上公开了智能体运行环境和命令行界面（CLI）。该公司称，该模型无需额外训练即可泛化到法律研究领域，在 Legal Research Bench v2 的开放权重模型中排名第一。\n\n## 英伟达发布编程模型 Nemotron-Labs Cascade-3\n\n英伟达推出了专门面向编程智能体的开放模型“Nemotron-Labs Cascade-3”。该模型是总参数为 300 亿（30B）的混合专家（MoE）模型，每个词元仅激活 30 亿参数。训练时，团队为软件开发、终端操作、网页界面实现、网络安全和 3D 制作等场景构建了约 100 万个学习环境和任务。\n\n英伟达自测结果显示，该模型在衡量计算机操作能力的“Terminal-Bench 2.1”上得分为 85.3%，与阿里巴巴“Qwen4-35B-A3B”（85.7%）接近，高于 Thinking Machines Lab 的“Inklings 2 Mini”（71.6%）和 Meta 的“Muse Glimmer-30B”（51.7%）。该模型支持 Claude Code、OpenCode、OpenHands 等主流编程智能体工具。\n\n## ACE Music V1 Flash 可在个人电脑上生成长达 10 分钟的音乐\n\nACE Music 公开了开放权重音乐模型“ACE Music V1 Flash”，可在个人电脑上生成最长 10 分钟的音乐。该模型以阿里巴巴 20 亿参数的“Qwen3.5-2B”为基础，并采用循环 Transformer 结构，即反复使用同一组神经网络层。用户输入音乐风格和歌词等信息后，模型可生成 48kHz 立体声音质的音乐，支持 30 种语言的人声。\n\n该模型可在显存为 8GB 的笔记本 GPU 上运行，并且在音乐完成前即可实时试听。在英伟达 RTX 5090 上，从发出生成请求到听到第一段声音只需 4.4 秒。此外，模型还可以先生成旋律和和弦的乐谱，用户修改后再据此生成，也能对已有歌曲进行编曲。\n\n## ElevenLabs 推出首个口型同步模型 Eleven Lipsync\n\n语音 AI 公司 ElevenLabs 发布了自主研发的首个口型同步模型“Eleven Lipsync”。用户输入原始视频和新的语音文件后，模型会调整视频中说话人的口型，使其与新语音一致。在多人同框的视频中，模型也会分别对每位说话人的台词进行调整。\n\n该模型与已有的“Eleven Dubbing 2.5”结合使用时，可以在保留原说话人音色、情感和发言节奏的同时，将视频配音成其他语言，并让口型与之匹配。除外语配音外，在保持原台词时长的前提下，还可以不重新拍摄就更换广告文案或替换成片中的某句台词。该模型可通过 API 以及内容创作平台“Eleven Creative”使用。\n\n## Soniox 推出实时交互模型 Omnio\n\n语音 AI 公司 Soniox 推出了实时交互模型“Omnio”，可同时理解用户的语言和行为并与之实时互动。模型综合语音、文字、屏幕显示内容以及应用程序的运行状态来判断用户意图。例如，在机票预订应用中，用户选中某个航班并问“这个贵多少”，模型能识别所指的航班并告知价差。\n\n模型还能理解用户不说话时的情境：用户浏览航班时它会耐心等待，等待预订确认时则主动告知处理进度。对话过程中，模型还可以在屏幕上显示信息或调用外部工具。通过 API，该模型支持 60 种以上语言。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+   "time": "2026-12-20T17:51:56.000Z"
+  },
+  "328f261399cf14587676213e6cfae74f001b4ba4": {
+   "title": "Anthropic 将限制用 Claude 开展 LLM 研究，部分业内人士批评其阻碍竞争",
+   "summary": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全限制，下一代 Claude Opus 将禁止大语言模型预训练相关研究，引发业界和美国政府人士关于技术与权力集中的批评。",
+   "body": "美国 Anthropic 公司于当地时间 12 月 18 日宣布，将扩大 AI 研究中使用 Claude 的安全措施。根据该方案，下一代 \"Claude Opus\" 起将限制大语言模型（LLM）的预训练相关研究，同时计划有意抑制今后公开的模型在 AI 研究开发方面的能力提升。不过，公司内部使用的研究模型不受同样限制。该方针遭到 AI 业界和美国政府相关人士批评，认为其会导致技术和权力的集中。\n\n共同创始人、负责责任扩展（Responsible Scaling）的萨姆·麦坎德利什（Sam McCandlish）在公司官方博客上对此作出说明。根据说明，下一代 Opus 将阻止在任何规模的 LLM 上进行预训练数据、分词器（tokenizer）、模型架构、优化算法和扩展（scaling）相关的工作。强化学习等领域目前大部分工作不会被阻止，但未来可能扩大限制范围。\n\n## 限制的执行方式\n\n限制触发时将通知用户，在 Claude 应用中会自动切换到旧模型。API 方面，开发者也可以启用该机制。一般编程、金融模型、推荐系统、欺诈检测等非 LLM 的机器学习研究不在限制范围内。但公司承认，正当研究或无关工作可能被误拦。\n\n此外，公司在 11 月发布 \"Claude Fable 5.2\" 时曾披露，将在训练阶段抑制特定 AI 研究开发能力的措施，今后发布的模型也将适用。公司方针是使 LLM 研发能力不大幅超过 \"Claude Opus 5.5\" 的水平，同时继续提升通用推理和编程等能力。\n\n## 背景：计算资源乘数\n\n这些对策的背景是公司所称的\"计算乘数\"（Compute Multiplier，CM），即通过算法改进，使 AI 模型能以更少的计算资源开发。组合多项改进可大幅减少开发所需的半导体数量。与半导体不同，这类技术可通过论文和源代码迅速扩散，一旦传开便无法收回。公司称，过去专家需要一年以上才能找到的改进，最先进的 AI 可能只需数小时即可发现。\n\n公司担忧三点：不带安全措施的强大 AI 模型扩散；AI 的递归自我改进（RSI）超出人类控制而加速；中国 AI 企业缩小与美国的技术差距。公司表示，放慢 AI 开发节奏可以为安全研究和社会规则建设争取时间。\n\n此前，Anthropic 于 12 月 10 日将 AI 研发自动化的风险评估从\"低\"上调为\"不确定\"。\n\n关于内部研究模型不受限制的理由，公司解释称，在内部可以防止新发现的技术外流，验证用其开发的模型，并在必要时放缓开发；但对于外部用户的发现，则无法采取此类应对。公司已自主采取措施，例如将下一次大规模预训练的开始至少推迟六周，并支持适用于包括自身在内所有前沿 AI 开发企业的法规。\n\n麦坎德利什还承认，公司在 6 月引入的安全措施曾在未通知用户的情况下降低 Claude 的响应能力，并表示不予通知的判断是错误的。他强调，公司并未训练 Claude 故意妨碍研究或欺骗用户。\n\n根据公司内部评估，与未改变训练方法的版本相比，Fable 5.2 的诚实性相当或更高，幻觉（hallucination）相关评估的差异在误差范围内。\n\n## 各方批评\n\n非营利组织 Trillium Labs 联合创始人、AI 研究者内森·兰伯特（Nathan Lambert）于 19 日在博客中批评，此次措施反而会迅速加剧 AI 风险。他主张，AI 原理知识的共享对安全验证、政策制定和下一代研究人才培养不可或缺，少数企业独占前沿技术才是危险所在。\n\n美国 Hugging Face 的 CEO 克莱门特·德朗格（Clément Delangue）在 X 上发帖称，这一决定将加速强大权力和能力向少数人集中，使世界更加危险。埃隆·马斯克（Elon Musk）也在 X 上指出，即便是以往的安全措施影响范围也过大，连与 Anthropic 不直接竞争的研究和业务都受到影响。\n\n美国总统科学技术顾问委员会（PCAST）联合主席大卫·萨克斯（David Sacks）同样在 X 上批评，Anthropic 将竞争本身定义为安全问题，从而以安全措施为反竞争行为辩护。他讽刺道：\"意思是为了保护你，就需要他们的垄断。\"他还在 9 月批评过 Anthropic 关于 AI 开发节奏调整的主张。",
+   "source": "ITmedia",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "time": "2026-12-19T22:32:15.000Z"
+  },
+  "5e7966d7063a0ffdff1d21de38ecebcc63a5cd50": {
+   "title": "韩国科技部计划2027年开展安心购物与支付AI智能体示范",
+   "summary": "韩国科学技术信息通信部计划2027年在购物和支付领域推进AI智能体实证项目，检验从商品搜索到购买结算的全过程可信机制。",
+   "body": "韩国政府计划推动AI智能体在购物（商务）和支付领域的实证项目，让国民在日常生活中能够放心使用AI智能体。该项目设想让AI智能体代替用户完成从商品搜索到购买、支付的全部流程，并在真实环境中进行验证。\n\n韩国科学技术信息通信部与韩国智能信息社会振兴院（NIA）于18日在首尔江西区COEX麻谷馆举办“智能体AI Connect 2026”，并在会上公布了这一明年的政策方向。\n\n## 实证项目的参与方与验证内容\n\n实证将有金融公司、AI智能体安全与信任技术企业以及电商企业共同参与。科技部计划综合验证可信体系的核心要素，包括AI智能体的身份确认、用户的权限委托与意图验证，以及安全支付和交易记录追溯等。实证中获得的经验和数据，将用于确立国内智能体AI的可信治理框架。\n\n## 企业支持措施\n\n科技部还准备了面向企业的支持方案。从明年起，科技部将运营“AI智能体开放实验室”，为企业开发或引入的AI智能体诊断风险因素，并提供咨询以制定改进方案。同时还将提供沙盒环境，供企业自行验证性能、安全性和可靠性。科技部表示，随着AI智能体能够自主调用外部工具和系统，工具执行错误、权限滥用等风险需要提前排查，因此此类支持的必要性日益凸显。\n\n## 今年的民官合作成果\n\n在当天的活动中，今年的民官合作成果也得到了分享。科技部今年4月成立了民官协商机构“智能体AI联盟”，7月发布了“智能体AI倡议”。为表彰对生态发展作出贡献的企业，科技部向微小信息技术、Obzen、新韩卡、Tynaps等4家企业颁发了副总理表彰。卡卡奥、Saltware、Simsimi等企业也在活动中发布了业务成果。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+   "time": "2026-12-18T15:50:15.000Z"
+  },
+  "24f012a4bf2a7da9255689eecc75ded7cf460a85": {
+   "title": "光州扩大AI自动驾驶示范，更改无人车运行区域需追加验证1500公里",
+   "summary": "韩国国土交通部发布自动驾驶AI示范及商用化路线图，光州示范车辆将增至1000辆，无人车若要变更运行区域，须在该地区额外积累至少1500公里的适应性行驶记录。",
+   "body": "韩国计划明年在光州把AI自动驾驶示范车辆扩大到1000辆。根据今年7月出台的无人自动驾驶汽车安全运行指南，已经获得无人临时运行许可的车辆，如果要使用同一套自动驾驶系统申请新的运行可行驶区域，或变更现有区域，必须先在该地区积累至少1500公里的适应性行驶记录。\n\n国土交通部于17日发布了《自动驾驶AI示范及商用化路线图》。按照路线图，光州将在原计划基础上增加800辆车，另外在其他4至5个城市投放2000辆车，目标是在明年前掌握无人自动驾驶技术。\n\n## 运行可行驶区域的标准\n\n韩国交通安全公团汽车安全研究院公布的《自动驾驶汽车临时运行许可指南3.0》规定，申请无人自动驾驶车辆许可时，必须给出系统能够运行的运行可行驶区域（ODD）。该指南是在本次路线图发布前制定的全国统一标准。\n\n运行可行驶区域不仅包括地理范围，还包括运行时间、道路环境和天气条件，并须写明在多大程度的雨、雪或雾中仍可运行。\n\n申请新区域或变更许可区域时，需要考虑新运行区域的道路特性、区域规模和交通环境，并将在该区域进行的预先试验行驶结果以报告形式提交。\n\n## 行驶实绩要求\n\n首次申请无人临时运行许可时，行驶实绩须在申请的运行区域内取得，高速公路除外。自动驾驶模式下累计行驶须达到1万5000公里以上。系统和规格相同的车辆，每辆车各行驶3000公里以上的，最多可合并5辆车的实绩。\n\n指南还会评估行驶中驾驶控制权的切换次数，要求每次控制权切换的平均行驶距离达到160公里以上。无论是系统故障，还是测试驾驶员为安全而主动介入的情况，都计入统计。\n\n行驶实绩报告还须包含事故发生与否、自动驾驶功能被意外解除或被要求切换控制权的情况，以及相应的改进内容。\n\n## 远程控制与通信要求\n\n无人自动驾驶汽车还须具备远程监控和紧急停车功能。指南规定，车辆与远程监控装置之间的视频和控制信号等延迟时间，在测量期间的90%以上须保持在300毫秒以内。\n\n通信延迟或中断时，须采取限制行驶速度或额外保持安全距离等措施。为应对通信中断，须采用两种以上的通信冗余方式。因通信故障无法正常工作时，车辆须自动安全停车。系统故障或偏离运行可行驶区域时，也须警告控制人员，并执行安全停车措施。\n\n远程支援与直接控制车辆转向和制动的远程驾驶不同。控制人员负责协助自动驾驶系统运行，例如重新设定目的地，或按照交警指示调整路线。\n\n在儿童保护区内，须持续向控制人员发出警示信号，使其重点留意行人和突发情况，并建议车辆低于法定限速行驶。\n\n如果因技术特性难以完全适用指南，可以提交能够证明同等或更高安全性的试验资料，并与性能测试代理机构另行协商具体要求。\n\n## 扩大示范城市的原因与计划\n\n政府将示范范围扩大到光州以外的城市，是因为各城市道路和交通环境不同，可以提高AI的通用性。政府计划收集光州难以获得的多种行驶场景数据，用于自动驾驶AI的学习。\n\n根据路线图，光州将在明年上半年由坐在驾驶席上的安全管理人员监督行驶，下半年改为安全管理人员坐在副驾驶席的方式。政府目标是在明年掌握无人化技术，并从2028年起推进基于远程控制的无人运行和роботаxi（Robotaxi，即无人驾驶出租车）的转换。",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
+   "time": "2026-12-20T09:25:00.000Z"
+  },
+  "72cb971becad13de81e128efa23da6bf81c81516": {
+   "title": "“人人 AI”三天日用户达 200 万，明年差异化补贴 1700 亿",
+   "summary": "韩国科学技术信息通信部推出的国民AI服务“모두의 AI”上线三天，日均全部用户达203.3万人，政府明年将拿出1700亿韩元GPU租赁费按各企业服务实绩差异化分配。",
+   "body": "韩国政府推出的面向国民的AI服务“모두의 AI”上线三天，日均用户已超过200万人。科学技术信息通信部表示，政府将把明年投入的2500亿韩元预算中的1700亿韩元GPU租赁费，按各家企业的服务使用情况和成果差异化分配，以促进参与企业之间的良性竞争。\n\n科学技术信息通信部18日发布消息称，“모두의 AI”于15日上线，上线后三天的日均全部用户为203.3万人，日均活跃用户为63.1万人，累计应用下载量为120.1万次。其中，全部用户按访问计算，活跃用户则按输入过提示词（prompt）的用户计算。没有独立应用、通过Kakao“톡톡博士”提供的服务，累计注册用户为123.5万人。\n\n“모두의 AI”由SK电信（에이닷올）、KT（이음큐브）和Kakao（톡톡博士）三个联合体各自开发的自有AI模型提供，为免费服务。\n\n## 使用扩散与公共服务\n\n科学技术信息通信部分析认为，除手机应用外，服务还通过电话、即时通讯和门户网站等用户熟悉的渠道快速扩大使用范围。作为差异化特色的公共服务，日均使用次数为：证明文件开具15032次，KTX火车票预订2659次。\n\n## 性能与改进\n\n服务初期也有人指出性能问题，例如在运算、逻辑推理以及韩国历史文化相关问题上回答不准确。对此，三个联合体表示，正在扩大使用可靠的国内数据和实时检索。同时，随着自主基础模型的升级和前沿模型的开发，服务所用的AI模型也将随之升级。\n\n针对用户反映的不便，各方的改进工作也在陆续推进。에이닷올解决了回答超过一分钟时通话间歇中断的问题；톡톡博士新增了在PC上通过复制粘贴和拖拽添加文件的功能；이음큐브修复了iOS端进行PASS实名认证时应用间连接出错的问题，并已发布新版本。\n\n## 明年预算安排\n\n明年的预算中，特化服务开发预算为500亿韩元，将把目前未加入联合体的中小企业和初创企业也纳入参与范围。政府希望让更多AI企业通过“모두의 AI”获得成长机会，从而活跃国内AI服务生态。\n\n此外，政府还计划与相关部门和参与企业共同研究，明确AI代为预约、支付时如何体现用户意愿，以及发生损害时的责任归属和救济程序。\n\n裴炅勋副总理兼科学技术信息通信部长官表示：“我们将迅速改正不足之处，进一步发展做得好的部分。希望企业为赢得国民的选择展开良性竞争，政府也将竭尽全力，让其成果为所有国民共享。”",
+   "source": "AI Times",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+   "time": "2026-12-18T15:35:21.000Z"
+  },
+  "5f42cd1ed3ca280f5021f1e750cf12fb910252ce": {
+   "title": "AI智能体发起的攻击：如何防护",
+   "summary": "一个荷兰安全研究机构DIVD在2026年9月遭到由AI攻击框架ARTEX的智能体驱动的入侵，攻击者利用Zammad旧版本的两个未知漏洞，19分钟内获得root权限。",
+   "body": "2026年9月21日，荷兰安全研究组织DIVD遭到攻击。攻击者利用旧版工单系统Zammad中两个当时未知的漏洞入侵，在第一次访问后19分钟就取得了root权限。从这一刻起，KI攻击框架ARTEX的智能体便决定此后的每一步操作。业内人士把这类系统称为智能体式进攻框架（Agentic Offensive Frameworks，AOF）。\n\n## AI智能体的攻击方式\n\nAI智能体主要通过常见的错误配置和广泛存在的软件漏洞闯入系统。与传统攻击相比，它们速度更快，并能同时针对更多目标。一名熟练的黑客借助这种方式，六周内就可能攻陷60家公司。\n\n## 防护措施\n\n文章指出，成熟的IT安全措施依然有效：减少直接暴露在互联网上的服务，及时修补漏洞，不要把机密信息随意留存，并使用合适的审计工具。\n\n## 攻击中的得失\n\n文章认为，AI智能体像一群大象一样速度快，但行动笨拙，会像公牛闯进瓷器店一样弄出大动静，也容易上当落入“蜜罐”陷阱，防御方可以利用这一点。\n\n在这次DIVD事件中，安全研究人员的监控系统在15分钟后就发出了警报，但他们直到19小时后才做出反应。期间数据已经外流，不过攻击并未深入内网，原因是网络分段发挥了作用，且研究团队最终介入制止。\n\n## 现实影响\n\n目前已有大量组织遭受AI辅助攻击。全球的外部事件响应机构因案件激增而不堪重负，部分机构不得不拒绝求助者。作者所在的Corporate Trust公司，近期的应急热线也十分繁忙。",
+   "source": "heise",
+   "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
+   "time": "2026-12-18T15:30:00.000Z"
   }
  },
  "fail": {
@@ -8201,7 +8211,8 @@
   "745e268f98ea21d836d71a62f0253a0c42f405ce": [
    "TCS"
   ],
-  "4ac0c5bb8f368f72e225baaf393f0b360b63f772": []
+  "4ac0c5bb8f368f72e225baaf393f0b360b63f772": [],
+  "12605614caff34010065ffceff1b61a814e9c773": []
  },
  "profiles": {
   "Alibaba": {
@@ -8920,6 +8931,10 @@
   "745e268f98ea21d836d71a62f0253a0c42f405ce": [],
   "4ac0c5bb8f368f72e225baaf393f0b360b63f772": [
    "dev"
+  ],
+  "12605614caff34010065ffceff1b61a814e9c773": [
+   "dev",
+   "sec"
   ]
  }
 }

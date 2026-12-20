@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-20T09:55:03.953Z",
+ "updated_at": "2026-12-20T10:04:11.676Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 712,
+ "count": 713,
  "items": [
   {
    "id": "c08ac82d61a5552ef8fca697d2df9c74d3e433e2",
@@ -706,6 +706,14 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
    "published_at": "2026-12-20T10:28:42.000Z",
+   "score": 6
+  },
+  {
+   "id": "12605614caff34010065ffceff1b61a814e9c773",
+   "title": "简单的 AI 智能体在检测软件逻辑漏洞上优于复杂分析工具",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "published_at": "2026-12-20T10:00:20.000Z",
    "score": 6
   },
   {

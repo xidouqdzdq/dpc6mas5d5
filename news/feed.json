@@ -1,14 +1,16 @@
 {
- "generated_at": "2026-12-20T09:55:03.953Z",
+ "generated_at": "2026-12-20T10:04:11.676Z",
  "window_hours": 168,
- "failed": [],
+ "failed": [
+  "Tech.eu：HTTP 403"
+ ],
  "items": [
   {
    "id": "6a98653da71c9b5c9f3726ebc1472a63e06a90c4",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
    "source": "AI Times",
-   "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀과 안전 검증 놓고 갈등",
+   "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
    "published_at": "2026-12-20T18:40:38.000Z",
    "title_zh": "OpenAI 撤回研究与安全组织合并，仅五个月，双方在技术机密与安全验证上存在分歧"
@@ -92,6 +94,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
    "published_at": "2026-12-20T10:28:42.000Z",
    "title_zh": "Meta 将用户与 AI 助手 Muse 的过往对话用于广告"
+  },
+  {
+   "id": "12605614caff34010065ffceff1b61a814e9c773",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "published_at": "2026-12-20T10:00:20.000Z",
+   "title_zh": "简单的 AI 智能体在检测软件逻辑漏洞上优于复杂分析工具"
   },
   {
    "id": "32ac17693ff0051f0c72998e535b69b0eded16f7",
