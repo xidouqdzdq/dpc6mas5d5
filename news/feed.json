@@ -1,10 +1,20 @@
 {
- "generated_at": "2026-12-20T10:56:38.911Z",
+ "generated_at": "2026-12-20T10:58:50.617Z",
  "window_hours": 168,
  "failed": [
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "d87f4863681179b105f0e090381098ac643d3720",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+   "published_at": "2026-12-20T19:36:04.000Z",
+   "title_zh": "AI 科学家接连受检：能做实验，却会漏掉测量误差和风险信号"
+  },
   {
    "id": "8db54ec32a23e06cdaace111125df3c709230d26",
    "site_id": "aitimes-kr",
