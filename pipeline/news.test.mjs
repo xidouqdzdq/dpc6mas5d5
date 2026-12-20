@@ -42,10 +42,10 @@ test('parseFeed 认 RSS item（CDATA、实体）和 Atom entry（link href）', 
 });
 
 test('scoreOf 读 [分数, 中文标题]，兼容纯数字，夹住越界值', () => {
-  assert.deepEqual(scoreOf([7, ' OpenAI 发布新模型 ']), [7, 'OpenAI 发布新模型', []]);
-  assert.deepEqual(scoreOf(8), [8, '', []]);
-  assert.deepEqual(scoreOf(['12', 3]), [10, '', []]);
-  assert.deepEqual(scoreOf(undefined), [0, '', []]);
+  assert.deepEqual(scoreOf([7, ' OpenAI 发布新模型 ']), [7, 'OpenAI 发布新模型', [], null]);
+  assert.deepEqual(scoreOf(8), [8, '', [], null]);
+  assert.deepEqual(scoreOf(['12', 3]), [10, '', [], null]);
+  assert.deepEqual(scoreOf(undefined), [0, '', [], null]);
 });
 
 test('groupSizes 把同一天、只差参数量的模型并成一条', () => {
@@ -66,8 +66,9 @@ test('isAI 认中英文 AI 标题，放过普通科技新闻', () => {
 });
 
 test('scoreOf 读第三项公司列表，去重限长', () => {
-  assert.deepEqual(scoreOf([7, '标题', ['OpenAI', 'OpenAI', ' Samsung ', 3]]), [7, '标题', ['OpenAI', 'Samsung']]);
-  assert.deepEqual(scoreOf([7, '标题']), [7, '标题', []]);
+  assert.deepEqual(scoreOf([7, '标题', ['OpenAI', 'OpenAI', ' Samsung ', 3]]), [7, '标题', ['OpenAI', 'Samsung'], null]);
+  assert.deepEqual(scoreOf([7, '标题']), [7, '标题', [], null]);
+  assert.deepEqual(scoreOf([5, '标题', [], ['game', 'game', '乱写', 'constructor']]), [5, '标题', [], ['game']]);
 });
 
 test('profileOf 清洗公司资料，坏字段置空，缺名字整条丢掉', () => {

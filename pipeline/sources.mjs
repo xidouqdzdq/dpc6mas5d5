@@ -32,6 +32,28 @@ export const SOURCES = [
   // 12-18 用户：别只看 IT之家，多些全球英文源（流水线会译成中文）
   ['decoder', 'The Decoder', 'https://the-decoder.com/feed/', 'rss'],
   ['marktechpost', 'MarkTechPost', 'https://www.marktechpost.com/feed/', 'rss'],
+  // 12-20 加行业媒体（用户要按“我是做哪行的”看新闻）：都是行业站，只留标题和 AI 相关的
+  ['gamesindustry', 'GamesIndustry', 'https://www.gamesindustry.biz/feed', 'rss-ai'],
+  ['pcgamer', 'PC Gamer', 'https://www.pcgamer.com/rss/', 'rss-ai'],
+  ['wallstreetcn', '华尔街见闻', 'https://dedicated.wallstreetcn.com/rss.xml', 'rss-ai'],
+  ['pymnts', 'PYMNTS', 'https://www.pymnts.com/category/artificial-intelligence-2/feed/', 'rss-ai'],
+  ['edsurge', 'EdSurge', 'https://www.edsurge.com/articles_rss', 'rss-ai'],
+  ['eschool', 'eSchool News', 'https://www.eschoolnews.com/feed/', 'rss-ai'],
+  ['campustech', 'Campus Technology', 'https://campustechnology.com/rss-feeds/all-articles.aspx', 'rss-ai'],
+  ['medcity', 'MedCity News', 'https://medcitynews.com/feed/', 'rss-ai'],
+  ['gen', 'Genetic Engineering & Biotechnology News', 'https://www.genengnews.com/feed/', 'rss-ai'],
+  ['artlawyer', 'Artificial Lawyer', 'https://www.artificiallawyer.com/feed/', 'rss-ai'],
+  ['lawsites', 'LawSites', 'https://www.lawnext.com/feed', 'rss-ai'],
+  ['digiday', 'Digiday', 'https://digiday.com/feed/', 'rss-ai'],
+  ['martech', 'MarTech', 'https://martech.org/feed/', 'rss-ai'],
+  ['marketingdive', 'Marketing Dive', 'https://www.marketingdive.com/feeds/news/', 'rss-ai'],
+  ['hrdive', 'HR Dive', 'https://www.hrdive.com/feeds/news/', 'rss-ai'],
+  ['computerworld', 'Computerworld', 'https://www.computerworld.com/feed/', 'rss-ai'],
+  ['defensescoop', 'DefenseScoop', 'https://defensescoop.com/feed/', 'rss-ai'],
+  ['breakingdefense', 'Breaking Defense', 'https://breakingdefense.com/feed/', 'rss-ai'],
+  ['nofilmschool', 'No Film School', 'https://nofilmschool.com/rss.xml', 'rss-ai'],
+  ['variety', 'Variety', 'https://variety.com/feed/', 'rss-ai'],
+  ['mbw', 'Music Business Worldwide', 'https://www.musicbusinessworldwide.com/feed/', 'rss-ai'],
   // 国内厂商官网大多没 RSS、列表页是前端渲染；发新模型都会传 Hugging Face，用官方 Hub API 看各家账号的新仓库
   ...[
     ['deepseek-ai', 'DeepSeek'], ['Qwen', '通义千问'], ['zai-org', '智谱'], ['moonshotai', 'Kimi'], ['MiniMaxAI', 'MiniMax'],

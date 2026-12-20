@@ -67,13 +67,17 @@ export function parseJson(s) {
   }
 }
 
-// 打分结果每项是 [分数, "中文标题", ["公司"]]，也兼容只给数字；分数夹到 0～10，标题截断防模型乱写，公司最多 5 个
+// 行业 id 和网站资讯页右栏的“行业”一一对应，改这里要两边一起改
+export const INDUSTRIES = { dev: '程序开发', sci: '学术科研', med: '医疗生物', fin: '金融量化', game: '游戏', film: '影视音乐设计', shop: '电商营销', edu: '教育', law: '法律', auto: '汽车机器人', sec: '网络安全', mil: '军工航天', work: '办公职场' };
+
+// 打分结果每项是 [分数, "中文标题", ["公司"], ["行业"]]，也兼容只给数字；分数夹到 0～10，标题截断防模型乱写，公司最多 5 个
 export function scoreOf(v) {
-  const [s, zh, co] = Array.isArray(v) ? v : [v];
+  const [s, zh, co, ind] = Array.isArray(v) ? v : [v];
   return [
     Math.min(10, Math.max(0, Math.round(Number(s)) || 0)),
     typeof zh === 'string' ? zh.trim().slice(0, 120) : '',
     Array.isArray(co) ? [...new Set(co.filter((c) => typeof c === 'string' && c.trim()).map((c) => c.trim().slice(0, 40)))].slice(0, 5) : [],
+    Array.isArray(ind) ? [...new Set(ind.filter((i) => Object.hasOwn(INDUSTRIES, i)))].slice(0, 2) : null, // 没给就是 null，网站退回按标题关键词分
   ];
 }
 
@@ -126,7 +130,8 @@ export const SCORE_PROMPT = `你是中文 AI 资讯站的编辑。下面每行�
 同一事件有多条报道时，只给信息最全的一条高分。要严格：通常只有约 5% 的新闻该得 8 分以上。
 同时把标题译成准确简洁的中文（已是中文的照抄，产品名、型号保留原文，不加感叹号和标题党词汇）。
 再列出标题里提到的公司（只要公司，不要产品、人名、媒体；用公司常用英文名，如 Alibaba、ByteDance、Samsung；产品要换成它的公司，如 ChatGPT 写 OpenAI；没有就给空数组）。
-只输出一个 JSON 对象，键是编号，值是 [整数分数, "中文标题", ["公司"]]，例如 {"1":[7,"OpenAI 发布 GPT-6.3 Astra",["OpenAI"]],"2":[3,"……",[]]}。
+再标出这条新闻主要写给哪些行业的人看，最多 2 个，只能用这些代号：${Object.entries(INDUSTRIES).map(([k, n]) => `${k}=${n}`).join('、')}。要这个行业的人真用得上才标；只是模型发布、公司动态、融资这类通用 AI 新闻给空数组。
+只输出一个 JSON 对象，键是编号，值是 [整数分数, "中文标题", ["公司"], ["行业代号"]]，例如 {"1":[7,"OpenAI 发布 GPT-6.3 Astra",["OpenAI"],[]],"2":[5,"……",[],["game"]]}。
 
 `;
 
@@ -203,6 +208,7 @@ async function main() {
   cache.fail ??= {};
   cache.items ??= {};
   cache.co ??= {};
+  cache.ind ??= {};
   cache.profiles ??= {};
   const feed = await collectNews();
   for (const f of feed.failed) console.warn(`新闻源拉取失败：${f}`);
@@ -218,10 +224,11 @@ async function main() {
     const r = parseJson((await ask(SCORE_PROMPT + batch.map((it, n) => `${n + 1}. [${it.site_name}] ${it.title}`).join('\n'))) || '');
     if (r)
       batch.forEach((it, n) => {
-        const [s, zh, co] = scoreOf(r[n + 1]);
+        const [s, zh, co, ind] = scoreOf(r[n + 1]);
         cache.scores[it.id] = s;
         if (zh) cache.zh[it.id] = zh;
         cache.co[it.id] = co;
+        if (ind) cache.ind[it.id] = ind;
       });
   }
   for (const it of feed.items) if (cache.zh[it.id]) it.title_zh = cache.zh[it.id];
@@ -248,7 +255,7 @@ async function main() {
   // 分数只留还在窗口里的（有源拉失败时不清，免得下次全部重打）；导读永久保留，正文出窗口就删（站内页也只出 7 天内的），免得 cache.json 越涨越大
   if (feed.items.length && !feed.failed.length) {
     const live = new Set(feed.items.map((it) => it.id));
-    for (const k of ['scores', 'zh', 'fail', 'co']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
+    for (const k of ['scores', 'zh', 'fail', 'co', 'ind']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
     for (const [id, v] of Object.entries(cache.items)) if (!live.has(id)) delete v.body;
   }
 
@@ -267,7 +274,7 @@ async function main() {
   writeFileSync(`${DIR}/scores.json`, json({ updated_at: feed.generated_at, scale: '0-10，8 分以上值得读', method: 'news/METHOD.md', count: scored.length, items: scored }));
   writeFileSync(
     `${DIR}/METHOD.md`,
-    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
+    `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、游戏 / 金融 / 教育 / 医疗 / 法律 / 营销等行业媒体、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
   );
   console.log(`新闻 ${feed.items.length} 条，已打分 ${scored.length} 条，摘要累计 ${Object.keys(cache.items).length} 条${llmDown ? '（模型不可用，本次没打分）' : ''}`);
 }
