@@ -153,6 +153,29 @@ const companyPrompt = (names) => `下面是最近 AI 新闻里反复出现的公
 
 ${names.join('\n')}`;
 
+// 同一件事几家都报（12-20 用户：头条重复）：每次把 48 小时内的中文标题给模型，标出哪几条是同一件事
+const eventPrompt = (titles) => `下面每行是一条新闻（编号. 标题）。找出报道同一件具体事情的新闻，归成一组。
+- 同一组：同一次发布、同一项声明、同一份论文、同一笔交易、同一起事故，措辞、角度、侧重点不同也算；主要内容就是复述这件事加几句各方反应的也算
+- 不同组：同一家公司的不同产品或不同动态；只是话题相近；事情之后出现的新进展（如发布之后的跑分、起诉之后的判决）；一篇里汇总好几件事的日报、周报
+- 拿不准就不要归在一起
+只输出一个 JSON 对象，只列 2 条以上的组：{"groups":[[3,17,42],[8,9]]}；没有就输出 {"groups":[]}。
+
+${titles.map((t, i) => `${i + 1}. ${t}`).join('\n')}`;
+
+// 模型给的分组 → { 新闻 id: 事件 id }。items 按时间从早到晚；事件 id 用组里最早那条的 id，组员里有上次已归过、起头那条已滚出 48 小时的，沿用旧的，免得拆开
+export function eventsOf(groups, items, old = {}) {
+  const ids = new Set(items.map((it) => it.id)), out = {};
+  for (const g of Array.isArray(groups) ? groups : []) {
+    const m = [...new Set((Array.isArray(g) ? g : []).filter((n) => Number.isInteger(n) && items[n - 1]))].sort((a, b) => a - b).map((n) => items[n - 1].id).filter((id) => !out[id]);
+    if (m.length < 2) continue;
+    const key = m.map((id) => old[id]).find((k) => k && !ids.has(k)) ?? m[0];
+    for (const id of m) out[id] = key;
+  }
+  // 起头那条已经滚出去的旧组，剩下的成员照旧
+  for (const it of items) if (!out[it.id] && old[it.id] && !ids.has(old[it.id])) out[it.id] = old[it.id];
+  return out;
+}
+
 // 日、韩、德文原文时写稿模型偶尔不译、直接用原文语言写（12-20 出过 14 篇），写完都要过这一关
 export const isZh = (t) => {
   const s = String(t || ''), n = (re) => (s.match(re) || []).length;
@@ -233,6 +256,7 @@ async function main() {
   cache.items ??= {};
   cache.co ??= {};
   cache.ind ??= {};
+  cache.ev ??= {};
   cache.profiles ??= {};
   for (const [id, v] of Object.entries(cache.items)) if (!zhArticle(v)) delete cache.items[id]; // 没译成中文的丢掉，48 小时内的会重写
   const feed = await collectNews();
@@ -277,6 +301,17 @@ async function main() {
     .filter((it) => (perDay[day(it.published_at)] = (perDay[day(it.published_at)] || 0) + 1) <= DAILY_MAX);
   for (let i = 0; i < hot.length && !llmDown; i += 10) await Promise.all(hot.slice(i, i + 10).map((it) => summarize(it, cache)));
 
+  // 3. 标出同一件事（用写好的中文标题，比打分时的译名准）。没有新条目就不用再问
+  const evItems = recent.filter((it) => Object.hasOwn(cache.scores, it.id)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
+  if (evItems.length > 1 && (todo.length || !Object.keys(cache.ev).length)) {
+    const r = parseJson((await ask(eventPrompt(evItems.map((it) => cache.items[it.id]?.title || titleOf(it))), WRITE_MODEL)) || '');
+    if (Array.isArray(r?.groups)) {
+      const ev = eventsOf(r.groups, evItems, cache.ev);
+      for (const it of evItems) delete cache.ev[it.id];
+      Object.assign(cache.ev, ev);
+    }
+  }
+
   // 出了 7 天窗口的文章连正文、分数搬进 archive/<日期>.json 长期保留（12-20），cache.json 只留窗口里的，免得越涨越大。
   // 源拉失败也照常清：mergeFeed 会留住窗口里的旧条目，不会误搬
   if (feed.items.length) {
@@ -286,7 +321,7 @@ async function main() {
       const f = `${DIR}/archive/${d}.json`;
       writeFileSync(f, `${JSON.stringify({ ...(existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {}), ...items }, null, 1)}\n`);
     }
-    for (const k of ['scores', 'zh', 'fail', 'co', 'ind']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
+    for (const k of ['scores', 'zh', 'fail', 'co', 'ind', 'ev']) for (const id of Object.keys(cache[k])) if (!live.has(id)) delete cache[k][id];
   }
 
   const json = (o) => `${JSON.stringify(o, null, 1)}\n`;

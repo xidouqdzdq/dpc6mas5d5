@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { htmlToText, isZh, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
+import { eventsOf, htmlToText, isZh, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
 import { groupSizes, isAI, parseFeed } from './sources.mjs';
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
@@ -87,4 +87,11 @@ test('takeExpired 把出窗口的文章连正文、分数搬走，按北京日�
 test('isZh：日文、韩文、德文不算中文，夹英文名的中文算', () => {
   for (const t of ['Google DeepMind・AI安全性研究責任者のニール・ナンダ氏が退社', '구글, AI 코딩 에이전트 토큰 최대 50% 절감', 'KI-Agenten als Angreifer', '']) assert.equal(isZh(t), false, t);
   for (const t of ['OpenAI 撤销研究与安全团队合并，五个月后重回首席研究官直属', 'Mistral 发布 Mistral 5 Nano 与 Flash 开源模型预览版', 'datasette-agent-sandbox 0.1a0 发布，为 Datasette Agent 增加沙箱']) assert.equal(isZh(t), true, t);
+});
+
+test('eventsOf：同一件事归到最早那条，乱给的编号不算，滚出窗口的旧组不拆', () => {
+  const items = ['a', 'b', 'c', 'd'].map((id) => ({ id }));
+  assert.deepEqual(eventsOf([[3, 1], [2, 99], 'x', [1, 4]], items), { a: 'a', c: 'a' });
+  assert.deepEqual(eventsOf([[2, 3]], items, { b: 'old', d: 'old' }), { b: 'old', c: 'old', d: 'old' });
+  assert.deepEqual(eventsOf(null, items, { b: 'a' }), {});
 });
