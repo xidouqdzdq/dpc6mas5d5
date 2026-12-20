@@ -154,7 +154,7 @@ const companyPrompt = (names) => `下面是最近 AI 新闻里反复出现的公
 ${names.join('\n')}`;
 
 // 同一件事几家都报（12-20 用户：头条重复）：每次把 48 小时内的中文标题给模型，标出哪几条是同一件事
-const eventPrompt = (titles) => `下面每行是一条新闻（编号. 标题）。找出报道同一件具体事情的新闻，归成一组。
+const eventPrompt = (titles) => `下面每行是一条新闻（编号. 标题｜导读）。标题没写清是什么事的，看导读判断。找出报道同一件具体事情的新闻，归成一组。
 - 同一组：同一次发布、同一项声明、同一份论文、同一笔交易、同一起事故，措辞、角度、侧重点不同也算；主要内容就是复述这件事加几句各方反应的也算
 - 不同组：同一家公司的不同产品或不同动态；只是话题相近；事情之后出现的新进展（如发布之后的跑分、起诉之后的判决）；一篇里汇总好几件事的日报、周报
 - 拿不准就不要归在一起
@@ -304,7 +304,7 @@ async function main() {
   // 3. 标出同一件事（用写好的中文标题，比打分时的译名准）。没有新条目就不用再问
   const evItems = recent.filter((it) => Object.hasOwn(cache.scores, it.id)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
   if (evItems.length > 1 && (todo.length || !Object.keys(cache.ev).length)) {
-    const r = parseJson((await ask(eventPrompt(evItems.map((it) => cache.items[it.id]?.title || titleOf(it))), WRITE_MODEL)) || '');
+    const r = parseJson((await ask(eventPrompt(evItems.map((it) => { const v = cache.items[it.id]; return v ? `${v.title}｜${String(v.summary).slice(0, 90)}` : titleOf(it); })), WRITE_MODEL)) || '');
     if (Array.isArray(r?.groups)) {
       const ev = eventsOf(r.groups, evItems, cache.ev);
       for (const it of evItems) delete cache.ev[it.id];
