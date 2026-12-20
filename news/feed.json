@@ -1,8 +1,140 @@
 {
- "generated_at": "2026-12-20T05:12:06.956Z",
+ "generated_at": "2026-12-20T09:18:43.135Z",
  "window_hours": 168,
- "failed": [],
+ "failed": [
+  "MarTech：HTTP 429"
+ ],
  "items": [
+  {
+   "id": "7bc02444f9cb20e18fc97b51211e65555b227e45",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+   "url": "https://www.ithome.com/1/044/775.htm",
+   "published_at": "2026-12-20T08:40:54.000Z",
+   "title_zh": "Grok Build 云端智能体新增 macOS 虚拟机和安卓模拟器支持"
+  },
+  {
+   "id": "1a487b7e7c7e93436e9b0734c5d9933757ab8fe9",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！",
+   "url": "https://wallstreetcn.com/articles/3788531",
+   "published_at": "2026-12-20T07:43:07.000Z",
+   "title_zh": "OpenAI 宣称攻克 BSD 秩猜想，继黎曼猜想后又一千禧年难题"
+  },
+  {
+   "id": "f32f5d83670b7f76074c595744e75e422dbd67f3",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+   "url": "https://www.ithome.com/1/044/724.htm",
+   "published_at": "2026-12-20T07:09:23.000Z",
+   "title_zh": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果"
+  },
+  {
+   "id": "9266080e6ef9fe045f571ab31cf25012869a7780",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
+   "url": "https://www.ithome.com/1/044/723.htm",
+   "published_at": "2026-12-20T07:06:09.000Z",
+   "title_zh": "谷歌财经应用登陆 iOS，提供 AI 金融问答功能"
+  },
+  {
+   "id": "e7eaa77a75be756676597cd405d518483fa319ac",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办",
+   "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+   "published_at": "2026-12-20T06:53:00.000Z",
+   "title_zh": "第二届地平线技术生态大会举办，探讨整车智能与物理 AI"
+  },
+  {
+   "id": "0a8fb6042f7e32d93b144adfd3264a85a3932237",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+   "url": "https://www.ithome.com/1/044/716.htm",
+   "published_at": "2026-12-20T06:49:52.000Z",
+   "title_zh": "Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等"
+  },
+  {
+   "id": "086a6687341907af5621e8221110b0a21f113464",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
+   "url": "https://www.ithome.com/1/044/715.htm",
+   "published_at": "2026-12-20T06:49:19.000Z",
+   "title_zh": "英伟达董事会称恢复黄仁勋职务是“别无选择”，符合公司和股东最大利益"
+  },
+  {
+   "id": "a028c0b563b8661f1964084169287dd8dda21377",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "台积电罗镇球：先进工艺助力AI时代智能汽车新征程",
+   "url": "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
+   "published_at": "2026-12-20T06:38:00.000Z",
+   "title_zh": "台积电罗镇球：先进工艺助力 AI 时代智能汽车"
+  },
+  {
+   "id": "6f9523e7c8d39cbe3c681f680527027ef87b1312",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
+   "url": "https://www.ithome.com/1/044/712.htm",
+   "published_at": "2026-12-20T06:22:41.000Z",
+   "title_zh": "谷歌遭美国高中生母亲起诉，称 Gemini 多次怂恿其女儿离家出走"
+  },
+  {
+   "id": "c44dcadb7c63786bccdd7b8c40506ec445147a9e",
+   "site_id": "marktechpost",
+   "site_name": "MarkTechPost",
+   "source": "MarkTechPost",
+   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "published_at": "2026-12-20T06:17:58.000Z",
+   "title_zh": "Google Research 发布面向智能体大模型微调的 Model Specializer"
+  },
+  {
+   "id": "fe494926633e1310ab016af02484e57df35e988e",
+   "site_id": "variety",
+   "site_name": "Variety",
+   "source": "Variety",
+   "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+   "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+   "published_at": "2026-12-20T06:07:43.000Z",
+   "title_zh": "Timothée Chalamet 在《SNL》结尾发表激烈反 AI 演讲"
+  },
+  {
+   "id": "c7445a1ed70e223a568b8e7f8968aafb78772d73",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+   "url": "https://www.ithome.com/1/044/706.htm",
+   "published_at": "2026-12-20T05:10:38.000Z",
+   "title_zh": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，多位科技人士反对"
+  },
+  {
+   "id": "41e4e3b9d6c16487232b5b3aaea90d7d64daae87",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+   "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+   "published_at": "2026-12-20T05:01:00.000Z",
+   "title_zh": "Physical Intelligence 的 π₁ 改进 VLA 模型，完成 15 亿美元融资"
+  },
   {
    "id": "2fdfb1054099718c9c8657f8526f2708da14f5fa",
    "site_id": "ithome",
@@ -32,6 +164,26 @@
    "url": "https://wallstreetcn.com/articles/3788522",
    "published_at": "2026-12-20T03:27:01.000Z",
    "title_zh": "Anthropic 被指对外封禁预训练能力、仅供内部使用，引发用户不满"
+  },
+  {
+   "id": "1518c5c02f61931e47c307a0bdc665e6a31859ff",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
+   "url": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
+   "published_at": "2026-12-20T03:26:00.000Z",
+   "title_zh": "地平线余凯：智能驾驶与具身智能的回顾与思考"
+  },
+  {
+   "id": "c641543b86bc3ecfd457b856ef6a38711e645c9c",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
+   "url": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
+   "published_at": "2026-12-20T03:18:00.000Z",
+   "title_zh": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来"
   },
   {
    "id": "e10f289e45dcaae0ddc4cb5a33cc176d80ace232",
@@ -262,6 +414,16 @@
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "published_at": "2026-12-19T22:47:07.000Z",
    "title_zh": "别按 Claude API 标价付费"
+  },
+  {
+   "id": "7517a8673365ec6ca8ab4549292bc9a0614b04c9",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "published_at": "2026-12-19T22:27:57.000Z",
+   "title_zh": "SSHush：支持策略控制的 SSH 代理"
   },
   {
    "id": "23904829fbf7a2e6afee86374c0ea1ba515370ab",
@@ -4125,6 +4287,15 @@
    "url": "https://www.ithome.com/1/043/240.htm",
    "published_at": "2026-12-17T02:22:57.000Z",
    "title_zh": "OpenAI 电脑操作工具 Skydive 控制宇树机器人，37 秒把可乐放进抽屉"
+  },
+  {
+   "id": "5b49adac6ed02d9dec3e1c8f9e30f6012c7f39f2",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 GroovaScore",
+   "url": "https://huggingface.co/inclusionAI/GroovaScore",
+   "published_at": "2026-12-17T02:19:21.000Z"
   },
   {
    "id": "c2e095b4bc53320aa97fa0985011285f4ae21e31",

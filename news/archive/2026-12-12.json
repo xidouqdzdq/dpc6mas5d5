@@ -1,0 +1,11 @@
+{
+ "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
+  "title": "OpenAI发布旗舰模型GPT-6.3 Astra，新增音视频直接理解与持久模式",
+  "summary": "OpenAI发布新一代旗舰模型GPT-6.3 Astra，在Terminal-Bench 4.1上得分67.3%，高于Gemini 4 Neon和Claude Fable 5.2，单任务成本约为Fable的十分之一，并在Vals代码迁移基准上创下89.6%的新高。该模型首次可将声音作为token直接处理并理解视频中的动作，同时在Codex和Responses API中推出可独立工作数小时乃至一天以上的持久模式，在持久模式下其数学研究难题得分由67.3%升至78.5%。ChatGPT Plus、Pro和Business用户的使用额度较GPT-6.2 Astra提高至3倍，API服务速度提升25%。模型即日起向ChatGPT和Codex的Plus、Pro、Business、Edu和Enterprise用户推出，API价格与GPT-6.2 Astra持平，每百万token输入8美元、缓存输入0.40美元、输出40美元。",
+  "source": "OpenAI",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "time": "2026-12-11T19:00:00.000Z",
+  "score": null,
+  "ind": null
+ }
+}

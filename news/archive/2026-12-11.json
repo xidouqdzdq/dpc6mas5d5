@@ -1,0 +1,11 @@
+{
+ "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b": {
+  "title": "Zyphra发布ZAYA1.5-8B-Diffusion：SWE-bench Verified得分61.1%，解码速度最高提升2.1倍",
+  "summary": "Zyphra发布自推测扩散语言模型ZAYA1.5-8B-Diffusion，总参数8.8B、激活参数1.3B，用同一套权重在单次前向传播中以掩码扩散起草词元块并自回归验证，输出分布与自回归解码相同，解码速度最高为自回归的2.1倍。该模型针对智能体任务训练，在SWE-bench Verified上得分61.1%，在16项编程、智能体和推理评测中平均得分49.5%，与Nemotron 3.5 Lightning持平，而规模不到其三分之一。在单块NVIDIA B200上，单请求解码约每秒1200个词元，128个并发请求下解码吞吐超过每秒25000个词元。模型以Apache 2.0协议开源，vLLM首日提供支持。",
+  "source": "Hacker News",
+  "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+  "time": "2026-12-10T19:39:30.000Z",
+  "score": null,
+  "ind": null
+ }
+}

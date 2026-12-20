@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:12:06.956Z",
+ "updated_at": "2026-12-20T09:18:43.135Z",
  "min_mentions": 3,
  "count": 22,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 83
+   "mentions_7d": 85
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 69
+   "mentions_7d": 71
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 52
+   "mentions_7d": 55
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 22
+   "mentions_7d": 23
   },
   {
    "name": "Meta",
@@ -100,6 +100,20 @@
    "cc": "FR",
    "ticker": null,
    "mentions_7d": 9
+  },
+  {
+   "name": "Horizon Robotics",
+   "zh": "地平线",
+   "aliases": [
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
+   ],
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
+   "mentions_7d": 8
   },
   {
    "name": "Alibaba",
@@ -182,17 +196,17 @@
    "mentions_7d": 6
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
+   "name": "xAI",
+   "zh": "xAI",
    "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
    ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
+   "domain": "x.ai",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 6
   },
   {
@@ -219,20 +233,6 @@
    ],
    "domain": "huawei.com",
    "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 4
-  },
-  {
-   "name": "xAI",
-   "zh": "xAI",
-   "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
-   ],
-   "domain": "x.ai",
-   "cc": "US",
    "ticker": null,
    "mentions_7d": 4
   },
