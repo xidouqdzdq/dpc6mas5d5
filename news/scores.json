@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-20T02:58:27.112Z",
+ "updated_at": "2026-12-20T05:12:06.956Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 562,
+ "count": 571,
  "items": [
+  {
+   "id": "9f9071f0c55c84efe8fa475b85c0b4a7e2826c0b",
+   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题接连被 AI 触及",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-20T03:11:08.000Z",
+   "score": 8
+  },
   {
    "id": "21a1a6657cce2ce6b747baac710c6f8cb392bd05",
    "title": "继黎曼猜想之后，OpenAI 宣布攻克又一道千禧年大奖难题",
@@ -549,6 +557,14 @@
    "score": 7
   },
   {
+   "id": "615daf836e9847429d722805545c966dffc46e36",
+   "title": "Anthropic 被指对外封禁预训练能力、仅供内部使用，引发用户不满",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788522",
+   "published_at": "2026-12-20T03:27:01.000Z",
+   "score": 6
+  },
+  {
    "id": "1718d8664132d383f630639faf39530e9f58edbc",
    "title": "OpenAI 对 ℚ 上椭圆曲线 Birch 与 Swinnerton-Dyer 秩猜想的证明",
    "source": "Hacker News",
@@ -586,6 +602,14 @@
    "source": "TechCrunch",
    "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "published_at": "2026-12-19T20:05:57.000Z",
+   "score": 6
+  },
+  {
+   "id": "e9db5f52764e749131a4c109d9619aedd6cd8f65",
+   "title": "年轻人担心 AI 抢走工作，越来越多证据表明他们是对的",
+   "source": "Hacker News",
+   "source_url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "published_at": "2026-12-19T20:04:52.000Z",
    "score": 6
   },
   {
@@ -1283,6 +1307,22 @@
    "source_url": "https://openai.com/index/preserving-human-understanding",
    "published_at": "2026-12-14T12:00:00.000Z",
    "score": 6
+  },
+  {
+   "id": "051f532831d5771fdcf6e1a9d2e2a2943bd5a643",
+   "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/691.htm",
+   "published_at": "2026-12-20T03:39:54.000Z",
+   "score": 5
+  },
+  {
+   "id": "4d11cc081487fdc75c9a589755cf957d8cfa63de",
+   "title": "微软 AI 负责人苏莱曼称没看到“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/686.htm",
+   "published_at": "2026-12-20T03:04:43.000Z",
+   "score": 5
   },
   {
    "id": "f747b091a3e54c99e29f2d81108947a367159cec",
@@ -2347,6 +2387,22 @@
    "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
    "published_at": "2026-12-13T19:06:06.000Z",
    "score": 5
+  },
+  {
+   "id": "2fdfb1054099718c9c8657f8526f2708da14f5fa",
+   "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/044/694.htm",
+   "published_at": "2026-12-20T03:59:43.000Z",
+   "score": 4
+  },
+  {
+   "id": "4d544b45b54b47efbc20be1478a5446441fa98d5",
+   "title": "美团为何继续押注 AI 浏览器",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788524",
+   "published_at": "2026-12-20T03:02:49.000Z",
+   "score": 4
   },
   {
    "id": "b1f154f6a20a91c955c973e6b44422b8a84c29ed",
@@ -3427,6 +3483,22 @@
    "source_url": "https://openai.com/business/customer-stories/mixi-codex",
    "published_at": "2026-12-14T00:00:00.000Z",
    "score": 4
+  },
+  {
+   "id": "e10f289e45dcaae0ddc4cb5a33cc176d80ace232",
+   "title": "下周重磅日程：美联储关注的通胀指标公布、Anthropic 将入纳指，圣诞行情能否如期而至",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788523",
+   "published_at": "2026-12-20T03:11:45.000Z",
+   "score": 3
+  },
+  {
+   "id": "63cf05c9cb3f9b484311291057a0ad656b61fc05",
+   "title": "最便宜最快的无审查 DeepSeek v4.1 1214 Flash，速度达 812 token/s",
+   "source": "Hacker News",
+   "source_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "published_at": "2026-12-20T02:44:21.000Z",
+   "score": 3
   },
   {
    "id": "a687afcec41bce53445869254b7f4655292d6d72",

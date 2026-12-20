@@ -1,8 +1,78 @@
 {
- "generated_at": "2026-12-20T02:58:27.112Z",
+ "generated_at": "2026-12-20T05:12:06.956Z",
  "window_hours": 168,
  "failed": [],
  "items": [
+  {
+   "id": "2fdfb1054099718c9c8657f8526f2708da14f5fa",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+   "url": "https://www.ithome.com/1/044/694.htm",
+   "published_at": "2026-12-20T03:59:43.000Z",
+   "title_zh": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元"
+  },
+  {
+   "id": "051f532831d5771fdcf6e1a9d2e2a2943bd5a643",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+   "url": "https://www.ithome.com/1/044/691.htm",
+   "published_at": "2026-12-20T03:39:54.000Z",
+   "title_zh": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT"
+  },
+  {
+   "id": "615daf836e9847429d722805545c966dffc46e36",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
+   "url": "https://wallstreetcn.com/articles/3788522",
+   "published_at": "2026-12-20T03:27:01.000Z",
+   "title_zh": "Anthropic 被指对外封禁预训练能力、仅供内部使用，引发用户不满"
+  },
+  {
+   "id": "e10f289e45dcaae0ddc4cb5a33cc176d80ace232",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
+   "url": "https://wallstreetcn.com/articles/3788523",
+   "published_at": "2026-12-20T03:11:45.000Z",
+   "title_zh": "下周重磅日程：美联储关注的通胀指标公布、Anthropic 将入纳指，圣诞行情能否如期而至"
+  },
+  {
+   "id": "9f9071f0c55c84efe8fa475b85c0b4a7e2826c0b",
+   "site_id": "ifanr",
+   "site_name": "爱范儿",
+   "source": "爱范儿",
+   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+   "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-20T03:11:08.000Z",
+   "title_zh": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题接连被 AI 触及"
+  },
+  {
+   "id": "4d11cc081487fdc75c9a589755cf957d8cfa63de",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+   "url": "https://www.ithome.com/1/044/686.htm",
+   "published_at": "2026-12-20T03:04:43.000Z",
+   "title_zh": "微软 AI 负责人苏莱曼称没看到“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用"
+  },
+  {
+   "id": "4d544b45b54b47efbc20be1478a5446441fa98d5",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "美团何以继续押注AI浏览器",
+   "url": "https://wallstreetcn.com/articles/3788524",
+   "published_at": "2026-12-20T03:02:49.000Z",
+   "title_zh": "美团为何继续押注 AI 浏览器"
+  },
   {
    "id": "5723432389487821f47d83cc28e469e558dab0d6",
    "site_id": "wallstreetcn",
@@ -14,11 +84,21 @@
    "title_zh": "Anthropic 和 OpenAI 力推，特朗普态度软化，美国 AI 监管或将出台"
   },
   {
+   "id": "63cf05c9cb3f9b484311291057a0ad656b61fc05",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "published_at": "2026-12-20T02:44:21.000Z",
+   "title_zh": "最便宜最快的无审查 DeepSeek v4.1 1214 Flash，速度达 812 token/s"
+  },
+  {
    "id": "21a1a6657cce2ce6b747baac710c6f8cb392bd05",
    "site_id": "ithome",
    "site_name": "IT之家",
    "source": "IT之家",
-   "title": "继黎曼猜想之后，OpenAI 宣布又攻克一道“千禧年大奖难题”",
+   "title": "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”",
    "url": "https://www.ithome.com/1/044/681.htm",
    "published_at": "2026-12-20T02:25:53.000Z",
    "title_zh": "继黎曼猜想之后，OpenAI 宣布攻克又一道千禧年大奖难题"
@@ -222,6 +302,16 @@
    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "published_at": "2026-12-19T20:05:57.000Z",
    "title_zh": "Anthropic 限制 AI 研究是出于安全，还是为了打压竞争对手？"
+  },
+  {
+   "id": "e9db5f52764e749131a4c109d9619aedd6cd8f65",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "published_at": "2026-12-19T20:04:52.000Z",
+   "title_zh": "年轻人担心 AI 抢走工作，越来越多证据表明他们是对的"
   },
   {
    "id": "f06dbd23f18916e14d545e42dca28f6531ce8caa",
@@ -3640,6 +3730,15 @@
    "title_zh": "碳硅道统 AI 事故案例库 2：智能体权限边界失效，从 OpenAI 事件看 AI 安全新范式"
   },
   {
+   "id": "ab8ae48f9475142318ceb2be2d4d94673cd15be5",
+   "site_id": "artlawyer",
+   "site_name": "Artificial Lawyer",
+   "source": "Artificial Lawyer",
+   "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+   "url": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+   "published_at": "2026-12-17T08:01:35.000Z"
+  },
+  {
    "id": "098c50ce9e2bef62c6343db2b2d974d04071c416",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -4798,6 +4897,15 @@
    "title_zh": "NVIDIA 发布面向 AI 智能体的开放 8B 模型 Nemotron 3.5 Decision"
   },
   {
+   "id": "599ce1c78ad15ccaa295a3054575d3c9019648b9",
+   "site_id": "artlawyer",
+   "site_name": "Artificial Lawyer",
+   "source": "Artificial Lawyer",
+   "title": "Buying Legal AI Starts Before the Demo",
+   "url": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+   "published_at": "2026-12-16T11:03:29.000Z"
+  },
+  {
    "id": "7f51f50a057ed584062375b9df9251545828ea09",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -4926,6 +5034,15 @@
    "url": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-16T09:31:35.000Z",
    "title_zh": "Agent 太闹腾，亚马逊云科技“用 AI 管 AI”立规矩"
+  },
+  {
+   "id": "ced85bf14e67741a660754d6231dafbaf88ed85e",
+   "site_id": "artlawyer",
+   "site_name": "Artificial Lawyer",
+   "source": "Artificial Lawyer",
+   "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+   "url": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+   "published_at": "2026-12-16T09:12:42.000Z"
   },
   {
    "id": "4a68b438cdc86eb6b122a67a203d3dc9f31decbd",
@@ -6099,6 +6216,24 @@
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "published_at": "2026-12-14T10:00:00.000Z"
+  },
+  {
+   "id": "58df9806ce68da6dbe81d20a1663d9bb35ba863b",
+   "site_id": "artlawyer",
+   "site_name": "Artificial Lawyer",
+   "source": "Artificial Lawyer",
+   "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
+   "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+   "published_at": "2026-12-14T09:23:56.000Z"
+  },
+  {
+   "id": "4a53ff6ff391b6cc9106caa324585a73adaebeee",
+   "site_id": "artlawyer",
+   "site_name": "Artificial Lawyer",
+   "source": "Artificial Lawyer",
+   "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
+   "url": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
+   "published_at": "2026-12-14T07:46:10.000Z"
   },
   {
    "id": "7034b28fb1e1939b176933821ba1d47c5168becb",

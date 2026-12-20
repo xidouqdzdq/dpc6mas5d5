@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T02:58:27.112Z",
+ "updated_at": "2026-12-20T05:12:06.956Z",
  "min_mentions": 3,
  "count": 22,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 81
+   "mentions_7d": 83
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 66
+   "mentions_7d": 69
   },
   {
    "name": "Google",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 13
+   "mentions_7d": 14
   },
   {
    "name": "Ollama",
@@ -142,6 +142,19 @@
    "mentions_7d": 7
   },
   {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
+   "mentions_7d": 7
+  },
+  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -166,19 +179,6 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 6
-  },
-  {
-   "name": "Microsoft",
-   "zh": "微软",
-   "aliases": [
-    "微软",
-    "Microsoft",
-    "MSFT"
-   ],
-   "domain": "microsoft.com",
-   "cc": "US",
-   "ticker": "MSFT",
    "mentions_7d": 6
   },
   {
