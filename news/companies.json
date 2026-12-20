@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:04:11.676Z",
+ "updated_at": "2026-12-20T10:52:41.038Z",
  "min_mentions": 3,
  "count": 26,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 108
+   "mentions_7d": 109
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 68
+   "mentions_7d": 69
   },
   {
    "name": "Nvidia",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 20
+   "mentions_7d": 21
   },
   {
    "name": "DeepSeek",
@@ -76,6 +76,19 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 14
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
+   "mentions_7d": 12
   },
   {
    "name": "Ollama",
@@ -99,19 +112,6 @@
    "domain": "mistral.ai",
    "cc": "FR",
    "ticker": null,
-   "mentions_7d": 11
-  },
-  {
-   "name": "Microsoft",
-   "zh": "微软",
-   "aliases": [
-    "微软",
-    "Microsoft",
-    "MSFT"
-   ],
-   "domain": "microsoft.com",
-   "cc": "US",
-   "ticker": "MSFT",
    "mentions_7d": 11
   },
   {

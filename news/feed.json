@@ -1,10 +1,20 @@
 {
- "generated_at": "2026-12-20T10:04:11.676Z",
+ "generated_at": "2026-12-20T10:52:41.038Z",
  "window_hours": 168,
  "failed": [
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "8db54ec32a23e06cdaace111125df3c709230d26",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+   "published_at": "2026-12-20T19:33:17.000Z",
+   "title_zh": "AI 议题趋势：赵熙大弹劾、李相敏判刑确定之际，“全民 AI”与美国政府遭黑客攻击受关注"
+  },
   {
    "id": "6a98653da71c9b5c9f3726ebc1472a63e06a90c4",
    "site_id": "aitimes-kr",
@@ -86,6 +96,26 @@
    "title_zh": "让 AI 经营自动售货机却每次卖出一吨钻石，基准测试最终废止"
   },
   {
+   "id": "af258b0fd4e3cf121e467f65da37553a6e2b79d0",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+   "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "published_at": "2026-12-20T10:35:53.000Z",
+   "title_zh": "中国“世界人工智能合作组织”在上海正式开始运作"
+  },
+  {
+   "id": "77f0aee425cbb5dac74ea18b26a52a349b4c3d0b",
+   "site_id": "wired",
+   "site_name": "Wired",
+   "source": "Wired",
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "published_at": "2026-12-20T10:30:00.000Z",
+   "title_zh": "我让 OpenAI 的 Skydive 在 iPhone 上自由运行，几乎跟不上它的节奏"
+  },
+  {
    "id": "f3c25556ccc4aef7897e8167944e3fffc8ed0859",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -94,6 +124,26 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
    "published_at": "2026-12-20T10:28:42.000Z",
    "title_zh": "Meta 将用户与 AI 助手 Muse 的过往对话用于广告"
+  },
+  {
+   "id": "f10ecf8ff3c4b53c35a42c59f6a8824d91319649",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
+   "url": "https://www.ithome.com/1/044/796.htm",
+   "published_at": "2026-12-20T10:09:33.000Z",
+   "title_zh": "Meta 将为 Muse 智能体推出“兴趣”连接器，利用聊天内容为 Facebook 和 Instagram 投放个性化广告"
+  },
+  {
+   "id": "9a31c81201a149c4dd2ace69133dc6c96b52ea10",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "url": "https://www.ithome.com/1/044/790.htm",
+   "published_at": "2026-12-20T10:02:48.000Z",
+   "title_zh": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%"
   },
   {
    "id": "12605614caff34010065ffceff1b61a814e9c773",
@@ -114,6 +164,26 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
    "published_at": "2026-12-20T09:56:07.000Z",
    "title_zh": "仅限主机的《GTA 6》发售两周后即在 PC 上运行，AI 也加速了盗版"
+  },
+  {
+   "id": "73eefd89d176651eb539df5db8d25fb9002c8527",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
+   "url": "https://www.ithome.com/1/044/787.htm",
+   "published_at": "2026-12-20T09:52:14.000Z",
+   "title_zh": "微软将关键产品服务转入混合密码的时间从 2029 年提前至 2027 年底，应对 AI 密码分析风险"
+  },
+  {
+   "id": "3acde42f6d385865e865230567575ff37333edde",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
+   "url": "https://www.ithome.com/1/044/786.htm",
+   "published_at": "2026-12-20T09:49:19.000Z",
+   "title_zh": "Gemini Helium 等模型命名遭网友吐槽，谷歌工程师承诺改进"
   },
   {
    "id": "24f012a4bf2a7da9255689eecc75ded7cf460a85",
