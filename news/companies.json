@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T12:29:32.830Z",
+ "updated_at": "2026-12-20T18:31:35.271Z",
  "min_mentions": 3,
- "count": 27,
+ "count": 28,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 113
+   "mentions_7d": 118
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 82
+   "mentions_7d": 87
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 69
+   "mentions_7d": 70
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 39
+   "mentions_7d": 43
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 21
+   "mentions_7d": 23
   },
   {
    "name": "DeepSeek",
@@ -75,7 +75,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 14
+   "mentions_7d": 15
   },
   {
    "name": "Microsoft",
@@ -88,7 +88,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 12
+   "mentions_7d": 13
   },
   {
    "name": "Ollama",
@@ -361,6 +361,20 @@
    "domain": "lg.com",
    "cc": "KR",
    "ticker": "003550.KS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
    "mentions_7d": 3
   }
  ]

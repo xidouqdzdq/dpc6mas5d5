@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T12:29:32.830Z",
+ "generated_at": "2026-12-20T18:31:35.271Z",
  "window_hours": 168,
  "failed": [
-  "The Decoder：fetch failed"
+  "Tech.eu：HTTP 403"
  ],
  "items": [
   {
@@ -46,6 +46,36 @@
    "title_zh": "中国主导的世界人工智能合作组织正式启动，王毅称反对“硅幕”"
   },
   {
+   "id": "8a5c28870afea679468e834964660f8c1ea93649",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
+   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+   "published_at": "2026-12-20T18:15:08.000Z",
+   "title_zh": "美国参议院通过 AI 芯片出口限制法案，众议院或于周一表决"
+  },
+  {
+   "id": "8159dae216ab648e60454a8eeb80de5266e3e822",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Anthropic tops $2tn on the eve of its Nasdaq 100 entry",
+   "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman",
+   "published_at": "2026-12-20T18:01:39.000Z",
+   "title_zh": "Anthropic 市值突破 2 万亿美元，即将进入纳斯达克 100 指数"
+  },
+  {
+   "id": "081f1f8e18dc9034997c2d34c4a8430550def1fb",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Viral clips turn GPT-6.3 Astra into a spy tool, and some of it holds up",
+   "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+   "published_at": "2026-12-20T17:57:05.000Z",
+   "title_zh": "GPT-6.3 Astra 被网络短视频当作侦察工具，部分效果属实"
+  },
+  {
    "id": "2188407833fdd7018eb39ecfffbb7dc21aef4d73",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -56,6 +86,246 @@
    "title_zh": "AI 模型新作：Perplexity 多智能体研究 AI 等 5 款"
   },
   {
+   "id": "d64d7d1ec86b76da66ebc65a8c313c5667368e2e",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "FTC and DOJ say AI ‘reverse acquihires’ now need a merger filing",
+   "url": "https://thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing",
+   "published_at": "2026-12-20T17:49:18.000Z",
+   "title_zh": "FTC 与 DOJ：AI“反向收购式招聘”需提交并购申报"
+  },
+  {
+   "id": "4c2dbfcacf0b45b9c672865749eb3e38b572bfbd",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published_at": "2026-12-20T17:39:54.000Z",
+   "title_zh": "英伟达丑闻之际，参议院通过芯片出口管制法案并送交众议院"
+  },
+  {
+   "id": "a0b59f8d6d20dd6c00fcc217f8d2eb593482daa6",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "published_at": "2026-12-20T17:26:34.000Z",
+   "title_zh": "Timothée Chalamet 在 SNL 结尾呼吁为 AI 设置护栏"
+  },
+  {
+   "id": "f5132f0c2179e28ba666ea9b516572416812effa",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+   "published_at": "2026-12-20T16:51:52.000Z",
+   "title_zh": "英伟达加入对 Anthropic 研究限制的批评，马斯克表示赞同"
+  },
+  {
+   "id": "69a43d63043103b495756a53cfbeba4b6cc2756d",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "published_at": "2026-12-20T16:38:16.000Z",
+   "title_zh": "微软 CEO 纳德拉警告 AI 有利于网络攻击者，呼吁实验室优先做防御"
+  },
+  {
+   "id": "28ba0d2ac1381c46653e7d365384fe9d2cf17434",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+   "url": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-20T16:35:00.000Z",
+   "title_zh": "Meta 发布开放编程模型 Muse Glimmer 1.5"
+  },
+  {
+   "id": "cab4da9f228d80d9fbad766877ab284495a22937",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "OpenAI’s researchers often can’t tell what their Codex agents decided",
+   "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
+   "published_at": "2026-12-20T16:33:00.000Z",
+   "title_zh": "OpenAI 研究人员常无法判断 Codex 智能体做了哪些决策"
+  },
+  {
+   "id": "3fed773784ebff9acb0632d76d8075e875064c9c",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+   "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+   "published_at": "2026-12-20T16:31:45.000Z",
+   "title_zh": "美国将三家获英伟达投资的日本 AI 公司因芯片走私列入实体清单"
+  },
+  {
+   "id": "14dd4ab686ac266af62ad942c49a8094c0fe3b17",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
+   "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
+   "published_at": "2026-12-20T16:15:00.000Z",
+   "title_zh": "Meshy 7.5 限时七折，可生成对 GPU 友好的 3D 游戏模型"
+  },
+  {
+   "id": "727ee636288c657cfd7f969fab5860dccd5ecb36",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "published_at": "2026-12-20T16:10:00.000Z",
+   "title_zh": "a16z 的 Martin Casado 在 AI 上大获成功，正打造自己的“西部世界”"
+  },
+  {
+   "id": "98a33bfa894382db89f0e79a7cca66382b20c4ce",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+   "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+   "published_at": "2026-12-20T16:03:37.000Z",
+   "title_zh": "据报道，担忧的贷款机构不再提供 OpenAI 五年期贷款"
+  },
+  {
+   "id": "a512cb8a42b9c2492e326f0af7870ca55c33e414",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Tech companies are using terms of service to block independent AI tests",
+   "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+   "published_at": "2026-12-20T15:54:23.000Z",
+   "title_zh": "科技公司用服务条款阻止独立 AI 测试"
+  },
+  {
+   "id": "2763a6accb0b97fd5845986c32365bce44cfaa6b",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+   "published_at": "2026-12-20T15:45:00.000Z",
+   "title_zh": "EFF 发布开源浏览器扩展，屏蔽谷歌搜索 AI 概览"
+  },
+  {
+   "id": "c93473d2fd362c59750af20b5f1e0abf9f0d2560",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+   "published_at": "2026-12-20T15:10:00.000Z",
+   "title_zh": "研究人员开发节能大模型，能耗降低 96%，生成每秒 100 词仅需 2.5 瓦"
+  },
+  {
+   "id": "0ec5defdc4865d2e3b46f3db90b3fdfa93bc9985",
+   "site_id": "france24",
+   "site_name": "France 24",
+   "source": "France 24",
+   "title": "Tops and flops: Which AI predictions came true in 2026?",
+   "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+   "published_at": "2026-12-20T14:58:21.000Z",
+   "title_zh": "盘点 2026 年哪些 AI 预测成真、哪些落空"
+  },
+  {
+   "id": "3ebbcb71597254631f3f3e0f3112cafee0a4196b",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+   "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
+   "published_at": "2026-12-20T14:50:00.000Z",
+   "title_zh": "开发者做出不依赖 AI 的拓竹打印监控，用于及时发现失败打印"
+  },
+  {
+   "id": "50bc0fcb4c46cae6f518562bd22791d3ad21b198",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+   "url": "https://www.ithome.com/1/044/836.htm",
+   "published_at": "2026-12-20T14:45:04.000Z",
+   "title_zh": "Anthropic 宣布限制 AI 研究后，英伟达官号称“试图限制研究让我们困惑”"
+  },
+  {
+   "id": "3c4e806ce87690b4859d0c854544f3c9c1d9ef7b",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+   "url": "https://www.ithome.com/1/044/835.htm",
+   "published_at": "2026-12-20T14:24:29.000Z",
+   "title_zh": "北京人形机器人中试验证平台实现“机器人造机器人”，涵盖 7 项核心工艺"
+  },
+  {
+   "id": "8bb62a1bcd12f9ad3cee3816e96e3a324a64cb42",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Future of AI",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "published_at": "2026-12-20T14:12:38.000Z",
+   "title_zh": "AI 的未来"
+  },
+  {
+   "id": "4964ec3f43acf0cbe7b805ddd753fd995cf74555",
+   "site_id": "medcity",
+   "site_name": "MedCity News",
+   "source": "MedCity News",
+   "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
+   "url": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+   "published_at": "2026-12-20T14:08:00.000Z",
+   "title_zh": "Elucid 融资 8000 万美元，推进心血管疾病 AI 影像平台"
+  },
+  {
+   "id": "ae49519a1f696e157c896a35513863ac887361a0",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "published_at": "2026-12-20T13:58:05.000Z",
+   "title_zh": "OpenAI 展示 Anthropic 曾警告的 AI 自我优化潜力"
+  },
+  {
+   "id": "e82d20139a0dc874a9ca62802f94e6ca0de6678e",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+   "published_at": "2026-12-20T13:38:00.000Z",
+   "title_zh": "Meta 将用户与 Muse AI 的聊天用于 Instagram 和 Facebook 个性化广告"
+  },
+  {
+   "id": "bad503d490fa269f24d45d89ab4fb8c159ba2f65",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+   "published_at": "2026-12-20T13:15:42.000Z",
+   "title_zh": "也许你的 AI 方案并不需要整个智能体团队"
+  },
+  {
+   "id": "8105a706fb58a84d0e6dd041ba72cf2104e02906",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+   "url": "https://www.ithome.com/1/044/824.htm",
+   "published_at": "2026-12-20T13:12:51.000Z",
+   "title_zh": "华硕董事长施崇棠：物理 AI 是下一波重点，华硕将推出人形机器人"
+  },
+  {
    "id": "84b9a6d869f5d8a831b7902dd8c8769d1f2a2b30",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -64,6 +334,36 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
    "published_at": "2026-12-20T12:55:06.000Z",
    "title_zh": "Zoom 通话对方的声音可触发我的 Mac 响应，OpenAI「Skydive」引发安全争议"
+  },
+  {
+   "id": "09b9481402e6d226d5991fb1e3b0887c79cd37b1",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "published_at": "2026-12-20T12:50:00.000Z",
+   "title_zh": "AMD 在单颗 192GB Ryzen 芯片上运行 DeepSeek 7630 亿参数模型"
+  },
+  {
+   "id": "a9e94b853d4ae154df14672a71c5d9320160cf33",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
+   "url": "https://wallstreetcn.com/articles/3788542",
+   "published_at": "2026-12-20T12:43:03.000Z",
+   "title_zh": "黄金牛市建立在货币价值怀疑论上，只有 AI 大幅提升生产力和美国整顿财政才能终结"
+  },
+  {
+   "id": "293a93e68933a7aa979236441a9487ba8c9fe180",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "published_at": "2026-12-20T12:37:23.000Z",
+   "title_zh": "在你的网站上屏蔽 Anthropic 流量"
   },
   {
    "id": "ae5bcef87523647e18cefee4a74a1df956398ea4",
@@ -80,7 +380,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Flipper Zero used as a live GPU monitor for Linux users",
+   "title": "Flipper Zero used as a live GPU monitor to monitor stats",
    "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
    "published_at": "2026-12-20T12:25:00.000Z",
    "title_zh": "Flipper Zero 可用作 Linux 用户的实时 GPU 监视器"
@@ -94,6 +394,16 @@
    "url": "https://wallstreetcn.com/articles/3788540",
    "published_at": "2026-12-20T12:17:55.000Z",
    "title_zh": "报道：OpenAI 遭贷款方收紧融资条件，芯片抵押贷款期限最短缩至三年"
+  },
+  {
+   "id": "e10f289e45dcaae0ddc4cb5a33cc176d80ace232",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
+   "url": "https://wallstreetcn.com/articles/3788523",
+   "published_at": "2026-12-20T12:11:45.000Z",
+   "title_zh": "下周重磅日程：美联储关注的通胀指标公布、Anthropic 将入纳指，圣诞行情能否如期而至"
   },
   {
    "id": "c718253c5c43805a3051118f924b8c70d6ee1d6c",
@@ -126,6 +436,16 @@
    "title_zh": "OpenAI 称已解决又一道千禧年大奖数学难题"
   },
   {
+   "id": "f65b349a0494627157adda652fcf5b6a24b81ff1",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+   "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+   "published_at": "2026-12-20T11:56:11.000Z",
+   "title_zh": "Neil Lawrence：AI 已能处理人类做过的几乎任何抽象演绎思维"
+  },
+  {
    "id": "a5b95e5ef7eb251383b361934eff6b9ad3df999c",
    "site_id": "wallstreetcn",
    "site_name": "华尔街见闻",
@@ -140,7 +460,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+   "title": "Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
    "published_at": "2026-12-20T11:50:00.000Z",
    "title_zh": "Grist 报告：美国 130 座 AI 数据中心燃气电厂的排放可能媲美加拿大 2024 年全年排放"
@@ -154,6 +474,16 @@
    "url": "https://www.ithome.com/1/044/812.htm",
    "published_at": "2026-12-20T11:39:23.000Z",
    "title_zh": "LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本，16 英寸机型不足 1kg"
+  },
+  {
+   "id": "d898daa695b78d01d10869ef410667db76214737",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+   "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+   "published_at": "2026-12-20T11:38:00.000Z",
+   "title_zh": "对话补天石白宇利：从 Momenta、蔚来到具身智能的十年 AI Infra 之路"
   },
   {
    "id": "c08ac82d61a5552ef8fca697d2df9c74d3e433e2",
@@ -174,6 +504,26 @@
    "url": "https://www.ithome.com/1/044/808.htm",
    "published_at": "2026-12-20T11:19:40.000Z",
    "title_zh": "OpenAI 被曝面临更严苛融资条件，贷款期限由 5 年缩短至 3 年"
+  },
+  {
+   "id": "983c357237d3d7c2f2c7051dea40430014b11414",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "published_at": "2026-12-20T11:15:08.000Z",
+   "title_zh": "OpenAI 称其内部 AI 模型破解了又一个数学未解难题"
+  },
+  {
+   "id": "756b8473d0de608e10626072c6e6715c37a56f84",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "北京市首个人工智能安全产业园在朝阳开园",
+   "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+   "published_at": "2026-12-20T11:12:00.000Z",
+   "title_zh": "北京首个人工智能安全产业园在朝阳开园"
   },
   {
    "id": "ffe45c804f4e0bf2df81ce2337ca0633f744520a",
@@ -564,16 +914,6 @@
    "url": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
    "published_at": "2026-12-20T03:18:00.000Z",
    "title_zh": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来"
-  },
-  {
-   "id": "e10f289e45dcaae0ddc4cb5a33cc176d80ace232",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-   "url": "https://wallstreetcn.com/articles/3788523",
-   "published_at": "2026-12-20T03:11:45.000Z",
-   "title_zh": "下周重磅日程：美联储关注的通胀指标公布、Anthropic 将入纳指，圣诞行情能否如期而至"
   },
   {
    "id": "9f9071f0c55c84efe8fa475b85c0b4a7e2826c0b",
@@ -9824,34 +10164,6 @@
    "url": "https://www.air.security/blog-posts/ai-hulud",
    "published_at": "2026-12-13T18:47:49.000Z",
    "title_zh": "AI Hulud：针对 AI 智能体的恶意攻击活动正在扩散"
-  },
-  {
-   "id": "adccd68506160651107bd7a922302d91cfe48286",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code",
-   "url": "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-13T16:57:00.000Z"
-  },
-  {
-   "id": "9bbd6c3ef11fbaaae3301832846eeb88738ec9fa",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "US-Medien: OpenAI verfehlt Umsatzziele und will schneller an die Börse",
-   "url": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-13T16:39:00.000Z"
-  },
-  {
-   "id": "9da93871f8470b047b745c8690d0f53ab41f9fb3",
-   "site_id": "deepseek",
-   "site_name": "DeepSeek",
-   "source": "DeepSeek",
-   "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
-   "url": "https://api-docs.deepseek.com/news/news261214/",
-   "published_at": "2026-12-13T16:00:00.000Z",
-   "title_zh": "DeepSeek-V4.1-Flash-1214：更自主，更省力"
   }
  ]
 }
