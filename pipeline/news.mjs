@@ -301,9 +301,9 @@ async function main() {
     .filter((it) => (perDay[day(it.published_at)] = (perDay[day(it.published_at)] || 0) + 1) <= DAILY_MAX);
   for (let i = 0; i < hot.length && !llmDown; i += 10) await Promise.all(hot.slice(i, i + 10).map((it) => summarize(it, cache)));
 
-  // 3. 标出同一件事（用写好的中文标题，比打分时的译名准）。没有新条目就不用再问
+  // 3. 标出同一件事（用写好的中文标题，比打分时的译名准）。每轮都重归一次，上一轮失败或漏掉的能补上
   const evItems = recent.filter((it) => Object.hasOwn(cache.scores, it.id)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
-  if (evItems.length > 1 && (todo.length || !Object.keys(cache.ev).length)) {
+  if (evItems.length > 1) {
     const r = parseJson((await ask(eventPrompt(evItems.map((it) => { const v = cache.items[it.id]; return v ? `${v.title}｜${String(v.summary).slice(0, 90)}` : titleOf(it); })), WRITE_MODEL)) || '');
     if (Array.isArray(r?.groups)) {
       const ev = eventsOf(r.groups, evItems, cache.ev);
