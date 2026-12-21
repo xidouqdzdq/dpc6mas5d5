@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T15:37:45.703Z",
+ "updated_at": "2026-12-21T23:04:58.837Z",
  "min_mentions": 3,
  "count": 34,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 168
+   "mentions_7d": 197
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 114
+   "mentions_7d": 137
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 76
+   "mentions_7d": 83
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 58
+   "mentions_7d": 68
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 27
+   "mentions_7d": 32
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 22
+   "mentions_7d": 26
   },
   {
    "name": "DeepSeek",
@@ -91,6 +91,20 @@
    "mentions_7d": 19
   },
   {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 14
+  },
+  {
    "name": "Apple",
    "zh": "苹果",
    "aliases": [
@@ -103,6 +117,21 @@
    "cc": "US",
    "ticker": "AAPL",
    "mentions_7d": 14
+  },
+  {
+   "name": "Amazon",
+   "zh": "亚马逊",
+   "aliases": [
+    "亚马逊",
+    "Amazon",
+    "AWS",
+    "Amazon Web Services",
+    "Amazon.com"
+   ],
+   "domain": "amazon.com",
+   "cc": "US",
+   "ticker": "AMZN",
+   "mentions_7d": 12
   },
   {
    "name": "Ollama",
@@ -142,32 +171,16 @@
    "mentions_7d": 10
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
+   "name": "Huawei",
+   "zh": "华为",
    "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
    ],
-   "domain": "huggingface.co",
-   "cc": "US",
+   "domain": "huawei.com",
+   "cc": "CN",
    "ticker": null,
-   "mentions_7d": 9
-  },
-  {
-   "name": "Amazon",
-   "zh": "亚马逊",
-   "aliases": [
-    "亚马逊",
-    "Amazon",
-    "AWS",
-    "Amazon Web Services",
-    "Amazon.com"
-   ],
-   "domain": "amazon.com",
-   "cc": "US",
-   "ticker": "AMZN",
    "mentions_7d": 9
   },
   {
@@ -179,19 +192,6 @@
     "ByteDance"
    ],
    "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 8
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 8
@@ -253,6 +253,20 @@
    "mentions_7d": 6
   },
   {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -280,6 +294,20 @@
    "mentions_7d": 5
   },
   {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 5
+  },
+  {
    "name": "LG",
    "zh": "乐金",
    "aliases": [
@@ -293,34 +321,6 @@
    "domain": "lg.com",
    "cc": "KR",
    "ticker": "003550.KS",
-   "mentions_7d": 4
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 4
-  },
-  {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
    "mentions_7d": 4
   },
   {
