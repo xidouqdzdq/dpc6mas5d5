@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T05:48:58.871Z",
+ "updated_at": "2026-12-21T15:37:45.703Z",
  "min_mentions": 3,
- "count": 31,
+ "count": 34,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 136
+   "mentions_7d": 168
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 99
+   "mentions_7d": 114
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 71
+   "mentions_7d": 76
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 46
+   "mentions_7d": 58
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 26
+   "mentions_7d": 27
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 17
+   "mentions_7d": 22
   },
   {
    "name": "DeepSeek",
@@ -88,7 +88,21 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 15
+   "mentions_7d": 19
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 14
   },
   {
    "name": "Ollama",
@@ -115,20 +129,6 @@
    "mentions_7d": 11
   },
   {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 11
-  },
-  {
    "name": "Alibaba",
    "zh": "阿里巴巴",
    "aliases": [
@@ -139,7 +139,62 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
+   "mentions_7d": 10
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 9
+  },
+  {
+   "name": "Amazon",
+   "zh": "亚马逊",
+   "aliases": [
+    "亚马逊",
+    "Amazon",
+    "AWS",
+    "Amazon Web Services",
+    "Amazon.com"
+   ],
+   "domain": "amazon.com",
+   "cc": "US",
+   "ticker": "AMZN",
+   "mentions_7d": 9
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 8
+  },
+  {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 8
   },
   {
    "name": "xAI",
@@ -170,46 +225,6 @@
    "mentions_7d": 8
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 7
-  },
-  {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 7
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -220,7 +235,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 6
+   "mentions_7d": 7
   },
   {
    "name": "Google DeepMind",
@@ -238,19 +253,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Perplexity",
-   "zh": "Perplexity",
-   "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
-   ],
-   "domain": "perplexity.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 5
-  },
-  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -262,7 +264,20 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 4
+   "mentions_7d": 5
+  },
+  {
+   "name": "Perplexity",
+   "zh": "Perplexity",
+   "aliases": [
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
+   ],
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 5
   },
   {
    "name": "LG",
@@ -278,6 +293,34 @@
    "domain": "lg.com",
    "cc": "KR",
    "ticker": "003550.KS",
+   "mentions_7d": 4
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 4
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 4
   },
   {
@@ -364,20 +407,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 3
-  },
-  {
    "name": "Seres",
    "zh": "赛力斯",
    "aliases": [
@@ -393,20 +422,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "Rockstar Games",
    "zh": "Rockstar Games",
    "aliases": [
@@ -418,6 +433,33 @@
    "domain": "rockstargames.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Intel",
+   "zh": "英特尔",
+   "aliases": [
+    "英特尔",
+    "Intel",
+    "Intel Corporation"
+   ],
+   "domain": "intel.com",
+   "cc": "US",
+   "ticker": "INTC",
    "mentions_7d": 3
   }
  ]
