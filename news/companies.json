@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T23:39:44.801Z",
+ "updated_at": "2026-12-21T05:48:58.871Z",
  "min_mentions": 3,
- "count": 29,
+ "count": 31,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 122
+   "mentions_7d": 136
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 91
+   "mentions_7d": 99
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 43
+   "mentions_7d": 46
   },
   {
    "name": "Meta",
@@ -63,19 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 24
-  },
-  {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 15
+   "mentions_7d": 26
   },
   {
    "name": "Microsoft",
@@ -88,7 +76,19 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 14
+   "mentions_7d": 17
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 15
   },
   {
    "name": "Ollama",
@@ -142,6 +142,20 @@
    "mentions_7d": 9
   },
   {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 8
+  },
+  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -178,20 +192,6 @@
     "Hugging Face Inc."
    ],
    "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 7
-  },
-  {
-   "name": "xAI",
-   "zh": "xAI",
-   "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
-   ],
-   "domain": "x.ai",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 7
@@ -262,6 +262,22 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
+   "mentions_7d": 4
+  },
+  {
+   "name": "LG",
+   "zh": "乐金",
+   "aliases": [
+    "LG",
+    "LG集团",
+    "乐金",
+    "LG Group",
+    "LG Corp",
+    "LG AI Research"
+   ],
+   "domain": "lg.com",
+   "cc": "KR",
+   "ticker": "003550.KS",
    "mentions_7d": 4
   },
   {
@@ -348,22 +364,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "LG",
-   "zh": "乐金",
-   "aliases": [
-    "LG",
-    "LG集团",
-    "乐金",
-    "LG Group",
-    "LG Corp",
-    "LG AI Research"
-   ],
-   "domain": "lg.com",
-   "cc": "KR",
-   "ticker": "003550.KS",
-   "mentions_7d": 3
-  },
-  {
    "name": "AMD",
    "zh": "AMD",
    "aliases": [
@@ -390,6 +390,34 @@
    "domain": "seres.cn",
    "cc": "CN",
    "ticker": "601127.SS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Rockstar Games",
+   "zh": "Rockstar Games",
+   "aliases": [
+    "Rockstar Games",
+    "Rockstar",
+    "R星",
+    "Rockstar 游戏"
+   ],
+   "domain": "rockstargames.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 3
   }
  ]
