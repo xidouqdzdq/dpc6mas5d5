@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T15:55:52.332Z",
+ "updated_at": "2026-12-22T21:31:31.153Z",
  "min_mentions": 3,
- "count": 41,
+ "count": 42,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 221
+   "mentions_7d": 227
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 180
+   "mentions_7d": 190
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 90
+   "mentions_7d": 91
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 80
+   "mentions_7d": 84
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 30
+   "mentions_7d": 32
   },
   {
    "name": "DeepSeek",
@@ -88,7 +88,21 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 26
+   "mentions_7d": 27
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 17
   },
   {
    "name": "Amazon",
@@ -104,20 +118,6 @@
    "cc": "US",
    "ticker": "AMZN",
    "mentions_7d": 17
-  },
-  {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 15
   },
   {
    "name": "Apple",
@@ -147,6 +147,20 @@
    "mentions_7d": 12
   },
   {
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
+   "aliases": [
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
+   ],
+   "domain": "moonshot.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 12
+  },
+  {
    "name": "Alibaba",
    "zh": "阿里巴巴",
    "aliases": [
@@ -171,6 +185,19 @@
    "mentions_7d": 11
   },
   {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 10
+  },
+  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -193,33 +220,6 @@
     "ByteDance"
    ],
    "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
-   "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
-   ],
-   "domain": "moonshot.cn",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 9
@@ -252,6 +252,20 @@
    "mentions_7d": 8
   },
   {
+   "name": "Samsung",
+   "zh": "三星",
+   "aliases": [
+    "三星",
+    "三星电子",
+    "Samsung",
+    "Samsung Electronics"
+   ],
+   "domain": "samsung.com",
+   "cc": "KR",
+   "ticker": "005930.KS",
+   "mentions_7d": 7
+  },
+  {
    "name": "Google DeepMind",
    "zh": "谷歌DeepMind",
    "aliases": [
@@ -264,20 +278,6 @@
    "domain": "deepmind.google",
    "cc": "GB",
    "ticker": null,
-   "mentions_7d": 8
-  },
-  {
-   "name": "Samsung",
-   "zh": "三星",
-   "aliases": [
-    "三星",
-    "三星电子",
-    "Samsung",
-    "Samsung Electronics"
-   ],
-   "domain": "samsung.com",
-   "cc": "KR",
-   "ticker": "005930.KS",
    "mentions_7d": 7
   },
   {
@@ -388,6 +388,22 @@
    "domain": "lg.com",
    "cc": "KR",
    "ticker": "003550.KS",
+   "mentions_7d": 4
+  },
+  {
+   "name": "S&P Global",
+   "zh": "标普全球",
+   "aliases": [
+    "S&P Global",
+    "S&P",
+    "标普全球",
+    "标普",
+    "标普全球评级",
+    "S&P Global Ratings"
+   ],
+   "domain": "spglobal.com",
+   "cc": "US",
+   "ticker": "SPGI",
    "mentions_7d": 4
   },
   {
