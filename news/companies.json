@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T21:31:31.153Z",
+ "updated_at": "2026-12-23T02:30:18.445Z",
  "min_mentions": 3,
  "count": 42,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 227
+   "mentions_7d": 232
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 190
+   "mentions_7d": 198
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 84
+   "mentions_7d": 85
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 32
+   "mentions_7d": 33
   },
   {
    "name": "DeepSeek",
@@ -88,7 +88,21 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 27
+   "mentions_7d": 26
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 20
   },
   {
    "name": "Hugging Face",
@@ -120,20 +134,6 @@
    "mentions_7d": 17
   },
   {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 15
-  },
-  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -144,7 +144,7 @@
    "domain": "mistral.ai",
    "cc": "FR",
    "ticker": null,
-   "mentions_7d": 12
+   "mentions_7d": 13
   },
   {
    "name": "Moonshot AI",
@@ -158,7 +158,7 @@
    "domain": "moonshot.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 12
+   "mentions_7d": 13
   },
   {
    "name": "Alibaba",
@@ -183,6 +183,19 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 11
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 10
   },
   {
    "name": "Huawei",
@@ -212,32 +225,6 @@
    "mentions_7d": 10
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
-   "mentions_7d": 8
-  },
-  {
    "name": "xAI",
    "zh": "xAI",
    "aliases": [
@@ -249,7 +236,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 8
+   "mentions_7d": 9
   },
   {
    "name": "Samsung",
@@ -263,7 +250,20 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 7
+   "mentions_7d": 8
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 8
   },
   {
    "name": "Google DeepMind",
@@ -391,6 +391,21 @@
    "mentions_7d": 4
   },
   {
+   "name": "Oracle",
+   "zh": "甲骨文",
+   "aliases": [
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
+   ],
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
+   "mentions_7d": 4
+  },
+  {
    "name": "S&P Global",
    "zh": "标普全球",
    "aliases": [
@@ -418,21 +433,6 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Arm",
-   "zh": "Arm",
-   "aliases": [
-    "Arm",
-    "ARM",
-    "Arm Holdings",
-    "安谋",
-    "安谋控股"
-   ],
-   "domain": "arm.com",
-   "cc": "GB",
-   "ticker": "ARM",
    "mentions_7d": 3
   },
   {
@@ -558,19 +558,19 @@
    "mentions_7d": 3
   },
   {
-   "name": "Oracle",
-   "zh": "甲骨文",
+   "name": "Arm",
+   "zh": "Arm",
    "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
+    "Arm",
+    "ARM",
+    "Arm Holdings",
+    "安谋",
+    "安谋控股"
    ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
-   "mentions_7d": 3
+   "domain": "arm.com",
+   "cc": "GB",
+   "ticker": "ARM",
+   "mentions_7d": 2
   }
  ]
 }

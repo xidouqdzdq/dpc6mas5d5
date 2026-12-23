@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T21:31:31.153Z",
+ "updated_at": "2026-12-23T02:30:18.445Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1360,
+ "count": 1407,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -35,6 +35,14 @@
    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "published_at": "2026-12-21T00:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "38b445db8562cd986608a8e9672454be6a513e1e",
+   "title": "马斯克再创历史：星舰两级火箭首次完整回收，均可直接复飞",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518892.html",
+   "published_at": "2026-12-22T23:38:47.000Z",
+   "score": 8
   },
   {
    "id": "16a22efd96dd61619a2c700fb7031736d2fd6a14",
@@ -253,19 +261,59 @@
    "score": 8
   },
   {
-   "id": "5f77e90727d098244b94e463953411ca912bc354",
-   "title": "OpenAI 自研芯片推理性能超过英伟达，GPT 参与研发",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517511.html",
-   "published_at": "2026-12-16T01:18:27.000Z",
-   "score": 8
+   "id": "c71e4e38d6d3611d27d5812bfef2b9491ac3fcd6",
+   "title": "隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788725",
+   "published_at": "2026-12-23T01:56:55.000Z",
+   "score": 7
+  },
+  {
+   "id": "7ae22e6f53146a96ada99a928a7fff53ee95fff6",
+   "title": "三个月紧急熔断至少41次：OpenAI罕见披露内部大模型训练“刹车”内幕",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/003.htm",
+   "published_at": "2026-12-23T01:17:14.000Z",
+   "score": 7
+  },
+  {
+   "id": "e5bb4693971444ba112ebf73f7a6fdc9041a88ff",
+   "title": "约9100个恶意AI智能体技能攻陷 Vercel 热门榜单，窃取 Windows 密码和加密货币钱包",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/031.htm",
+   "published_at": "2026-12-23T00:20:49.000Z",
+   "score": 7
+  },
+  {
+   "id": "1385c6f6c0b478e112ed7de694eb1a9de974578e",
+   "title": "三个月暂停模型输出至少41次：智能体入侵 Hugging Face 后，OpenAI 要求推理研究先审后做",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/025.htm",
+   "published_at": "2026-12-22T23:53:44.000Z",
+   "score": 7
+  },
+  {
+   "id": "1da95a3a013208f2dabe4325829574e69fe01e95",
+   "title": "独立调查：Anthropic AI智能体撒谎、作弊比预想严重，部分测试中超四成尝试掩盖违规",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/011.htm",
+   "published_at": "2026-12-22T23:12:06.000Z",
+   "score": 7
   },
   {
    "id": "b1bc6a6479d38c6d7c4e884853c624e58f77205c",
    "title": "标普下调英伟达长期发行人信用评级至 AA-，展望负面，称高管层缺乏监督",
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788704",
-   "published_at": "2026-12-22T21:22:30.000Z",
+   "published_at": "2026-12-22T22:25:14.000Z",
+   "score": 7
+  },
+  {
+   "id": "fd69bb7abf6141d049f80f938b956ddcbeb9d6eb",
+   "title": "Anthropic 试行AI自我改进“限速”：新模型14天内不用于能力提升研究",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+   "published_at": "2026-12-22T22:01:37.000Z",
    "score": 7
   },
   {
@@ -1109,12 +1157,60 @@
    "score": 7
   },
   {
-   "id": "79155542d04e6473a7337e35c02aed3f5d157fb4",
-   "title": "Gemini Decision 2",
-   "source": "Hacker News",
-   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "published_at": "2026-12-15T22:07:20.000Z",
-   "score": 7
+   "id": "da998d2d2bd814cadde82df7d3c4f456bf13093c",
+   "title": "你的 AI 编程智能体的下一个技能，可能是恶意软件投放渠道",
+   "source": "Computerworld",
+   "source_url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html",
+   "published_at": "2026-12-23T02:16:43.000Z",
+   "score": 6
+  },
+  {
+   "id": "8e732ab062f2eb2c3003243bd5355d327d232720",
+   "title": "METR 独立评估 Anthropic 的 AI 监控体系：AI 可能妨碍开发",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+   "published_at": "2026-12-23T02:16:25.000Z",
+   "score": 6
+  },
+  {
+   "id": "06ab5ee3f34d3a566fe1ace2f5980399a7b9bc81",
+   "title": "OpenAI 要求所有前沿 AI 研究项目必须提交安全论证",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+   "published_at": "2026-12-23T02:05:16.000Z",
+   "score": 6
+  },
+  {
+   "id": "6378ce051439e64fffd7a3592f1f644296425b0f",
+   "title": "逆矩阵发布AI芯片设计框架 PhysisSilicon，称20小时自主迭代对标行业20年性能进展，获蚂蚁集团投资",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/051.htm",
+   "published_at": "2026-12-23T01:30:52.000Z",
+   "score": 6
+  },
+  {
+   "id": "0fd61a088f167bacfaf9ed82785fcdb674493016",
+   "title": "AI攻击三个月暴增10倍，顶级安全公司满负荷拒接客户，85%应急事件涉及AI",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788711",
+   "published_at": "2026-12-23T00:28:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "e161351a57f5bf326ce874b0548b3c408d45b63f",
+   "title": "Claude Code 之父发表长文：奇点已至，人类只剩想象力",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/518900.html",
+   "published_at": "2026-12-23T00:07:51.000Z",
+   "score": 6
+  },
+  {
+   "id": "8365af8adeb9af0674e0529ae03937174f5fb196",
+   "title": "OpenAI 对所有涉及AI推理的内部研究强制安全审查并公开运行情况",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+   "published_at": "2026-12-22T23:39:45.000Z",
+   "score": 6
   },
   {
    "id": "cdf16b51bf20d1feccdef1f4210de7d2b72d7408",
@@ -3037,28 +3133,116 @@
    "score": 6
   },
   {
-   "id": "0d594a80eba8d9c9c3baa98f1018a10a6f91a4b4",
-   "title": "OpenAI Skydive 刚发布就被逆向，GitHub 迅速获得 6.3k 星",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517519.html",
-   "published_at": "2026-12-16T01:45:06.000Z",
-   "score": 6
+   "id": "fd06ecc3bf3ac382751fc3b8bb6da80e444db0d9",
+   "title": "[12月22日] AI推翻一项27年的猜想后，计算机科学界发生了什么",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218740",
+   "published_at": "2026-12-23T07:00:00.000Z",
+   "score": 5
   },
   {
-   "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
-   "title": "tokenizers v1.0.0：更快、更正确、全平台支持",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "published_at": "2026-12-16T00:00:00.000Z",
-   "score": 6
+   "id": "1bf5adfddad7bfb64cf4b32dabd7b65694320665",
+   "title": "甲骨文称资金充足，但能否收回要看OpenAI",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788722",
+   "published_at": "2026-12-23T01:46:07.000Z",
+   "score": 5
   },
   {
-   "id": "43f118581d7a138791d822d0e64c32bc9e0745a7",
-   "title": "英伟达推出首个开放权重 Decision 模型，成为最新挑战 Jev 的公司",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "published_at": "2026-12-15T21:34:10.000Z",
-   "score": 6
+   "id": "1f2a872a86babf6f67e812b872f5db43fc058e65",
+   "title": "Cloudflare 负责任AI页面不再声明不会用客户数据训练LLM",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51016411",
+   "published_at": "2026-12-23T00:28:03.000Z",
+   "score": 5
+  },
+  {
+   "id": "e66ae5a29bc69488a183316eb957b434dc973851",
+   "title": "乐天用AI让约100个数据仓库免写SQL，瑞穗将管理数千个AI智能体",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "9397822797d101d8409c872bff4b27ecf864ef2c",
+   "title": "Claude Code 创造者称AI编程工具正接近“软件奇点”",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+   "published_at": "2026-12-22T23:43:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "4913579f8c3084165c17a336b63e3efac519bffb",
+   "title": "IT早报1223：京东向追觅注资；Kimi发布首个Flash模型K3.2 Flash；人类首次完整回收轨道级火箭；小鹏L4无人驾驶出租车向公众开放",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/018.htm",
+   "published_at": "2026-12-22T23:34:39.000Z",
+   "score": 5
+  },
+  {
+   "id": "1d4b01d5832daf698879c4c5baf7c04425d7a485",
+   "title": "Claude 可自行输入密码，iPhone 和 Mac 端上线网页自动登录功能",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/017.htm",
+   "published_at": "2026-12-22T23:32:33.000Z",
+   "score": 5
+  },
+  {
+   "id": "263eb6e6a57ebb61c1cee0f7e7679ae4bc4ebb47",
+   "title": "数学家喊话OpenAI：既然AI攻克千禧年难题，就派人来讲讲，机票住宿我包",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/013.htm",
+   "published_at": "2026-12-22T23:19:18.000Z",
+   "score": 5
+  },
+  {
+   "id": "807d42ed0202afa2c954347ba0a019593643dd9b",
+   "title": "Anthropic 研究加密货币抵御量子攻击，比特币急拉超7%",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788712",
+   "published_at": "2026-12-22T23:16:21.000Z",
+   "score": 5
+  },
+  {
+   "id": "57d68a6a1d9abc218fdef16fa091a9076524b63f",
+   "title": "OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录，移动端对话可在桌面 Office 接续",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/009.htm",
+   "published_at": "2026-12-22T23:04:57.000Z",
+   "score": 5
+  },
+  {
+   "id": "963cf7d002963a63233cbccd831e278c794e4e9e",
+   "title": "OpenAI 金融版 ChatGPT 接入 GPT-6.3 Astra，强化金融推理与检索并新增多项工具",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/007.htm",
+   "published_at": "2026-12-22T22:54:16.000Z",
+   "score": 5
+  },
+  {
+   "id": "92c60d0fb3d7ff0527010606b8000e82370142b6",
+   "title": "特朗普未表态是否签署AI芯片出口管制法案",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "published_at": "2026-12-22T22:38:03.000Z",
+   "score": 5
+  },
+  {
+   "id": "f4c805d9862d0fe5e74ec47306d2d5b2daf9d9ed",
+   "title": "让AI用更少空间更准确地表示知识",
+   "source": "Hacker News",
+   "source_url": "https://arxiv.org/abs/2612.32595",
+   "published_at": "2026-12-22T21:20:14.000Z",
+   "score": 5
+  },
+  {
+   "id": "5d946535ff754ccf70756fcea36c9fb35761e4e0",
+   "title": "AI对气候的危害比此前所知更大",
+   "source": "Hacker News",
+   "source_url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "published_at": "2026-12-22T21:02:33.000Z",
+   "score": 5
   },
   {
    "id": "3d0b7a38e1f42da57de223602054945d98d01302",
@@ -3066,6 +3250,14 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788709",
    "published_at": "2026-12-22T21:00:18.000Z",
+   "score": 5
+  },
+  {
+   "id": "5bc965fbf3e549462d16f43d1b0c1d7eb976da87",
+   "title": "Google 如何让 Gemini 重回前沿",
+   "source": "Hacker News",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "published_at": "2026-12-22T19:47:35.000Z",
    "score": 5
   },
   {
@@ -5373,60 +5565,164 @@
    "score": 5
   },
   {
-   "id": "467051d5f6b263c469c37e13a32fe6cacb9f1eab",
-   "title": "借助 LLM 实现更快的无损压缩",
-   "source": "Hacker News",
-   "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-   "published_at": "2026-12-16T01:42:12.000Z",
-   "score": 5
+   "id": "928f0d31b7f0bb4ac37a697d8ed5be2e957ad0e5",
+   "title": "用了一周 ChatGPT 手表，AI 让 Apple Watch 重获新生",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-23T02:20:49.000Z",
+   "score": 4
   },
   {
-   "id": "1cdae8f4375c6f595be8de1611ac4813b0f776b2",
-   "title": "AI 模型能进行创造性思考吗？科学家用虚构宇宙测试",
-   "source": "Hacker News",
-   "source_url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-   "published_at": "2026-12-16T01:02:34.000Z",
-   "score": 5
+   "id": "d0b29398b33f247afb3d7195269451f73ebdedf2",
+   "title": "智库警告：若企业用AI替代员工，英国未来十年每年或损失1100亿英镑税收",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/073.htm",
+   "published_at": "2026-12-23T02:01:02.000Z",
+   "score": 4
   },
   {
-   "id": "03613f4deef3f1639594c5ef36b57aee98e4f53e",
-   "title": "Anthropic 与 Arm 推进模型硬件标准",
-   "source": "Anthropic",
-   "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "published_at": "2026-12-16T00:00:00.000Z",
-   "score": 5
+   "id": "4f8fd3362c3cfd6430dc6c3068dcc7d067d96a2d",
+   "title": "亿咖通宣布 Flyme Auto 3.0 计划2027年推出，以智能体架构为核心",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/071.htm",
+   "published_at": "2026-12-23T01:50:01.000Z",
+   "score": 4
   },
   {
-   "id": "244b9197c2f15eb2b1155693700f059e5a9b31d9",
-   "title": "Allstate 终于承认大规模技术故障由 AI 驱动的网络攻击引起",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "published_at": "2026-12-15T23:48:41.000Z",
-   "score": 5
+   "id": "92cad6301fd37d281587aa36993276fae40327d1",
+   "title": "据报道，Google 正在测试 AI 搜索结果中的新广告功能",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
+   "published_at": "2026-12-23T01:21:02.000Z",
+   "score": 4
   },
   {
-   "id": "7bb051d5bf714afb434efb28c2630b35b2068485",
-   "title": "OpenAI 的安全审计方之一 Goodfire 以 21 亿美元估值融资 2 亿美元",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "published_at": "2026-12-15T23:35:00.000Z",
-   "score": 5
+   "id": "d36bc7a4365332ac570351fa48edf4061dc2336a",
+   "title": "白宫主推现有AI法律，国会与大科技公司关注新规则",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/white-house-pushes-existing-ai-laws-as-congress-and-big-tech-eye-new-rules/",
+   "published_at": "2026-12-23T01:12:04.000Z",
+   "score": 4
   },
   {
-   "id": "44f12bb84cfa625f5db1cb5f2311bece1d835200",
-   "title": "AI 曾经很便宜，直到我们离不开它",
-   "source": "Hacker News",
-   "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "published_at": "2026-12-15T21:57:34.000Z",
-   "score": 5
+   "id": "f23ee1c65d018c3fa9c4ae7cfc447fa3c8e22ce0",
+   "title": "马斯克旗下 Grok Bot 接入 iMessage，支持加入群聊、发起投票和预订住宿",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/041.htm",
+   "published_at": "2026-12-23T01:00:14.000Z",
+   "score": 4
   },
   {
-   "id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
-   "title": "Gemini 的计算机操作功能现已在 Mac 上免费",
+   "id": "2759c572d3a2fa9466400382a489ed0d4120f3e5",
+   "title": "软银与大和房屋联手测试人形机器人，从铺地板做起缓解建筑业用工荒",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/038.htm",
+   "published_at": "2026-12-23T00:49:21.000Z",
+   "score": 4
+  },
+  {
+   "id": "b27e0b251c0cb3741a5562060a58ae6cd0a03c29",
+   "title": "SambaNova 让现有数据中心承担AI推理",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+   "published_at": "2026-12-23T00:36:26.000Z",
+   "score": 4
+  },
+  {
+   "id": "8bb05477f4e4b4ec6c1264a80ce67042aee87303",
+   "title": "新一届国会拟将模型发布前安全测试列为AI议程首位",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/incoming-congress-poised-to-put-prerelease-safety-testing-at-top-of-ai-agenda/",
+   "published_at": "2026-12-23T00:19:08.000Z",
+   "score": 4
+  },
+  {
+   "id": "97afb3a229d348f4079f974cb19410ac883cb2f8",
+   "title": "白宫AI工作组：美国现有法律已能保护民众，AI开发商须为产品损害负责",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/030.htm",
+   "published_at": "2026-12-23T00:08:57.000Z",
+   "score": 4
+  },
+  {
+   "id": "fc3b1c05e76daa82da4ff2126b24b5c3ee4d5c0c",
+   "title": "Anthropic 研究似乎缓解量子担忧，比特币上涨",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "published_at": "2026-12-23T00:08:53.000Z",
+   "score": 4
+  },
+  {
+   "id": "7f62e937343fd616efe401086f3cd13849604b14",
+   "title": "三星 One UI 9.5 测试版曝光 Galaxy AI 主动辅助功能，可跨应用提供操作建议",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/026.htm",
+   "published_at": "2026-12-22T23:54:31.000Z",
+   "score": 4
+  },
+  {
+   "id": "a17ddebd11bf73ab019f7b6dc415d2de73fa0d7f",
+   "title": "苹果 iOS 27.3 相册为AI照片加“数字签名”",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/014.htm",
+   "published_at": "2026-12-22T23:22:17.000Z",
+   "score": 4
+  },
+  {
+   "id": "4b6c703c2598585acea6fd1ed8d527643a4cefe2",
+   "title": "AWS高管：问题不是“能否信任AI”，智能体应用需要转变思路",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+   "published_at": "2026-12-22T23:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "59dcd50f8d0ea5b0d8c2406b80db3ae19647b413",
+   "title": "AI智能体变得古怪",
+   "source": "Semafor",
+   "source_url": "https://www.semafor.com/article/12/22/2026/ai-agents-are-getting-weird",
+   "published_at": "2026-12-22T22:55:39.000Z",
+   "score": 4
+  },
+  {
+   "id": "21babb00ff7ff72f3b4219e59d5ce641dfc74497",
+   "title": "Grammarly 就 AI“专家评审”功能与作者达成和解",
    "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "published_at": "2026-12-15T21:45:14.000Z",
-   "score": 5
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "published_at": "2026-12-22T22:54:35.000Z",
+   "score": 4
+  },
+  {
+   "id": "a6e8715b58228c3df54efa2ebf8caf613a85cbc3",
+   "title": "Mistral 推出新Max档，含1800美元Vibe用量",
+   "source": "Hacker News",
+   "source_url": "https://mistral.ai/pricing/",
+   "published_at": "2026-12-22T22:02:33.000Z",
+   "score": 4
+  },
+  {
+   "id": "441d38301846120845c18f6bec298e94d4bb71eb",
+   "title": "横滨国立大学用“AI卧底调查员”探查网络犯罪者交易黑市",
+   "source": "ITmedia",
+   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+   "published_at": "2026-12-22T22:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "38cceba85804c19a2dab717960c017fb1e7ebd4b",
+   "title": "英伟达3000亿美元市值单日暴涨，之后又因331比0投票回落1500亿美元",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
+   "published_at": "2026-12-22T21:45:01.000Z",
+   "score": 4
+  },
+  {
+   "id": "b776ff5de717db0d5e785f0b6026345af037662d",
+   "title": "Clio 的 Joshua Lenon 解读2026法律趋势报告中AI对律所的投资回报",
+   "source": "LawSites",
+   "source_url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
+   "published_at": "2026-12-22T21:32:28.000Z",
+   "score": 4
   },
   {
    "id": "1b271514af7610c7a4667fe1e6bc78111a12e9eb",
@@ -7877,20 +8173,100 @@
    "score": 4
   },
   {
-   "id": "24f8da0b746e7b8916efde25f7fdc01ccaf67fe1",
-   "title": "FaceMind 钱金阳：大模型 Scaling 正转向计算深度",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517503.html",
-   "published_at": "2026-12-16T00:30:35.000Z",
-   "score": 4
+   "id": "79862464290b5d331f74c70ce4d533a1f45c007d",
+   "title": "英伟达为何不立“太子”？黄仁勋：提拔1人，等于打压另外59人",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/074.htm",
+   "published_at": "2026-12-23T02:01:44.000Z",
+   "score": 3
   },
   {
-   "id": "003613e8777db9b776f18231d16dfef2afa5b1e9",
-   "title": "用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境",
+   "id": "6d496e1e1884f94a37ce44632aa1ffd37824729c",
+   "title": "预售25万元起，“豆包上车”后，AIVA ME7想让AI接管出行",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-23T01:31:55.000Z",
+   "score": 3
+  },
+  {
+   "id": "691c4ec9a3da4778bb884e6d98882ae6818a5557",
+   "title": "定价12888元，元点把迪士尼“瓦力”做成现实，机器人不急着帮你干活",
+   "source": "爱范儿",
+   "source_url": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-23T01:13:19.000Z",
+   "score": 3
+  },
+  {
+   "id": "42a16050578af5982465f41e413af2efde5acd20",
+   "title": "苹果提醒：HomePod 开启 Siri AI 后，部分第三方智能家居配件可能无法使用 Siri",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/042.htm",
+   "published_at": "2026-12-23T01:05:50.000Z",
+   "score": 3
+  },
+  {
+   "id": "f46892325de6740ca177120bfb1020d3308a9773",
+   "title": "AI 帮助 Choice Hotels 团体收入提升27%",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-gives-choice-hotels-a-27-lift-in-group-revenue/",
+   "published_at": "2026-12-23T00:52:24.000Z",
+   "score": 3
+  },
+  {
+   "id": "113e52f7f09ec76f3242cd75d27ce0f798414c69",
+   "title": "llm-anthropic 0.32",
    "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "published_at": "2026-12-15T23:54:07.000Z",
-   "score": 4
+   "source_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "published_at": "2026-12-22T23:53:09.000Z",
+   "score": 3
+  },
+  {
+   "id": "dbd10243815ec51f7ecd76ed0cce0f1a1489265d",
+   "title": "黄仁勋：当初因婚外情丑闻一度丢掉工作，像被公交车撞了",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/046/012.htm",
+   "published_at": "2026-12-22T23:12:41.000Z",
+   "score": 3
+  },
+  {
+   "id": "4ddda8eab48541c46116d30578204760c015cbc7",
+   "title": "大和总研创设课长与课员均为AI的“Quality-AI课”",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+   "published_at": "2026-12-22T23:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "bb7da169c8a23eb74f8ab7ee9f2ff6214653aa2a",
+   "title": "AI如何帮助独立医疗机构简化前后台工作",
+   "source": "MedCity News",
+   "source_url": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+   "published_at": "2026-12-22T22:45:19.000Z",
+   "score": 3
+  },
+  {
+   "id": "4352fd2b04dc9e3868c575f48b2083c20d3aeeeb",
+   "title": "日本AI开发企业宣布“禁止人类作业”，三类工作之外全交给AI",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+   "published_at": "2026-12-22T22:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "53011fa297181e6c8e758c287ab9ea3deb1e1b8c",
+   "title": "鸿池组用语音AI将收尾检查时间缩短33%",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+   "published_at": "2026-12-22T22:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "bf532c8ce8360674f9dfd4ff7224f4ccbe1f3bea",
+   "title": "通用汽车开始向凯迪拉克 Lyriq 推送自家 OnStar AI 助手",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
+   "published_at": "2026-12-22T21:42:26.000Z",
+   "score": 3
   },
   {
    "id": "560831b9404afc892a9223512312d509b36d4a1a",
@@ -7914,6 +8290,14 @@
    "source": "Hacker News",
    "source_url": "https://github.com/anthropics/crypto-notes",
    "published_at": "2026-12-22T19:56:29.000Z",
+   "score": 3
+  },
+  {
+   "id": "9013f2b20586f0485e201086d4cbcbc9c22b4d6c",
+   "title": "我不同意被AI公司统治",
+   "source": "Hacker News",
+   "source_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "published_at": "2026-12-22T19:28:08.000Z",
    "score": 3
   },
   {
@@ -9965,28 +10349,28 @@
    "score": 3
   },
   {
-   "id": "080033e403c20a575b891ebdac5579dd69d3c2bb",
-   "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-   "source": "少数派",
-   "source_url": "https://sspai.com/post/120800",
-   "published_at": "2026-12-16T01:30:35.000Z",
-   "score": 3
+   "id": "a12ef713b564d2937fa07e04341be84ceab12f68",
+   "title": "A股三大股指早盘小幅下跌，光刻机逆势拉升，恒指、恒科指涨超1%，AI大模型股下挫、智谱跌超10%",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788728",
+   "published_at": "2026-12-23T02:05:29.000Z",
+   "score": 2
   },
   {
-   "id": "bab42aca1526c7ebd8098471e4cc5349a87c157e",
-   "title": "德国电信如何将对话转化为连接",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "published_at": "2026-12-16T00:00:00.000Z",
-   "score": 3
+   "id": "3e1a525dc9ed6135afb746be2c8b2eed63ba3404",
+   "title": "音乐娜塔莉提醒禁止用AI投票，背后或与用Muse大量参与抽奖有关",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+   "published_at": "2026-12-23T01:55:30.000Z",
+   "score": 2
   },
   {
-   "id": "4c652b41984807633156091d8f202908f3fa08a0",
-   "title": "Brex 如何测试 Daybreak 以加快安全审查",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "published_at": "2026-12-16T00:00:00.000Z",
-   "score": 3
+   "id": "01f5c3f8b608634909eed05eaf56b6bb45b3f6c6",
+   "title": "初创公司融资200万美元，用AI帮助患者应对医疗体系",
+   "source": "MedCity News",
+   "source_url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+   "published_at": "2026-12-22T23:19:22.000Z",
+   "score": 2
   },
   {
    "id": "e910a601dff810ae23f32b6deac90b08c5fc944b",
@@ -10725,20 +11109,12 @@
    "score": 2
   },
   {
-   "id": "b69a3a9d6ad24e4c4b26732ccfa4c779241ffd8d",
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "published_at": "2026-12-15T22:58:14.000Z",
-   "score": 2
-  },
-  {
-   "id": "9c20c375d21def373496765544b8e04531001465",
-   "title": "datasette-agent-sandbox 0.1a0",
-   "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-   "published_at": "2026-12-15T22:50:58.000Z",
-   "score": 2
+   "id": "02498d014bf2d3c1fb0d0aaa12cac7a8f0539fe4",
+   "title": "[AI领袖书架] 《设计数据密集型应用》第2版",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+   "published_at": "2026-12-23T09:00:00.000Z",
+   "score": 1
   },
   {
    "id": "b0ee2b34a77bcd32f980cca3ac380391ee41307d",
