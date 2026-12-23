@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T11:34:25.628Z",
+ "updated_at": "2026-12-23T19:04:39.131Z",
  "min_mentions": 3,
- "count": 46,
+ "count": 48,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 240
+   "mentions_7d": 238
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 209
+   "mentions_7d": 220
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 96
+   "mentions_7d": 108
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 93
+   "mentions_7d": 92
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 45
+   "mentions_7d": 46
   },
   {
    "name": "Microsoft",
@@ -116,7 +116,7 @@
    "domain": "huggingface.co",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 17
+   "mentions_7d": 16
   },
   {
    "name": "Amazon",
@@ -132,6 +132,20 @@
    "cc": "US",
    "ticker": "AMZN",
    "mentions_7d": 16
+  },
+  {
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
+   "aliases": [
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
+   ],
+   "domain": "moonshot.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 14
   },
   {
    "name": "Alibaba",
@@ -160,18 +174,31 @@
    "mentions_7d": 13
   },
   {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
+   "name": "Tencent",
+   "zh": "腾讯",
    "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
+    "腾讯",
+    "Tencent",
+    "騰訊"
    ],
-   "domain": "moonshot.cn",
+   "domain": "tencent.com",
    "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 10
+  },
+  {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
    "ticker": null,
-   "mentions_7d": 13
+   "mentions_7d": 10
   },
   {
    "name": "Horizon Robotics",
@@ -186,6 +213,20 @@
    "cc": "CN",
    "ticker": "9660.HK",
    "mentions_7d": 10
+  },
+  {
+   "name": "Samsung",
+   "zh": "三星",
+   "aliases": [
+    "三星",
+    "三星电子",
+    "Samsung",
+    "Samsung Electronics"
+   ],
+   "domain": "samsung.com",
+   "cc": "KR",
+   "ticker": "005930.KS",
+   "mentions_7d": 9
   },
   {
    "name": "ByteDance",
@@ -225,44 +266,17 @@
    "mentions_7d": 9
   },
   {
-   "name": "xAI",
-   "zh": "xAI",
+   "name": "AMD",
+   "zh": "AMD",
    "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
    ],
-   "domain": "x.ai",
+   "domain": "amd.com",
    "cc": "US",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
-   "name": "Samsung",
-   "zh": "三星",
-   "aliases": [
-    "三星",
-    "三星电子",
-    "Samsung",
-    "Samsung Electronics"
-   ],
-   "domain": "samsung.com",
-   "cc": "KR",
-   "ticker": "005930.KS",
-   "mentions_7d": 8
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
+   "ticker": "AMD",
    "mentions_7d": 8
   },
   {
@@ -278,20 +292,6 @@
    "domain": "deepmind.google",
    "cc": "GB",
    "ticker": null,
-   "mentions_7d": 7
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
    "mentions_7d": 7
   },
   {
@@ -320,6 +320,47 @@
    "cc": "US",
    "ticker": "INTC",
    "mentions_7d": 7
+  },
+  {
+   "name": "Morgan Stanley",
+   "zh": "摩根士丹利",
+   "aliases": [
+    "摩根士丹利",
+    "Morgan Stanley",
+    "MS"
+   ],
+   "domain": "morganstanley.com",
+   "cc": "US",
+   "ticker": "MS",
+   "mentions_7d": 7
+  },
+  {
+   "name": "Ant Group",
+   "zh": "蚂蚁集团",
+   "aliases": [
+    "Ant Group",
+    "Ant",
+    "蚂蚁集团",
+    "蚂蚁",
+    "蚂蚁金服"
+   ],
+   "domain": "antgroup.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 7
+  },
+  {
+   "name": "SpaceX",
+   "zh": "SpaceX",
+   "aliases": [
+    "SpaceX",
+    "太空探索技术公司",
+    "太空探索"
+   ],
+   "domain": "spacex.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
   },
   {
    "name": "Perplexity",
@@ -362,19 +403,6 @@
    "mentions_7d": 5
   },
   {
-   "name": "Morgan Stanley",
-   "zh": "摩根士丹利",
-   "aliases": [
-    "摩根士丹利",
-    "Morgan Stanley",
-    "MS"
-   ],
-   "domain": "morganstanley.com",
-   "cc": "US",
-   "ticker": "MS",
-   "mentions_7d": 5
-  },
-  {
    "name": "S&P Global",
    "zh": "标普全球",
    "aliases": [
@@ -388,34 +416,6 @@
    "domain": "spglobal.com",
    "cc": "US",
    "ticker": "SPGI",
-   "mentions_7d": 5
-  },
-  {
-   "name": "SpaceX",
-   "zh": "SpaceX",
-   "aliases": [
-    "SpaceX",
-    "太空探索技术公司",
-    "太空探索"
-   ],
-   "domain": "spacex.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 5
-  },
-  {
-   "name": "Ant Group",
-   "zh": "蚂蚁集团",
-   "aliases": [
-    "Ant Group",
-    "Ant",
-    "蚂蚁集团",
-    "蚂蚁",
-    "蚂蚁金服"
-   ],
-   "domain": "antgroup.com",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 5
   },
   {
@@ -448,19 +448,6 @@
    "cc": "US",
    "ticker": "ORCL",
    "mentions_7d": 4
-  },
-  {
-   "name": "Adobe",
-   "zh": "奥多比",
-   "aliases": [
-    "Adobe",
-    "奥多比",
-    "Adobe Inc."
-   ],
-   "domain": "adobe.com",
-   "cc": "US",
-   "ticker": "ADBE",
-   "mentions_7d": 3
   },
   {
    "name": "Micron",
@@ -598,6 +585,33 @@
    "mentions_7d": 3
   },
   {
+   "name": "Friend",
+   "zh": "Friend",
+   "aliases": [
+    "Friend",
+    "Friend.com",
+    "Friend AI",
+    "Friend 吊坠"
+   ],
+   "domain": "friend.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Cloudflare",
+   "zh": "Cloudflare",
+   "aliases": [
+    "Cloudflare",
+    "Cloudflare, Inc.",
+    "Cloudflare 公司"
+   ],
+   "domain": "cloudflare.com",
+   "cc": "US",
+   "ticker": "NET",
+   "mentions_7d": 3
+  },
+  {
    "name": "NVIDIA",
    "zh": "英伟达",
    "aliases": [
@@ -625,6 +639,19 @@
    "cc": "GB",
    "ticker": "ARM",
    "mentions_7d": 2
+  },
+  {
+   "name": "Adobe",
+   "zh": "奥多比",
+   "aliases": [
+    "Adobe",
+    "奥多比",
+    "Adobe Inc."
+   ],
+   "domain": "adobe.com",
+   "cc": "US",
+   "ticker": "ADBE",
+   "mentions_7d": 1
   }
  ]
 }
