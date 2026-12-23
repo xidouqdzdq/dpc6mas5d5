@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T02:30:18.445Z",
+ "updated_at": "2026-12-23T11:34:25.628Z",
  "min_mentions": 3,
- "count": 42,
+ "count": 46,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 232
+   "mentions_7d": 240
   },
   {
    "name": "Anthropic",
@@ -23,20 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 198
-  },
-  {
-   "name": "Google",
-   "zh": "谷歌",
-   "aliases": [
-    "谷歌",
-    "Google",
-    "Alphabet"
-   ],
-   "domain": "google.com",
-   "cc": "US",
-   "ticker": "GOOGL",
-   "mentions_7d": 91
+   "mentions_7d": 209
   },
   {
    "name": "Nvidia",
@@ -49,7 +36,20 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 85
+   "mentions_7d": 96
+  },
+  {
+   "name": "Google",
+   "zh": "谷歌",
+   "aliases": [
+    "谷歌",
+    "Google",
+    "Alphabet"
+   ],
+   "domain": "google.com",
+   "cc": "US",
+   "ticker": "GOOGL",
+   "mentions_7d": 93
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 33
+   "mentions_7d": 34
   },
   {
    "name": "DeepSeek",
@@ -88,7 +88,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 26
+   "mentions_7d": 25
   },
   {
    "name": "Apple",
@@ -102,7 +102,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 20
+   "mentions_7d": 21
   },
   {
    "name": "Hugging Face",
@@ -131,7 +131,20 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 17
+   "mentions_7d": 16
+  },
+  {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 13
   },
   {
    "name": "Mistral AI",
@@ -161,56 +174,6 @@
    "mentions_7d": 13
   },
   {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 11
-  },
-  {
-   "name": "Ollama",
-   "zh": "Ollama",
-   "aliases": [
-    "Ollama"
-   ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 11
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 10
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 10
-  },
-  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -223,6 +186,43 @@
    "cc": "CN",
    "ticker": "9660.HK",
    "mentions_7d": 10
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 9
+  },
+  {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 9
+  },
+  {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 9
   },
   {
    "name": "xAI",
@@ -281,6 +281,20 @@
    "mentions_7d": 7
   },
   {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 7
+  },
+  {
    "name": "Epic Games",
    "zh": "Epic Games",
    "aliases": [
@@ -295,18 +309,17 @@
    "mentions_7d": 7
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
+   "name": "Intel",
+   "zh": "英特尔",
    "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
+    "英特尔",
+    "Intel",
+    "Intel Corporation"
    ],
-   "domain": "amd.com",
+   "domain": "intel.com",
    "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 6
+   "ticker": "INTC",
+   "mentions_7d": 7
   },
   {
    "name": "Perplexity",
@@ -349,19 +362,6 @@
    "mentions_7d": 5
   },
   {
-   "name": "Intel",
-   "zh": "英特尔",
-   "aliases": [
-    "英特尔",
-    "Intel",
-    "Intel Corporation"
-   ],
-   "domain": "intel.com",
-   "cc": "US",
-   "ticker": "INTC",
-   "mentions_7d": 5
-  },
-  {
    "name": "Morgan Stanley",
    "zh": "摩根士丹利",
    "aliases": [
@@ -372,6 +372,50 @@
    "domain": "morganstanley.com",
    "cc": "US",
    "ticker": "MS",
+   "mentions_7d": 5
+  },
+  {
+   "name": "S&P Global",
+   "zh": "标普全球",
+   "aliases": [
+    "S&P Global",
+    "S&P",
+    "标普全球",
+    "标普",
+    "标普全球评级",
+    "S&P Global Ratings"
+   ],
+   "domain": "spglobal.com",
+   "cc": "US",
+   "ticker": "SPGI",
+   "mentions_7d": 5
+  },
+  {
+   "name": "SpaceX",
+   "zh": "SpaceX",
+   "aliases": [
+    "SpaceX",
+    "太空探索技术公司",
+    "太空探索"
+   ],
+   "domain": "spacex.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Ant Group",
+   "zh": "蚂蚁集团",
+   "aliases": [
+    "Ant Group",
+    "Ant",
+    "蚂蚁集团",
+    "蚂蚁",
+    "蚂蚁金服"
+   ],
+   "domain": "antgroup.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 5
   },
   {
@@ -404,36 +448,6 @@
    "cc": "US",
    "ticker": "ORCL",
    "mentions_7d": 4
-  },
-  {
-   "name": "S&P Global",
-   "zh": "标普全球",
-   "aliases": [
-    "S&P Global",
-    "S&P",
-    "标普全球",
-    "标普",
-    "标普全球评级",
-    "S&P Global Ratings"
-   ],
-   "domain": "spglobal.com",
-   "cc": "US",
-   "ticker": "SPGI",
-   "mentions_7d": 4
-  },
-  {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 3
   },
   {
    "name": "Adobe",
@@ -556,6 +570,46 @@
    "cc": "IN",
    "ticker": "HCLTECH.NS",
    "mentions_7d": 3
+  },
+  {
+   "name": "Unitree",
+   "zh": "宇树科技",
+   "aliases": [
+    "Unitree",
+    "Unitree Robotics",
+    "宇树科技",
+    "宇树"
+   ],
+   "domain": "unitree.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "upGrad",
+   "zh": "upGrad",
+   "aliases": [
+    "upGrad",
+    "UpGrad"
+   ],
+   "domain": "upgrad.com",
+   "cc": "IN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 2
   },
   {
    "name": "Arm",
