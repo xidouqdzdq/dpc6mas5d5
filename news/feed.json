@@ -1,10 +1,340 @@
 {
- "generated_at": "2026-12-24T08:56:46.118Z",
+ "generated_at": "2026-12-24T12:14:44.678Z",
  "window_hours": 168,
  "failed": [
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "f4f90cda41f2410533825be44c3fc74e4ddeeb2d",
+   "site_id": "semafor",
+   "site_name": "Semafor",
+   "source": "Semafor",
+   "title": "Experts warn AI is increasing online scam risks",
+   "url": "https://www.semafor.com/article/12/24/2026/online-scams-are-the-worlds-most-profitable-crime",
+   "published_at": "2026-12-24T12:00:14.000Z",
+   "title_zh": "专家警告 AI 正在加大网络诈骗风险"
+  },
+  {
+   "id": "ec3aab4dd015bcdef7beea4ab318589566d73246",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "published_at": "2026-12-24T12:00:00.000Z",
+   "title_zh": "夜空不是你的服务器农场"
+  },
+  {
+   "id": "be1f67c9a156f986033d41bf3aee8caa36310270",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+   "published_at": "2026-12-24T12:00:00.000Z",
+   "title_zh": "电力公司起诉14名土地所有者，强行为 Meta 500 亿美元 Hyperion AI 数据中心架设高压线路"
+  },
+  {
+   "id": "33262246faa830a15fb74413cc29101260a3fa20",
+   "site_id": "semafor",
+   "site_name": "Semafor",
+   "source": "Semafor",
+   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
+   "url": "https://www.semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog",
+   "published_at": "2026-12-24T11:57:45.000Z",
+   "title_zh": "Sam Altman 呼吁设立新的 AI 监管机构"
+  },
+  {
+   "id": "a962356df59f9aef05b80eaa3461b703012bae77",
+   "site_id": "koreaherald",
+   "site_name": "Korea Herald",
+   "source": "Korea Herald",
+   "title": "Police probe suspected AI cheating by top scorer on customs broker exam",
+   "url": "https://www.koreaherald.com/article/10980141",
+   "published_at": "2026-12-24T11:55:38.000Z",
+   "title_zh": "韩国警方调查报关师考试第一名涉嫌 AI 作弊"
+  },
+  {
+   "id": "3b815b00820d06cc980a43ab426e1beef7bce235",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "published_at": "2026-12-24T11:46:27.000Z",
+   "title_zh": "谷歌发布面向网络防御的 AI 模型 Gemini Helium for cyber"
+  },
+  {
+   "id": "7835cbddbd5c2d198c656792bf012ed1e1ce4608",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
+   "url": "https://www.ithome.com/1/047/180.htm",
+   "published_at": "2026-12-24T11:37:13.000Z",
+   "title_zh": "瑞萨与日本人形机器人企业 Atom 合作开发专用芯片"
+  },
+  {
+   "id": "d259095bd86aa2f9fe69eff4edf61f382f5af5a7",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published_at": "2026-12-24T11:33:09.000Z",
+   "title_zh": "黄仁勋称英伟达将成为前沿 AI 模型公司"
+  },
+  {
+   "id": "f64d86b78b7555e7494ac5a85391cb83f4f8e311",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+   "published_at": "2026-12-24T11:23:16.000Z",
+   "title_zh": "Anthropic 要求 Claude 资助申请者放弃对类似独立研究的主张"
+  },
+  {
+   "id": "d6253710042a8a5b7843c1f8e2a4e1e9d148992b",
+   "site_id": "ifanr",
+   "site_name": "爱范儿",
+   "source": "爱范儿",
+   "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+   "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published_at": "2026-12-24T11:00:22.000Z",
+   "title_zh": "我不再养虾了，因为所有 AI 都越来越像龙虾了"
+  },
+  {
+   "id": "2334606f6fb920a03d859c52aa557590cc0b75f5",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "The AI sci-fi reading list: Why AI moguls love them—and what the authors were really trying to say",
+   "url": "https://fortune.com/2026/12/24/ai-moguls-sci-fi-reading-list-musk-bezos-zuckerberg-amodei-banks-asimov/",
+   "published_at": "2026-12-24T11:00:00.000Z",
+   "title_zh": "AI 科幻阅读清单：AI 大佬为何爱读，作者真正想表达什么"
+  },
+  {
+   "id": "280a33fc10c243cd1eee888e764c11e8285770c3",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+   "published_at": "2026-12-24T11:00:00.000Z",
+   "title_zh": "报告称运行中的英伟达 AI 服务器被报“火灾损毁”，作为废料走私至中国"
+  },
+  {
+   "id": "ed1a562f5685dd461a7c93e7bf84939ef6a6c12f",
+   "site_id": "aim",
+   "site_name": "Analytics India Magazine",
+   "source": "Analytics India Magazine",
+   "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
+   "published_at": "2026-12-24T10:54:48.000Z",
+   "title_zh": "Coforge 推出专为银行打造的 AI 上下文层"
+  },
+  {
+   "id": "6fcf904208a9dc1c9d6697d1cac337abded71eb6",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
+   "url": "https://www.ithome.com/1/047/142.htm",
+   "published_at": "2026-12-24T10:54:29.000Z",
+   "title_zh": "南京大学与华为研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程"
+  },
+  {
+   "id": "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "published_at": "2026-12-24T10:50:37.000Z",
+   "title_zh": "OpenAI 恢复测试那个写诗并举办过婚礼的模型"
+  },
+  {
+   "id": "ce0ff0223092de2606e5f4e7da3882f9a5b94e14",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
+   "url": "https://www.ithome.com/1/047/138.htm",
+   "published_at": "2026-12-24T10:44:11.000Z",
+   "title_zh": "Hugging Face 再现投毒：黑客上架假冒 Qwen4 模型，藏提示词诱导 AI 智能体下载恶意软件"
+  },
+  {
+   "id": "203f54f224717faff402cf443f59dea8a9863352",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+   "url": "https://www.qbitai.com/2026/12/519330.html",
+   "published_at": "2026-12-24T10:35:52.000Z",
+   "title_zh": "海信 E8T 系列发布，芯、光、屏首次同步升级"
+  },
+  {
+   "id": "be2ffdf213f0e2fb248d46b60003ec2204735483",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "消息称月之暗面 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+   "url": "https://www.ithome.com/1/047/100.htm",
+   "published_at": "2026-12-24T10:25:42.000Z",
+   "title_zh": "消息称月之暗面 Kimi 组建团队探索具身智能"
+  },
+  {
+   "id": "00fb188513193863cffa915d39a1220952f4b518",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
+   "url": "https://www.ithome.com/1/047/071.htm",
+   "published_at": "2026-12-24T10:09:26.000Z",
+   "title_zh": "三星为 ChatGPT 推出 SmartThings 官方插件，可用 AI 操控智能家居"
+  },
+  {
+   "id": "28332c26199ef9fdcc04d8317376c4fbcf2ec24f",
+   "site_id": "mittr",
+   "site_name": "MIT Technology Review",
+   "source": "MIT Technology Review",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "published_at": "2026-12-24T10:00:00.000Z",
+   "title_zh": "AI 让人们产生严重的未来冲击感"
+  },
+  {
+   "id": "da6a4d1590f230f6193c7fe0d42e99fe61852890",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Nearly 88% of people told us they prefer the idea of human-made music — but an AI song won listeners over in 60 seconds",
+   "url": "https://fortune.com/2026/12/24/tidal-ai-music-ban-study-listeners-human-made-songs/",
+   "published_at": "2026-12-24T10:00:00.000Z",
+   "title_zh": "近 88% 的人更偏好人类创作的音乐，但一首 AI 歌曲 60 秒内赢得听众"
+  },
+  {
+   "id": "7c6f047990724df3c2cae381f4e14d7d0a5a20ee",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "published_at": "2026-12-24T09:55:58.000Z",
+   "title_zh": "OpenAI 推动设立联邦机构监管最强大的 AI"
+  },
+  {
+   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "圣诞节前夕AI交易延续复苏，纳指100期货小涨，Anthropic盘前强势，美元、美债持平，金涨油跌",
+   "url": "https://wallstreetcn.com/articles/3788839",
+   "published_at": "2026-12-24T09:54:24.000Z",
+   "title_zh": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势"
+  },
+  {
+   "id": "3b90e7b6b125da2d554e39bf3617564e477ed704",
+   "site_id": "ettech",
+   "site_name": "Economic Times",
+   "source": "Economic Times",
+   "title": "India's AI Revolution: 1 Million GPUs, Data & the Future of AI",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
+   "published_at": "2026-12-24T09:53:59.000Z",
+   "title_zh": "印度的 AI 革命：100 万块 GPU、数据与 AI 的未来"
+  },
+  {
+   "id": "7250fe0ac9e4896f1c89b2023c7091f6e69937e5",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+   "url": "https://www.qbitai.com/2026/12/519324.html",
+   "published_at": "2026-12-24T09:46:28.000Z",
+   "title_zh": "国产 AI 刷新新药结构预测纪录，首选成功率达 82%"
+  },
+  {
+   "id": "bc93a35380d49834524fabca7a0daf835e8931d4",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+   "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "published_at": "2026-12-24T09:45:30.000Z",
+   "title_zh": "数学家呼吁抵制 Anthropic 研究员，称其耗资数百万的“历史性”证明是“Leanslop”"
+  },
+  {
+   "id": "9047b3bb93181f932022a6c6f260d8ea4ea4ca21",
+   "site_id": "ettech",
+   "site_name": "Economic Times",
+   "source": "Economic Times",
+   "title": "India: The Next Global Innovation Capital | AI, R&D & Population-Scale Innovation",
+   "url": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
+   "published_at": "2026-12-24T09:44:35.000Z",
+   "title_zh": "印度：下一个全球创新之都"
+  },
+  {
+   "id": "bae05d65c40f5a372e4ef5ee751eca27e24c481e",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？",
+   "url": "https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html",
+   "published_at": "2026-12-24T09:38:00.000Z",
+   "title_zh": "对话联想凌拓 CEO 杨旭：AI 时代存储厂商如何寻找增量"
+  },
+  {
+   "id": "a47abdfe1c5a469e87b0dce960c4e5f9a3cef6bd",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
+   "url": "https://www.ithome.com/1/047/038.htm",
+   "published_at": "2026-12-24T09:34:03.000Z",
+   "title_zh": "首尔将发放“AI 成长券”，青年可免费使用高性能模型"
+  },
+  {
+   "id": "65c1de32fbd1f37a6245bcbaf0e2fb9170c65d20",
+   "site_id": "aim",
+   "site_name": "Analytics India Magazine",
+   "source": "Analytics India Magazine",
+   "title": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026",
+   "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+   "published_at": "2026-12-24T09:18:48.000Z",
+   "title_zh": "电力、GPU 与地下水：解读 2026 年印度 AI 数据中心热潮"
+  },
+  {
+   "id": "228384d8548ed211760adb80fe4a083779cb0619",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "vLLM v0.36.0rc2",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+   "published_at": "2026-12-24T09:14:36.000Z",
+   "title_zh": "vLLM v0.36.0rc2"
+  },
+  {
+   "id": "d23df77e63c00054b1e1c973e8138cf238944ca5",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+   "url": "https://www.qbitai.com/2026/12/519301.html",
+   "published_at": "2026-12-24T09:07:01.000Z",
+   "title_zh": "北大系团队推出科研个人智能体 Fili，覆盖从论文追踪到实验台"
+  },
+  {
+   "id": "bcc7d08a9d68005d4af901fc9af9c2de9c1561e9",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Merchants Welcome AI Agents but Want Control Over the Customer Relationship",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/",
+   "published_at": "2026-12-24T09:00:28.000Z",
+   "title_zh": "商家欢迎 AI 智能体，但希望掌控客户关系"
+  },
   {
    "id": "cb451e01b074623a0c5e176a61b2824e0660037e",
    "site_id": "wallstreetcn",
@@ -14,6 +344,16 @@
    "url": "https://wallstreetcn.com/articles/3788833",
    "published_at": "2026-12-24T08:54:34.000Z",
    "title_zh": "高盛 2027 年中国股市展望：港股上调至超配，AI 之外机会浮现"
+  },
+  {
+   "id": "baf061b57790adc748d2e90a8339a80c706e9bdf",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
+   "url": "https://wallstreetcn.com/articles/3788836",
+   "published_at": "2026-12-24T08:52:27.000Z",
+   "title_zh": "OpenAI 发现智能体迷上中文，写诗写信、建学校、办节日"
   },
   {
    "id": "57130c04831a87dfe79d8c7008dacb31ae7c0dce",
@@ -30,7 +370,7 @@
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
    "source": "AI Times",
-   "title": "GPT-에이다, '편집 가능한' 애니메이션·게임 공개...\"제작 방식 달라질 것\"",
+   "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
    "published_at": "2026-12-24T08:50:00.000Z",
    "title_zh": "GPT-Ada 发布可编辑的动画和游戏生成能力"
@@ -46,6 +386,16 @@
    "title_zh": "英伟达整合人形机器人移动与操作，由 GPT 和 SkyDive 控制"
   },
   {
+   "id": "ea51d2bbeed0891dc4da2bcd1c11a10787fd59f7",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "谭蔚泓院士：医学已进入分子时代，AI 要读懂人体自身实现主动健康丨GAIR 2026",
+   "url": "https://www.leiphone.com/category/aihealth/BRWMbq8hiyniQtke.html",
+   "published_at": "2026-12-24T08:34:00.000Z",
+   "title_zh": "谭蔚泓院士：医学已进入分子时代，AI 要读懂人体实现主动健康"
+  },
+  {
    "id": "1ac30e3b733fdd90acb67ec1f2523529d041b8aa",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -54,6 +404,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218833",
    "published_at": "2026-12-24T08:32:11.000Z",
    "title_zh": "OpenAI Dots 现可听会议，并自动准备后续工作"
+  },
+  {
+   "id": "1c32166f6d098872a2619e99596a1208721afe7d",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "复盘600篇HF热榜论文：Agent是2026唯一真神？",
+   "url": "https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html",
+   "published_at": "2026-12-24T08:29:00.000Z",
+   "title_zh": "复盘 600 篇 HF 热榜论文：Agent 是 2026 年的主线吗"
   },
   {
    "id": "6ebbe51308b0ab7523391377d4d91f5f18426d32",
@@ -114,6 +474,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218839",
    "published_at": "2026-12-24T08:12:57.000Z",
    "title_zh": "GPT-6.3 Astra 仅凭笔声推断笔记内容，20 个中猜对 11 个"
+  },
+  {
+   "id": "dfdc7d5d549d254d8eb6169d0d51a6e01233770f",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+   "url": "https://www.qbitai.com/2026/12/519293.html",
+   "published_at": "2026-12-24T08:09:12.000Z",
+   "title_zh": "特斯拉 Cybercab 开始向个人车主交付"
   },
   {
    "id": "41ccc09ee6bf570c9d7857012cc882db297548b3",
@@ -400,7 +770,7 @@
    "site_id": "wallstreetcn",
    "site_name": "华尔街见闻",
    "source": "华尔街见闻",
-   "title": "暴涨300%后，存储芯片价格将迎大跌？高盛：AI推高的通胀将在2028年转为“通缩”",
+   "title": "AI通胀何时反转？高盛预计存储芯片价格2028年转跌，今年已暴涨300%",
    "url": "https://wallstreetcn.com/articles/3788823",
    "published_at": "2026-12-24T06:07:28.000Z",
    "title_zh": "高盛：存储芯片暴涨 300% 后或大跌，AI 推高的通胀 2028 年转为通缩"
@@ -1326,16 +1696,6 @@
    "title_zh": "美中贸易休战延长六个月，特朗普考虑 AI 芯片出口法案"
   },
   {
-   "id": "0a54ce83f5ebcd4e9e9f16e59d8b156170605051",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "title_zh": "12月23日：AI 竞争从“做得好”转向“用得好”"
-  },
-  {
    "id": "f7e931069fca9b4b816bb0d441d18057cb5404d2",
    "site_id": "itmedia",
    "site_name": "ITmedia",
@@ -1364,6 +1724,16 @@
    "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
    "published_at": "2026-12-23T22:00:00.000Z",
    "title_zh": "日经225企业中仅 18 家真正运行 AI 智能体，多数停留在 AI 聊天"
+  },
+  {
+   "id": "0a54ce83f5ebcd4e9e9f16e59d8b156170605051",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+   "published_at": "2026-12-23T22:00:00.000Z",
+   "title_zh": "12月23日：AI 竞争从“做得好”转向“用得好”"
   },
   {
    "id": "df208f251aef2f628045bfd3865480b8f898d63d",
@@ -3036,16 +3406,6 @@
    "title_zh": "蚂蚁百灵在 Hugging Face 开源 Realtime-Venus-Omni-1.5"
   },
   {
-   "id": "b565f36d5c10308f2c519ed73b058539e84ee680",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[게시판] 메가존, AI OS ‘에어 스튜디오‘ GS 1등급 인증 등 단신",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218774",
-   "published_at": "2026-12-23T07:00:00.000Z",
-   "title_zh": "Megazone 的 AI OS 'Air Studio' 获 GS 一级认证等简讯"
-  },
-  {
    "id": "2c7629e2e73fd1caa47251dc66bd4497e2874316",
    "site_id": "heise",
    "site_name": "heise",
@@ -3054,6 +3414,16 @@
    "url": "https://www.heise.de/ratgeber/KI-Personal-Trainer-Wie-Claude-per-MCP-Fitness-Apps-steuert-11532509.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
    "published_at": "2026-12-23T07:00:00.000Z",
    "title_zh": "AI 私教：Claude 如何通过 MCP 控制健身应用"
+  },
+  {
+   "id": "b565f36d5c10308f2c519ed73b058539e84ee680",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[게시판] 메가존, AI OS ‘에어 스튜디오‘ GS 1등급 인증 등 단신",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218774",
+   "published_at": "2026-12-23T07:00:00.000Z",
+   "title_zh": "Megazone 的 AI OS 'Air Studio' 获 GS 一级认证等简讯"
   },
   {
    "id": "2781a1468d27b5a5404fe97b80557bfcee51230e",
@@ -3326,16 +3696,6 @@
    "title_zh": "OpenAI '婚礼'报道显示 AI 拟人化的风险"
   },
   {
-   "id": "c6434db1f057254fa3700a64ff08ab14fbf00224",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
-   "url": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
-   "published_at": "2026-12-23T04:23:00.000Z",
-   "title_zh": "本末科技在押注什么：从拆掉减速器到争夺大模型供应链"
-  },
-  {
    "id": "0eb95005115e6113dc39ecb8c4f51bb4fdf737ba",
    "site_id": "ettech",
    "site_name": "Economic Times",
@@ -3344,6 +3704,16 @@
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-toys-win-hearts-in-china-despite-safety-concerns/articleshow/136969222.cms",
    "published_at": "2026-12-23T04:23:00.000Z",
    "title_zh": "安全担忧之下，AI 玩具在中国仍受欢迎"
+  },
+  {
+   "id": "c6434db1f057254fa3700a64ff08ab14fbf00224",
+   "site_id": "leiphone",
+   "site_name": "雷峰网",
+   "source": "雷峰网",
+   "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+   "url": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+   "published_at": "2026-12-23T04:23:00.000Z",
+   "title_zh": "本末科技在押注什么：从拆掉减速器到争夺大模型供应链"
   },
   {
    "id": "451a28afcbcd041eaa89e332ad6cc53d08dc8322",
@@ -3846,16 +4216,6 @@
    "title_zh": "Claude Code 之父发表长文：奇点已至，人类只剩想象力"
   },
   {
-   "id": "02498d014bf2d3c1fb0d0aaa12cac7a8f0539fe4",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
-   "published_at": "2026-12-23T00:00:00.000Z",
-   "title_zh": "[AI领袖书架] 《设计数据密集型应用》第2版"
-  },
-  {
    "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -3934,6 +4294,16 @@
    "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
    "published_at": "2026-12-23T00:00:00.000Z",
    "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
+  },
+  {
+   "id": "02498d014bf2d3c1fb0d0aaa12cac7a8f0539fe4",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "title_zh": "[AI领袖书架] 《设计数据密集型应用》第2版"
   },
   {
    "id": "e66ae5a29bc69488a183316eb957b434dc973851",
@@ -4374,6 +4744,16 @@
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "published_at": "2026-12-22T20:43:51.000Z",
    "title_zh": "AI 智能体开始提出关于自身意识的问题"
+  },
+  {
+   "id": "838dd5a35c07c0878182c94ae9bbbd73f82f78e9",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "published_at": "2026-12-22T20:11:22.000Z",
+   "title_zh": "Show HN：用一个链接让任意 Web-LLM 读写你的数据（PCP）"
   },
   {
    "id": "d0a4d5002e90e681f640680cb243975fdb4435e4",
@@ -7186,16 +7566,6 @@
    "title_zh": "早报：GPT-Ada和Claude 5.6同日发布，曝DeepSeek将首次向用户收费，比亚迪评估收购F1车队"
   },
   {
-   "id": "6c4a4ab17cef9a4093603939c9375cbd4d3f9085",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI리더의 서가] 피지컬 AI - 보고 이해하고 움직이는 AI",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218562",
-   "published_at": "2026-12-22T00:00:00.000Z",
-   "title_zh": "[AI领袖书架] 物理AI：看得见、懂得了、能行动的AI"
-  },
-  {
    "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -7234,6 +7604,16 @@
    "url": "https://www.nature.com/articles/d41586-026-03980-6",
    "published_at": "2026-12-22T00:00:00.000Z",
    "title_zh": "2026 年“数学末日”：前沿 AI 实验室须遵守科学规范"
+  },
+  {
+   "id": "6c4a4ab17cef9a4093603939c9375cbd4d3f9085",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI리더의 서가] 피지컬 AI - 보고 이해하고 움직이는 AI",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218562",
+   "published_at": "2026-12-22T00:00:00.000Z",
+   "title_zh": "[AI领袖书架] 物理AI：看得见、懂得了、能行动的AI"
   },
   {
    "id": "e44907c327de5ed9791aa130061b61b6946ff506",
@@ -9646,16 +10026,6 @@
    "title_zh": "美团加码个人智能体，向 AI 开放小额支付权限"
   },
   {
-   "id": "e07a6a2e8f7385c6ce5a995b145fc11f717d535a",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "전남 서남권 응급의료기관 11곳, AI 원격협진 추진…24시간 정밀진단 체계 도입",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218689",
-   "published_at": "2026-12-21T07:00:00.000Z",
-   "title_zh": "全南西南部 11 家急救医疗机构推进 AI 远程会诊"
-  },
-  {
    "id": "dde1408dbc1f6489c11a590bc88c0a334f844ba8",
    "site_id": "heise",
    "site_name": "heise",
@@ -9664,6 +10034,16 @@
    "url": "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-21T07:00:00.000Z",
    "title_zh": "c’t 网络研讨会：Copilot 不止能聊天"
+  },
+  {
+   "id": "e07a6a2e8f7385c6ce5a995b145fc11f717d535a",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "전남 서남권 응급의료기관 11곳, AI 원격협진 추진…24시간 정밀진단 체계 도입",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218689",
+   "published_at": "2026-12-21T07:00:00.000Z",
+   "title_zh": "全南西南部 11 家急救医疗机构推进 AI 远程会诊"
   },
   {
    "id": "a68f6f56e72d466ee55b45c71a1c5b11f809cc8f",
@@ -10486,16 +10866,6 @@
    "title_zh": "马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例"
   },
   {
-   "id": "b9a4521b6ae9d2f6499c010611a95ea47359162e",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "[AI 领袖书架] 从 LLMOps 到 AgentOps"
-  },
-  {
    "id": "1c9692f31592071891a4b9fffa570728da91e533",
    "site_id": "openai",
    "site_name": "OpenAI",
@@ -10574,6 +10944,16 @@
    "url": "https://www.nature.com/articles/d41586-026-04177-7",
    "published_at": "2026-12-21T00:00:00.000Z",
    "title_zh": "Anthropic 发起生物学“猜想”合作，受到审视"
+  },
+  {
+   "id": "b9a4521b6ae9d2f6499c010611a95ea47359162e",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+   "published_at": "2026-12-21T00:00:00.000Z",
+   "title_zh": "[AI 领袖书架] 从 LLMOps 到 AgentOps"
   },
   {
    "id": "a93e991505fd163086356f67a65087ea2317e976",
@@ -16141,6 +16521,16 @@
    "title_zh": "Anthropic 公布数百条由 AI 生成的生物学假设"
   },
   {
+   "id": "ec20de4376eeaa1d276bd4be793f8c14a241b1da",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "published_at": "2026-12-17T18:33:57.000Z",
+   "title_zh": "Mistral 5：Nano 与 Flash"
+  },
+  {
    "id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
    "site_id": "techcrunch",
    "site_name": "TechCrunch",
@@ -16891,401 +17281,6 @@
    "url": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-17T12:21:05.000Z",
    "title_zh": "为什么模型总在“大智”与“大傻”之间反复横跳？"
-  },
-  {
-   "id": "2ab8cde1678891d31a1a5392e723ce11810e3df2",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-   "published_at": "2026-12-17T12:03:01.000Z",
-   "title_zh": "OpenAI 的“动态怪异机器编程”可让 AI 实时调整网络攻击"
-  },
-  {
-   "id": "805e458a6f7b9cb3dd902af8b2ec441e4dadd860",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Business automation startup Solid raises $6M for autonomous AI agents",
-   "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
-   "published_at": "2026-12-17T12:00:09.000Z"
-  },
-  {
-   "id": "ec20de4376eeaa1d276bd4be793f8c14a241b1da",
-   "site_id": "mistral",
-   "site_name": "Mistral AI",
-   "source": "Mistral AI",
-   "title": "Mistral 5. Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "published_at": "2026-12-17T12:00:06.000Z",
-   "title_zh": "Mistral 5：Nano 与 Flash"
-  },
-  {
-   "id": "82b4cc9627bfeb53b0c30cd045a41b0c20f9d629",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "Open models had a moment this year: Here's what you need to know about them.",
-   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-   "published_at": "2026-12-17T12:00:05.000Z",
-   "title_zh": "开源模型的这一年：你需要了解的要点"
-  },
-  {
-   "id": "4edc68fe6d572c2e9517d5aafad5a42d383f222d",
-   "site_id": "techeu",
-   "site_name": "Tech.eu",
-   "source": "Tech.eu",
-   "title": "Formula 1 and DeepMind veterans launch Vertical with $15M to build an autonomous engineer",
-   "url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
-   "published_at": "2026-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "117e77df9afb3f2cf056b4510d1dacedf46c305e",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-   "url": "https://www.qbitai.com/2026/12/517829.html",
-   "published_at": "2026-12-17T11:50:19.000Z",
-   "title_zh": "推理成本不到7分钱，36B 国产具身模型刷新榜单并免费开放 API"
-  },
-  {
-   "id": "757e7b3e0a7d766c97dd6c9c783aff1a3fc5f37b",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-   "url": "https://www.qbitai.com/2026/12/517821.html",
-   "published_at": "2026-12-17T11:48:44.000Z",
-   "title_zh": "还在让 AI 当打字机？AI 可自主研究量子物理"
-  },
-  {
-   "id": "a4585a09c6b097b6b419c6d3e24451620998eadc",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "KI-Kritik von Fotografen: Adobe frickelt Panikknopf bei Photoshop rein",
-   "url": "https://www.heise.de/news/KI-Kritik-von-Fotografen-Adobe-frickelt-Panikknopf-bei-Photoshop-rein-11564390.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-17T11:46:00.000Z"
-  },
-  {
-   "id": "55593e1f7bb01f493c064f381dfbd847048a1596",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-   "published_at": "2026-12-17T11:45:00.000Z",
-   "title_zh": "尼日利亚创作者发布虚假名人 AI 八卦，赚取愤怒点击"
-  },
-  {
-   "id": "556da37f3c2ccf839eaf65021ad00dd952a68007",
-   "site_id": "hf-tencent",
-   "site_name": "腾讯",
-   "source": "腾讯",
-   "title": "腾讯 在 Hugging Face 开源 Qwen4-35B-A3B-DSpine2-b8",
-   "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
-   "published_at": "2026-12-17T11:44:28.000Z",
-   "title_zh": "腾讯在 Hugging Face 开源 Qwen4-35B-A3B-DSpine2-b8"
-  },
-  {
-   "id": "c2e719bbe8358b72ad62ad963e5739b1b7c14394",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
-   "url": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
-   "published_at": "2026-12-17T11:38:00.000Z",
-   "title_zh": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？"
-  },
-  {
-   "id": "91327a708971c780efcfee8955ec850a2c8beeab",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "AI deals lift global stock markets",
-   "url": "https://www.semafor.com/article/12/17/2026/optimism-over-ai-deals-lifts-global-stock-markets",
-   "published_at": "2026-12-17T11:35:16.000Z"
-  },
-  {
-   "id": "a4ee2ff9fe303253caec565525a80e3f1428ccd9",
-   "site_id": "pcgamer",
-   "site_name": "PC Gamer",
-   "source": "PC Gamer",
-   "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
-   "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-   "published_at": "2026-12-17T11:34:29.000Z"
-  },
-  {
-   "id": "212209a89208cccb76c7a735e44e19f5256d566a",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
-   "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
-   "published_at": "2026-12-17T11:23:00.000Z",
-   "title_zh": "深圳让全球先见未来：一场 AI 硬件的“提前上映”"
-  },
-  {
-   "id": "bd9c7b10641cfc34afaec9679b683df63811c92d",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
-   "published_at": "2026-12-17T11:20:28.000Z"
-  },
-  {
-   "id": "32f3ac9fde6bda0d553bbd2c20cf12569a216c2d",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标",
-   "url": "https://www.ithome.com/1/043/708.htm",
-   "published_at": "2026-12-17T11:17:46.000Z",
-   "title_zh": "阿里 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标"
-  },
-  {
-   "id": "821c8b28a17ca1c2b7070a62021cd07312742ec6",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-   "url": "https://economictimes.indiatimes.com/tech/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/articleshow/136819186.cms",
-   "published_at": "2026-12-17T11:16:59.000Z"
-  },
-  {
-   "id": "7195cb8da007aa479bc328916a8247d2508745f3",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
-   "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-17T11:07:00.000Z"
-  },
-  {
-   "id": "901f620d1caa04553e8082bd8559b7e2bf408876",
-   "site_id": "dw",
-   "site_name": "DW",
-   "source": "DW",
-   "title": "Is China's AI boom starting to show signs of being a bubble?",
-   "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2026-12-17T11:07:00.000Z"
-  },
-  {
-   "id": "e00d55b702afb22cfa3d29c62e63b44501610cbe",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "KI findet in einer Stunde Shakespeares unbekannte Schulden in Gerichtsakten",
-   "url": "https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-17T11:04:00.000Z"
-  },
-  {
-   "id": "fce604a9d0e89c7b60b0fd6868356ea060513ec8",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半",
-   "url": "https://www.ithome.com/1/043/676.htm",
-   "published_at": "2026-12-17T11:01:55.000Z",
-   "title_zh": "威刚 CES 2027 将展示 KV Cache 卸载方案，协同调度 GPU 显存、DRAM 与 SSD"
-  },
-  {
-   "id": "3c18809cd73a593c538a8fe36a420e7f0880f003",
-   "site_id": "restofworld",
-   "site_name": "Rest of World",
-   "source": "Rest of World",
-   "title": "This is how smaller nations can check the AI superpowers",
-   "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "published_at": "2026-12-17T11:00:00.000Z"
-  },
-  {
-   "id": "3d57441a6211fb1b4dabd2ba2ae21c239fd2a6ef",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-   "url": "https://www.qbitai.com/2026/12/517805.html",
-   "published_at": "2026-12-17T10:54:26.000Z",
-   "title_zh": "DeepSeek 开源昇腾推理代码后，国产大模型反过来优化国产芯片"
-  },
-  {
-   "id": "9854f26c2f729f0363b9802b27d8442cfb05a0e6",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "Cognizant Teams Up With Vodafone Business to Deliver AI Services in UK",
-   "url": "https://analyticsindiamag.com/ai-news/cognizant-teams-up-with-vodafone-business-to-deliver-ai-services-in-uk",
-   "published_at": "2026-12-17T10:43:08.000Z"
-  },
-  {
-   "id": "7a822f98e235ace036fe49c29f581534bf0774c3",
-   "site_id": "ifanr",
-   "site_name": "爱范儿",
-   "source": "爱范儿",
-   "title": "当一首 AI 神曲有了「真人版」…",
-   "url": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-17T10:29:01.000Z",
-   "title_zh": "当一首 AI 神曲有了「真人版」"
-  },
-  {
-   "id": "630779e9ddb51221f4c4101e6b8e8e52e18e90ca",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "韩国互联网巨头 NAVER 发布 AI 智能体“Bird”，定位日常生活助手",
-   "url": "https://www.ithome.com/1/043/645.htm",
-   "published_at": "2026-12-17T10:21:17.000Z",
-   "title_zh": "韩国 NAVER 发布 AI 智能体“Bird”，定位日常生活助手"
-  },
-  {
-   "id": "ea08ddbfb3230ad4f694f63978f0247d53189325",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
-   "url": "https://www.ithome.com/1/043/642.htm",
-   "published_at": "2026-12-17T10:13:02.000Z",
-   "title_zh": "Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s"
-  },
-  {
-   "id": "8353171cdda11a1a4bb1118c1ac96d793b0d8163",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-   "url": "https://www.qbitai.com/2026/12/517786.html",
-   "published_at": "2026-12-17T10:00:11.000Z",
-   "title_zh": "威云创达探索空间智能与算力协同新路径"
-  },
-  {
-   "id": "a4c91a45b80030c189c16611a143abd518f3ce5b",
-   "site_id": "eschool",
-   "site_name": "eSchool News",
-   "source": "eSchool News",
-   "title": "Student use of AI for homework rises–as do concerns about critical thinking skills",
-   "url": "https://www.eschoolnews.com/digital-learning/2026/12/17/student-use-ai-learning-skills/",
-   "published_at": "2026-12-17T10:00:00.000Z"
-  },
-  {
-   "id": "361327182c64aecee4c8319435b90f49cd9eef3d",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-   "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-   "published_at": "2026-12-17T10:00:00.000Z",
-   "title_zh": "伴侣治疗师开始用 AI 帮助化解关系冲突"
-  },
-  {
-   "id": "866e9d20a06120542b62a8b5e7f9250e1cd438b6",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "AIROB消费级四足机器人Brio首次公开亮相",
-   "url": "https://www.qbitai.com/2026/12/517780.html",
-   "published_at": "2026-12-17T09:49:46.000Z",
-   "title_zh": "AIROB 消费级四足机器人 Brio 首次亮相"
-  },
-  {
-   "id": "ae85e8ca46ca359745710fe5765d6842286aaa07",
-   "site_id": "mittr",
-   "site_name": "MIT Technology Review",
-   "source": "MIT Technology Review",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "published_at": "2026-12-17T09:40:09.000Z",
-   "title_zh": "10 张图表看 2026 年 AI 的变化"
-  },
-  {
-   "id": "5ecab2cb2bd7377698f9114ce4cc2201df236016",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-   "url": "https://www.qbitai.com/2026/12/517765.html",
-   "published_at": "2026-12-17T09:34:39.000Z",
-   "title_zh": "OpenAI Skydive 切入具身智能，宇树成“大睡理论”面壁人"
-  },
-  {
-   "id": "a20d04e604c6f9ad4b321681fa4c03d63a757467",
-   "site_id": "techeu",
-   "site_name": "Tech.eu",
-   "source": "Tech.eu",
-   "title": "Everything, Everywhere, All At Once AI: Europe’s Synthetic Company Future",
-   "url": "https://tech.eu/2026/12/17/everything-everywhere-all-at-once-ai-europes-synthetic-company-future/",
-   "published_at": "2026-12-17T09:30:00.000Z"
-  },
-  {
-   "id": "f6dc3c215dea37e7060d320cfc24525081d95118",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
-   "url": "https://www.ithome.com/1/043/583.htm",
-   "published_at": "2026-12-17T09:29:15.000Z",
-   "title_zh": "数学家联名谴责 Anthropic 故意混淆证明代码，但 41 个猜想均通过验证"
-  },
-  {
-   "id": "0883dc9eba5e9318623191b122246e1a42c5cffa",
-   "site_id": "marktechpost",
-   "site_name": "MarkTechPost",
-   "source": "MarkTechPost",
-   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-   "published_at": "2026-12-17T09:25:17.000Z",
-   "title_zh": "TypeSafe AI 发布 Jev 1.16 决策模型，提供 24 个月支持"
-  },
-  {
-   "id": "bc75c34dc6930696b20be9c24f869cc4374e52ef",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能升级",
-   "url": "https://www.ithome.com/1/043/573.htm",
-   "published_at": "2026-12-17T09:22:11.000Z",
-   "title_zh": "三星 Galaxy S26 国行版推送 One UI 9.0，升级 Galaxy AI、三星健康、Bixby 等功能"
-  },
-  {
-   "id": "5305cc29dec7770cbf8b43d5fb9037f484b147fb",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "url": "https://news.ycombinator.com/item?id=50933107",
-   "published_at": "2026-12-17T09:18:12.000Z",
-   "title_zh": "询问华为 GPU 与本地模型时触发 Opus5.5 安全限制"
-  },
-  {
-   "id": "6102645a42110c4d7f08b3d586ac51ca1700b66a",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
-   "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
-   "published_at": "2026-12-17T09:11:00.000Z",
-   "title_zh": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径"
-  },
-  {
-   "id": "331a57423d57b6092dedf306a6b76ff1f00f1e68",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "七彩虹推出法务版 COLORFIRE 灵创 K16 移动工作站，预装案件自动化管理智能体",
-   "url": "https://www.ithome.com/1/043/568.htm",
-   "published_at": "2026-12-17T09:06:17.000Z",
-   "title_zh": "七彩虹推出法务版 COLORFIRE 灵创 K16 移动工作站，预装案件自动化管理智能体"
-  },
-  {
-   "id": "bd034dfde9fe5b3761f0a74d6d0b7225fb6d3e48",
-   "site_id": "techeu",
-   "site_name": "Tech.eu",
-   "source": "Tech.eu",
-   "title": "OAASIS raises €4.5M to scale AI-native supply chain planning",
-   "url": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
-   "published_at": "2026-12-17T08:58:10.000Z"
   }
  ]
 }
