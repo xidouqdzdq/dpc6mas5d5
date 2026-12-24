@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { eventsOf, htmlToText, isZh, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
-import { groupSizes, isAI, parseFeed } from './sources.mjs';
+import { groupSizes, isAI, parseFeed, inWindow } from './sources.mjs';
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
   const ok = { id: '8ba908e15d8f54860462cf69a731522b94c04fbe', url: 'https://www.qbitai.com/2026/12/1.html', title: 'OpenAI 发布新模型' };
@@ -94,4 +94,15 @@ test('eventsOf：同一件事归到最早那条，乱给的编号不算，滚出
   assert.deepEqual(eventsOf([[3, 1], [2, 99], 'x', [1, 4]], items), { a: 'a', c: 'a' });
   assert.deepEqual(eventsOf([[2, 3]], items, { b: 'old', d: 'old' }), { b: 'old', c: 'old', d: 'old' });
   assert.deepEqual(eventsOf(null, items, { b: 'a' }), {});
+});
+
+test('不带时区的时间按来源时区算；未来时间不收', () => {
+  const x = (d) => `<item><title>x</title><link>https://a.com/1</link><pubDate>${d}</pubDate></item>`;
+  assert.equal(parseFeed(x('2026-12-24 17:50:00'), '+09:00')[0].time, '2026-12-24T08:50:00.000Z');
+  assert.equal(parseFeed(x('2026-12-24 17:50:00'))[0].time, '2026-12-24T17:50:00.000Z');
+  assert.equal(parseFeed(x('Thu, 24 Dec 2026 17:50:00 GMT'), '+09:00')[0].time, '2026-12-24T17:50:00.000Z');
+  const now = Date.parse('2026-12-24T10:00:00Z');
+  assert.equal(inWindow('2026-12-24T17:50:00Z', now), false);
+  assert.equal(inWindow('2026-12-24T08:50:00Z', now), true);
+  assert.equal(inWindow('', now), false);
 });

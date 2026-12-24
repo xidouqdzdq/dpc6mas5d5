@@ -39,7 +39,7 @@ export const SOURCES = [
   ['france24', 'France 24', 'https://www.france24.com/en/business-tech/rss', 'rss-ai'],
   ['dw', 'DW', 'https://rss.dw.com/rdf/rss-en-all', 'rss-ai'],
   ['itmedia', 'ITmedia', 'https://rss.itmedia.co.jp/rss/2.0/aiplus.xml', 'rss-ai'],
-  ['aitimes-kr', 'AI Times', 'https://www.aitimes.com/rss/allArticle.xml', 'rss-ai'],
+  ['aitimes-kr', 'AI Times', 'https://www.aitimes.com/rss/allArticle.xml', 'rss-ai', '+09:00'],
   ['koreaherald', 'Korea Herald', 'https://www.koreaherald.com/rss/newsAll', 'rss-ai'],
   ['aim', 'Analytics India Magazine', 'https://analyticsindiamag.com/feed/', 'rss-ai'],
   ['ettech', 'Economic Times', 'https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms', 'rss-ai'],
@@ -130,17 +130,19 @@ const tag = (xml, name) => {
   const m = new RegExp(`<${name}\\b[^>]*>([\\s\\S]*?)</${name}>`, 'i').exec(xml);
   return m ? decode(m[1]).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim() : '';
 };
-const iso = (s) => {
-  const t = Date.parse(s);
+// 有的源只写 2026-12-24 17:50:00、不带时区，按 tz（来源表第 5 项，默认 UTC）算，不能靠运行机器的时区
+const iso = (s, tz = 'Z') => {
+  const m = /^(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d(?::\d\d)?)$/.exec(s);
+  const t = Date.parse(m ? `${m[1]}T${m[2]}${tz}` : s);
   return Number.isNaN(t) ? '' : new Date(t).toISOString();
 };
 
 // RSS <item> 和 Atom <entry> 都认；Atom 的链接在 <link href>
-export function parseFeed(xml) {
+export function parseFeed(xml, tz) {
   return [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/gi)].map(([x]) => ({
     title: tag(x, 'title'),
     url: tag(x, 'link') || decode(/<link\b[^>]*\bhref=["']([^"']+)["']/i.exec(x)?.[1] || ''),
-    time: iso(tag(x, 'pubDate') || tag(x, 'published') || tag(x, 'updated') || tag(x, 'dc:date')),
+    time: iso(tag(x, 'pubDate') || tag(x, 'published') || tag(x, 'updated') || tag(x, 'dc:date'), tz),
   }));
 }
 
@@ -152,7 +154,9 @@ async function get(url) {
   return r.text();
 }
 
-export async function fetchSource([siteId, name, url, kind], now = Date.now()) {
+export const inWindow = (time, now) => { const age = now - Date.parse(time); return age < WINDOW_MS && age > -10 * 60e3; };
+
+export async function fetchSource([siteId, name, url, kind, tz], now = Date.now()) {
   let rows;
   if (kind === 'hn') {
     const hits = JSON.parse(await get(url + Math.floor((now - WINDOW_MS) / 1000))).hits || [];
@@ -178,13 +182,14 @@ export async function fetchSource([siteId, name, url, kind], now = Date.now()) {
       time: iso(d),
     }));
   } else {
-    rows = parseFeed(await get(url));
+    rows = parseFeed(await get(url), tz);
     if (kind === 'rss-ai') rows = rows.filter((r) => isAI(r.title));
     // Release 标题常是版本号，补上项目名
     if (kind === 'release') rows = rows.map((r) => ({ ...r, title: r.title.toLowerCase().includes(name.toLowerCase()) ? r.title : `${name} ${r.title}` }));
   }
+  // 时间在未来的（多半是时区写错）先不收，等时间到了再说，免得一直排在最前面
   return rows
-    .filter((r) => r.title && /^https?:\/\//.test(r.url) && r.time && now - Date.parse(r.time) < WINDOW_MS)
+    .filter((r) => r.title && /^https?:\/\//.test(r.url) && inWindow(r.time, now))
     .map((r) => ({ id: idOf(r.url), site_id: siteId, site_name: name, source: name, title: r.title, url: r.url, published_at: r.time }));
 }
 
