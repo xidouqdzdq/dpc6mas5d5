@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:54:17.650Z",
+ "updated_at": "2026-12-24T15:21:18.974Z",
  "min_mentions": 3,
  "count": 55,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 268
+   "mentions_7d": 270
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 234
+   "mentions_7d": 235
   },
   {
    "name": "Nvidia",
@@ -266,6 +266,21 @@
    "mentions_7d": 8
   },
   {
+   "name": "Ant Group",
+   "zh": "蚂蚁集团",
+   "aliases": [
+    "Ant Group",
+    "Ant",
+    "蚂蚁集团",
+    "蚂蚁",
+    "蚂蚁金服"
+   ],
+   "domain": "antgroup.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 8
+  },
+  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -358,21 +373,6 @@
    ],
    "domain": "spacex.com",
    "cc": "US",
-   "ticker": null,
-   "mentions_7d": 7
-  },
-  {
-   "name": "Ant Group",
-   "zh": "蚂蚁集团",
-   "aliases": [
-    "Ant Group",
-    "Ant",
-    "蚂蚁集团",
-    "蚂蚁",
-    "蚂蚁金服"
-   ],
-   "domain": "antgroup.com",
-   "cc": "CN",
    "ticker": null,
    "mentions_7d": 7
   },

@@ -1,11 +1,51 @@
 {
- "generated_at": "2026-12-24T14:54:17.650Z",
+ "generated_at": "2026-12-24T15:21:18.974Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "c2359775136eac987d77a210aedc6b5653ee23b6",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "published_at": "2026-12-24T15:01:33.000Z",
+   "title_zh": "Claude Code 创造者 Boris Cherny 如何改变自己使用该工具的工作方式"
+  },
+  {
+   "id": "657f0ce93d8efc18172d3e977706d709c29bf38f",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "published_at": "2026-12-24T15:00:26.000Z",
+   "title_zh": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-General-10in1"
+  },
+  {
+   "id": "67d06eec7f487b8640591d598e349f6bb3c465af",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
+   "url": "https://www.ithome.com/1/047/226.htm",
+   "published_at": "2026-12-24T14:58:54.000Z",
+   "title_zh": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快"
+  },
+  {
+   "id": "502d16a8e36ba6d903ad372e3ef5475c605b298b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "OpenAI’s index says its AI improved over twice as fast in 2026 as in 2025",
+   "url": "https://thenextweb.com/news/openai-capability-index-22-points-2026-altman-slowed",
+   "published_at": "2026-12-24T14:57:28.000Z",
+   "title_zh": "OpenAI 指数显示其 AI 在 2026 年的进步速度是 2025 年的两倍多"
+  },
   {
    "id": "ca83204725390da6b9bfbd49196b15de3186413f",
    "site_id": "wallstreetcn",
@@ -81,7 +121,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod — unlocks Static Control, though bricking and burn-in risks remain",
+   "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
    "url": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
    "published_at": "2026-12-24T14:10:00.000Z",
    "title_zh": "不满技铨显示器自动调暗，改装者用一字节 AI 固件修改解锁 Static Control，仍有变砖和烧屏风险"
@@ -111,7 +151,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations — pending AI-assisted GCC patches fix four missed optimizations",
+   "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
    "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
    "published_at": "2026-12-24T13:50:00.000Z",
    "title_zh": "AI 发现编译器优化，AMD 十余年前的 Piledriver 与 Excavator CPU 性能最高提升 6.5 倍"
@@ -131,7 +171,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math",
+   "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
    "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
    "published_at": "2026-12-24T13:20:00.000Z",
    "title_zh": "微型“傲娇”AI 聊天机器人可在卡西欧图形计算器上本地运行，模型仅 15.5 万参数"
@@ -17180,74 +17220,6 @@
    "url": "https://www.ithome.com/1/043/779.htm",
    "published_at": "2026-12-17T15:22:31.000Z",
    "title_zh": "摩根大通推出新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体"
-  },
-  {
-   "id": "5537250a4071b8bbed9c30dc0444fc4de5715ba6",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "published_at": "2026-12-17T15:21:16.000Z",
-   "title_zh": "前沿实验室不向用户开放 AI 聊天机器人的安全测试"
-  },
-  {
-   "id": "b6aa872a9a0bc554d09d532737204e1c7177bd1c",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-   "published_at": "2026-12-17T15:19:58.000Z",
-   "title_zh": "AI 模型在数字化法律记录中发现 1593 年莎士比亚最早的法庭文件"
-  },
-  {
-   "id": "69b5b5f942b030656a89b3fd4430f07162616223",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-   "published_at": "2026-12-17T15:15:00.000Z"
-  },
-  {
-   "id": "98f42ae9d989579d3c1d6e34334eac508ace56df",
-   "site_id": "404media",
-   "site_name": "404 Media",
-   "source": "404 Media",
-   "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
-   "url": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
-   "published_at": "2026-12-17T15:12:49.000Z"
-  },
-  {
-   "id": "27970fc42d518ada7a21f6316ede30522e056465",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-   "url": "https://www.ithome.com/1/043/776.htm",
-   "published_at": "2026-12-17T15:08:34.000Z",
-   "title_zh": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月"
-  },
-  {
-   "id": "7842febc9e89b8ec49a2ee382d8cde03b07713a3",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "published_at": "2026-12-17T15:06:45.000Z",
-   "title_zh": "Physical Intelligence 发布新机器人模型 π1，任务时长接近七分钟"
-  },
-  {
-   "id": "0fefa541990cf9bd05fb54cdaaf214e673776c26",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "published_at": "2026-12-17T15:00:00.000Z",
-   "title_zh": "Signal 的 Meredith Whittaker 警告：AI 可能在两年内终结私密通讯"
   }
  ]
 }

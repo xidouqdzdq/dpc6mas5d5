@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T14:54:17.650Z",
+ "updated_at": "2026-12-24T15:21:18.974Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1664,
+ "count": 1663,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1317,12 +1317,20 @@
    "score": 7
   },
   {
-   "id": "7842febc9e89b8ec49a2ee382d8cde03b07713a3",
-   "title": "Physical Intelligence 发布新机器人模型 π1，任务时长接近七分钟",
+   "id": "c2359775136eac987d77a210aedc6b5653ee23b6",
+   "title": "Claude Code 创造者 Boris Cherny 如何改变自己使用该工具的工作方式",
    "source": "The Decoder",
-   "source_url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "published_at": "2026-12-17T15:06:45.000Z",
-   "score": 7
+   "source_url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "published_at": "2026-12-24T15:01:33.000Z",
+   "score": 6
+  },
+  {
+   "id": "502d16a8e36ba6d903ad372e3ef5475c605b298b",
+   "title": "OpenAI 指数显示其 AI 在 2026 年的进步速度是 2025 年的两倍多",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/openai-capability-index-22-points-2026-altman-slowed",
+   "published_at": "2026-12-24T14:57:28.000Z",
+   "score": 6
   },
   {
    "id": "fe75baeab1f8f89040e605c607f36bd8da8717f2",
@@ -3683,6 +3691,14 @@
    "source_url": "https://www.ithome.com/1/043/779.htm",
    "published_at": "2026-12-17T15:22:31.000Z",
    "score": 6
+  },
+  {
+   "id": "67d06eec7f487b8640591d598e349f6bb3c465af",
+   "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/226.htm",
+   "published_at": "2026-12-24T14:58:54.000Z",
+   "score": 5
   },
   {
    "id": "98a9720444fceae573cdcf189f32c72c4f84b4aa",
@@ -6429,20 +6445,12 @@
    "score": 5
   },
   {
-   "id": "b6aa872a9a0bc554d09d532737204e1c7177bd1c",
-   "title": "AI 模型在数字化法律记录中发现 1593 年莎士比亚最早的法庭文件",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-   "published_at": "2026-12-17T15:19:58.000Z",
-   "score": 5
-  },
-  {
-   "id": "0fefa541990cf9bd05fb54cdaaf214e673776c26",
-   "title": "Signal 的 Meredith Whittaker 警告：AI 可能在两年内终结私密通讯",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "published_at": "2026-12-17T15:00:00.000Z",
-   "score": 5
+   "id": "657f0ce93d8efc18172d3e977706d709c29bf38f",
+   "title": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "source": "蚂蚁百灵",
+   "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "published_at": "2026-12-24T15:00:26.000Z",
+   "score": 4
   },
   {
    "id": "47876f1475fc05b2e2bd5ba148b65dae3caa7905",
@@ -9418,14 +9426,6 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/784.htm",
    "published_at": "2026-12-17T15:55:19.000Z",
-   "score": 4
-  },
-  {
-   "id": "5537250a4071b8bbed9c30dc0444fc4de5715ba6",
-   "title": "前沿实验室不向用户开放 AI 聊天机器人的安全测试",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "published_at": "2026-12-17T15:21:16.000Z",
    "score": 4
   },
   {
@@ -13130,14 +13130,6 @@
    "source": "OpenAI",
    "source_url": "https://openai.com/index/market-beyond-your-means",
    "published_at": "2026-12-18T00:00:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "27970fc42d518ada7a21f6316ede30522e056465",
-   "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/776.htm",
-   "published_at": "2026-12-17T15:08:34.000Z",
    "score": 2
   },
   {
