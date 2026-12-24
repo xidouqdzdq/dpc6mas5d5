@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-24T00:27:38.318Z",
+ "updated_at": "2026-12-24T08:56:46.118Z",
  "min_mentions": 3,
- "count": 51,
+ "count": 54,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 247
+   "mentions_7d": 262
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 228
+   "mentions_7d": 229
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 112
+   "mentions_7d": 114
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 91
+   "mentions_7d": 89
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 47
+   "mentions_7d": 43
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 34
+   "mentions_7d": 37
   },
   {
    "name": "DeepSeek",
@@ -102,7 +102,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 21
+   "mentions_7d": 20
   },
   {
    "name": "Amazon",
@@ -118,19 +118,6 @@
    "cc": "US",
    "ticker": "AMZN",
    "mentions_7d": 16
-  },
-  {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 14
   },
   {
    "name": "Hugging Face",
@@ -161,6 +148,19 @@
    "mentions_7d": 14
   },
   {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 13
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -184,7 +184,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 10
+   "mentions_7d": 11
   },
   {
    "name": "xAI",
@@ -241,17 +241,14 @@
    "mentions_7d": 9
   },
   {
-   "name": "Samsung",
-   "zh": "三星",
+   "name": "Ollama",
+   "zh": "Ollama",
    "aliases": [
-    "三星",
-    "三星电子",
-    "Samsung",
-    "Samsung Electronics"
+    "Ollama"
    ],
-   "domain": "samsung.com",
-   "cc": "KR",
-   "ticker": "005930.KS",
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 8
   },
   {
@@ -269,14 +266,17 @@
    "mentions_7d": 8
   },
   {
-   "name": "Ollama",
-   "zh": "Ollama",
+   "name": "Samsung",
+   "zh": "三星",
    "aliases": [
-    "Ollama"
+    "三星",
+    "三星电子",
+    "Samsung",
+    "Samsung Electronics"
    ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
+   "domain": "samsung.com",
+   "cc": "KR",
+   "ticker": "005930.KS",
    "mentions_7d": 7
   },
   {
@@ -306,6 +306,20 @@
    "domain": "epicgames.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 7
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
    "mentions_7d": 7
   },
   {
@@ -363,17 +377,17 @@
    "mentions_7d": 7
   },
   {
-   "name": "Perplexity",
-   "zh": "Perplexity",
+   "name": "Cloudflare",
+   "zh": "Cloudflare",
    "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
+    "Cloudflare",
+    "Cloudflare, Inc.",
+    "Cloudflare 公司"
    ],
-   "domain": "perplexity.ai",
+   "domain": "cloudflare.com",
    "cc": "US",
-   "ticker": null,
-   "mentions_7d": 5
+   "ticker": "NET",
+   "mentions_7d": 6
   },
   {
    "name": "BYD",
@@ -386,20 +400,6 @@
    "domain": "byd.com",
    "cc": "CN",
    "ticker": "002594.SZ",
-   "mentions_7d": 5
-  },
-  {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
    "mentions_7d": 5
   },
   {
@@ -417,6 +417,34 @@
    "cc": "US",
    "ticker": "SPGI",
    "mentions_7d": 5
+  },
+  {
+   "name": "SK Hynix",
+   "zh": "SK海力士",
+   "aliases": [
+    "SK Hynix",
+    "SK hynix",
+    "Hynix",
+    "SK海力士",
+    "海力士"
+   ],
+   "domain": "skhynix.com",
+   "cc": "KR",
+   "ticker": "000660.KS",
+   "mentions_7d": 5
+  },
+  {
+   "name": "Perplexity",
+   "zh": "Perplexity",
+   "aliases": [
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
+   ],
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 4
   },
   {
    "name": "LG",
@@ -450,19 +478,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Cloudflare",
-   "zh": "Cloudflare",
-   "aliases": [
-    "Cloudflare",
-    "Cloudflare, Inc.",
-    "Cloudflare 公司"
-   ],
-   "domain": "cloudflare.com",
-   "cc": "US",
-   "ticker": "NET",
-   "mentions_7d": 4
-  },
-  {
    "name": "SK hynix",
    "zh": "SK海力士",
    "aliases": [
@@ -488,35 +503,6 @@
    "domain": "micron.com",
    "cc": "US",
    "ticker": "MU",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Character.AI",
-   "zh": "Character.AI",
-   "aliases": [
-    "Character.AI",
-    "Character AI",
-    "Character.ai",
-    "character.ai"
-   ],
-   "domain": "character.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Seres",
-   "zh": "赛力斯",
-   "aliases": [
-    "赛力斯",
-    "Seres",
-    "Seres Group",
-    "赛力斯集团",
-    "SERES"
-   ],
-   "domain": "seres.cn",
-   "cc": "CN",
-   "ticker": "601127.SS",
    "mentions_7d": 3
   },
   {
@@ -586,20 +572,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Unitree",
-   "zh": "宇树科技",
-   "aliases": [
-    "Unitree",
-    "Unitree Robotics",
-    "宇树科技",
-    "宇树"
-   ],
-   "domain": "unitree.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "upGrad",
    "zh": "upGrad",
    "aliases": [
@@ -654,6 +626,38 @@
    "mentions_7d": 3
   },
   {
+   "name": "Zhipu AI",
+   "zh": "智谱",
+   "aliases": [
+    "Zhipu AI",
+    "Zhipu",
+    "智谱",
+    "智谱AI",
+    "智谱华章",
+    "Z.ai"
+   ],
+   "domain": "zhipuai.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Foxconn",
+   "zh": "富士康",
+   "aliases": [
+    "Foxconn",
+    "富士康",
+    "鸿海",
+    "鴻海",
+    "Hon Hai",
+    "Hon Hai Precision Industry"
+   ],
+   "domain": "foxconn.com",
+   "cc": "TW",
+   "ticker": "2317.TW",
+   "mentions_7d": 3
+  },
+  {
    "name": "NVIDIA",
    "zh": "英伟达",
    "aliases": [
@@ -665,6 +669,49 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Character.AI",
+   "zh": "Character.AI",
+   "aliases": [
+    "Character.AI",
+    "Character AI",
+    "Character.ai",
+    "character.ai"
+   ],
+   "domain": "character.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
+   "name": "Seres",
+   "zh": "赛力斯",
+   "aliases": [
+    "赛力斯",
+    "Seres",
+    "Seres Group",
+    "赛力斯集团",
+    "SERES"
+   ],
+   "domain": "seres.cn",
+   "cc": "CN",
+   "ticker": "601127.SS",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Unitree",
+   "zh": "宇树科技",
+   "aliases": [
+    "Unitree",
+    "Unitree Robotics",
+    "宇树科技",
+    "宇树"
+   ],
+   "domain": "unitree.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 2
   },
   {
@@ -680,7 +727,7 @@
    "domain": "arm.com",
    "cc": "GB",
    "ticker": "ARM",
-   "mentions_7d": 2
+   "mentions_7d": 1
   },
   {
    "name": "Adobe",
