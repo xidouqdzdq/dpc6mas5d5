@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:00:55.525Z",
+ "updated_at": "2026-12-24T22:00:38.112Z",
  "min_mentions": 3,
  "count": 61,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 307
+   "mentions_7d": 310
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 256
+   "mentions_7d": 255
   },
   {
    "name": "Nvidia",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 40
+   "mentions_7d": 41
   },
   {
    "name": "Apple",
@@ -282,6 +282,17 @@
    "mentions_7d": 9
   },
   {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 8
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -336,17 +347,6 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 8
-  },
-  {
-   "name": "Ollama",
-   "zh": "Ollama",
-   "aliases": [
-    "Ollama"
-   ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 7
   },
   {
    "name": "Google DeepMind",

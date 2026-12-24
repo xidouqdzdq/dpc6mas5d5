@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T20:00:55.525Z",
+ "updated_at": "2026-12-24T22:00:38.112Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1863,
+ "count": 1867,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1323,6 +1323,30 @@
    "source_url": "https://www.ithome.com/1/043/801.htm",
    "published_at": "2026-12-17T23:24:32.000Z",
    "score": 7
+  },
+  {
+   "id": "82017aa9bac3dd42bf25d85558121ddc9f55447f",
+   "title": "世界模型不是新词，为什么偏偏2026年火了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916775.html?f=rss",
+   "published_at": "2026-12-24T21:46:30.000Z",
+   "score": 6
+  },
+  {
+   "id": "1c5c5966fb50c8431b79ab49eca21cbfeabbdad9",
+   "title": "微软称更强的密码学是防范 AI 加持网络攻击的关键，并将量子安全产品目标推迟到 2027 年底",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+   "published_at": "2026-12-24T21:05:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "be0973c7bb25f105e8f9420530df0de8c3bd9022",
+   "title": "特朗普将签署限制 AI 芯片对华出口的法案，无视报复警告",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+   "published_at": "2026-12-24T20:52:55.000Z",
+   "score": 6
   },
   {
    "id": "be6cca69c1f40a6103fd9a5905bbceb843937532",
@@ -3901,6 +3925,46 @@
    "score": 6
   },
   {
+   "id": "ee68d4bf991dc0ff189c6c3c872650f078409818",
+   "title": "OpenAI 调查“AI 婚礼”事件：员工故意移除安全措施，AI 还制作了歌剧",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+   "published_at": "2026-12-24T21:51:03.000Z",
+   "score": 5
+  },
+  {
+   "id": "8309cc0a99becaa4e552b9c400d0d3ed78656fde",
+   "title": "美国政府新限制出台后，Nvidia AI 芯片出现积压，二手市场因买家减少受冲击",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+   "published_at": "2026-12-24T21:30:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "1409c53f0b3772011dc4b3350a05d8aee5d33b5a",
+   "title": "报道称 AI 科技公司寻求最长 7 年的内存长期供货协议，手机和汽车客户也在锁定多年合同",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+   "published_at": "2026-12-24T21:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "20ab4c7748c1029d7999697bde6899c60fd2c363",
+   "title": "年末 AI 密集发布之际，模型厂商越来越担心自家模型失控",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+   "published_at": "2026-12-24T20:40:57.000Z",
+   "score": 5
+  },
+  {
+   "id": "c0f172379ed75323a1408f0dabf2b07bb135653f",
+   "title": "OpenAI 的 Altman 警告 AI 已到转折点，呼吁加强联邦监管",
+   "source": "Tech Xplore",
+   "source_url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+   "published_at": "2026-12-24T20:20:01.000Z",
+   "score": 5
+  },
+  {
    "id": "de6a05ff4a89aaa8824b715f5fca97b87dc01af8",
    "title": "被禁运的英伟达 AI 芯片现身二手市场，整机服务器标注“现货速发”",
    "source": "cnBeta",
@@ -4495,9 +4559,9 @@
   {
    "id": "887eb3050ac993b8da8f67edf14d8c3fc5fcd61f",
    "title": "Anthropic 的 AI 智能体“影子公司”展示未来工作的怪异形态",
-   "source": "Hacker News",
+   "source": "The Decoder",
    "source_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "published_at": "2026-12-23T20:58:30.000Z",
+   "published_at": "2026-12-23T20:23:10.000Z",
    "score": 5
   },
   {
@@ -6965,36 +7029,12 @@
    "score": 5
   },
   {
-   "id": "b5db69034a8de96fc1c9a18d16eed2ef85ebdaed",
-   "title": "据报道 OpenAI 推迟智能音箱，正考虑商用场景",
-   "source": "Ars Technica",
-   "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "published_at": "2026-12-17T21:45:45.000Z",
-   "score": 5
-  },
-  {
-   "id": "6ee19beacb8e0e8530f3c3579cb5f5c2b343bb6e",
-   "title": "Mercor 承认安全事件后客户暂停了项目",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "published_at": "2026-12-17T20:58:38.000Z",
-   "score": 5
-  },
-  {
-   "id": "1671aa9739a9aec7481d8dd563fde855eb360951",
-   "title": "Lutnick 力挺深陷风波的英伟达 CEO 黄仁勋",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "published_at": "2026-12-17T20:52:29.000Z",
-   "score": 5
-  },
-  {
-   "id": "f6b630bb46eb110ec2a823aed5e4c04676617fa9",
-   "title": "Claude 新增 Quick Write 功能，可在几乎任何桌面应用中语音输入",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-   "published_at": "2026-12-17T20:02:05.000Z",
-   "score": 5
+   "id": "356abe27fd49c9433e34d0f747d3d4771adba01b",
+   "title": "OpenAI 恢复使用组织了 AI 智能体婚礼的实验模型",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+   "published_at": "2026-12-24T21:09:04.000Z",
+   "score": 4
   },
   {
    "id": "214b3500faac88efaafbb75bd984dbcf1addac78",
@@ -10397,28 +10437,20 @@
    "score": 4
   },
   {
-   "id": "cdc41b42f54c7b298a06e69b7b5e49a4fab8aa2b",
-   "title": "国会找到了比黄仁勋更让他们恼火的人",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "published_at": "2026-12-17T21:56:23.000Z",
-   "score": 4
+   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
+   "title": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788839",
+   "published_at": "2026-12-24T20:54:51.000Z",
+   "score": 3
   },
   {
-   "id": "1501d4588131e70c8670ee33e7f6c21e2b5aa04f",
-   "title": "AI 公司把心里话说了出来",
+   "id": "b37816112f406033df8b0cb299a3472995975c0f",
+   "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
    "source": "Hacker News",
-   "source_url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "published_at": "2026-12-17T21:33:07.000Z",
-   "score": 4
-  },
-  {
-   "id": "7e162bc130f5147a4c38f0ff424a1398227ccbec",
-   "title": "联邦机构为何关心 AI 研究人员的私生活？",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-   "published_at": "2026-12-17T21:19:42.000Z",
-   "score": 4
+   "source_url": "https://github.com/openai/codex/issues/70477",
+   "published_at": "2026-12-24T20:02:13.000Z",
+   "score": 3
   },
   {
    "id": "649b25d295bd1ba71315578a24550ba1819a8594",
@@ -10474,14 +10506,6 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/232.htm",
    "published_at": "2026-12-24T15:23:41.000Z",
-   "score": 3
-  },
-  {
-   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
-   "title": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788839",
-   "published_at": "2026-12-24T14:48:22.000Z",
    "score": 3
   },
   {
@@ -11749,6 +11773,14 @@
    "score": 3
   },
   {
+   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
+   "title": "为什么融入AI的课程对大多数学生没有帮助",
+   "source": "EdSurge",
+   "source_url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "score": 3
+  },
+  {
    "id": "f57f31f9fe20284cac8326096c9ad1c6f5f5bb8f",
    "title": "迷失在机器中：AI 仍无法翻译的内容",
    "source": "Nature",
@@ -11761,14 +11793,6 @@
    "title": "听觉记忆背后的神经时钟",
    "source": "Nature",
    "source_url": "https://www.nature.com/articles/s41586-026-11469-5",
-   "published_at": "2026-12-23T00:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
-   "title": "为什么融入AI的课程对大多数学生没有帮助",
-   "source": "EdSurge",
-   "source_url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
    "published_at": "2026-12-23T00:00:00.000Z",
    "score": 3
   },
@@ -13858,6 +13882,14 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4916326.html?f=rss",
    "published_at": "2026-12-24T04:10:27.000Z",
+   "score": 2
+  },
+  {
+   "id": "938a966d515df820a5e4447dd96cf8d254e54aa2",
+   "title": "Ollama v0.40.26",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "published_at": "2026-12-24T04:00:55.000Z",
    "score": 2
   },
   {
