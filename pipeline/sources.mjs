@@ -80,6 +80,19 @@ export const SOURCES = [
   ['nofilmschool', 'No Film School', 'https://nofilmschool.com/rss.xml', 'rss-ai'],
   ['variety', 'Variety', 'https://variety.com/feed/', 'rss-ai'],
   ['mbw', 'Music Business Worldwide', 'https://www.musicbusinessworldwide.com/feed/', 'rss-ai'],
+  // 12-24 再加一批国内外科技媒体，都直接读原站
+  ['aiera', '新智元', 'https://aiera.com.cn/wp-json/wp/v2/posts?per_page=30&_fields=link,date_gmt,title,content', 'wp'],
+  ['huxiu', '虎嗅', 'https://www.huxiu.com/rss/0.xml', 'rss-ai'],
+  ['infoq-cn', 'InfoQ', 'https://www.infoq.cn/feed.xml', 'rss-ai', '!+08:00'], // 标着 GMT，其实是北京时间
+  ['tmtpost', '钛媒体', 'https://www.tmtpost.com/rss.xml', 'rss-ai'],
+  ['36kr', '36氪', 'https://www.36kr.com/feed', 'rss-ai'], // 网页不让程序读，用订阅源自带的正文
+  ['cnbeta', 'cnBeta', 'https://www.cnbeta.com.tw/backend.php', 'rss-ai'],
+  ['techradar', 'TechRadar', 'https://www.techradar.com/feeds/articletype/news', 'rss-ai'],
+  ['bi', 'Business Insider', 'https://feeds.businessinsider.com/custom/all', 'rss-ai'],
+  ['mashable', 'Mashable', 'https://mashable.com/feeds/rss/tech', 'rss-ai'],
+  ['techxplore', 'Tech Xplore', 'https://phys.org/rss-feed/technology-news/machine-learning-ai/', 'rss-ai'],
+  ['9to5mac', '9to5Mac', 'https://9to5mac.com/feed/', 'rss-ai'],
+  ['androidpolice', 'Android Police', 'https://www.androidpolice.com/feed/', 'rss-ai'],
   // 国内厂商官网大多没 RSS、列表页是前端渲染；发新模型都会传 Hugging Face，用官方 Hub API 看各家账号的新仓库
   ...[
     ['deepseek-ai', 'DeepSeek'], ['Qwen', '通义千问'], ['zai-org', '智谱'], ['moonshotai', 'Kimi'], ['MiniMaxAI', 'MiniMax'],
@@ -130,8 +143,10 @@ const tag = (xml, name) => {
   const m = new RegExp(`<${name}\\b[^>]*>([\\s\\S]*?)</${name}>`, 'i').exec(xml);
   return m ? decode(m[1]).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim() : '';
 };
-// 有的源只写 2026-12-24 17:50:00、不带时区，按 tz（来源表第 5 项，默认 UTC）算，不能靠运行机器的时区
+// 有的源只写 2026-12-24 17:50:00、不带时区，按 tz（来源表第 5 项，默认 UTC）算，不能靠运行机器的时区。
+// tz 以 ! 开头 = 源里写的 GMT 是错的，换成这个时区
 const iso = (s, tz = 'Z') => {
+  if (tz[0] === '!') return iso(s.replace(/(?:GMT|UTC|Z|[+-]00:?00)$/i, tz.slice(1)), tz.slice(1));
   const m = /^(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d(?::\d\d)?)$/.exec(s);
   const t = Date.parse(m ? `${m[1]}T${m[2]}${tz}` : s);
   return Number.isNaN(t) ? '' : new Date(t).toISOString();
@@ -143,8 +158,11 @@ export function parseFeed(xml, tz) {
     title: tag(x, 'title'),
     url: tag(x, 'link') || decode(/<link\b[^>]*\bhref=["']([^"']+)["']/i.exec(x)?.[1] || ''),
     time: iso(tag(x, 'pubDate') || tag(x, 'published') || tag(x, 'updated') || tag(x, 'dc:date'), tz),
+    ...feedText(tag(x, 'content:encoded'), tag(x, 'content'), tag(x, 'description')),
   }));
 }
+// 订阅源自带长正文的留着：网页读不到正文时用它（写稿用完就丢，不写进 feed.json）
+const feedText = (...xs) => { const t = decode(xs.reduce((a, b) => (b.length > a.length ? b : a))).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); return t.length >= 600 ? { text: t.slice(0, 20000) } : {}; };
 
 const idOf = (url) => createHash('sha1').update(url).digest('hex');
 
@@ -181,6 +199,9 @@ export async function fetchSource([siteId, name, url, kind, tz], now = Date.now(
       url: new URL(decode(href), url).href,
       time: iso(d),
     }));
+  } else if (kind === 'wp') {
+    // WordPress 公开接口：标题、时间、正文都在里面
+    rows = JSON.parse(await get(url)).map((p) => ({ title: decode(p.title.rendered), url: p.link, time: iso(p.date_gmt), ...feedText(p.content.rendered) })).filter((r) => isAI(r.title));
   } else {
     rows = parseFeed(await get(url), tz);
     if (kind === 'rss-ai') rows = rows.filter((r) => isAI(r.title));
@@ -190,7 +211,7 @@ export async function fetchSource([siteId, name, url, kind, tz], now = Date.now(
   // 时间在未来的（多半是时区写错）先不收，等时间到了再说，免得一直排在最前面
   return rows
     .filter((r) => r.title && /^https?:\/\//.test(r.url) && inWindow(r.time, now))
-    .map((r) => ({ id: idOf(r.url), site_id: siteId, site_name: name, source: name, title: r.title, url: r.url, published_at: r.time }));
+    .map((r) => ({ id: idOf(r.url), site_id: siteId, site_name: name, source: name, title: r.title, url: r.url, published_at: r.time, ...(r.text && { text: r.text }) }));
 }
 
 // 单个源失败只跳过它；返回 failed 让调用方决定要不要清旧分数

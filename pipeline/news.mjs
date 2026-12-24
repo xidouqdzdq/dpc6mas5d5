@@ -13,7 +13,7 @@ const UA = 'Mozilla/5.0 (compatible; news-bot/0.1)';
 const MODEL = process.env.ANTHROPIC_MODEL || 'claude-opus-5-5';
 // 12-17 用户：每条新闻都在站内有完整中文正文（点了不跳别人网站），正文用便宜的 Haiku 写；打分仍用 MODEL
 const WRITE_MODEL = process.env.WRITE_MODEL || 'claude-haiku-5-5';
-const DAILY_MAX = 250; // 每天最多写 250 篇，封顶模型费用（12-20 加国际媒体，150 → 250）
+const DAILY_MAX = 400; // 每天最多写 400 篇，封顶模型费用（12-20 加国际媒体，150 → 250；12-24 再加 12 个源，→ 400）
 const RECENT_MS = 48 * 3600e3;
 const CO_MIN = 3; // 7 天内被 3 条以上新闻提到的公司才建档，免得一次性提到的小公司刷进公司表 // 只处理 48 小时内的新闻，首次运行不回填整周
 
@@ -126,7 +126,9 @@ async function fetchText(url) {
       html = buf.toString('utf8');
     }
     // shortcut: 只给模型前 20000 字（新闻要点在开头），要做长文深度解读时去掉截断
-    return htmlToText(html).slice(0, 20000);
+    // 有的站把相关推荐放进 <article>、正文在外面：取出来太短就改取整页
+    const main = htmlToText(html), all = main.length < 500 ? htmlToText(html.replace(/<\/?article\b[^>]*>/gi, '')) : '';
+    return (all.length > main.length ? all : main).slice(0, 20000);
   } catch {
     return '';
   }
@@ -226,8 +228,9 @@ async function ask(prompt, model = MODEL) {
   }
 }
 
-async function summarize(it, cache) {
-  const text = await fetchText(it.url);
+async function summarize(it, cache, feedText = '') {
+  const page = await fetchText(it.url);
+  const text = page.length < 500 && feedText.length > page.length ? feedText : page;
   // 抓不到正文的不写，记进 fail 不再重试
   if (text.length < 200) {
     cache.fail[it.id] = 1;
@@ -261,6 +264,8 @@ async function main() {
   for (const [id, v] of Object.entries(cache.items)) if (!zhArticle(v)) delete cache.items[id]; // 没译成中文的丢掉，48 小时内的会重写
   const feed = await collectNews();
   for (const f of feed.failed) console.warn(`新闻源拉取失败：${f}`);
+  const texts = new Map(feed.items.map((it) => [it.id, it.text]));
+  for (const it of feed.items) delete it.text;
   // 12-17：上一次的条目在 7 天窗口内继续保留。IT之家这类 RSS 只列最新几十条，不累积的话滚出去就从站上消失了
   feed.items = mergeFeed(feed.items, existsSync(`${DIR}/feed.json`) ? JSON.parse(readFileSync(`${DIR}/feed.json`, 'utf8')).items : [], feed.window_hours * 3600e3);
   feed.items = feed.items.filter(keep);
@@ -299,7 +304,7 @@ async function main() {
     .filter((it) => !Object.hasOwn(cache.items, it.id) && !cache.fail[it.id])
     .sort((a, b) => (cache.scores[b.id] ?? 0) - (cache.scores[a.id] ?? 0))
     .filter((it) => (perDay[day(it.published_at)] = (perDay[day(it.published_at)] || 0) + 1) <= DAILY_MAX);
-  for (let i = 0; i < hot.length && !llmDown; i += 10) await Promise.all(hot.slice(i, i + 10).map((it) => summarize(it, cache)));
+  for (let i = 0; i < hot.length && !llmDown; i += 10) await Promise.all(hot.slice(i, i + 10).map((it) => summarize(it, cache, texts.get(it.id))));
 
   // 3. 标出同一件事（用写好的中文标题，比打分时的译名准）。每轮都重归一次，上一轮失败或漏掉的能补上
   const evItems = recent.filter((it) => Object.hasOwn(cache.scores, it.id)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));

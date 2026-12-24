@@ -101,8 +101,15 @@ test('不带时区的时间按来源时区算；未来时间不收', () => {
   assert.equal(parseFeed(x('2026-12-24 17:50:00'), '+09:00')[0].time, '2026-12-24T08:50:00.000Z');
   assert.equal(parseFeed(x('2026-12-24 17:50:00'))[0].time, '2026-12-24T17:50:00.000Z');
   assert.equal(parseFeed(x('Thu, 24 Dec 2026 17:50:00 GMT'), '+09:00')[0].time, '2026-12-24T17:50:00.000Z');
+  assert.equal(parseFeed(x('Thu, 24 Dec 2026 17:50:00 GMT'), '!+08:00')[0].time, '2026-12-24T09:50:00.000Z'); // 源里的 GMT 写错了
   const now = Date.parse('2026-12-24T10:00:00Z');
   assert.equal(inWindow('2026-12-24T17:50:00Z', now), false);
   assert.equal(inWindow('2026-12-24T08:50:00Z', now), true);
   assert.equal(inWindow('', now), false);
+});
+
+test('订阅源自带的长正文留给写稿用，短简介不留', () => {
+  const x = (d) => `<item><title>x</title><link>https://a.com/1</link><pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate><description>${d}</description></item>`;
+  assert.equal(parseFeed(x('&lt;p&gt;' + '正文'.repeat(400) + '&lt;/p&gt;'))[0].text, '正文'.repeat(400));
+  assert.equal('text' in parseFeed(x('一句话简介'))[0], false);
 });
