@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T12:14:44.678Z",
+ "updated_at": "2026-12-24T14:54:17.650Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1653,
+ "count": 1664,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -315,6 +315,22 @@
    "source_url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
    "published_at": "2026-12-17T16:05:10.000Z",
    "score": 8
+  },
+  {
+   "id": "867b51f2eba3e50bd9ee7f83a64cb1af0b144e11",
+   "title": "The Information：OpenAI 2027 年算力账单将达 900 亿美元",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+   "published_at": "2026-12-24T14:23:56.000Z",
+   "score": 7
+  },
+  {
+   "id": "a6c398fd22381bf2a42679bd1bf3b07f218d3555",
+   "title": "PaperCut NG、MF 服务器遭 AI 辅助的零日攻击",
+   "source": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "published_at": "2026-12-24T13:02:50.000Z",
+   "score": 7
   },
   {
    "id": "6fcf904208a9dc1c9d6697d1cac337abded71eb6",
@@ -1309,20 +1325,60 @@
    "score": 7
   },
   {
-   "id": "747d94317bcda00bb151879a1e070f973b061267",
-   "title": "Perplexity 发布 Hydra 1 Flash：3210 亿参数开放权重研究模型",
-   "source": "MarkTechPost",
-   "source_url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-   "published_at": "2026-12-17T14:14:33.000Z",
-   "score": 7
+   "id": "fe75baeab1f8f89040e605c607f36bd8da8717f2",
+   "title": "米哈游联创蔡浩宇主导的 AI 游戏《星之低语》上线 16 个月后停服，开放全额退款",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/223.htm",
+   "published_at": "2026-12-24T14:44:58.000Z",
+   "score": 6
   },
   {
-   "id": "d34f3a94bc8976fe57fd60a7a0a5239f36763059",
-   "title": "GPT-6.3 Astra 协助清华研究者构建针对常用网络与比特币加密的理论攻击",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "published_at": "2026-12-17T12:47:00.000Z",
-   "score": 7
+   "id": "979626337f8199bfe879e855d8366cfdd9862595",
+   "title": "算力需求倍增：华为乾崑智驾 2026 年将投入 80 亿研发费用用于云端训练与算力",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/206.htm",
+   "published_at": "2026-12-24T14:09:18.000Z",
+   "score": 6
+  },
+  {
+   "id": "eebc0990957fb182aad6d28d22c1d43679da0998",
+   "title": "AI 发现编译器优化，AMD 十余年前的 Piledriver 与 Excavator CPU 性能最高提升 6.5 倍",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+   "published_at": "2026-12-24T13:50:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "bedc71a7fcec8329dc7e015e12094adbdbd0977a",
+   "title": "Sam Altman 希望由美国机构限制 AI 的智能水平",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart",
+   "published_at": "2026-12-24T13:17:09.000Z",
+   "score": 6
+  },
+  {
+   "id": "541f8f38b1a928c08792d738b2a46a54d3766c15",
+   "title": "前沿 AI 能力平均 11.2 个月后可在 48GB 笔记本上运行",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+   "published_at": "2026-12-24T13:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "6400f8993ae516c1d83e6ce3671c3d1aa4befb73",
+   "title": "出口管制漏洞让中国企业可租用美国境内的 AI GPU",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+   "published_at": "2026-12-24T12:30:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "65a778a553adfe4ebe1afcbfa612d26b90e9d0ad",
+   "title": "单任务成本骤降 88%：Anthropic 证明更强的模型也能更省钱",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788844",
+   "published_at": "2026-12-24T12:24:08.000Z",
+   "score": 6
   },
   {
    "id": "33262246faa830a15fb74413cc29101260a3fa20",
@@ -3629,20 +3685,60 @@
    "score": 6
   },
   {
-   "id": "8f032e583edcffff0acd9b7f80114685ed247ced",
-   "title": "传 GPT 6.3 Astra 可直接解析马赛克并识别文字信息",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/767.htm",
-   "published_at": "2026-12-17T14:31:47.000Z",
-   "score": 6
+   "id": "98a9720444fceae573cdcf189f32c72c4f84b4aa",
+   "title": "评审称 Claude 的 222 条密码学笔记部分结论夸大",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software",
+   "published_at": "2026-12-24T14:44:18.000Z",
+   "score": 5
   },
   {
-   "id": "e5acea4fc05a8f0e210c06076839819e00003e5f",
-   "title": "波士顿动力 Atlas 在现代汽车工厂工作一周：零部件排序完成率 98%，但速度太慢",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/732.htm",
-   "published_at": "2026-12-17T12:35:22.000Z",
-   "score": 6
+   "id": "55d7dda2af701eba3dabacb98d1e0a1b21299462",
+   "title": "实测腾讯首个金融 Personal Agent",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788838",
+   "published_at": "2026-12-24T14:36:39.000Z",
+   "score": 5
+  },
+  {
+   "id": "d6fee5417e80cc4b4b167861a1148b19c92e223f",
+   "title": "文件显示 Meta 员工曾警告其 AI 可能减少出版商流量",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+   "published_at": "2026-12-24T14:33:37.000Z",
+   "score": 5
+  },
+  {
+   "id": "70f50ee837bf48e18e12c43fdc6e9b4587a14d0a",
+   "title": "Meta 打造出 AI 广告构成的循环“死亡互联网”",
+   "source": "404 Media",
+   "source_url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "published_at": "2026-12-24T14:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "767a7cb65fb7d5346b19d22cabd9f67c0fd88557",
+   "title": "SEC 要求 Anthropic 在 IPO 文件中提及“超级智能”",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
+   "published_at": "2026-12-24T13:26:34.000Z",
+   "score": 5
+  },
+  {
+   "id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
+   "title": "Meta 员工知道 AI 回答可能“把流量从出版商那里引走”",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "published_at": "2026-12-24T13:08:03.000Z",
+   "score": 5
+  },
+  {
+   "id": "454fd46def34bfd01029f6aafecba0aeac5f18c1",
+   "title": "AI 巨头全球扫书：Anthropic 从亚洲采购超 850 吨，韩国出版社接连收到神秘大单",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788846",
+   "published_at": "2026-12-24T12:55:22.000Z",
+   "score": 5
   },
   {
    "id": "be1f67c9a156f986033d41bf3aee8caa36310270",
@@ -6349,20 +6445,36 @@
    "score": 5
   },
   {
-   "id": "fd68ac12bd2b2b64ccecdbd108154f79f5ce6718",
-   "title": "国家能源局预计 2030 年全国算力用电量或相当于 8 个三峡大坝发电量",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/771.htm",
-   "published_at": "2026-12-17T14:48:52.000Z",
-   "score": 5
+   "id": "47876f1475fc05b2e2bd5ba148b65dae3caa7905",
+   "title": "评论：AI 密码分析，仍然没人说得清",
+   "source": "heise",
+   "source_url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-24T14:36:00.000Z",
+   "score": 4
   },
   {
-   "id": "beea060f09140f09f3afc063229bf14e45af42b4",
-   "title": "AI 智能体动用你的钱，谁来负责？目前无人说得清",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "published_at": "2026-12-17T13:30:00.000Z",
-   "score": 5
+   "id": "9716615a3432aaf11fc8b8e0ef011381e76f6f78",
+   "title": "微型“傲娇”AI 聊天机器人可在卡西欧图形计算器上本地运行，模型仅 15.5 万参数",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+   "published_at": "2026-12-24T13:20:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "90f7d85232e3e771b634c6433a1f460eee6bac6c",
+   "title": "WSJ：Jassy 看过后，Amazon 放弃 OpenAI 电影项目",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched",
+   "published_at": "2026-12-24T12:48:59.000Z",
+   "score": 4
+  },
+  {
+   "id": "136f15c289a8b4d41eaebb3589e94119f1d880dc",
+   "title": "OpenAI 禁止在 Codex 中作曲",
+   "source": "Hacker News",
+   "source_url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "published_at": "2026-12-24T12:47:51.000Z",
+   "score": 4
   },
   {
    "id": "7835cbddbd5c2d198c656792bf012ed1e1ce4608",
@@ -9317,20 +9429,28 @@
    "score": 4
   },
   {
-   "id": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
-   "title": "Lutnick 就 Megaspeed 延迟作证，参议员追问“谁在何时知情”",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "published_at": "2026-12-17T14:30:22.000Z",
-   "score": 4
+   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
+   "title": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788839",
+   "published_at": "2026-12-24T14:48:22.000Z",
+   "score": 3
   },
   {
-   "id": "a94a0d7eacf691e2e457dbe963417b534534efeb",
-   "title": "为什么模型总在“大智”与“大傻”之间反复横跳？",
-   "source": "爱范儿",
-   "source_url": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-17T12:21:05.000Z",
-   "score": 4
+   "id": "b0aa2ac90c2952ce02b437297bf9b128fa0de9db",
+   "title": "不满技铨显示器自动调暗，改装者用一字节 AI 固件修改解锁 Static Control，仍有变砖和烧屏风险",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
+   "published_at": "2026-12-24T14:10:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "e1cf9c34ac9181665a64206ac5b2f15d810d7c35",
+   "title": "OpenAI 负责人希望美国设立机构监管 AI",
+   "source": "heise",
+   "source_url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-24T12:35:00.000Z",
+   "score": 3
   },
   {
    "id": "f4f90cda41f2410533825be44c3fc74e4ddeeb2d",
@@ -9378,14 +9498,6 @@
    "source": "Analytics India Magazine",
    "source_url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
    "published_at": "2026-12-24T10:54:48.000Z",
-   "score": 3
-  },
-  {
-   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
-   "title": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788839",
-   "published_at": "2026-12-24T09:54:24.000Z",
    "score": 3
   },
   {
@@ -12149,22 +12261,6 @@
    "score": 3
   },
   {
-   "id": "9536f9f14d7960b741f49b5093ef96bba59b21bb",
-   "title": "艺术家教会我们的 2026 年创意工具经验",
-   "source": "Google AI",
-   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "published_at": "2026-12-17T14:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "4412a47eb9d5d630683557fcb841dd9c9b731873",
-   "title": "如果 AI 抢走所有工作，人们整天做什么？",
-   "source": "Hacker News",
-   "source_url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-   "published_at": "2026-12-17T13:40:46.000Z",
-   "score": 3
-  },
-  {
    "id": "203f54f224717faff402cf443f59dea8a9863352",
    "title": "海信 E8T 系列发布，芯、光、屏首次同步升级",
    "source": "量子位",
@@ -13042,14 +13138,6 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/776.htm",
    "published_at": "2026-12-17T15:08:34.000Z",
-   "score": 2
-  },
-  {
-   "id": "5cd0a2b981b5223eef6ed3dc2e60963dbfa57eb2",
-   "title": "网易《逆水寒》手游上线 DIY“拼豆”玩法，由伏羲 AI 加持",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/772.htm",
-   "published_at": "2026-12-17T14:50:02.000Z",
    "score": 2
   },
   {
