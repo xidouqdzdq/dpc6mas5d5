@@ -82,7 +82,7 @@ export const SOURCES = [
   ['mbw', 'Music Business Worldwide', 'https://www.musicbusinessworldwide.com/feed/', 'rss-ai'],
   // 12-24 再加一批国内外科技媒体，都直接读原站
   ['aiera', '新智元', 'https://aiera.com.cn/wp-json/wp/v2/posts?per_page=30&_fields=link,date_gmt,title,content', 'wp'],
-  ['huxiu', '虎嗅', 'https://www.huxiu.com/rss/0.xml', 'rss-ai'],
+  ['huxiu', '虎嗅', 'https://rss.huxiu.com/', 'rss-ai'],
   ['infoq-cn', 'InfoQ', 'https://www.infoq.cn/feed.xml', 'rss-ai', '!+08:00'], // 标着 GMT，其实是北京时间
   ['tmtpost', '钛媒体', 'https://www.tmtpost.com/rss.xml', 'rss-ai'],
   ['36kr', '36氪', 'https://www.36kr.com/feed', 'rss-ai'], // 网页不让程序读，用订阅源自带的正文
@@ -167,9 +167,18 @@ const feedText = (...xs) => { const t = decode(xs.reduce((a, b) => (b.length > a
 const idOf = (url) => createHash('sha1').update(url).digest('hex');
 
 async function get(url) {
-  const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(30000) });
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  return r.text();
+  // 连接断了再试一次；对方明确拒绝（HTTP 错误码）不重试
+  for (let n = 0; ; n++) {
+    let r;
+    try {
+      r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(30000) });
+      if (r.ok) return await r.text();
+    } catch (e) {
+      if (n) throw new Error(`${e.message} ${e.cause?.code || ''}`.trim());
+      continue;
+    }
+    throw new Error(`HTTP ${r.status}`);
+  }
 }
 
 export const inWindow = (time, now) => { const age = now - Date.parse(time); return age < WINDOW_MS && age > -10 * 60e3; };

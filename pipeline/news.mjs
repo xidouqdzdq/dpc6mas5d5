@@ -203,14 +203,14 @@ ${text}`;
 let client;
 let llmDown = !process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN;
 // 返回模型文本；拒答返回 ''；出错返回 null 并停掉本次后续调用（SDK 已自带重试，再错多半是凭证或额度问题）
-async function ask(prompt, model = MODEL) {
+async function ask(prompt, model = MODEL, max = 16000) {
   if (llmDown) return null;
-  const req = { model, max_tokens: 16000, messages: [{ role: 'user', content: prompt }] };
+  const req = { model, max_tokens: max, messages: [{ role: 'user', content: prompt }] };
   try {
     client ??= new Anthropic();
     // effort 和拒答兜底只对 Claude 模型加（Haiku 没有服务端兜底）；兼容接口的其他模型不一定认这些参数
     const res = model.startsWith('claude-haiku')
-      ? await client.messages.create({ ...req, output_config: { effort: 'low' } })
+      ? await client.messages.stream({ ...req, output_config: { effort: 'low' } }).finalMessage() // 长回答必须流式
       : model.startsWith('claude-')
       ? await client.beta.messages.create({
           ...req,
@@ -219,6 +219,7 @@ async function ask(prompt, model = MODEL) {
           fallbacks: 'default',
         })
       : await client.messages.create(req);
+    if (res.stop_reason === 'max_tokens') console.warn(`模型回答被截断（上限 ${max}）`);
     if (res.stop_reason === 'refusal') return '';
     return res.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
   } catch (e) {
@@ -309,12 +310,13 @@ async function main() {
   // 3. 标出同一件事（用写好的中文标题，比打分时的译名准）。每轮都重归一次，上一轮失败或漏掉的能补上
   const evItems = recent.filter((it) => Object.hasOwn(cache.scores, it.id)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
   if (evItems.length > 1) {
-    const r = parseJson((await ask(eventPrompt(evItems.map((it) => { const v = cache.items[it.id]; return v ? `${v.title}｜${String(v.summary).slice(0, 90)}` : titleOf(it); })), WRITE_MODEL)) || '');
+    const r = parseJson((await ask(eventPrompt(evItems.map((it) => { const v = cache.items[it.id]; return v ? `${v.title}｜${String(v.summary).slice(0, 90)}` : titleOf(it); })), WRITE_MODEL, 64000)) || ''); // 12-24 条目多了以后 16000 不够，回答被截断、归组整轮失效
     if (Array.isArray(r?.groups)) {
       const ev = eventsOf(r.groups, evItems, cache.ev);
       for (const it of evItems) delete cache.ev[it.id];
       Object.assign(cache.ev, ev);
-    }
+      console.log(`归组 ${evItems.length} 条，${new Set(Object.values(ev)).size} 件事有多家报道`);
+    } else console.warn('归组失败，沿用上一轮');
   }
 
   // 出了 7 天窗口的文章连正文、分数搬进 archive/<日期>.json 长期保留（12-20），cache.json 只留窗口里的，免得越涨越大。
