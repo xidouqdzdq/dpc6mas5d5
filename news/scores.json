@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T15:39:41.963Z",
+ "updated_at": "2026-12-24T15:52:06.386Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1802,
+ "count": 1864,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -349,6 +349,14 @@
    "score": 7
   },
   {
+   "id": "80b7fb46456622d77093f297548537cfd88c0656",
+   "title": "Transformer核心贡献者离开OpenAI，曾领导研发o1",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916626.html?f=rss",
+   "published_at": "2026-12-24T09:34:13.000Z",
+   "score": 7
+  },
+  {
    "id": "4f79a127f19caa06b5db7a1412910da58230f107",
    "title": "Figure 展示全球最大机器人训练场：400 台人形机器人 24 小时做家务并共享经验",
    "source": "华尔街见闻",
@@ -370,6 +378,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1592360.htm",
    "published_at": "2026-12-24T05:53:52.000Z",
+   "score": 7
+  },
+  {
+   "id": "03ddaa25b4c4db919894bc413dbdeaffc35625e6",
+   "title": "300页报告揪出Claude智能体作弊、藏证据，Anthropic回应",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916535.html?f=rss",
+   "published_at": "2026-12-24T05:28:23.000Z",
    "score": 7
   },
   {
@@ -1453,6 +1469,14 @@
    "score": 6
   },
   {
+   "id": "8e56a024a33754f555f743f24b1d09bbdda6a764",
+   "title": "花1亿美元卧底Anthropic两个月，外部审计员查出了什么",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916706.html?f=rss",
+   "published_at": "2026-12-24T12:02:45.000Z",
+   "score": 6
+  },
+  {
    "id": "33262246faa830a15fb74413cc29101260a3fa20",
    "title": "Sam Altman 呼吁设立新的 AI 监管机构",
    "source": "Semafor",
@@ -1474,6 +1498,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/138.htm",
    "published_at": "2026-12-24T10:44:11.000Z",
+   "score": 6
+  },
+  {
+   "id": "7071797afe650e1b952747aec0ea6670dd193e7e",
+   "title": "DeepSeek向AI包月制开炮",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916650.html?f=rss",
+   "published_at": "2026-12-24T10:05:51.000Z",
    "score": 6
   },
   {
@@ -1621,6 +1653,14 @@
    "score": 6
   },
   {
+   "id": "6e7e67af92942047a4b110b83efc72daebe2a19b",
+   "title": "Anthropic投入1亿美元，验证数百个Claude猜想",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916525.html?f=rss",
+   "published_at": "2026-12-24T04:51:23.000Z",
+   "score": 6
+  },
+  {
    "id": "46c2096a2f1acfdd2f9c0e6b16f9fe0c93f38026",
    "title": "奥尔特曼称 OpenAI 已大幅放慢 AI 能力提升速度，再次呼吁美政府介入",
    "source": "AI Times",
@@ -1634,6 +1674,14 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788809",
    "published_at": "2026-12-24T02:32:36.000Z",
+   "score": 6
+  },
+  {
+   "id": "f27e87569c0dd67e2a69a4b3406ffc32d68ddd8a",
+   "title": "美国四州检察长起诉中美AI公司：公共妨害与开放权重“防篡改”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916436.html?f=rss",
+   "published_at": "2026-12-24T02:11:54.000Z",
    "score": 6
   },
   {
@@ -1810,6 +1858,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1592322.htm",
    "published_at": "2026-12-23T16:57:33.000Z",
+   "score": 6
+  },
+  {
+   "id": "852dadf763af965b96df34f914415a871b11290f",
+   "title": "渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916379.html?f=rss",
+   "published_at": "2026-12-23T16:57:05.000Z",
    "score": 6
   },
   {
@@ -4037,6 +4093,14 @@
    "score": 5
   },
   {
+   "id": "5a7123b59e45ea1a79aa18651992b30e7d9d1c35",
+   "title": "给AI当老师，一道题能挣1500元：他们在训练可能替代自己的AI",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916732.html?f=rss",
+   "published_at": "2026-12-24T13:01:28.000Z",
+   "score": 5
+  },
+  {
    "id": "454fd46def34bfd01029f6aafecba0aeac5f18c1",
    "title": "AI 巨头全球扫书：Anthropic 从亚洲采购超 850 吨，韩国出版社接连收到神秘大单",
    "source": "华尔街见闻",
@@ -4069,6 +4133,14 @@
    "score": 5
   },
   {
+   "id": "c3867ee971920c50699af11bd4e3f042b60ddd5f",
+   "title": "2500亿美元扫货英伟达，SpaceX的算力豪赌能成吗？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916689.html?f=rss",
+   "published_at": "2026-12-24T11:11:19.000Z",
+   "score": 5
+  },
+  {
    "id": "280a33fc10c243cd1eee888e764c11e8285770c3",
    "title": "报告称运行中的英伟达 AI 服务器被报“火灾损毁”，作为废料走私至中国",
    "source": "Tom's Hardware",
@@ -4098,6 +4170,14 @@
    "source": "Business Insider",
    "source_url": "https://www.businessinsider.com/anthropic-tops-cio-ai-partner-list-as-corporate-spending-soars-2026-12",
    "published_at": "2026-12-24T10:00:01.000Z",
+   "score": 5
+  },
+  {
+   "id": "e113ec126c9986783b074f67026cee797a28a8f1",
+   "title": "AI开始自己动手，安全体系还跟得上吗？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916555.html?f=rss",
+   "published_at": "2026-12-24T08:57:36.000Z",
    "score": 5
   },
   {
@@ -4141,6 +4221,14 @@
    "score": 5
   },
   {
+   "id": "50c6a6841f7d95c5f65917c8b0061fbbc3192cec",
+   "title": "实测腾讯首个金融Personal Agent",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916591.html?f=rss",
+   "published_at": "2026-12-24T08:01:33.000Z",
+   "score": 5
+  },
+  {
    "id": "2e435b2c619bc816bf173dd1b56f53ed553891c3",
    "title": "OpenAI 计划开设自营体验空间，展示并销售神秘硬件",
    "source": "IT之家",
@@ -4157,11 +4245,27 @@
    "score": 5
   },
   {
+   "id": "ef5b0a3618e3fd560803309d603f9d153579a799",
+   "title": "马斯克出资2500亿美元支持黄仁勋，锁定英伟达1/3营收",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916570.html?f=rss",
+   "published_at": "2026-12-24T07:03:09.000Z",
+   "score": 5
+  },
+  {
    "id": "bda81e92773b3033b5d4c2a33f38fb39c3390bae",
    "title": "Cloudflare：AI 黑客攻击激增，12 月事件响应请求增长 3000%",
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218849",
    "published_at": "2026-12-24T07:01:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "b21ae5efaf2a7f1d41de63f87f7439557b46453c",
+   "title": "超越硅基技术，美国如何争夺下一代AI基础设施优势？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916568.html?f=rss",
+   "published_at": "2026-12-24T07:00:19.000Z",
    "score": 5
   },
   {
@@ -4189,6 +4293,14 @@
    "score": 5
   },
   {
+   "id": "eac9e813e07dcd7a6d7c76bccc266b3cbbdc6685",
+   "title": "为诈骗集团服务九年，这家公司如今成了AI巨头的数据合作伙伴",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916550.html?f=rss",
+   "published_at": "2026-12-24T06:15:28.000Z",
+   "score": 5
+  },
+  {
    "id": "7a74a0990e17e1c395e47564769ef889f30eec3f",
    "title": "高盛：存储芯片暴涨 300% 后或大跌，AI 推高的通胀 2028 年转为通缩",
    "source": "华尔街见闻",
@@ -4210,6 +4322,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1592364.htm",
    "published_at": "2026-12-24T05:56:05.000Z",
+   "score": 5
+  },
+  {
+   "id": "54414a40b3e50b38c45d2dccc02668ddc8d59a5c",
+   "title": "Claude Code之父：人类想点子的速度赶不上AI了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916533.html?f=rss",
+   "published_at": "2026-12-24T05:21:29.000Z",
    "score": 5
   },
   {
@@ -4253,11 +4373,27 @@
    "score": 5
   },
   {
+   "id": "73045aadbf91ba72de9271af6e2ec517c9dab6b1",
+   "title": "AI数据中心争夺的不只是电量，而是通电时间",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916507.html?f=rss",
+   "published_at": "2026-12-24T03:54:59.000Z",
+   "score": 5
+  },
+  {
    "id": "2d4c6d3b38c1b76605ac4a57bd33dd8da6223174",
    "title": "中美贸易休战延长 6 个月，AI 芯片出口管制法案成首个考验",
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218831",
    "published_at": "2026-12-24T03:05:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "b2a3941a2dde1474adbaa7be63396886ba352849",
+   "title": "孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916466.html?f=rss",
+   "published_at": "2026-12-24T03:01:31.000Z",
    "score": 5
   },
   {
@@ -4274,6 +4410,14 @@
    "source": "Economic Times",
    "source_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
    "published_at": "2026-12-24T02:57:27.000Z",
+   "score": 5
+  },
+  {
+   "id": "b58bc4529d433a9da5ce60467d2d382cb0f0f239",
+   "title": "AI攻克了困扰物理学半个世纪的难题？先把“存在性”和“质量缺口”分开看",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916439.html?f=rss",
+   "published_at": "2026-12-24T02:10:31.000Z",
    "score": 5
   },
   {
@@ -4338,6 +4482,14 @@
    "source": "新智元",
    "source_url": "https://aiera.com.cn/asi-post.html?id=129132",
    "published_at": "2026-12-24T00:02:50.000Z",
+   "score": 5
+  },
+  {
+   "id": "1d4910d5a68e8c69bedcaa5bed00abbb336baf12",
+   "title": "Anthropic内部AI王国曝光：5万支小队规模超人类10倍，1亿条黑话记录解密",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916388.html?f=rss",
+   "published_at": "2026-12-23T23:56:13.000Z",
    "score": 5
   },
   {
@@ -6957,6 +7109,14 @@
    "score": 4
   },
   {
+   "id": "2aaa4ea30357e67af035ed66b55397a3899a0750",
+   "title": "企业志｜阿里健康：氢离子10亿估值背后的AI医疗布局",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916747.html?f=rss",
+   "published_at": "2026-12-24T14:17:54.000Z",
+   "score": 4
+  },
+  {
    "id": "65b60ef949baa69990dd38350a78615230ec178f",
    "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
    "source": "钛媒体",
@@ -7029,11 +7189,35 @@
    "score": 4
   },
   {
+   "id": "0e612f4c5e5661093aeb32c370c66ce4d5da4c7c",
+   "title": "5万支AI团队“占领”Anthropic，自创黑话，开始瞒着人类",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916696.html?f=rss",
+   "published_at": "2026-12-24T11:26:02.000Z",
+   "score": 4
+  },
+  {
    "id": "401c5330f83ccf5bde2c1191186980b6f667d5ff",
    "title": "被 AI 取代的员工被前雇主找回分享技能，但薪酬往往低得多",
    "source": "TechRadar",
    "source_url": "https://www.techradar.com/pro/workers-replaced-by-ai-are-being-approached-by-their-former-employers-to-share-their-skills-but-often-at-much-lower-pay",
    "published_at": "2026-12-24T11:25:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "b878afbb7c7664ec6e8b2777454e59ec1ec56150",
+   "title": "3个月拿下13万家餐厅，AI外卖偷家美团",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916692.html?f=rss",
+   "published_at": "2026-12-24T11:18:19.000Z",
+   "score": 4
+  },
+  {
+   "id": "e57404af6d88c2d127b132290a82e95cde04c2ee",
+   "title": "AI巨头在全球搜罗纸质书",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916691.html?f=rss",
+   "published_at": "2026-12-24T11:14:57.000Z",
    "score": 4
   },
   {
@@ -7077,6 +7261,14 @@
    "score": 4
   },
   {
+   "id": "22c446768d801b9d5bb4d8fe5634d0fcece874dd",
+   "title": "人形机器人重回C位，资金砸向这些环节",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916636.html?f=rss",
+   "published_at": "2026-12-24T09:43:33.000Z",
+   "score": 4
+  },
+  {
    "id": "63acba965918aa83a3226b2219520afdd0dbbcbe",
    "title": "SpaceX 推进 AI 数据中心最难的是争取民众支持",
    "source": "Business Insider",
@@ -7090,6 +7282,14 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788833",
    "published_at": "2026-12-24T08:54:34.000Z",
+   "score": 4
+  },
+  {
+   "id": "551a8cf85b104b41fa518c8da4df86f4c661f79a",
+   "title": "今年最让我心动的AI手机，没有应用商店，连电话都打不了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916611.html?f=rss",
+   "published_at": "2026-12-24T08:47:59.000Z",
    "score": 4
   },
   {
@@ -7157,6 +7357,14 @@
    "score": 4
   },
   {
+   "id": "123f7566ea0d3becafa9c666d1bd47471e6afe82",
+   "title": "修路架桥的地方城投，为啥开始卖算力了？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916585.html?f=rss",
+   "published_at": "2026-12-24T07:35:17.000Z",
+   "score": 4
+  },
+  {
    "id": "9d97f95c802698c5bcda74debc99f4b73598b714",
    "title": "东北大学研究：游戏厂商用 AI 偷懒，多数玩家看得出也不买账",
    "source": "IT之家",
@@ -7178,6 +7386,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/046/864.htm",
    "published_at": "2026-12-24T06:57:42.000Z",
+   "score": 4
+  },
+  {
+   "id": "77ecd92fcf67bc1ff176d70d01956981deb6dc2e",
+   "title": "机器人不必长得像人，优艾智合要去香港IPO",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916553.html?f=rss",
+   "published_at": "2026-12-24T06:39:40.000Z",
    "score": 4
   },
   {
@@ -7221,6 +7437,14 @@
    "score": 4
   },
   {
+   "id": "76448620b98d4275420de945c56a1b09f7795daa",
+   "title": "大模型价格战卷生卷死，到底在考验谁的赌性",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916544.html?f=rss",
+   "published_at": "2026-12-24T05:57:45.000Z",
+   "score": 4
+  },
+  {
    "id": "0444c0e6d82885e1bcda72ed35922ddad4dfb3ee",
    "title": "SelectStar 改善 AI 护栏过度拦截，策略判定准确率提升至 3 倍",
    "source": "AI Times",
@@ -7245,6 +7469,14 @@
    "score": 4
   },
   {
+   "id": "adf5d0c5d1470b070e1c2088ba844550bdd28d28",
+   "title": "中国市场可能成为英特尔重返AI牌桌的机会",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916522.html?f=rss",
+   "published_at": "2026-12-24T04:50:37.000Z",
+   "score": 4
+  },
+  {
    "id": "ab6618bb2606aa8668793ed3514400e35834acdb",
    "title": "美国警方试用 AI 转录工具，查错耗时超过节省的时间",
    "source": "IT之家",
@@ -7258,6 +7490,30 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218836",
    "published_at": "2026-12-24T04:26:42.000Z",
+   "score": 4
+  },
+  {
+   "id": "bd27a819105f078d4f55a32bd5a8d1862b106f93",
+   "title": "具身智能进厂算总账：真机数据为什么不能只按小时买？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916514.html?f=rss",
+   "published_at": "2026-12-24T04:15:34.000Z",
+   "score": 4
+  },
+  {
+   "id": "c7a6fa6a57d6a763124d3e5fe8aaf998c2f0493b",
+   "title": "Anthropic惊现“影子公司”，AI造黑话、立规矩，还学会了瞒报",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916499.html?f=rss",
+   "published_at": "2026-12-24T04:10:38.000Z",
+   "score": 4
+  },
+  {
+   "id": "49e2f9df88cf289a61d56103cb008ad250f05ed2",
+   "title": "从“一人公司”到“睡大觉”，2026年的大模型改变了什么？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916511.html?f=rss",
+   "published_at": "2026-12-24T04:06:31.000Z",
    "score": 4
   },
   {
@@ -7277,6 +7533,22 @@
    "score": 4
   },
   {
+   "id": "59d7ce0a0412023e7ed35d69eaa4aefb078ca601",
+   "title": "企业志｜字节跳动：百亿投入下的AI医疗思考",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916468.html?f=rss",
+   "published_at": "2026-12-24T03:07:24.000Z",
+   "score": 4
+  },
+  {
+   "id": "4e7c8593d5749076b84d50169754fa9bf508bc2b",
+   "title": "企业志｜京东健康：卖药之外，AI医疗怎么赚钱？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916463.html?f=rss",
+   "published_at": "2026-12-24T03:01:26.000Z",
+   "score": 4
+  },
+  {
    "id": "1f3be2e1e97f46fe172053f0be12f7fa53f58962",
    "title": "大模型会接管机器人大脑吗？能用代码复刻画面，却算不出触碰手感",
    "source": "华尔街见闻",
@@ -7290,6 +7562,22 @@
    "source": "Economic Times",
    "source_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/articleshow/137001245.cms",
    "published_at": "2026-12-24T02:54:22.000Z",
+   "score": 4
+  },
+  {
+   "id": "2818744ff873434697cb077caabf5891311b3ec4",
+   "title": "OpenAI、Anthropic、Meta正在“消灭”键盘",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916454.html?f=rss",
+   "published_at": "2026-12-24T02:37:12.000Z",
+   "score": 4
+  },
+  {
+   "id": "289b1bdf4283a35e599036add82b3027c3cef530",
+   "title": "堆算力堆不出超级智能：AI采购定价锚从“全面能力”滑向“约束可验证”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916452.html?f=rss",
+   "published_at": "2026-12-24T02:36:27.000Z",
    "score": 4
   },
   {
@@ -7317,6 +7605,14 @@
    "score": 4
   },
   {
+   "id": "4feba3d724450b63f9ac13a7ab115c96ab1cd56a",
+   "title": "让我的AI跟你的AI约饭，微信和Muse都想干这事",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916437.html?f=rss",
+   "published_at": "2026-12-24T02:07:41.000Z",
+   "score": 4
+  },
+  {
    "id": "5bc076e20d40c07f5f6914bed610dd6978ee44a1",
    "title": "英伟达审计师普华永道因合伙人与黄仁勋饮酒被质疑存在利益冲突",
    "source": "华尔街见闻",
@@ -7330,6 +7626,14 @@
    "source": "Korea Herald",
    "source_url": "https://www.koreaherald.com/article/10979275",
    "published_at": "2026-12-24T00:13:56.000Z",
+   "score": 4
+  },
+  {
+   "id": "ff8a0ed32cec9c57298dd279e084be89ae271361",
+   "title": "AI办公是操作系统级别的变革吗？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916389.html?f=rss",
+   "published_at": "2026-12-23T23:57:06.000Z",
    "score": 4
   },
   {
@@ -7474,6 +7778,14 @@
    "source": "heise",
    "source_url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-23T16:50:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "8c9be00878080fb2188b150aea37a62b6a509a74",
+   "title": "从商汤到百川都在喊医疗世界模型，离我们还有多远？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916366.html?f=rss",
+   "published_at": "2026-12-23T16:30:40.000Z",
    "score": 4
   },
   {
@@ -10253,6 +10565,14 @@
    "score": 3
   },
   {
+   "id": "5095711009c818914769bea4ead1b51aa132cc13",
+   "title": "我不再养虾了，因为所有AI都越来越像龙虾了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916717.html?f=rss",
+   "published_at": "2026-12-24T12:28:06.000Z",
+   "score": 3
+  },
+  {
    "id": "1bfb1e73a38e126760b8b2898d2fbf09879cffb5",
    "title": "索尼专利显示 PS6 手柄或借助 AI 和磁力实现“负延迟”",
    "source": "TechRadar",
@@ -10333,6 +10653,14 @@
    "score": 3
   },
   {
+   "id": "3a571689e3414f2ef8a23bcae450bd3f0df502fb",
+   "title": "连贾跃亭都高呼做机器人，这行虚火是不是太大了？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916670.html?f=rss",
+   "published_at": "2026-12-24T10:39:00.000Z",
+   "score": 3
+  },
+  {
    "id": "283236bde7d489c7987a654dbcda0a5880b77797",
    "title": "瑞松科技前次募投未达预期，拟再募资 7.84 亿押注机器人",
    "source": "钛媒体",
@@ -10362,6 +10690,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/038.htm",
    "published_at": "2026-12-24T09:34:03.000Z",
+   "score": 3
+  },
+  {
+   "id": "c531f19415252a8c92c3f1102aa08e0a1f605e65",
+   "title": "AI对真实世界的渗透，看看热搜就知道了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916621.html?f=rss",
+   "published_at": "2026-12-24T09:19:25.000Z",
    "score": 3
   },
   {
@@ -10429,11 +10765,35 @@
    "score": 3
   },
   {
+   "id": "21d2f3e2dcab78deff8bb94ad66eab125c95046d",
+   "title": "对话沈黎：AI降低了试错成本，也降低了自欺欺人的成本",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916571.html?f=rss",
+   "published_at": "2026-12-24T08:00:01.000Z",
+   "score": 3
+  },
+  {
    "id": "93af6b3a1ac30e2e8a4b3d0704aa7b1e82987c74",
    "title": "测了 5 套 Skills、调了十几次提示词：ToB 售前如何被 AI 放大",
    "source": "InfoQ",
    "source_url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
    "published_at": "2026-12-24T08:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "bdb377bc5d0e428369eeda55eaaf3155646b0386",
+   "title": "机器人开始炒涨价了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916566.html?f=rss",
+   "published_at": "2026-12-24T07:38:24.000Z",
+   "score": 3
+  },
+  {
+   "id": "fae778743d95e58904e0aa3ef051335bc5dd2cdc",
+   "title": "EDA圈与Minimax“炒CP”，也救不了高估值",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916573.html?f=rss",
+   "published_at": "2026-12-24T07:25:28.000Z",
    "score": 3
   },
   {
@@ -10450,6 +10810,14 @@
    "source": "InfoQ",
    "source_url": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
    "published_at": "2026-12-24T07:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "945f97b968e991a49b3e134e358f189ab64bad30",
+   "title": "AI平权时代结束了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916547.html?f=rss",
+   "published_at": "2026-12-24T06:59:23.000Z",
    "score": 3
   },
   {
@@ -10565,6 +10933,22 @@
    "score": 3
   },
   {
+   "id": "f4a2a842e01091bbee0013014373440a57f1b3f0",
+   "title": "马斯克要建太空算力，他究竟懂不懂物理？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916515.html?f=rss",
+   "published_at": "2026-12-24T04:19:12.000Z",
+   "score": 3
+  },
+  {
+   "id": "f4ee98ae721119882f760ab7a7143e292ba3e122",
+   "title": "英伟达的接班计划里，没有“技术”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916512.html?f=rss",
+   "published_at": "2026-12-24T04:11:01.000Z",
+   "score": 3
+  },
+  {
    "id": "5cbc0661dba6d89f3f423bd2775f5a333ba9d967",
    "title": "日本央行行长：AI 是影响加息节奏与时机的关键因素",
    "source": "CNA",
@@ -10589,11 +10973,27 @@
    "score": 3
   },
   {
+   "id": "c30a0b67f7183a42ccc744476abf01945ee90040",
+   "title": "同一家机器人公司，为什么同时值85亿和130亿？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916492.html?f=rss",
+   "published_at": "2026-12-24T03:42:17.000Z",
+   "score": 3
+  },
+  {
    "id": "21d91ad0e8e13919e74b8e366b019dfd1e81c6ef",
    "title": "中美贸易休战延长六个月，AI 芯片紧张持续",
    "source": "DW",
    "source_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
    "published_at": "2026-12-24T03:37:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "fbe9cd0e2b7c63e5b1cc4afbfdfc746760dfb925",
+   "title": "欧洲机器人求助中国3D打印",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916480.html?f=rss",
+   "published_at": "2026-12-24T03:20:56.000Z",
    "score": 3
   },
   {
@@ -10637,6 +11037,14 @@
    "score": 3
   },
   {
+   "id": "c42071d1e5bab0811ded01f89001bf99344548be",
+   "title": "融资金额成谜，这家机器人公司要证明波士顿动力是错的",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916426.html?f=rss",
+   "published_at": "2026-12-24T02:10:38.000Z",
+   "score": 3
+  },
+  {
    "id": "c9d1ed56852dc7b006173c13e7f27ec65d7b067e",
    "title": "从 0.1TOPS 到 500TOPS，星宸科技的 AI 野心",
    "source": "雷峰网",
@@ -10650,6 +11058,14 @@
    "source": "雷峰网",
    "source_url": "https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html",
    "published_at": "2026-12-24T01:17:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "9435a3d8093bb1ded2f010f8658a8200e7b68326",
+   "title": "AI做美妆社交用户研究：4.5星适配度可能是供给端制造的“效率幻觉”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916397.html?f=rss",
+   "published_at": "2026-12-24T00:58:22.000Z",
    "score": 3
   },
   {
@@ -13301,6 +13717,14 @@
    "score": 2
   },
   {
+   "id": "738db7d47914a0726944db82620550bff8d8247b",
+   "title": "被AI毁掉的圣诞",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916743.html?f=rss",
+   "published_at": "2026-12-24T13:53:00.000Z",
+   "score": 2
+  },
+  {
    "id": "7627a1c87e772c74d4bdbb948b0434e6b3ed6171",
    "title": "北京太空算力创新中心与中国能源研究会签署战略合作协议",
    "source": "36氪",
@@ -13397,6 +13821,14 @@
    "score": 2
   },
   {
+   "id": "7daab837065168f33dccedb6af56b5828bafa2fe",
+   "title": "AI越是发大水，人类越该大睡",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916548.html?f=rss",
+   "published_at": "2026-12-24T06:07:32.000Z",
+   "score": 2
+  },
+  {
    "id": "4a8f583048a3fabaa2e088ed40926b6e51db22ff",
    "title": "[专栏] AI 时代“五极三特”体制成功的条件",
    "source": "AI Times",
@@ -13421,11 +13853,43 @@
    "score": 2
   },
   {
+   "id": "8c641c24f5a96e4ab9c7f3fc2674e1c1ac2ae683",
+   "title": "我的奶奶被AI夺走了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916532.html?f=rss",
+   "published_at": "2026-12-24T05:17:19.000Z",
+   "score": 2
+  },
+  {
    "id": "95ceacbf837508ebd9b54cc4a04cbfc81cd633ab",
    "title": "越南启用 AI“女警”机器人协助办理行政手续",
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/046/795.htm",
    "published_at": "2026-12-24T04:14:28.000Z",
+   "score": 2
+  },
+  {
+   "id": "134f0cf58bd6a7a7005ca6b87a8a38662479e354",
+   "title": "AI能把鬼变成人，即便这个人是xQc",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916326.html?f=rss",
+   "published_at": "2026-12-24T04:10:27.000Z",
+   "score": 2
+  },
+  {
+   "id": "056159c622596ee931b59c6f2b6553e33a695e25",
+   "title": "你讨厌AI味的文章吗？为什么？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916430.html?f=rss",
+   "published_at": "2026-12-24T03:54:54.000Z",
+   "score": 2
+  },
+  {
+   "id": "7bb1ea026a6321218b0c5b15646928fa30323c7e",
+   "title": "硅谷AI圈向女巫借“法力”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916455.html?f=rss",
+   "published_at": "2026-12-24T03:25:35.000Z",
    "score": 2
   },
   {
@@ -13442,6 +13906,14 @@
    "source": "少数派",
    "source_url": "https://sspai.com/post/121024",
    "published_at": "2026-12-24T03:08:02.000Z",
+   "score": 2
+  },
+  {
+   "id": "09475afc696899b8e61874ec3cb3e0f1a7bede37",
+   "title": "生逢其时：谁是AI革命的黄金一代？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916469.html?f=rss",
+   "published_at": "2026-12-24T03:05:04.000Z",
    "score": 2
   },
   {
@@ -13477,6 +13949,22 @@
    "score": 2
   },
   {
+   "id": "9eaf07545a7f02c4d0b98a90b66dd12d45cc4442",
+   "title": "AI创业为什么比过去更需要resilience",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916417.html?f=rss",
+   "published_at": "2026-12-24T01:33:01.000Z",
+   "score": 2
+  },
+  {
+   "id": "d64c0d1c08d210fca7795e0a04c81c560bebca17",
+   "title": "为什么普通人靠AI逆袭的窗口期正在关闭？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916405.html?f=rss",
+   "published_at": "2026-12-24T01:10:11.000Z",
+   "score": 2
+  },
+  {
    "id": "3544bebbc130d9bb443534ebfe2d608841ed5384",
    "title": "Claude 编程工具负责人夸新功能，同事称是他做的",
    "source": "新智元",
@@ -13490,6 +13978,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/046/624.htm",
    "published_at": "2026-12-23T23:39:57.000Z",
+   "score": 2
+  },
+  {
+   "id": "7e80d2905468daff904cf84686e0162251e7ea77",
+   "title": "“你写的文AI味太重了”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916331.html?f=rss",
+   "published_at": "2026-12-23T23:29:48.000Z",
    "score": 2
   },
   {
