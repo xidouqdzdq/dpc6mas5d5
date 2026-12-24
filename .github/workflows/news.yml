@@ -1,15 +1,41 @@
 name: news
 on:
   schedule:
-    - cron: '17 */2 * * *' # 每 2 小时；避开整点，GitHub 整点排队久
+    - cron: '7,22,37,52 * * * *' # GitHub 的定时常被延迟或漏掉，所以排密，由 gate 控制实际约 2 小时抓一次
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write # 查上次抓取时间、抓完触发 build
 concurrency:
   group: news
   cancel-in-progress: false
 jobs:
+  # 110 分钟内已经抓过（失败的也算，免得反复重试花钱）就跳过；手动触发不受限制
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.last.outputs.go }}
+    steps:
+      - id: last
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: repos/${{ github.repository }}/actions
+        run: |
+          go=true
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            since=$(date -u -d '110 minutes ago' +%FT%TZ)
+            ids=$(gh api "$R/workflows/news.yml/runs?created=%3E%3D$since&per_page=50" --jq '.workflow_runs[].id')
+            for id in $ids; do
+              [ "$id" = "$GITHUB_RUN_ID" ] && continue
+              ran=$(gh api "$R/runs/$id/jobs" --jq '[.jobs[] | select(.name == "news" and .conclusion != "skipped")] | length')
+              if [ "$ran" != 0 ]; then go=false; break; fi
+            done
+          fi
+          echo "go=$go" | tee -a "$GITHUB_OUTPUT"
   news:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -35,3 +61,7 @@ jobs:
       # jsDelivr 对分支缓存最长 12 小时，推完主动刷新，国内服务器才能马上读到
       - name: 刷新 jsDelivr
         run: for f in cache.json feed.json scores.json; do curl -fsS -m 30 "https://purge.jsdelivr.net/gh/xidouqdzdq/dpc6mas5d5@main/news/$f" > /dev/null || echo "刷新 $f 失败"; done
+      - name: 触发 build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml -R "$GITHUB_REPOSITORY"
