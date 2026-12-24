@@ -1,11 +1,211 @@
 {
- "generated_at": "2026-12-24T15:52:06.386Z",
+ "generated_at": "2026-12-24T18:00:49.632Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "dd87d41dc2fa5cdd05b94bdebfe0a08ff88e7a55",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "published_at": "2026-12-24T18:00:00.000Z",
+   "title_zh": "Rabbit R1 推出 OS3 系统大改版，称“重生”"
+  },
+  {
+   "id": "87dc37b11c385e36034365fa988fb38ba62fa7e2",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/",
+   "published_at": "2026-12-24T17:41:50.000Z",
+   "title_zh": "字节跳动 AI 负责人将离职，距新 CEO 接管该部门仅两周"
+  },
+  {
+   "id": "dbda204f5dab747094b80317e7d1be5c156316e5",
+   "site_id": "defensescoop",
+   "site_name": "DefenseScoop",
+   "source": "DefenseScoop",
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "published_at": "2026-12-24T17:30:05.000Z",
+   "title_zh": "五角大楼发布新网络战略，强调 AI 带来的威胁与机遇"
+  },
+  {
+   "id": "bac5f926b5defcda965e7830dcf2352480af2005",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
+   "url": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12",
+   "published_at": "2026-12-24T17:26:29.000Z",
+   "title_zh": "黑客与 AI 智能体执行网络攻击的对话记录曝光"
+  },
+  {
+   "id": "3f0569d95af5c8a72ccd005315685793d261d7df",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+   "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+   "published_at": "2026-12-24T17:25:55.000Z",
+   "title_zh": "AI 文本检测工具 Pangram 升级，可识别最新前沿模型生成的文本"
+  },
+  {
+   "id": "f1425f147870b3b2654fa67c6a1ad763e2850612",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "ChatGPT can now generate sound effects for your videos and games",
+   "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+   "published_at": "2026-12-24T17:11:31.000Z",
+   "title_zh": "ChatGPT 现可为视频和游戏生成音效"
+  },
+  {
+   "id": "aea22ac71d1c0250d6e1db1fce56b56eba11221d",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？",
+   "url": "https://www.huxiu.com/article/4916765.html?f=rss",
+   "published_at": "2026-12-24T17:00:59.000Z",
+   "title_zh": "7.47亿元 AI 投入落地，绑定 Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑"
+  },
+  {
+   "id": "8cc2e51c85ba6ede72bbe4764e3020507b4262cb",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "OpenAI job post reveals it's building an AI 'transformation academy'",
+   "url": "https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12",
+   "published_at": "2026-12-24T16:49:22.000Z",
+   "title_zh": "OpenAI 招聘信息显示其正在筹建 AI“转型学院”"
+  },
+  {
+   "id": "0ff1b31008e9012200ca18209d69144f5646ca5b",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "WhatsApp messages are now more secure against AI cyberattacks",
+   "url": "https://www.androidpolice.com/whatsapp-post-quantum-encryption-ai-cyberattacks/",
+   "published_at": "2026-12-24T16:45:17.000Z",
+   "title_zh": "WhatsApp 消息加强防护，应对 AI 网络攻击"
+  },
+  {
+   "id": "649b25d295bd1ba71315578a24550ba1819a8594",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "published_at": "2026-12-24T16:34:28.000Z",
+   "title_zh": "早期 Airbnb 投资人 Heitzmann：AI 武器化让网络安全成为 2027 年首选赛道"
+  },
+  {
+   "id": "4d44e4e34d9f91e2f5d89ea210d93bcece63b865",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+   "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/",
+   "published_at": "2026-12-24T16:20:00.000Z",
+   "title_zh": "英伟达为 AI 热潮提供 1180 亿美元担保，标普下调其债务评级，展望负面"
+  },
+  {
+   "id": "a765129605c3828ae44f286c56256896b58b1df7",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI公布AI智能体自办“婚礼”现场首批照片:红金礼服、原创歌剧",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592502.htm",
+   "published_at": "2026-12-24T16:19:54.000Z",
+   "title_zh": "OpenAI 公布 AI 智能体自办“婚礼”首批照片：红金礼服、原创歌剧"
+  },
+  {
+   "id": "ba390a4dcd88f40a3022f1fee2151a8ac16d050d",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+   "url": "https://www.ithome.com/1/047/239.htm",
+   "published_at": "2026-12-24T16:17:04.000Z",
+   "title_zh": "男子为博流量用 AI 合成高架飙车 189km/h 视频被查"
+  },
+  {
+   "id": "b22b876f8356d8326f392afbd96f79f327ef4f37",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI时代，英语的霸权比互联网时代更强了？",
+   "url": "https://www.huxiu.com/article/4916760.html?f=rss",
+   "published_at": "2026-12-24T16:16:17.000Z",
+   "title_zh": "AI 时代，英语的霸权比互联网时代更强了？"
+  },
+  {
+   "id": "b04c8ea8d10095bd2fc76ea832a8c1cc2904e0af",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government",
+   "url": "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12",
+   "published_at": "2026-12-24T16:06:55.000Z",
+   "title_zh": "Sam Altman 称 AI 模型“已比人更聪明”，呼吁联邦政府给出“明确方向”"
+  },
+  {
+   "id": "221d5fba85d454538c1c0a2f2179817d8ed87ae7",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "published_at": "2026-12-24T16:01:28.000Z",
+   "title_zh": "科技为何让我们今年感到发狂"
+  },
+  {
+   "id": "d2d3b7129bf97ec3ceaec4eec7f62b4a1351826f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "published_at": "2026-12-24T15:58:39.000Z",
+   "title_zh": "Ask HN：租用 Apple Studio M5 Ultra 256GB 内存是否是最佳 AI 订阅方案？"
+  },
+  {
+   "id": "44e2151998b451203efe9a6b80bc18edf1726019",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+   "url": "https://www.ithome.com/1/047/237.htm",
+   "published_at": "2026-12-24T15:55:10.000Z",
+   "title_zh": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路"
+  },
+  {
+   "id": "104ba776e778ab4abdebd64a1d1b536611b1342c",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+   "published_at": "2026-12-24T15:50:00.000Z",
+   "title_zh": "成立 120 年的施乐股价暴涨 110%，纸质文档被看好可防 AI 网络攻击"
+  },
+  {
+   "id": "dea9a344c561b6807af492d4566997e0bd4b545d",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
+   "url": "https://www.ithome.com/1/047/236.htm",
+   "published_at": "2026-12-24T15:42:21.000Z",
+   "title_zh": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是最后一项技能"
+  },
   {
    "id": "4c9f06b6fbac137a377c11ee1fc92b35a5ed4ab0",
    "site_id": "tnw",
@@ -15,6 +215,16 @@
    "url": "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini",
    "published_at": "2026-12-24T15:26:14.000Z",
    "title_zh": "WSJ：谷歌在 AI 回答中测试新广告形式，用户点击减少"
+  },
+  {
+   "id": "6200c68f1d2047dd230dce6250dbfc1e046cd64a",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
+   "url": "https://www.ithome.com/1/047/232.htm",
+   "published_at": "2026-12-24T15:23:41.000Z",
+   "title_zh": "三星 Galaxy S24 系列国行版推送 One UI 9.0：Galaxy AI 升级，三星健康焕新"
   },
   {
    "id": "5fc75083b4e593a5d6150d6df4b7e5e5e008c1a8",
@@ -215,6 +425,16 @@
    "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
    "published_at": "2026-12-24T14:23:56.000Z",
    "title_zh": "The Information：OpenAI 2027 年算力账单将达 900 亿美元"
+  },
+  {
+   "id": "670776d83dc440c64de7292d34aae6516a669173",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股",
+   "url": "https://wallstreetcn.com/articles/3788850",
+   "published_at": "2026-12-24T14:19:47.000Z",
+   "title_zh": "AI 交易转向应用，投资者最爱仍是芯片？高盛交易台展望 2027 年科技股"
   },
   {
    "id": "12af0ddfcb0ce363de446c691ee144e2675de7c9",
@@ -3505,6 +3725,16 @@
    "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
    "published_at": "2026-12-23T19:48:39.000Z",
    "title_zh": "Brotato 因 AI 制作的恶意 mod 暂停 Steam 创意工坊支持"
+  },
+  {
+   "id": "b78a12b8107940911bba54c1b03428a83121a261",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+   "url": "https://gpumart.com/listings",
+   "published_at": "2026-12-23T19:34:22.000Z",
+   "title_zh": "二手 GPU 市场火爆，是 AI 需求放缓的信号吗？"
   },
   {
    "id": "a2b4d40c2b1652098cf59fcd8831a4390356cdfb",
@@ -19327,332 +19557,6 @@
    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
    "published_at": "2026-12-17T18:01:52.000Z"
-  },
-  {
-   "id": "c8730a398a65be67421c4165552a7563837214a7",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "published_at": "2026-12-17T18:00:31.000Z",
-   "title_zh": "Meta 的 Muse 想成为你应用的声音"
-  },
-  {
-   "id": "20ebba5fda50cfae84ed3b553fb5f426d95621f3",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-   "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-   "published_at": "2026-12-17T18:00:14.000Z"
-  },
-  {
-   "id": "c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "published_at": "2026-12-17T18:00:08.000Z",
-   "title_zh": "Claude 现可通过语音触发任务和撰写邮件"
-  },
-  {
-   "id": "e621cbb3e635ef59ef6be9f7164c6fac50a79cbd",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Mistral 5 Flash",
-   "url": "https://docs.mistral.ai/models/mistral-5-flash",
-   "published_at": "2026-12-17T17:56:25.000Z",
-   "title_zh": "Mistral 5 Flash"
-  },
-  {
-   "id": "f0cab71263f91822e0811eac0c5c00562f3232f4",
-   "site_id": "defensescoop",
-   "site_name": "DefenseScoop",
-   "source": "DefenseScoop",
-   "title": "Sempulse prototyping AI triage device following DIU, Army prize challenge",
-   "url": "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu/",
-   "published_at": "2026-12-17T17:55:20.000Z"
-  },
-  {
-   "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "published_at": "2026-12-17T17:52:43.000Z",
-   "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型"
-  },
-  {
-   "id": "20d7738e2d905c630f2bd491e92b9550d4e1943e",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "published_at": "2026-12-17T17:42:57.000Z",
-   "title_zh": "英伟达董事会被要求明年就芯片走私公开作证"
-  },
-  {
-   "id": "758ae1dccfc5f5eb8797488723b6fc4bb6e9224b",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "published_at": "2026-12-17T17:41:20.000Z",
-   "title_zh": "Arm 与 Anthropic 希望为机器人和工业领域的 AI 智能体建立统一标准"
-  },
-  {
-   "id": "349790ce0085219c859cc4347e4210f0b84613ae",
-   "site_id": "404media",
-   "site_name": "404 Media",
-   "source": "404 Media",
-   "title": "Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI",
-   "url": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
-   "published_at": "2026-12-17T17:29:06.000Z"
-  },
-  {
-   "id": "5eebd538e1afa15b2113b640ee5beffb6c3f0199",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
-   "url": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-17T17:16:00.000Z"
-  },
-  {
-   "id": "b559ccd025f17a71702cabe995a454834e208edd",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Infinity announces Ignition: a universal model compiler for any AI chip",
-   "url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
-   "published_at": "2026-12-17T17:15:58.000Z"
-  },
-  {
-   "id": "92f53b22b0456ee8d8d2f57bcb9672264a62c04e",
-   "site_id": "lawsites",
-   "site_name": "LawSites",
-   "source": "LawSites",
-   "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
-   "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
-   "published_at": "2026-12-17T17:07:26.000Z"
-  },
-  {
-   "id": "98485e87b11cdb2c052815fea5373b2c526ad272",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "published_at": "2026-12-17T17:05:34.000Z",
-   "title_zh": "Anthropic 推出 Claude Conjectures"
-  },
-  {
-   "id": "8d6212eb298381f8d34ad13a85a60dddb88fdff2",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
-   "url": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-17T17:04:00.000Z"
-  },
-  {
-   "id": "f3dbced320f5f4f17ff885f1ef1efb04d2d60410",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
-   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-   "published_at": "2026-12-17T17:00:48.000Z",
-   "title_zh": "Google Finance 登陆 iPhone，提供关于投资组合的 AI 问答"
-  },
-  {
-   "id": "baf7193e75c1452912f925acf07cfb8f6b107f88",
-   "site_id": "nvidia",
-   "site_name": "NVIDIA",
-   "source": "NVIDIA",
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "published_at": "2026-12-17T17:00:35.000Z",
-   "title_zh": "Into the Omniverse：开发者如何借助前沿 AI 智能体把想法变成仿真"
-  },
-  {
-   "id": "7379159793efdd5e636919084ef9743f2d8035a1",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "published_at": "2026-12-17T17:00:00.000Z",
-   "title_zh": "全球选举后报告"
-  },
-  {
-   "id": "68b223ca4c39b4c897ba36108e41a713fcdfc226",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "published_at": "2026-12-17T17:00:00.000Z",
-   "title_zh": "推出面向生物医学的 EmbeddingGemma"
-  },
-  {
-   "id": "839530fbda4853bd84fa737a7bc82163bf430945",
-   "site_id": "google-ai",
-   "site_name": "Google AI",
-   "source": "Google AI",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "published_at": "2026-12-17T17:00:00.000Z",
-   "title_zh": "全新 Google Finance iOS 应用上线，提供实时行情和即时洞察"
-  },
-  {
-   "id": "fbd471c91c49638b61c2eedce90ff0c1c6a9d142",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "published_at": "2026-12-17T17:00:00.000Z",
-   "title_zh": "Pocket 称已售出 60 万台设备，筹备推出工作自动化智能体"
-  },
-  {
-   "id": "813c7fa8e92ea88001baafa140eb870d04f94e2e",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "published_at": "2026-12-17T17:00:00.000Z",
-   "title_zh": "Anthropic 想攻克生物学，需要科学家帮忙"
-  },
-  {
-   "id": "f8177dcc2278e6aafd819a921ec2c680bf7c5640",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-   "published_at": "2026-12-17T16:53:32.000Z",
-   "title_zh": "据报道，OpenAI 甜甜圈形 AI 音箱因供应链问题推迟至 3 月或 4 月"
-  },
-  {
-   "id": "773bfe3304b7d92fdfeb1064fbafd3d540d4e44e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "published_at": "2026-12-17T16:45:43.000Z",
-   "title_zh": "Google 因涉嫌违反 Gemini 条款暂停了我们整个 GCP 项目"
-  },
-  {
-   "id": "d723c28fcf54edce29403c63279b3778985d620e",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Metas neue Video-KI setzt sich in Vergleichstests an die Spitze",
-   "url": "https://www.heise.de/news/Metas-neue-Video-KI-setzt-sich-in-Vergleichstests-an-die-Spitze-11565068.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-17T16:45:00.000Z"
-  },
-  {
-   "id": "0345da520533bd6e04578f9197296a50e92aa4dd",
-   "site_id": "mbw",
-   "site_name": "Music Business Worldwide",
-   "source": "Music Business Worldwide",
-   "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
-   "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
-   "published_at": "2026-12-17T16:40:50.000Z"
-  },
-  {
-   "id": "a89b8bece1f5337a09df1cb8b4e0f66560fc8e81",
-   "site_id": "marketingdive",
-   "site_name": "Marketing Dive",
-   "source": "Marketing Dive",
-   "title": "Sociable: TikTok adds AI-powered promotions agent",
-   "url": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/",
-   "published_at": "2026-12-17T16:28:00.000Z"
-  },
-  {
-   "id": "77275f7c60c3b9bcfb271283f682dc73610a7aee",
-   "site_id": "martech",
-   "site_name": "MarTech",
-   "source": "MarTech",
-   "title": "The latest AI-powered martech news and releases",
-   "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
-   "published_at": "2026-12-17T16:21:52.000Z"
-  },
-  {
-   "id": "d3b5fe429654b77f267fcb545c34d6dd0e5eca5d",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Panzura opens enterprise file systems to AI agents with real-time security",
-   "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
-   "published_at": "2026-12-17T16:05:28.000Z"
-  },
-  {
-   "id": "4f282129605c245a04da924731689cb098cc023d",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Mistral 5 Flash and Nano",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "published_at": "2026-12-17T16:05:10.000Z",
-   "title_zh": "Mistral 5 Flash 与 Nano 发布"
-  },
-  {
-   "id": "014a986395c3591453f7ec64c45310993d96dd81",
-   "site_id": "pcgamer",
-   "site_name": "PC Gamer",
-   "source": "PC Gamer",
-   "title": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
-   "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
-   "published_at": "2026-12-17T16:02:45.000Z"
-  },
-  {
-   "id": "70f1cf3275ea037ac01e1b09567e35c0de75b924",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
-   "published_at": "2026-12-17T15:59:48.000Z"
-  },
-  {
-   "id": "0a1fec14b70bd75b9527c514305f1648811de183",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
-   "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
-   "published_at": "2026-12-17T15:57:00.000Z",
-   "title_zh": "Anthropic 研究 Harness：删掉 80% 提示词后 Agent 反而更聪明"
-  },
-  {
-   "id": "4fc3313ea8d2adae93214c684573375d209db762",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
-   "url": "https://www.ithome.com/1/043/784.htm",
-   "published_at": "2026-12-17T15:55:19.000Z",
-   "title_zh": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押"
-  },
-  {
-   "id": "29c4bef99e74319ff7968ad24743cf8919069321",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
-   "url": "https://www.ithome.com/1/043/783.htm",
-   "published_at": "2026-12-17T15:53:39.000Z",
-   "title_zh": "DeepSeek 上线语音聊天功能"
   }
  ]
 }
