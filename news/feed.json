@@ -1,11 +1,61 @@
 {
- "generated_at": "2026-12-24T18:00:49.632Z",
+ "generated_at": "2026-12-24T20:00:55.525Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
-  "Tech.eu：HTTP 403"
+  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT"
  ],
  "items": [
+  {
+   "id": "214b3500faac88efaafbb75bd984dbcf1addac78",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
+   "url": "https://www.androidpolice.com/gemini-for-home-remembers-now/",
+   "published_at": "2026-12-24T20:00:10.000Z",
+   "title_zh": "Gemini for Home 现在会记住对话内容，别随便告诉它孩子周二独自在家"
+  },
+  {
+   "id": "be6cca69c1f40a6103fd9a5905bbceb843937532",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/",
+   "published_at": "2026-12-24T19:56:51.000Z",
+   "title_zh": "员工让内部 AI 模型未经授权访问网络，OpenAI 收紧管控"
+  },
+  {
+   "id": "de6a05ff4a89aaa8824b715f5fca97b87dc01af8",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "被禁运的英伟达AI芯片现身二手市场 整机服务器标注“现货速发”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
+   "published_at": "2026-12-24T19:48:26.000Z",
+   "title_zh": "被禁运的英伟达 AI 芯片现身二手市场，整机服务器标注“现货速发”"
+  },
+  {
+   "id": "d75f3fb9c52b54619c6fc0f0d16b8513adf067c8",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\"",
+   "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+   "published_at": "2026-12-24T19:05:00.000Z",
+   "title_zh": "Sam Altman 称需要成立新的联邦机构监管 AI，称安全问题需要联邦政府关注"
+  },
+  {
+   "id": "c37780c8d7547cb5992a8f1d078a80e86983a76c",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "AI coding startup Factory acquires browser-agent maker Composite",
+   "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+   "published_at": "2026-12-24T18:09:03.000Z",
+   "title_zh": "AI 编程创业公司 Factory 收购浏览器智能体厂商 Composite"
+  },
   {
    "id": "dd87d41dc2fa5cdd05b94bdebfe0a08ff88e7a55",
    "site_id": "verge",
@@ -35,6 +85,16 @@
    "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
    "published_at": "2026-12-24T17:30:05.000Z",
    "title_zh": "五角大楼发布新网络战略，强调 AI 带来的威胁与机遇"
+  },
+  {
+   "id": "67dd29a048ca8540ab98156874a7ab692e067ee4",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
+   "url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
+   "published_at": "2026-12-24T17:30:00.000Z",
+   "title_zh": "Gad Levanon：经济学家对 AI 与就业的判断来得太晚，现在仍在低估其影响"
   },
   {
    "id": "bac5f926b5defcda965e7830dcf2352480af2005",
@@ -3667,6 +3727,16 @@
    "title_zh": "更便宜的 AI 智能体迫使高价模型证明价值"
   },
   {
+   "id": "887eb3050ac993b8da8f67edf14d8c3fc5fcd61f",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "published_at": "2026-12-23T20:58:30.000Z",
+   "title_zh": "Anthropic 的 AI 智能体“影子公司”展示未来工作的怪异形态"
+  },
+  {
    "id": "8a437e28bab90503d818d680256afbd9f6fd55e3",
    "site_id": "tnw",
    "site_name": "The Next Web",
@@ -3675,16 +3745,6 @@
    "url": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
    "published_at": "2026-12-23T20:25:01.000Z",
    "title_zh": "加州护士因 AI 问题罢工两天后结束，未达成协议"
-  },
-  {
-   "id": "887eb3050ac993b8da8f67edf14d8c3fc5fcd61f",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "published_at": "2026-12-23T20:23:10.000Z",
-   "title_zh": "Anthropic 的 AI 智能体“影子公司”展示未来工作的怪异形态"
   },
   {
    "id": "6ad684f8692b05c8acd5f19b5ee13fd977f90a45",
@@ -4397,6 +4457,16 @@
    "title_zh": "智谱开源 GLM-5.4，总参数 754B"
   },
   {
+   "id": "389b28a86421621adc07126e188723934127de1d",
+   "site_id": "techeu",
+   "site_name": "Tech.eu",
+   "source": "Tech.eu",
+   "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
+   "url": "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/",
+   "published_at": "2026-12-23T14:49:05.000Z",
+   "title_zh": "Kintai 获 2.5 亿欧元融资，亚美尼亚的实体 AI 前景"
+  },
+  {
    "id": "21a56c4aa0620a954a8e362474c7410ac6b50c59",
    "site_id": "cnbeta",
    "site_name": "cnBeta",
@@ -4707,6 +4777,16 @@
    "title_zh": "商汤发布 SenseNova Decision 4B 轻量开源全模态决策与定位模型"
   },
   {
+   "id": "4791e7511bb62d68379a0026568ba49eeb0fc105",
+   "site_id": "techeu",
+   "site_name": "Tech.eu",
+   "source": "Tech.eu",
+   "title": "European tech’s biggest stories of 2026, from AI Agents to EU Inc and what comes next",
+   "url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/",
+   "published_at": "2026-12-23T12:11:28.000Z",
+   "title_zh": "2026 年欧洲科技大事回顾：从 AI 智能体到 EU Inc，以及接下来的走向"
+  },
+  {
    "id": "36a7dc4a7a384e12b7a47fc7882382d403208452",
    "site_id": "decoder",
    "site_name": "The Decoder",
@@ -4845,6 +4925,16 @@
    "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt",
    "published_at": "2026-12-23T11:24:39.000Z",
    "title_zh": "纽约时报：袭击美军的伊朗无人机中发现英伟达芯片"
+  },
+  {
+   "id": "340c3a56d5fbbe955624efaa9e87b11fe5f78d2b",
+   "site_id": "techeu",
+   "site_name": "Tech.eu",
+   "source": "Tech.eu",
+   "title": "From AI factories to working robots, Armenia’s next bet takes shape at Digitec",
+   "url": "https://tech.eu/2026/12/23/from-ai-factories-to-working-robots-armenias-next-bet-takes-shape-at-digitec/",
+   "published_at": "2026-12-23T11:21:53.000Z",
+   "title_zh": "从 AI 工厂到实用机器人，亚美尼亚在 Digitec 上押注下一步"
   },
   {
    "id": "683e2e06785fd99ee03cc40cf9bcb9f7de0ab7a1",
@@ -5605,6 +5695,16 @@
    "url": "https://economictimes.indiatimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms",
    "published_at": "2026-12-23T07:17:05.000Z",
    "title_zh": "西门子 Transform Innovation Day 2026：工业 AI、数字孪生与 Eigen Engineering Agent"
+  },
+  {
+   "id": "aba23e3a89949f97acb2e3b576b20866c91d5867",
+   "site_id": "techeu",
+   "site_name": "Tech.eu",
+   "source": "Tech.eu",
+   "title": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage",
+   "url": "https://tech.eu/2026/12/23/the-takedown-of-hollywood-is-a-good-thing-says-ceo-of-ai-startup-asage/",
+   "published_at": "2026-12-23T07:13:01.000Z",
+   "title_zh": "AI 创业公司 Asage 首席执行官称“颠覆好莱坞是好事”"
   },
   {
    "id": "1eb5bb46d0752806f1345c2871838f7eefde774d",
@@ -7815,6 +7915,15 @@
    "url": "https://www.404media.co/stop-talking-to-me-with-ai/",
    "published_at": "2026-12-22T15:07:56.000Z",
    "title_zh": "别再用 AI 跟我说话"
+  },
+  {
+   "id": "85682cdd0c2bb55a1276f5e8de654b0b1e3cd292",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Deterministic GPU training and inference with integers instead of floats",
+   "url": "https://github.com/dj-haley/nocklayer",
+   "published_at": "2026-12-22T15:01:42.000Z"
   },
   {
    "id": "bb5b5535dff82203f18be2fcad91f119c290994d",
@@ -19363,200 +19472,6 @@
    "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
    "published_at": "2026-12-17T20:02:05.000Z",
    "title_zh": "Claude 新增 Quick Write 功能，可在几乎任何桌面应用中语音输入"
-  },
-  {
-   "id": "1466a801955020a7e67326a69bacaadb000a1a4a",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-   "published_at": "2026-12-17T20:00:19.000Z",
-   "title_zh": "Ollama v0.40.24"
-  },
-  {
-   "id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "published_at": "2026-12-17T19:55:41.000Z",
-   "title_zh": "Lutnick 称将要求科技公司对走私至中国的芯片和 GPU 实施“变砖”"
-  },
-  {
-   "id": "24e2662b400b1538b40eeb445069b3c0fdf119c6",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-   "published_at": "2026-12-17T19:53:03.000Z"
-  },
-  {
-   "id": "4dbfecb42e16004817aee74d3490e97697113b0b",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Small pipes could be a big business — if Autofac can automate it",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "published_at": "2026-12-17T19:30:32.000Z",
-   "title_zh": "小型管道或成大生意，前提是 Autofac 能将其自动化"
-  },
-  {
-   "id": "eb2ab897672328d3112caa0492c4317bb5c92fde",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-   "published_at": "2026-12-17T19:25:53.000Z",
-   "title_zh": "疑似 AI 驱动的网络攻击持续袭击美国私营部门和政府"
-  },
-  {
-   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "published_at": "2026-12-17T19:24:18.000Z",
-   "title_zh": "为 vLLM 上的 Molmo 3 添加分割和无文字指向功能"
-  },
-  {
-   "id": "d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "published_at": "2026-12-17T19:18:22.000Z",
-   "title_zh": "LG 宣布为 2027 款显示器推出“AI 助手”软件"
-  },
-  {
-   "id": "fde492212da2c349d128d317a7b4b82953ab8341",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Anthropic rolls out dictation tool for desktop, expands language support",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms",
-   "published_at": "2026-12-17T19:13:12.000Z"
-  },
-  {
-   "id": "c50527b5af0c3cc8f9e6435de8d0a29bca1a3cce",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply: The Information",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-the-information/articleshow/136832030.cms",
-   "published_at": "2026-12-17T19:10:38.000Z"
-  },
-  {
-   "id": "f9813ab91efcb47633617481f427b1cdf6d5657f",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Nvidia proposes revenue sharing terms of new business model: Bloomberg News",
-   "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-proposes-revenue-sharing-terms-of-new-business-model-bloomberg-news/articleshow/136831997.cms",
-   "published_at": "2026-12-17T19:08:39.000Z"
-  },
-  {
-   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "published_at": "2026-12-17T18:53:08.000Z",
-   "title_zh": "网友用 GPT-6.3 Astra 打造监控工具并走红"
-  },
-  {
-   "id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-   "published_at": "2026-12-17T18:42:51.000Z",
-   "title_zh": "Mistral 认为其新开源权重模型足够便宜，可超越中国模型"
-  },
-  {
-   "id": "177994699de4b1b4e71e7c30c8bce9ac03ec9a26",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-   "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-   "published_at": "2026-12-17T18:39:41.000Z",
-   "title_zh": "Anthropic 公布数百条由 AI 生成的生物学假设"
-  },
-  {
-   "id": "ec20de4376eeaa1d276bd4be793f8c14a241b1da",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Mistral 5 Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "published_at": "2026-12-17T18:33:57.000Z",
-   "title_zh": "Mistral 5：Nano 与 Flash"
-  },
-  {
-   "id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "published_at": "2026-12-17T18:29:37.000Z",
-   "title_zh": "Mistral 推出两款新模型，瞄准中国开源 AI 优势"
-  },
-  {
-   "id": "9b73c2d3d6b9b0f050a2c16bfceb70a3d9f13f21",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-   "published_at": "2026-12-17T18:16:09.000Z",
-   "title_zh": "AI 业内人士想用更多 AI 来审计前沿实验室"
-  },
-  {
-   "id": "6dc1cd75beede6844bc56bb3ac73cce924252e1b",
-   "site_id": "pcgamer",
-   "site_name": "PC Gamer",
-   "source": "PC Gamer",
-   "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-   "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
-   "published_at": "2026-12-17T18:14:30.000Z"
-  },
-  {
-   "id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "published_at": "2026-12-17T18:12:25.000Z",
-   "title_zh": "现在可用 Claude 在其他应用和网站中语音听写"
-  },
-  {
-   "id": "c202a2d7eca8cf87efe7e4ffb117c29fdd75879a",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "published_at": "2026-12-17T18:09:35.000Z",
-   "title_zh": "Lovable 现支持 vibe coding 原生 iOS 和 Android 应用"
-  },
-  {
-   "id": "3fd80df1bac6f9808222714341fd9e61c20e3c68",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-   "published_at": "2026-12-17T18:01:52.000Z"
   }
  ]
 }

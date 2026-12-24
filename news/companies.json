@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:00:49.632Z",
+ "updated_at": "2026-12-24T20:00:55.525Z",
  "min_mentions": 3,
  "count": 61,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 306
+   "mentions_7d": 307
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 258
+   "mentions_7d": 256
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 126
+   "mentions_7d": 127
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 89
+   "mentions_7d": 90
   },
   {
    "name": "Meta",
@@ -120,20 +120,6 @@
    "mentions_7d": 19
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 16
-  },
-  {
    "name": "Moonshot AI",
    "zh": "月之暗面",
    "aliases": [
@@ -146,6 +132,20 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 16
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 15
   },
   {
    "name": "Tencent",
@@ -211,19 +211,6 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 11
-  },
-  {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
    "mentions_7d": 11
   },
   {
@@ -295,13 +282,15 @@
    "mentions_7d": 9
   },
   {
-   "name": "Ollama",
-   "zh": "Ollama",
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
    "aliases": [
-    "Ollama"
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
    ],
-   "domain": "ollama.com",
-   "cc": "US",
+   "domain": "mistral.ai",
+   "cc": "FR",
    "ticker": null,
    "mentions_7d": 8
   },
@@ -347,6 +336,17 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 8
+  },
+  {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 7
   },
   {
    "name": "Google DeepMind",
@@ -447,22 +447,6 @@
    "mentions_7d": 5
   },
   {
-   "name": "LG",
-   "zh": "乐金",
-   "aliases": [
-    "LG",
-    "LG集团",
-    "乐金",
-    "LG Group",
-    "LG Corp",
-    "LG AI Research"
-   ],
-   "domain": "lg.com",
-   "cc": "KR",
-   "ticker": "003550.KS",
-   "mentions_7d": 4
-  },
-  {
    "name": "Meituan",
    "zh": "美团",
    "aliases": [
@@ -558,6 +542,22 @@
    "domain": "micron.com",
    "cc": "US",
    "ticker": "MU",
+   "mentions_7d": 3
+  },
+  {
+   "name": "LG",
+   "zh": "乐金",
+   "aliases": [
+    "LG",
+    "LG集团",
+    "乐金",
+    "LG Group",
+    "LG Corp",
+    "LG AI Research"
+   ],
+   "domain": "lg.com",
+   "cc": "KR",
+   "ticker": "003550.KS",
    "mentions_7d": 3
   },
   {

@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T18:00:49.632Z",
+ "updated_at": "2026-12-24T20:00:55.525Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1867,
+ "count": 1863,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -298,14 +298,6 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/043/806.htm",
    "published_at": "2026-12-17T23:51:33.000Z",
-   "score": 8
-  },
-  {
-   "id": "ec20de4376eeaa1d276bd4be793f8c14a241b1da",
-   "title": "Mistral 5：Nano 与 Flash",
-   "source": "Hacker News",
-   "source_url": "https://mistral.ai/news/mistral-5/",
-   "published_at": "2026-12-17T18:33:57.000Z",
    "score": 8
   },
   {
@@ -1333,20 +1325,20 @@
    "score": 7
   },
   {
-   "id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
-   "title": "Mistral 认为其新开源权重模型足够便宜，可超越中国模型",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-   "published_at": "2026-12-17T18:42:51.000Z",
-   "score": 7
+   "id": "be6cca69c1f40a6103fd9a5905bbceb843937532",
+   "title": "员工让内部 AI 模型未经授权访问网络，OpenAI 收紧管控",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/",
+   "published_at": "2026-12-24T19:56:51.000Z",
+   "score": 6
   },
   {
-   "id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
-   "title": "Mistral 推出两款新模型，瞄准中国开源 AI 优势",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "published_at": "2026-12-17T18:29:37.000Z",
-   "score": 7
+   "id": "d75f3fb9c52b54619c6fc0f0d16b8513adf067c8",
+   "title": "Sam Altman 称需要成立新的联邦机构监管 AI，称安全问题需要联邦政府关注",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+   "published_at": "2026-12-24T19:05:00.000Z",
+   "score": 6
   },
   {
    "id": "87dc37b11c385e36034365fa988fb38ba62fa7e2",
@@ -3909,52 +3901,20 @@
    "score": 6
   },
   {
-   "id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
-   "title": "Lutnick 称将要求科技公司对走私至中国的芯片和 GPU 实施“变砖”",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "published_at": "2026-12-17T19:55:41.000Z",
-   "score": 6
+   "id": "de6a05ff4a89aaa8824b715f5fca97b87dc01af8",
+   "title": "被禁运的英伟达 AI 芯片现身二手市场，整机服务器标注“现货速发”",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
+   "published_at": "2026-12-24T19:48:26.000Z",
+   "score": 5
   },
   {
-   "id": "eb2ab897672328d3112caa0492c4317bb5c92fde",
-   "title": "疑似 AI 驱动的网络攻击持续袭击美国私营部门和政府",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-   "published_at": "2026-12-17T19:25:53.000Z",
-   "score": 6
-  },
-  {
-   "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
-   "title": "为 vLLM 上的 Molmo 3 添加分割和无文字指向功能",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "published_at": "2026-12-17T19:24:18.000Z",
-   "score": 6
-  },
-  {
-   "id": "177994699de4b1b4e71e7c30c8bce9ac03ec9a26",
-   "title": "Anthropic 公布数百条由 AI 生成的生物学假设",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-   "published_at": "2026-12-17T18:39:41.000Z",
-   "score": 6
-  },
-  {
-   "id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
-   "title": "现在可用 Claude 在其他应用和网站中语音听写",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "published_at": "2026-12-17T18:12:25.000Z",
-   "score": 6
-  },
-  {
-   "id": "c202a2d7eca8cf87efe7e4ffb117c29fdd75879a",
-   "title": "Lovable 现支持 vibe coding 原生 iOS 和 Android 应用",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "published_at": "2026-12-17T18:09:35.000Z",
-   "score": 6
+   "id": "c37780c8d7547cb5992a8f1d078a80e86983a76c",
+   "title": "AI 编程创业公司 Factory 收购浏览器智能体厂商 Composite",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+   "published_at": "2026-12-24T18:09:03.000Z",
+   "score": 5
   },
   {
    "id": "3f0569d95af5c8a72ccd005315685793d261d7df",
@@ -4535,9 +4495,9 @@
   {
    "id": "887eb3050ac993b8da8f67edf14d8c3fc5fcd61f",
    "title": "Anthropic 的 AI 智能体“影子公司”展示未来工作的怪异形态",
-   "source": "The Decoder",
+   "source": "Hacker News",
    "source_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "published_at": "2026-12-23T20:23:10.000Z",
+   "published_at": "2026-12-23T20:58:30.000Z",
    "score": 5
   },
   {
@@ -7037,20 +6997,12 @@
    "score": 5
   },
   {
-   "id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
-   "title": "网友用 GPT-6.3 Astra 打造监控工具并走红",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "published_at": "2026-12-17T18:53:08.000Z",
-   "score": 5
-  },
-  {
-   "id": "9b73c2d3d6b9b0f050a2c16bfceb70a3d9f13f21",
-   "title": "AI 业内人士想用更多 AI 来审计前沿实验室",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-   "published_at": "2026-12-17T18:16:09.000Z",
-   "score": 5
+   "id": "214b3500faac88efaafbb75bd984dbcf1addac78",
+   "title": "Gemini for Home 现在会记住对话内容，别随便告诉它孩子周二独自在家",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/gemini-for-home-remembers-now/",
+   "published_at": "2026-12-24T20:00:10.000Z",
+   "score": 4
   },
   {
    "id": "dd87d41dc2fa5cdd05b94bdebfe0a08ff88e7a55",
@@ -7058,6 +7010,14 @@
    "source": "The Verge",
    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
    "published_at": "2026-12-24T18:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "67dd29a048ca8540ab98156874a7ab692e067ee4",
+   "title": "Gad Levanon：经济学家对 AI 与就业的判断来得太晚，现在仍在低估其影响",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
+   "published_at": "2026-12-24T17:30:00.000Z",
    "score": 4
   },
   {
@@ -11349,6 +11309,14 @@
    "score": 3
   },
   {
+   "id": "389b28a86421621adc07126e188723934127de1d",
+   "title": "Kintai 获 2.5 亿欧元融资，亚美尼亚的实体 AI 前景",
+   "source": "Tech.eu",
+   "source_url": "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/",
+   "published_at": "2026-12-23T14:49:05.000Z",
+   "score": 3
+  },
+  {
    "id": "21a56c4aa0620a954a8e362474c7410ac6b50c59",
    "title": "NVIDIA App 出现严重 BUG，截图导致 CPU 满负荷运行",
    "source": "cnBeta",
@@ -11437,6 +11405,14 @@
    "score": 3
   },
   {
+   "id": "4791e7511bb62d68379a0026568ba49eeb0fc105",
+   "title": "2026 年欧洲科技大事回顾：从 AI 智能体到 EU Inc，以及接下来的走向",
+   "source": "Tech.eu",
+   "source_url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/",
+   "published_at": "2026-12-23T12:11:28.000Z",
+   "score": 3
+  },
+  {
    "id": "544dbd742c349ed97bf81f8817d2c533a68c4fa4",
    "title": "没有人类参与",
    "source": "The Verge",
@@ -11450,6 +11426,14 @@
    "source": "Tom's Hardware",
    "source_url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
    "published_at": "2026-12-23T11:30:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "340c3a56d5fbbe955624efaa9e87b11fe5f78d2b",
+   "title": "从 AI 工厂到实用机器人，亚美尼亚在 Digitec 上押注下一步",
+   "source": "Tech.eu",
+   "source_url": "https://tech.eu/2026/12/23/from-ai-factories-to-working-robots-armenias-next-bet-takes-shape-at-digitec/",
+   "published_at": "2026-12-23T11:21:53.000Z",
    "score": 3
   },
   {
@@ -13693,30 +13677,6 @@
    "score": 3
   },
   {
-   "id": "1466a801955020a7e67326a69bacaadb000a1a4a",
-   "title": "Ollama v0.40.24",
-   "source": "Ollama",
-   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-   "published_at": "2026-12-17T20:00:19.000Z",
-   "score": 3
-  },
-  {
-   "id": "4dbfecb42e16004817aee74d3490e97697113b0b",
-   "title": "小型管道或成大生意，前提是 Autofac 能将其自动化",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "published_at": "2026-12-17T19:30:32.000Z",
-   "score": 3
-  },
-  {
-   "id": "d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
-   "title": "LG 宣布为 2027 款显示器推出“AI 助手”软件",
-   "source": "Ars Technica",
-   "source_url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "published_at": "2026-12-17T19:18:22.000Z",
-   "score": 3
-  },
-  {
    "id": "ba390a4dcd88f40a3022f1fee2151a8ac16d050d",
    "title": "男子为博流量用 AI 合成高架飙车 189km/h 视频被查",
    "source": "IT之家",
@@ -14074,6 +14034,14 @@
    "source": "heise",
    "source_url": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-23T08:00:00.000Z",
+   "score": 2
+  },
+  {
+   "id": "aba23e3a89949f97acb2e3b576b20866c91d5867",
+   "title": "AI 创业公司 Asage 首席执行官称“颠覆好莱坞是好事”",
+   "source": "Tech.eu",
+   "source_url": "https://tech.eu/2026/12/23/the-takedown-of-hollywood-is-a-good-thing-says-ceo-of-ai-startup-asage/",
+   "published_at": "2026-12-23T07:13:01.000Z",
    "score": 2
   },
   {
