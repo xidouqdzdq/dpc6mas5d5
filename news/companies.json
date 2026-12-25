@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:00:59.871Z",
+ "updated_at": "2026-12-25T22:00:54.345Z",
  "min_mentions": 3,
  "count": 67,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 317
+   "mentions_7d": 316
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 272
+   "mentions_7d": 273
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 121
+   "mentions_7d": 120
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 74
+   "mentions_7d": 73
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 45
+   "mentions_7d": 44
   },
   {
    "name": "Apple",
@@ -143,7 +143,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 19
+   "mentions_7d": 20
   },
   {
    "name": "Moonshot AI",
@@ -229,6 +229,20 @@
    "mentions_7d": 12
   },
   {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 11
+  },
+  {
    "name": "Goldman Sachs",
    "zh": "高盛",
    "aliases": [
@@ -254,20 +268,6 @@
    "cc": "US",
    "ticker": "INTC",
    "mentions_7d": 11
-  },
-  {
-   "name": "xAI",
-   "zh": "xAI",
-   "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
-   ],
-   "domain": "x.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 10
   },
   {
    "name": "AMD",
@@ -594,20 +594,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Micron",
-   "zh": "美光",
-   "aliases": [
-    "Micron",
-    "美光",
-    "美光科技",
-    "Micron Technology"
-   ],
-   "domain": "micron.com",
-   "cc": "US",
-   "ticker": "MU",
-   "mentions_7d": 3
-  },
-  {
    "name": "Rockstar Games",
    "zh": "Rockstar Games",
    "aliases": [
@@ -908,6 +894,20 @@
    "domain": "adobe.com",
    "cc": "US",
    "ticker": "ADBE",
+   "mentions_7d": 1
+  },
+  {
+   "name": "Micron",
+   "zh": "美光",
+   "aliases": [
+    "Micron",
+    "美光",
+    "美光科技",
+    "Micron Technology"
+   ],
+   "domain": "micron.com",
+   "cc": "US",
+   "ticker": "MU",
    "mentions_7d": 1
   },
   {

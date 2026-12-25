@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-25T20:00:59.871Z",
+ "updated_at": "2026-12-25T22:00:54.345Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1979,
+ "count": 1978,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1299,6 +1299,14 @@
    "source_url": "https://www.ithome.com/1/044/349.htm",
    "published_at": "2026-12-18T22:43:42.000Z",
    "score": 7
+  },
+  {
+   "id": "294289296a653a686cdf5c5f895ec10b8db32814",
+   "title": "SpaceX 大模型训练提速，马斯克称原本6个多月的任务现在约20天可完成",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
+   "published_at": "2026-12-25T21:20:00.000Z",
+   "score": 6
   },
   {
    "id": "d8f4c092b865193123f3233ff8f2e28ab06ff81b",
@@ -4061,12 +4069,36 @@
    "score": 6
   },
   {
-   "id": "d62a01499d2c9a79505d277c42f8a6e25afc52a3",
-   "title": "Anthropic 想放慢 AI 发展节奏，华尔街却押注加速",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "published_at": "2026-12-18T20:48:26.000Z",
-   "score": 6
+   "id": "809204507c2abb9b4d65e44fc85cf580b79f032d",
+   "title": "伊朗警告美国：若再遭袭击，将摧毁美国在中东的AI数据中心，军舰也是潜在目标",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788955",
+   "published_at": "2026-12-25T21:48:15.000Z",
+   "score": 5
+  },
+  {
+   "id": "50508679ecb982709589b77df18e2812a303e06e",
+   "title": "马斯克圣诞称期待“Grok训练出色”，称自研技术栈大幅缩短训练时间，并回应为何落后于 Anthropic",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788952",
+   "published_at": "2026-12-25T20:25:37.000Z",
+   "score": 5
+  },
+  {
+   "id": "a03610f627d4df351ed71a76695b777f717bbbe5",
+   "title": "开源 AI 支持者计划赴华盛顿游说，反对对模型进行身份核验",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
+   "published_at": "2026-12-25T20:19:36.000Z",
+   "score": 5
+  },
+  {
+   "id": "2f0ba30e2dcaf5d8e54374c1542aded05befbdc5",
+   "title": "中文播客主机 WavPub 以 11,857 次爬虫请求为由屏蔽 Claude",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
+   "published_at": "2026-12-25T20:03:11.000Z",
+   "score": 5
   },
   {
    "id": "210f2f0307d0f4d7120d0116f0755a358fb0f047",
@@ -7341,20 +7373,20 @@
    "score": 5
   },
   {
-   "id": "153fb1ae792cb662b3694a1150389747410395c2",
-   "title": "母亲起诉谷歌，称 Gemini 怂恿其未成年女儿离家出走",
-   "source": "Ars Technica",
-   "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-   "published_at": "2026-12-18T21:59:31.000Z",
-   "score": 5
+   "id": "56f9ba95c26f175858adf04d72d8e39d96d4a04e",
+   "title": "中星微技术科创板 IPO 获受理，拟募资38.5亿元投向分布式 AI、XPU 芯片架构等",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788951",
+   "published_at": "2026-12-25T20:08:42.000Z",
+   "score": 4
   },
   {
-   "id": "dbe8f0857d19f98d11e5ceddeeaf2a833970b49b",
-   "title": "微软 Copilot 付费席位增速降至历史最低",
-   "source": "PYMNTS",
-   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
-   "published_at": "2026-12-18T21:24:35.000Z",
-   "score": 5
+   "id": "1fa42809357f8fbceb8d12281fe2984f5708c9d5",
+   "title": "英国法官公开 AI 提示词，因聊天机器人撰写的诉求拖慢法庭审理",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge",
+   "published_at": "2026-12-25T20:08:37.000Z",
+   "score": 4
   },
   {
    "id": "3222eedde280cd8b086e3c614d1c83455ea02ff4",
@@ -11093,38 +11125,6 @@
    "score": 4
   },
   {
-   "id": "0351a447dec76855d8b9f8991c6c63845c131101",
-   "title": "美光为年末 AI 建设吃下定心丸，但质疑仍在",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "published_at": "2026-12-18T21:27:34.000Z",
-   "score": 4
-  },
-  {
-   "id": "078f06b20409312d8df0904157983913c23933c7",
-   "title": "Beeble 推出 AI 原生环境，更多 AI 智能体流水线出现",
-   "source": "No Film School",
-   "source_url": "https://nofilmschool.com/beeble-agent-introduced",
-   "published_at": "2026-12-18T20:45:02.000Z",
-   "score": 4
-  },
-  {
-   "id": "7c44fc1afde52b9049bdae75e6eb289813938c72",
-   "title": "任天堂专利披露用 AI 无损缩小游戏文件的技巧",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-   "published_at": "2026-12-18T20:30:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "e62ceb4dfc9ddfa90bb5b4e6de2a5c3308083954",
-   "title": "英伟达董事会告诉国会，黄仁勋辞职后一天曾与特朗普政府沟通",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-   "published_at": "2026-12-18T20:02:02.000Z",
-   "score": 4
-  },
-  {
    "id": "508170075a666659cb484d68eac87fc64c63d6ce",
    "title": "我从打字改为对 Claude 说话，再也回不去了",
    "source": "Android Police",
@@ -14597,20 +14597,20 @@
    "score": 3
   },
   {
-   "id": "c7662c6f74b8597949e838032a97fba54a327336",
-   "title": "巧克力、啤酒与汽车零部件曾支撑的铁锈带一隅，如今迎来美光千亿美元 AI 芯片押注",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "published_at": "2026-12-18T21:26:06.000Z",
-   "score": 3
+   "id": "4b510a6f71de3ac7e67bd50eaf868c91ab88fa1b",
+   "title": "英国国王圣诞致辞：AI 不应凌驾于人性之上",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
+   "published_at": "2026-12-25T20:31:21.000Z",
+   "score": 2
   },
   {
-   "id": "ffec7a2788e7d2c709e62699d6b40b68b520bd10",
-   "title": "OpenAI 称其研究人员常无法判断 AI 工具做了什么决定，包括关键选择",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
-   "published_at": "2026-12-18T21:13:38.000Z",
-   "score": 3
+   "id": "f55a00b6c71061805a3191b7d6f454255cf9a696",
+   "title": "教皇良十四世圣诞节发表讲话，就 AI 发出警示",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+   "published_at": "2026-12-25T19:39:03.000Z",
+   "score": 2
   },
   {
    "id": "255d8b6c8ee10d062d4ecbb908a3ad4bfe9d6075",
@@ -15626,14 +15626,6 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788443",
    "published_at": "2026-12-19T03:23:56.000Z",
-   "score": 2
-  },
-  {
-   "id": "047bfb07a53d18be3a8a18307467243453f79b17",
-   "title": "美联储威廉姆斯称 AI 投资推高通胀，仍需继续加息",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788473",
-   "published_at": "2026-12-18T20:50:17.000Z",
    "score": 2
   },
   {
