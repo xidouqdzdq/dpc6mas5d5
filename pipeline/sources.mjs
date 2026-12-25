@@ -153,16 +153,18 @@ const iso = (s, tz = 'Z') => {
 };
 
 // RSS <item> 和 Atom <entry> 都认；Atom 的链接在 <link href>
-export function parseFeed(xml, tz) {
+export function parseFeed(xml, tz, min) {
   return [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/gi)].map(([x]) => ({
     title: tag(x, 'title'),
     url: tag(x, 'link') || decode(/<link\b[^>]*\bhref=["']([^"']+)["']/i.exec(x)?.[1] || ''),
     time: iso(tag(x, 'pubDate') || tag(x, 'published') || tag(x, 'updated') || tag(x, 'dc:date'), tz),
-    ...feedText(tag(x, 'content:encoded'), tag(x, 'content'), tag(x, 'description')),
+    ...feedText([tag(x, 'content:encoded'), tag(x, 'content'), tag(x, 'description')], min),
   }));
 }
 // 订阅源自带长正文的留着：网页读不到正文时用它（写稿用完就丢，不写进 feed.json）
-const feedText = (...xs) => { const t = decode(xs.reduce((a, b) => (b.length > a.length ? b : a))).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); return t.length >= 600 ? { text: t.slice(0, 20000) } : {}; };
+// 一般的源不到 600 字多半是简介，不留；给的就是全文的源（WordPress 接口、36氪快讯）短到 80 字也留
+const FULL_MIN = 80, FULL_TEXT = new Set(['36kr']);
+const feedText = (xs, min = 600) => { const t = decode(xs.reduce((a, b) => (b.length > a.length ? b : a))).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); return t.length >= min ? { text: t.slice(0, 20000) } : {}; };
 
 const idOf = (url) => createHash('sha1').update(url).digest('hex');
 
@@ -210,9 +212,9 @@ export async function fetchSource([siteId, name, url, kind, tz], now = Date.now(
     }));
   } else if (kind === 'wp') {
     // WordPress 公开接口：标题、时间、正文都在里面
-    rows = JSON.parse(await get(url)).map((p) => ({ title: decode(p.title.rendered), url: p.link, time: iso(p.date_gmt), ...feedText(p.content.rendered) })).filter((r) => isAI(r.title));
+    rows = JSON.parse(await get(url)).map((p) => ({ title: decode(p.title.rendered), url: p.link, time: iso(p.date_gmt), ...feedText([p.content.rendered], FULL_MIN) })).filter((r) => isAI(r.title));
   } else {
-    rows = parseFeed(await get(url), tz);
+    rows = parseFeed(await get(url), tz, FULL_TEXT.has(siteId) ? FULL_MIN : undefined);
     if (kind === 'rss-ai') rows = rows.filter((r) => isAI(r.title));
     // Release 标题常是版本号，补上项目名
     if (kind === 'release') rows = rows.map((r) => ({ ...r, title: r.title.toLowerCase().includes(name.toLowerCase()) ? r.title : `${name} ${r.title}` }));

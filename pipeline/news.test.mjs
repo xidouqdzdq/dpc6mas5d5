@@ -112,4 +112,7 @@ test('订阅源自带的长正文留给写稿用，短简介不留', () => {
   const x = (d) => `<item><title>x</title><link>https://a.com/1</link><pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate><description>${d}</description></item>`;
   assert.equal(parseFeed(x('&lt;p&gt;' + '正文'.repeat(400) + '&lt;/p&gt;'))[0].text, '正文'.repeat(400));
   assert.equal('text' in parseFeed(x('一句话简介'))[0], false);
+  // 给的就是全文的源，短文也留
+  assert.equal(parseFeed(x('快讯'.repeat(60)), 'Z', 80)[0].text, '快讯'.repeat(60));
+  assert.equal('text' in parseFeed(x('快讯'.repeat(60)))[0], false);
 });

@@ -15,6 +15,7 @@ const MODEL = process.env.ANTHROPIC_MODEL || 'claude-opus-5-5';
 const WRITE_MODEL = process.env.WRITE_MODEL || 'claude-haiku-5-5';
 const DAILY_MAX = 400; // 每天最多写 400 篇，封顶模型费用（12-20 加国际媒体，150 → 250；12-24 再加 12 个源，→ 400）
 const RECENT_MS = 48 * 3600e3;
+export const TRIES = 3; // 抓不到原文或没写成的，每轮再试一次，最多 3 次（48 小时内）
 const CO_MIN = 3; // 7 天内被 3 条以上新闻提到的公司才建档，免得一次性提到的小公司刷进公司表 // 只处理 48 小时内的新闻，首次运行不回填整周
 
 // ---------- 上游数据不可信：url 会被抓取并输出到页面 ----------
@@ -231,12 +232,10 @@ async function ask(prompt, model = MODEL, max = 16000) {
 
 async function summarize(it, cache, feedText = '') {
   const page = await fetchText(it.url);
-  const text = page.length < 500 && feedText.length > page.length ? feedText : page;
-  // 抓不到正文的不写，记进 fail 不再重试
-  if (text.length < 200) {
-    cache.fail[it.id] = 1;
-    return;
-  }
+  const own = page.length < 500 && feedText.length > page.length, text = own ? feedText : page;
+  const failed = () => { cache.fail[it.id] = (cache.fail[it.id] || 0) + 1; };
+  // 抓不到正文的不写；没有正文的条目网站不显示，补写成功才上站。订阅源自带的短文是全文，不受 200 字限制
+  if (!own && text.length < 200) return failed();
   let r;
   for (let n = 0; n < 2; n++) {
     const out = await ask(summaryPrompt(it, text) + (n ? '\n\n上一次没有用中文写。这次 title、summary、body 必须全部是简体中文。' : ''), WRITE_MODEL);
@@ -244,10 +243,8 @@ async function summarize(it, cache, feedText = '') {
     r = parseJson(out);
     if (!r?.summary || zhArticle(r)) break;
   }
-  if (!r?.summary || !zhArticle(r)) {
-    cache.fail[it.id] = 1;
-    return;
-  }
+  if (!r?.summary || !zhArticle(r)) return failed();
+  delete cache.fail[it.id];
   cache.items[it.id] = { title: String(isZh(r.title) ? r.title : titleOf(it)), summary: String(r.summary), body: String(r.body || ''), source: it.site_name || it.source || '', url: it.url, time: it.published_at };
 }
 
@@ -302,7 +299,7 @@ async function main() {
   const perDay = {};
   for (const it of Object.values(cache.items)) perDay[day(it.time)] = (perDay[day(it.time)] || 0) + 1;
   const hot = recent
-    .filter((it) => !Object.hasOwn(cache.items, it.id) && !cache.fail[it.id])
+    .filter((it) => !Object.hasOwn(cache.items, it.id) && !(cache.fail[it.id] >= TRIES))
     .sort((a, b) => (cache.scores[b.id] ?? 0) - (cache.scores[a.id] ?? 0))
     .filter((it) => (perDay[day(it.published_at)] = (perDay[day(it.published_at)] || 0) + 1) <= DAILY_MAX);
   for (let i = 0; i < hot.length && !llmDown; i += 10) await Promise.all(hot.slice(i, i + 10).map((it) => summarize(it, cache, texts.get(it.id))));
