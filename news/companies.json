@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T00:00:38.896Z",
+ "updated_at": "2026-12-25T04:00:37.558Z",
  "min_mentions": 3,
- "count": 61,
+ "count": 64,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 309
+   "mentions_7d": 317
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 257
+   "mentions_7d": 262
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 124
+   "mentions_7d": 121
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 88
+   "mentions_7d": 87
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 50
+   "mentions_7d": 49
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 43
+   "mentions_7d": 45
   },
   {
    "name": "Apple",
@@ -90,7 +90,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 23
+   "mentions_7d": 22
   },
   {
    "name": "DeepSeek",
@@ -102,7 +102,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 22
+   "mentions_7d": 21
   },
   {
    "name": "Amazon",
@@ -144,6 +144,20 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
+   "mentions_7d": 15
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 14
   },
   {
@@ -160,15 +174,14 @@
    "mentions_7d": 13
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
+   "name": "SpaceX",
+   "zh": "SpaceX",
    "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
+    "SpaceX",
+    "太空探索技术公司",
+    "太空探索"
    ],
-   "domain": "huggingface.co",
+   "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 13
@@ -201,19 +214,6 @@
    "mentions_7d": 12
   },
   {
-   "name": "SpaceX",
-   "zh": "SpaceX",
-   "aliases": [
-    "SpaceX",
-    "太空探索技术公司",
-    "太空探索"
-   ],
-   "domain": "spacex.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 12
-  },
-  {
    "name": "xAI",
    "zh": "xAI",
    "aliases": [
@@ -225,6 +225,19 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 11
+  },
+  {
+   "name": "Intel",
+   "zh": "英特尔",
+   "aliases": [
+    "英特尔",
+    "Intel",
+    "Intel Corporation"
+   ],
+   "domain": "intel.com",
+   "cc": "US",
+   "ticker": "INTC",
    "mentions_7d": 11
   },
   {
@@ -241,20 +254,6 @@
    "mentions_7d": 10
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
-   "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
-   ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
-   "mentions_7d": 10
-  },
-  {
    "name": "AMD",
    "zh": "AMD",
    "aliases": [
@@ -266,19 +265,34 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
+   "mentions_7d": 10
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 9
   },
   {
-   "name": "Intel",
-   "zh": "英特尔",
+   "name": "Goldman Sachs",
+   "zh": "高盛",
    "aliases": [
-    "英特尔",
-    "Intel",
-    "Intel Corporation"
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
    ],
-   "domain": "intel.com",
+   "domain": "goldmansachs.com",
    "cc": "US",
-   "ticker": "INTC",
+   "ticker": "GS",
    "mentions_7d": 9
   },
   {
@@ -297,14 +311,17 @@
    "mentions_7d": 9
   },
   {
-   "name": "Ollama",
-   "zh": "Ollama",
+   "name": "Horizon Robotics",
+   "zh": "地平线",
    "aliases": [
-    "Ollama"
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
    ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
    "mentions_7d": 8
   },
   {
@@ -318,35 +335,7 @@
    "domain": "mistral.ai",
    "cc": "FR",
    "ticker": null,
-   "mentions_7d": 8
-  },
-  {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 8
-  },
-  {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 8
+   "mentions_7d": 7
   },
   {
    "name": "Google DeepMind",
@@ -388,6 +377,17 @@
    "cc": "US",
    "ticker": "NET",
    "mentions_7d": 7
+  },
+  {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
   },
   {
    "name": "S&P Global",
@@ -461,21 +461,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
-   "mentions_7d": 4
-  },
-  {
    "name": "Friend",
    "zh": "Friend",
    "aliases": [
@@ -545,22 +530,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "LG",
-   "zh": "乐金",
-   "aliases": [
-    "LG",
-    "LG集团",
-    "乐金",
-    "LG Group",
-    "LG Corp",
-    "LG AI Research"
-   ],
-   "domain": "lg.com",
-   "cc": "KR",
-   "ticker": "003550.KS",
-   "mentions_7d": 3
-  },
-  {
    "name": "Rockstar Games",
    "zh": "Rockstar Games",
    "aliases": [
@@ -598,6 +567,21 @@
    "domain": "hcltech.com",
    "cc": "IN",
    "ticker": "HCLTECH.NS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Oracle",
+   "zh": "甲骨文",
+   "aliases": [
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
+   ],
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
    "mentions_7d": 3
   },
   {
@@ -722,6 +706,49 @@
    "mentions_7d": 3
   },
   {
+   "name": "XPeng",
+   "zh": "小鹏",
+   "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
+   ],
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
+   "mentions_7d": 3
+  },
+  {
+   "name": "MiniMax",
+   "zh": "MiniMax",
+   "aliases": [
+    "MiniMax",
+    "稀宇科技",
+    "上海稀宇科技",
+    "Minimax"
+   ],
+   "domain": "minimax.io",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Dreame",
+   "zh": "追觅",
+   "aliases": [
+    "追觅",
+    "追觅科技",
+    "Dreame",
+    "Dreame Technology"
+   ],
+   "domain": "dreame.tech",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
    "name": "NVIDIA",
    "zh": "英伟达",
    "aliases": [
@@ -736,18 +763,19 @@
    "mentions_7d": 2
   },
   {
-   "name": "Seres",
-   "zh": "赛力斯",
+   "name": "LG",
+   "zh": "乐金",
    "aliases": [
-    "赛力斯",
-    "Seres",
-    "Seres Group",
-    "赛力斯集团",
-    "SERES"
+    "LG",
+    "LG集团",
+    "乐金",
+    "LG Group",
+    "LG Corp",
+    "LG AI Research"
    ],
-   "domain": "seres.cn",
-   "cc": "CN",
-   "ticker": "601127.SS",
+   "domain": "lg.com",
+   "cc": "KR",
+   "ticker": "003550.KS",
    "mentions_7d": 2
   },
   {
@@ -760,6 +788,20 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Unitree",
+   "zh": "宇树科技",
+   "aliases": [
+    "Unitree",
+    "Unitree Robotics",
+    "宇树科技",
+    "宇树"
+   ],
+   "domain": "unitree.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 2
   },
   {
@@ -821,17 +863,18 @@
    "mentions_7d": 1
   },
   {
-   "name": "Unitree",
-   "zh": "宇树科技",
+   "name": "Seres",
+   "zh": "赛力斯",
    "aliases": [
-    "Unitree",
-    "Unitree Robotics",
-    "宇树科技",
-    "宇树"
+    "赛力斯",
+    "Seres",
+    "Seres Group",
+    "赛力斯集团",
+    "SERES"
    ],
-   "domain": "unitree.com",
+   "domain": "seres.cn",
    "cc": "CN",
-   "ticker": null,
+   "ticker": "601127.SS",
    "mentions_7d": 1
   }
  ]
