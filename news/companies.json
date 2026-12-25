@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:00:43.712Z",
+ "updated_at": "2026-12-25T12:00:36.524Z",
  "min_mentions": 3,
  "count": 65,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 317
+   "mentions_7d": 316
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 127
+   "mentions_7d": 124
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 83
+   "mentions_7d": 82
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 50
+   "mentions_7d": 51
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 47
+   "mentions_7d": 48
   },
   {
    "name": "Apple",
@@ -93,18 +93,6 @@
    "mentions_7d": 24
   },
   {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 21
-  },
-  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -117,7 +105,19 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 20
+   "mentions_7d": 22
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 21
   },
   {
    "name": "Tencent",
@@ -311,20 +311,6 @@
    "mentions_7d": 9
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
-   "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
-   ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
-   "mentions_7d": 8
-  },
-  {
    "name": "Google DeepMind",
    "zh": "谷歌DeepMind",
    "aliases": [
@@ -338,6 +324,20 @@
    "cc": "GB",
    "ticker": null,
    "mentions_7d": 8
+  },
+  {
+   "name": "Horizon Robotics",
+   "zh": "地平线",
+   "aliases": [
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
+   ],
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
+   "mentions_7d": 7
   },
   {
    "name": "Cloudflare",
@@ -365,19 +365,6 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 7
-  },
-  {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 6
   },
   {
    "name": "Morgan Stanley",
@@ -444,6 +431,19 @@
    ],
    "domain": "ollama.com",
    "cc": "US",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
    "ticker": null,
    "mentions_7d": 5
   },
@@ -562,19 +562,6 @@
    "cc": "JP",
    "ticker": "9984.T",
    "mentions_7d": 4
-  },
-  {
-   "name": "Perplexity",
-   "zh": "Perplexity",
-   "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
-   ],
-   "domain": "perplexity.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
   },
   {
    "name": "Micron",
@@ -777,6 +764,19 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 3
+  },
+  {
+   "name": "Perplexity",
+   "zh": "Perplexity",
+   "aliases": [
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
+   ],
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 2
   },
   {
    "name": "LG",
