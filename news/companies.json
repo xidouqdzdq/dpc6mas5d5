@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:00:35.176Z",
+ "updated_at": "2026-12-25T08:00:33.217Z",
  "min_mentions": 3,
  "count": 64,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 315
+   "mentions_7d": 317
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 262
+   "mentions_7d": 265
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 121
+   "mentions_7d": 126
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 87
+   "mentions_7d": 86
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 49
+   "mentions_7d": 51
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 45
+   "mentions_7d": 46
   },
   {
    "name": "Apple",
@@ -90,7 +90,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 22
+   "mentions_7d": 24
   },
   {
    "name": "DeepSeek",
@@ -117,7 +117,20 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 19
+   "mentions_7d": 20
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 16
   },
   {
    "name": "Moonshot AI",
@@ -147,19 +160,6 @@
    "mentions_7d": 15
   },
   {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
-   "mentions_7d": 15
-  },
-  {
    "name": "Hugging Face",
    "zh": "抱抱脸",
    "aliases": [
@@ -184,7 +184,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 13
+   "mentions_7d": 14
   },
   {
    "name": "Alibaba",
@@ -282,20 +282,6 @@
    "mentions_7d": 10
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
    "name": "Ant Group",
    "zh": "蚂蚁集团",
    "aliases": [
@@ -307,6 +293,20 @@
    ],
    "domain": "antgroup.com",
    "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 10
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 9
   },
@@ -353,19 +353,6 @@
    "mentions_7d": 7
   },
   {
-   "name": "Morgan Stanley",
-   "zh": "摩根士丹利",
-   "aliases": [
-    "摩根士丹利",
-    "Morgan Stanley",
-    "MS"
-   ],
-   "domain": "morganstanley.com",
-   "cc": "US",
-   "ticker": "MS",
-   "mentions_7d": 7
-  },
-  {
    "name": "Cloudflare",
    "zh": "Cloudflare",
    "aliases": [
@@ -379,14 +366,16 @@
    "mentions_7d": 7
   },
   {
-   "name": "Ollama",
-   "zh": "Ollama",
+   "name": "Morgan Stanley",
+   "zh": "摩根士丹利",
    "aliases": [
-    "Ollama"
+    "摩根士丹利",
+    "Morgan Stanley",
+    "MS"
    ],
-   "domain": "ollama.com",
+   "domain": "morganstanley.com",
    "cc": "US",
-   "ticker": null,
+   "ticker": "MS",
    "mentions_7d": 6
   },
   {
@@ -434,6 +423,17 @@
    "mentions_7d": 6
   },
   {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
    "name": "BYD",
    "zh": "比亚迪",
    "aliases": [
@@ -444,6 +444,20 @@
    "domain": "byd.com",
    "cc": "CN",
    "ticker": "002594.SZ",
+   "mentions_7d": 5
+  },
+  {
+   "name": "MiniMax",
+   "zh": "MiniMax",
+   "aliases": [
+    "MiniMax",
+    "稀宇科技",
+    "上海稀宇科技",
+    "Minimax"
+   ],
+   "domain": "minimax.io",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 5
   },
   {
@@ -489,6 +503,22 @@
    "mentions_7d": 4
   },
   {
+   "name": "Zhipu AI",
+   "zh": "智谱",
+   "aliases": [
+    "Zhipu AI",
+    "Zhipu",
+    "智谱",
+    "智谱AI",
+    "智谱华章",
+    "Z.ai"
+   ],
+   "domain": "zhipuai.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
    "name": "JD.com",
    "zh": "京东",
    "aliases": [
@@ -500,6 +530,37 @@
    "domain": "jd.com",
    "cc": "CN",
    "ticker": "JD",
+   "mentions_7d": 4
+  },
+  {
+   "name": "XPeng",
+   "zh": "小鹏",
+   "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
+   ],
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
+   "mentions_7d": 4
+  },
+  {
+   "name": "SoftBank",
+   "zh": "软银",
+   "aliases": [
+    "软银",
+    "SoftBank",
+    "SoftBank Group",
+    "软银集团",
+    "SBG",
+    "Softbank Corp"
+   ],
+   "domain": "softbank.jp",
+   "cc": "JP",
+   "ticker": "9984.T",
    "mentions_7d": 4
   },
   {
@@ -625,22 +686,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Zhipu AI",
-   "zh": "智谱",
-   "aliases": [
-    "Zhipu AI",
-    "Zhipu",
-    "智谱",
-    "智谱AI",
-    "智谱华章",
-    "Z.ai"
-   ],
-   "domain": "zhipuai.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "Coforge",
    "zh": "Coforge",
    "aliases": [
@@ -703,35 +748,6 @@
    "domain": "lenovo.com",
    "cc": "CN",
    "ticker": "0992.HK",
-   "mentions_7d": 3
-  },
-  {
-   "name": "XPeng",
-   "zh": "小鹏",
-   "aliases": [
-    "小鹏",
-    "小鹏汽车",
-    "XPeng",
-    "XPeng Motors",
-    "XPeng Inc."
-   ],
-   "domain": "xiaopeng.com",
-   "cc": "CN",
-   "ticker": "XPEV",
-   "mentions_7d": 3
-  },
-  {
-   "name": "MiniMax",
-   "zh": "MiniMax",
-   "aliases": [
-    "MiniMax",
-    "稀宇科技",
-    "上海稀宇科技",
-    "Minimax"
-   ],
-   "domain": "minimax.io",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 3
   },
   {
@@ -846,20 +862,6 @@
    "domain": "adobe.com",
    "cc": "US",
    "ticker": "ADBE",
-   "mentions_7d": 1
-  },
-  {
-   "name": "Character.AI",
-   "zh": "Character.AI",
-   "aliases": [
-    "Character.AI",
-    "Character AI",
-    "Character.ai",
-    "character.ai"
-   ],
-   "domain": "character.ai",
-   "cc": "US",
-   "ticker": null,
    "mentions_7d": 1
   },
   {
