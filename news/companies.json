@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T04:00:37.558Z",
+ "updated_at": "2026-12-25T06:00:35.176Z",
  "min_mentions": 3,
  "count": 64,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 317
+   "mentions_7d": 315
   },
   {
    "name": "Anthropic",
@@ -134,6 +134,19 @@
    "mentions_7d": 16
   },
   {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 15
+  },
+  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -159,19 +172,6 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 14
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 13
   },
   {
    "name": "SpaceX",
@@ -214,20 +214,6 @@
    "mentions_7d": 12
   },
   {
-   "name": "xAI",
-   "zh": "xAI",
-   "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
-   ],
-   "domain": "x.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 11
-  },
-  {
    "name": "Intel",
    "zh": "英特尔",
    "aliases": [
@@ -254,6 +240,20 @@
    "mentions_7d": 10
   },
   {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 10
+  },
+  {
    "name": "AMD",
    "zh": "AMD",
    "aliases": [
@@ -268,20 +268,6 @@
    "mentions_7d": 10
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
    "name": "Goldman Sachs",
    "zh": "高盛",
    "aliases": [
@@ -293,6 +279,20 @@
    "domain": "goldmansachs.com",
    "cc": "US",
    "ticker": "GS",
+   "mentions_7d": 10
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 9
   },
   {
@@ -749,20 +749,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 2
-  },
-  {
    "name": "LG",
    "zh": "乐金",
    "aliases": [
@@ -819,6 +805,20 @@
    "cc": "TW",
    "ticker": "2317.TW",
    "mentions_7d": 2
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 1
   },
   {
    "name": "Arm",

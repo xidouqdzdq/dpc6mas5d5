@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-25T04:00:37.558Z",
+ "updated_at": "2026-12-25T06:00:35.176Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1919,
+ "count": 1928,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1357,6 +1357,14 @@
    "score": 7
   },
   {
+   "id": "6a4c5cf23c8f943b9ee47d1faeaf41f2021ea4ca",
+   "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T05:00:00.000Z",
+   "score": 6
+  },
+  {
    "id": "d24b07849f5ee9121b65e0e6a21e36d0ef198be1",
    "title": "AI 函数优化实战：提升输出质量，推理成本降低 89%",
    "source": "InfoQ",
@@ -1370,6 +1378,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/376.htm",
    "published_at": "2026-12-25T03:40:04.000Z",
+   "score": 6
+  },
+  {
+   "id": "6fee8c638f15887a55ace9a215d31650ec568cf2",
+   "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/335.htm",
+   "published_at": "2026-12-25T03:13:01.000Z",
    "score": 6
   },
   {
@@ -4053,12 +4069,44 @@
    "score": 6
   },
   {
-   "id": "184ac7c0fb3591d23edb43ea11b60baa69a50077",
-   "title": "开源 AI 编程工具 OpenCode 桌面版告别 Electron，转投 Rust 技术栈，性能最高提升 100 倍",
+   "id": "531ab31d6128eb61d3dba5c74f7655ce8a75b53e",
+   "title": "高盛：AI 通胀影响或明年见顶，存储价格 2028 年明显回落",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4127220394957569?f=rss",
+   "published_at": "2026-12-25T05:45:41.000Z",
+   "score": 5
+  },
+  {
+   "id": "7f9a880189bcf0ecf405a6efdc5a3e18e15146f4",
+   "title": "豆包手机这场压力测试，字节很难独享答案",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916905.html?f=rss",
+   "published_at": "2026-12-25T05:37:04.000Z",
+   "score": 5
+  },
+  {
+   "id": "e97ffb5d303724b77b67337dee4a85aaa9093086",
+   "title": "Counterpoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍是生态铺开的主要障碍",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/988.htm",
-   "published_at": "2026-12-18T05:38:23.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/047/416.htm",
+   "published_at": "2026-12-25T05:26:26.000Z",
+   "score": 5
+  },
+  {
+   "id": "bfaedd07602fdb96c10e9ce47ea3cc14fa24a3f2",
+   "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T04:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "152991c09f64aa580050fc57b8e97b1a7f661147",
+   "title": "范式智能 PhanthyMotus 接入 4B 端侧规划模型 Phai-E1，官方称无网环境下机器人规划可逼近 GPT-6.3 Astra 水平",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519396.html",
+   "published_at": "2026-12-25T03:44:33.000Z",
+   "score": 5
   },
   {
    "id": "80c62b9d0b5ddb6f83846d928abc0e0e7770d953",
@@ -7229,28 +7277,52 @@
    "score": 5
   },
   {
-   "id": "562fba82b36da93a54d4b04bda71b8607f3ec5ca",
-   "title": "“软件工程师”要成历史？微软 Copilot AI 负责人称内部正酝酿新职称",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/990.htm",
-   "published_at": "2026-12-18T05:50:30.000Z",
-   "score": 5
+   "id": "d7320ea15ab7717301b9cf73da8ae02da10b3a07",
+   "title": "贝恩资本旗下 EQT 支持的 AI 服务公司 Straive 在印度提交 IPO 申请",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
+   "published_at": "2026-12-25T05:43:18.000Z",
+   "score": 4
   },
   {
-   "id": "d52c087af3e68bec45b3f23314071c7e9c7563cd",
-   "title": "Grok 将迎来密集更新：马斯克预告三项新功能，4.8 版本下周登场",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/981.htm",
-   "published_at": "2026-12-18T05:10:06.000Z",
-   "score": 5
+   "id": "7731e1de14427a245f1fcbf5744a71ff6773815c",
+   "title": "退出、回归、离场：2026 年的 AI 领导层震荡",
+   "source": "Analytics India Magazine",
+   "source_url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+   "published_at": "2026-12-25T05:30:00.000Z",
+   "score": 4
   },
   {
-   "id": "e86c773126ef292af9428f79143c171dee444f14",
-   "title": "使用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音识别：提示语言为何重要",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "published_at": "2026-12-18T05:00:13.000Z",
-   "score": 5
+   "id": "f59288db6d42ee56dc62ac72bbc0f00b4244b896",
+   "title": "学 AI 的和干业务的各忙各的，先用四步找出真场景：从业务想法到跑通工作台",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T05:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "24a5961239c85f65870bb253d648fce4786f3855",
+   "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/403.htm",
+   "published_at": "2026-12-25T04:43:52.000Z",
+   "score": 4
+  },
+  {
+   "id": "2376d0c84711d0aacdb266c7964abb662aefd148",
+   "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T04:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "d0141b3d37f72272699daccc7b398ccc6d45b67f",
+   "title": "豆包输入法升级：语音 Coding 免跳转，支持中英混打，低声“气声”也能识别",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519374.html",
+   "published_at": "2026-12-25T03:37:53.000Z",
+   "score": 4
   },
   {
    "id": "df4783b26e9e86d5c5d117683a84f34d83a8d7da",
@@ -10789,20 +10861,12 @@
    "score": 4
   },
   {
-   "id": "75dcf071e3ca634a59c0a37da7114f5a0f197f97",
-   "title": "开源约 30 MB 的 Go 语言 OpenAI Skydive 替代品",
-   "source": "Hacker News",
-   "source_url": "https://github.com/web-casa/divemakeup",
-   "published_at": "2026-12-18T05:30:04.000Z",
-   "score": 4
-  },
-  {
-   "id": "d80876c358c2dac93b7ec24da44e7cff935efd20",
-   "title": "ChatGPT 智能体 Dots 登陆 Apple Watch",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/043/973.htm",
-   "published_at": "2026-12-18T04:11:31.000Z",
-   "score": 4
+   "id": "649368921ccf3d62dae82242fc5e8113a23c4fae",
+   "title": "AI 火热，旅游创投融资为何越来越冷？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4916902.html?f=rss",
+   "published_at": "2026-12-25T05:14:32.000Z",
+   "score": 3
   },
   {
    "id": "37b38b958023084297f6ee84c37820a124b91916",
@@ -12285,14 +12349,6 @@
    "score": 3
   },
   {
-   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
-   "title": "为什么融入AI的课程对大多数学生没有帮助",
-   "source": "EdSurge",
-   "source_url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-   "published_at": "2026-12-23T00:00:00.000Z",
-   "score": 3
-  },
-  {
    "id": "f57f31f9fe20284cac8326096c9ad1c6f5f5bb8f",
    "title": "迷失在机器中：AI 仍无法翻译的内容",
    "source": "Nature",
@@ -12305,6 +12361,14 @@
    "title": "听觉记忆背后的神经时钟",
    "source": "Nature",
    "source_url": "https://www.nature.com/articles/s41586-026-11469-5",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
+   "title": "为什么融入AI的课程对大多数学生没有帮助",
+   "source": "EdSurge",
+   "source_url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
    "published_at": "2026-12-23T00:00:00.000Z",
    "score": 3
   },
@@ -14125,12 +14189,12 @@
    "score": 3
   },
   {
-   "id": "35be955f73aba865b531168f56093ca734438b4b",
-   "title": "Omnicom Media 与 Credera 研究消费者转变及营销人对智能体的反应",
-   "source": "Digiday",
-   "source_url": "https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "published_at": "2026-12-18T05:01:00.000Z",
-   "score": 3
+   "id": "142d994aa6070600252a7c35e7df9f53c4a4a132",
+   "title": "我在癌症康复后退出 AI 博士学业，搬到台湾学中文",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/cambridge-doctorate-quit-after-cancer-relocated-taiwan-learn-mandarin-2026-12",
+   "published_at": "2026-12-25T05:00:02.000Z",
+   "score": 2
   },
   {
    "id": "1b776be35b2b5f6841645c1246a76f2528cf5929",
@@ -15179,6 +15243,14 @@
    "source_url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-18T10:03:05.000Z",
    "score": 2
+  },
+  {
+   "id": "dd6ceb82c7e88813b7641438260c4be728b5a643",
+   "title": "AI 重构增长，老板请回答！20 余位重磅嘉宾给出答案｜2027 节点增长大会",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8249428.html",
+   "published_at": "2026-12-25T04:12:15.000Z",
+   "score": 1
   },
   {
    "id": "7df7851e452fb685b2e08e159c7bd33843b4ed7c",

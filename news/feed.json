@@ -1,13 +1,142 @@
 {
- "generated_at": "2026-12-25T04:00:37.558Z",
+ "generated_at": "2026-12-25T06:00:35.176Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
   "Tech.eu：HTTP 403",
-  "Nature：HTTP 503",
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "531ab31d6128eb61d3dba5c74f7655ce8a75b53e",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
+   "url": "https://36kr.com/newsflashes/4127220394957569?f=rss",
+   "published_at": "2026-12-25T05:45:41.000Z",
+   "title_zh": "高盛：AI 通胀影响或明年见顶，存储价格 2028 年明显回落"
+  },
+  {
+   "id": "d7320ea15ab7717301b9cf73da8ae02da10b3a07",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "EQT-backed AI services firm Straive files for IPO in India",
+   "url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
+   "published_at": "2026-12-25T05:43:18.000Z",
+   "title_zh": "贝恩资本旗下 EQT 支持的 AI 服务公司 Straive 在印度提交 IPO 申请"
+  },
+  {
+   "id": "7f9a880189bcf0ecf405a6efdc5a3e18e15146f4",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "豆包手机这场压力测试，字节很难独享答案",
+   "url": "https://www.huxiu.com/article/4916905.html?f=rss",
+   "published_at": "2026-12-25T05:37:04.000Z",
+   "title_zh": "豆包手机这场压力测试，字节很难独享答案"
+  },
+  {
+   "id": "7731e1de14427a245f1fcbf5744a71ff6773815c",
+   "site_id": "aim",
+   "site_name": "Analytics India Magazine",
+   "source": "Analytics India Magazine",
+   "title": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+   "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+   "published_at": "2026-12-25T05:30:00.000Z",
+   "title_zh": "退出、回归、离场：2026 年的 AI 领导层震荡"
+  },
+  {
+   "id": "e97ffb5d303724b77b67337dee4a85aaa9093086",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
+   "url": "https://www.ithome.com/1/047/416.htm",
+   "published_at": "2026-12-25T05:26:26.000Z",
+   "title_zh": "Counterpoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍是生态铺开的主要障碍"
+  },
+  {
+   "id": "649368921ccf3d62dae82242fc5e8113a23c4fae",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI火热，旅游创投融资为何越来越冷？",
+   "url": "https://www.huxiu.com/article/4916902.html?f=rss",
+   "published_at": "2026-12-25T05:14:32.000Z",
+   "title_zh": "AI 火热，旅游创投融资为何越来越冷？"
+  },
+  {
+   "id": "142d994aa6070600252a7c35e7df9f53c4a4a132",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "I quit my AI Ph.D. after recovering from cancer and moved to Taiwan to learn Mandarin",
+   "url": "https://www.businessinsider.com/cambridge-doctorate-quit-after-cancer-relocated-taiwan-learn-mandarin-2026-12",
+   "published_at": "2026-12-25T05:00:02.000Z",
+   "title_zh": "我在癌症康复后退出 AI 博士学业，搬到台湾学中文"
+  },
+  {
+   "id": "6a4c5cf23c8f943b9ee47d1faeaf41f2021ea4ca",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+   "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T05:00:00.000Z",
+   "title_zh": "使用 Maestro 和 MCP 构建移动测试自动化框架"
+  },
+  {
+   "id": "f59288db6d42ee56dc62ac72bbc0f00b4244b896",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+   "url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T05:00:00.000Z",
+   "title_zh": "学 AI 的和干业务的各忙各的，先用四步找出真场景：从业务想法到跑通工作台"
+  },
+  {
+   "id": "24a5961239c85f65870bb253d648fce4786f3855",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
+   "url": "https://www.ithome.com/1/047/403.htm",
+   "published_at": "2026-12-25T04:43:52.000Z",
+   "title_zh": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”"
+  },
+  {
+   "id": "dd6ceb82c7e88813b7641438260c4be728b5a643",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
+   "url": "https://www.tmtpost.com/8249428.html",
+   "published_at": "2026-12-25T04:12:15.000Z",
+   "title_zh": "AI 重构增长，老板请回答！20 余位重磅嘉宾给出答案｜2027 节点增长大会"
+  },
+  {
+   "id": "2376d0c84711d0aacdb266c7964abb662aefd148",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+   "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T04:00:00.000Z",
+   "title_zh": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到"
+  },
+  {
+   "id": "bfaedd07602fdb96c10e9ce47ea3cc14fa24a3f2",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+   "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-25T04:00:00.000Z",
+   "title_zh": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人"
+  },
   {
    "id": "d24b07849f5ee9121b65e0e6a21e36d0ef198be1",
    "site_id": "infoq-cn",
@@ -19,6 +148,16 @@
    "title_zh": "AI 函数优化实战：提升输出质量，推理成本降低 89%"
   },
   {
+   "id": "152991c09f64aa580050fc57b8e97b1a7f661147",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+   "url": "https://www.qbitai.com/2026/12/519396.html",
+   "published_at": "2026-12-25T03:44:33.000Z",
+   "title_zh": "范式智能 PhanthyMotus 接入 4B 端侧规划模型 Phai-E1，官方称无网环境下机器人规划可逼近 GPT-6.3 Astra 水平"
+  },
+  {
    "id": "86bebf1722b6ca42032a62809cc1e00126573e22",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -27,6 +166,16 @@
    "url": "https://www.ithome.com/1/047/376.htm",
    "published_at": "2026-12-25T03:40:04.000Z",
    "title_zh": "曝多名员工私下承认 Meta 的 AI 训练方式会损害内容提供方利益"
+  },
+  {
+   "id": "d0141b3d37f72272699daccc7b398ccc6d45b67f",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+   "url": "https://www.qbitai.com/2026/12/519374.html",
+   "published_at": "2026-12-25T03:37:53.000Z",
+   "title_zh": "豆包输入法升级：语音 Coding 免跳转，支持中英混打，低声“气声”也能识别"
   },
   {
    "id": "df4783b26e9e86d5c5d117683a84f34d83a8d7da",
@@ -77,6 +226,16 @@
    "url": "https://www.huxiu.com/article/4916864.html?f=rss",
    "published_at": "2026-12-25T03:13:06.000Z",
    "title_zh": "网络安全就是 AI 的下一个算力"
+  },
+  {
+   "id": "6fee8c638f15887a55ace9a215d31650ec568cf2",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+   "url": "https://www.ithome.com/1/047/335.htm",
+   "published_at": "2026-12-25T03:13:01.000Z",
+   "title_zh": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%"
   },
   {
    "id": "29eac715855b2a8a345fcfaf219ee26d389cfce4",
@@ -7819,16 +7978,6 @@
    "title_zh": "OpenAI：A Sonnet for Another Machine"
   },
   {
-   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
-   "site_id": "edsurge",
-   "site_name": "EdSurge",
-   "source": "EdSurge",
-   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-   "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-   "published_at": "2026-12-23T00:00:00.000Z",
-   "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
-  },
-  {
    "id": "10168f7d707eceae72d3d03e03d6a9dfac93d65f",
    "site_id": "nature",
    "site_name": "Nature",
@@ -7877,6 +8026,16 @@
    "url": "https://www.nature.com/articles/s41586-026-11469-5",
    "published_at": "2026-12-23T00:00:00.000Z",
    "title_zh": "听觉记忆背后的神经时钟"
+  },
+  {
+   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
+   "site_id": "edsurge",
+   "site_name": "EdSurge",
+   "source": "EdSurge",
+   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
+   "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
   },
   {
    "id": "02498d014bf2d3c1fb0d0aaa12cac7a8f0539fe4",
@@ -19676,121 +19835,6 @@
    "url": "https://www.ithome.com/1/043/998.htm",
    "published_at": "2026-12-18T06:22:39.000Z",
    "title_zh": "《科学》2026 十大突破：AI 变革数学居首，中国两项成果入选"
-  },
-  {
-   "id": "0d250e9ce7235c8bee8a8b1be30a978157876d07",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
-   "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-18T06:00:00.000Z"
-  },
-  {
-   "id": "60f9d80fd51132f81b19f9e3a8451b10f9799379",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
-   "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
-   "published_at": "2026-12-18T05:51:05.000Z"
-  },
-  {
-   "id": "562fba82b36da93a54d4b04bda71b8607f3ec5ca",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "“软件工程师”要成历史了？微软 Copilot AI 负责人称内部正酝酿新职称",
-   "url": "https://www.ithome.com/1/043/990.htm",
-   "published_at": "2026-12-18T05:50:30.000Z",
-   "title_zh": "“软件工程师”要成历史？微软 Copilot AI 负责人称内部正酝酿新职称"
-  },
-  {
-   "id": "184ac7c0fb3591d23edb43ea11b60baa69a50077",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍",
-   "url": "https://www.ithome.com/1/043/988.htm",
-   "published_at": "2026-12-18T05:38:23.000Z",
-   "title_zh": "开源 AI 编程工具 OpenCode 桌面版告别 Electron，转投 Rust 技术栈，性能最高提升 100 倍"
-  },
-  {
-   "id": "c56bb36d380245bd036fa29d852903d5179eba56",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi",
-   "url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi",
-   "published_at": "2026-12-18T05:30:11.000Z"
-  },
-  {
-   "id": "75dcf071e3ca634a59c0a37da7114f5a0f197f97",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-   "url": "https://github.com/web-casa/divemakeup",
-   "published_at": "2026-12-18T05:30:04.000Z",
-   "title_zh": "开源约 30 MB 的 Go 语言 OpenAI Skydive 替代品"
-  },
-  {
-   "id": "4ab9ad12a5f0ac5857f67d068ec3f680374ebec0",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
-   "published_at": "2026-12-18T05:12:54.000Z"
-  },
-  {
-   "id": "d52c087af3e68bec45b3f23314071c7e9c7563cd",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
-   "url": "https://www.ithome.com/1/043/981.htm",
-   "published_at": "2026-12-18T05:10:06.000Z",
-   "title_zh": "Grok 将迎来密集更新：马斯克预告三项新功能，4.8 版本下周登场"
-  },
-  {
-   "id": "35be955f73aba865b531168f56093ca734438b4b",
-   "site_id": "digiday",
-   "site_name": "Digiday",
-   "source": "Digiday",
-   "title": "Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents",
-   "url": "https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "published_at": "2026-12-18T05:01:00.000Z",
-   "title_zh": "Omnicom Media 与 Credera 研究消费者转变及营销人对智能体的反应"
-  },
-  {
-   "id": "e86c773126ef292af9428f79143c171dee444f14",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "published_at": "2026-12-18T05:00:13.000Z",
-   "title_zh": "使用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音识别：提示语言为何重要"
-  },
-  {
-   "id": "943bddc20777318e150665a3e10018a11aede802",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "Agentic AI Got Its Own Exams in 2026. Here's What is Tested",
-   "url": "https://analyticsindiamag.com/ai-trends/agentic-ai-got-its-own-exams-in-2026",
-   "published_at": "2026-12-18T04:30:00.000Z"
-  },
-  {
-   "id": "d80876c358c2dac93b7ec24da44e7cff935efd20",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "ChatGPT 智能体 Dots 登陆苹果 Apple Watch",
-   "url": "https://www.ithome.com/1/043/973.htm",
-   "published_at": "2026-12-18T04:11:31.000Z",
-   "title_zh": "ChatGPT 智能体 Dots 登陆 Apple Watch"
   }
  ]
 }
