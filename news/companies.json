@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T16:00:50.521Z",
+ "updated_at": "2026-12-25T20:00:59.871Z",
  "min_mentions": 3,
- "count": 66,
+ "count": 67,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 321
+   "mentions_7d": 317
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 270
+   "mentions_7d": 272
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 122
+   "mentions_7d": 121
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 82
+   "mentions_7d": 74
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 54
+   "mentions_7d": 55
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 48
+   "mentions_7d": 45
   },
   {
    "name": "Apple",
@@ -90,7 +90,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 24
+   "mentions_7d": 23
   },
   {
    "name": "Amazon",
@@ -450,6 +450,20 @@
    "mentions_7d": 5
   },
   {
+   "name": "Broadcom",
+   "zh": "博通",
+   "aliases": [
+    "博通",
+    "Broadcom",
+    "Broadcom Inc.",
+    "AVGO"
+   ],
+   "domain": "broadcom.com",
+   "cc": "US",
+   "ticker": "AVGO",
+   "mentions_7d": 5
+  },
+  {
    "name": "BYD",
    "zh": "比亚迪",
    "aliases": [
@@ -551,20 +565,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Broadcom",
-   "zh": "博通",
-   "aliases": [
-    "博通",
-    "Broadcom",
-    "Broadcom Inc.",
-    "AVGO"
-   ],
-   "domain": "broadcom.com",
-   "cc": "US",
-   "ticker": "AVGO",
-   "mentions_7d": 4
-  },
-  {
    "name": "TSMC",
    "zh": "台积电",
    "aliases": [
@@ -579,19 +579,6 @@
    "cc": "TW",
    "ticker": "2330.TW",
    "mentions_7d": 4
-  },
-  {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 3
   },
   {
    "name": "Perplexity",
@@ -793,6 +780,35 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 3
+  },
+  {
+   "name": "Mizuho",
+   "zh": "瑞穗金融集团",
+   "aliases": [
+    "Mizuho",
+    "Mizuho Financial Group",
+    "瑞穗",
+    "瑞穗金融",
+    "瑞穗金融集团",
+    "瑞穗银行"
+   ],
+   "domain": "mizuhogroup.com",
+   "cc": "JP",
+   "ticker": "8411.T",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 2
   },
   {
    "name": "LG",

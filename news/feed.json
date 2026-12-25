@@ -1,12 +1,152 @@
 {
- "generated_at": "2026-12-25T16:00:50.521Z",
+ "generated_at": "2026-12-25T20:00:59.871Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
-  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT",
+  "France 24：HTTP 403",
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "8544511bf9014c103cf55e06346058f1a6e7a046",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "published_at": "2026-12-25T19:35:47.000Z",
+   "title_zh": "FlashCUA：OpenAI Skydive 的快速开源电脑操作替代方案"
+  },
+  {
+   "id": "d8f4c092b865193123f3233ff8f2e28ab06ff81b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+   "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+   "published_at": "2026-12-25T19:25:24.000Z",
+   "title_zh": "Claude 在阿波罗 8 号照片中找到一次疑似 1968 年中国核试验"
+  },
+  {
+   "id": "3222eedde280cd8b086e3c614d1c83455ea02ff4",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "METR’s AI risk warning is about Anthropic, not the industry, Sacks says",
+   "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry",
+   "published_at": "2026-12-25T19:14:22.000Z",
+   "title_zh": "Sacks：METR 的 AI 风险警告针对的是 Anthropic，而非整个行业"
+  },
+  {
+   "id": "c606270bcd8cbbfc62650b45460e72f04c8a8548",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "published_at": "2026-12-25T18:45:28.000Z",
+   "title_zh": "英伟达开源 nano-code2video 智能体，可将代码转为可编辑的 3D 场景"
+  },
+  {
+   "id": "508170075a666659cb484d68eac87fc64c63d6ce",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I switched from typing to talking to Claude; I'm never going back",
+   "url": "https://www.androidpolice.com/talking-to-my-ai-assistant-isbetter-than-typing-to-it/",
+   "published_at": "2026-12-25T18:45:10.000Z",
+   "title_zh": "我从打字改为对 Claude 说话，再也回不去了"
+  },
+  {
+   "id": "210f2f0307d0f4d7120d0116f0755a358fb0f047",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "BBVA will bar customers from giving AI agents their bank passwords",
+   "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+   "published_at": "2026-12-25T18:15:16.000Z",
+   "title_zh": "BBVA 将禁止客户把银行密码交给 AI 智能体"
+  },
+  {
+   "id": "99a1242ef88446ed312d15d7e2f8d727dfd1f22c",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Claude can now store your passwords and sign in to websites for you",
+   "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+   "published_at": "2026-12-25T18:13:04.000Z",
+   "title_zh": "Claude 现可存储密码并代你登录网站"
+  },
+  {
+   "id": "c3d83cd7ba75eecdb79865c4faa88e39e36e5ab7",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家",
+   "url": "https://wallstreetcn.com/articles/3788945",
+   "published_at": "2026-12-25T17:50:46.000Z",
+   "title_zh": "瑞穗：AI 推理重塑芯片格局，明年 ASIC 出货量将超过 GPU，博通受益最大"
+  },
+  {
+   "id": "f0fa9ca0537fe05ead868c6035de8475298fcd9f",
+   "site_id": "404media",
+   "site_name": "404 Media",
+   "source": "404 Media",
+   "title": "Christmas Open Thread: What Is Your Family Using AI For?",
+   "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+   "published_at": "2026-12-25T17:24:22.000Z",
+   "title_zh": "圣诞开放讨论：你的家人在用 AI 做什么？"
+  },
+  {
+   "id": "d3da0bbb2cbc5fd4f7961f99534210a6846d421d",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech",
+   "url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
+   "published_at": "2026-12-25T17:16:20.000Z",
+   "title_zh": "教皇良十四世在圣诞演讲中称 AI 时代需要“良知的觉醒”"
+  },
+  {
+   "id": "0fea10b9acc2b3a2c76e6dfcd142cd5f87b1ae18",
+   "site_id": "mashable",
+   "site_name": "Mashable",
+   "source": "Mashable",
+   "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+   "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+   "published_at": "2026-12-25T16:54:36.000Z",
+   "title_zh": "17 个 OpenAI 智能体的奇特虚拟婚礼"
+  },
+  {
+   "id": "d6f1688d6f675db72340052d3c3d1868d5524247",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+   "url": "https://www.tmtpost.com/8253796.html",
+   "published_at": "2026-12-25T16:13:05.000Z",
+   "title_zh": "Steve Jurvetson：AI 更像养育孩子，而不是编程"
+  },
+  {
+   "id": "255d8b6c8ee10d062d4ecbb908a3ad4bfe9d6075",
+   "site_id": "pcgamer",
+   "site_name": "PC Gamer",
+   "source": "PC Gamer",
+   "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+   "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+   "published_at": "2026-12-25T16:00:00.000Z",
+   "title_zh": "2026 年，AI 迎来了“资本主义下没有道德消费”的时刻"
+  },
+  {
+   "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Inference Cooperative is AI under users' control",
+   "url": "https://docs.inference.coop/",
+   "published_at": "2026-12-25T15:49:54.000Z",
+   "title_zh": "Inference Cooperative：由用户掌控的 AI"
+  },
   {
    "id": "8ff933a20ff886e908ca8544358f49a7c036399e",
    "site_id": "cnbeta",
@@ -16,6 +156,16 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1592652.htm",
    "published_at": "2026-12-25T15:46:18.000Z",
    "title_zh": "研究发现：患者一反驳，AI 聊天机器人就放弃原本偏安全的医疗建议"
+  },
+  {
+   "id": "4f2ac1f04158205363152861b528159cbbf171db",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "published_at": "2026-12-25T15:34:21.000Z",
+   "title_zh": "Ask HN：Anthropic 是否用已选择退出的 Claude 记录构建强化学习环境？"
   },
   {
    "id": "5238ee8f8c4403b0507bd1d5f98435da69dc9873",
@@ -48,6 +198,16 @@
    "title_zh": "英国备案文件显示，获 Anthropic 支持的 AI 咨询公司融资 2020 万英镑"
   },
   {
+   "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "published_at": "2026-12-25T14:59:14.000Z",
+   "title_zh": "“Grug 式大脑”AI 开发者：LLM 附录（2025）"
+  },
+  {
    "id": "3b64c997e0579bfb16ece0dee8a7423549b33ecf",
    "site_id": "heise",
    "site_name": "heise",
@@ -76,6 +236,26 @@
    "url": "https://www.huxiu.com/article/4917109.html?f=rss",
    "published_at": "2026-12-25T14:46:28.000Z",
    "title_zh": "企业志｜OpenAI：最传统的医疗迎来最强大的 AI"
+  },
+  {
+   "id": "3a27f28c632ad18cba5eee8c6425b324bc92c9a0",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "published_at": "2026-12-25T14:43:05.000Z",
+   "title_zh": "荷兰法院责令 Meta 立即停售其 AI 智能眼镜"
+  },
+  {
+   "id": "305b6cba958ef92102a9b896e0f36880203070b6",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "published_at": "2026-12-25T14:32:20.000Z",
+   "title_zh": "OpenAI 解释个人数据如何影响 ChatGPT 的网络搜索结果"
   },
   {
    "id": "186ae4469fcebaa71321f24d84309bb587750259",
@@ -818,16 +998,6 @@
    "title_zh": "国家算力互联互通科研行业节点启动建设"
   },
   {
-   "id": "961cdef4befb5282bc0c7cd993c18f46a8651980",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "AI这一年，未来来过好几次",
-   "url": "https://www.huxiu.com/article/4916995.html?f=rss",
-   "published_at": "2026-12-25T09:24:47.000Z",
-   "title_zh": "AI这一年，未来来过好几次"
-  },
-  {
    "id": "dcd57723f9d4d28d20861bf7b163e70ab4f1617c",
    "site_id": "infoq-cn",
    "site_name": "InfoQ",
@@ -836,6 +1006,16 @@
    "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
    "published_at": "2026-12-25T09:24:47.000Z",
    "title_zh": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订"
+  },
+  {
+   "id": "961cdef4befb5282bc0c7cd993c18f46a8651980",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI这一年，未来来过好几次",
+   "url": "https://www.huxiu.com/article/4916995.html?f=rss",
+   "published_at": "2026-12-25T09:24:47.000Z",
+   "title_zh": "AI这一年，未来来过好几次"
   },
   {
    "id": "3be5ee25134779f3f02e7efb5665a012c7149c5e",
@@ -1568,16 +1748,6 @@
    "title_zh": "中国智能硬件出海，过去要说服消费者，现在还要说服AI"
   },
   {
-   "id": "cd36dd8e206dbb15613a9feb0d5d0d45a94d610c",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "中国大模型，不再只靠便宜赢得世界",
-   "url": "https://www.huxiu.com/article/4916288.html?f=rss",
-   "published_at": "2026-12-25T06:00:00.000Z",
-   "title_zh": "中国大模型不再只靠便宜赢得世界"
-  },
-  {
    "id": "459c24b56746a6613a6d2df31cda9a4f0cfd94bd",
    "site_id": "infoq-cn",
    "site_name": "InfoQ",
@@ -1586,6 +1756,16 @@
    "url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
    "published_at": "2026-12-25T06:00:00.000Z",
    "title_zh": "GitLab 19.6强化智能体开发，升级AI治理与安全自动化能力"
+  },
+  {
+   "id": "cd36dd8e206dbb15613a9feb0d5d0d45a94d610c",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "中国大模型，不再只靠便宜赢得世界",
+   "url": "https://www.huxiu.com/article/4916288.html?f=rss",
+   "published_at": "2026-12-25T06:00:00.000Z",
+   "title_zh": "中国大模型不再只靠便宜赢得世界"
   },
   {
    "id": "0d0517cf1ab99855c94e0d8039f671dc7590727b",
@@ -20021,374 +20201,6 @@
    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
    "published_at": "2026-12-18T20:02:02.000Z",
    "title_zh": "英伟达董事会告诉国会，黄仁勋辞职后一天曾与特朗普政府沟通"
-  },
-  {
-   "id": "4dd9438ca94195048d3578b0ddbee0739b98f4e8",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "published_at": "2026-12-18T19:57:18.000Z",
-   "title_zh": "Show HN：单张 RTX 3090 上运行 Mistral 5 Nano（95B）达 107.9 tok/s（chonk.cpp）"
-  },
-  {
-   "id": "724096eeb9b722e4513cb2d54b62eaa23a2f7e3d",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
-   "published_at": "2026-12-18T19:53:01.000Z",
-   "title_zh": "Stripe 允许 AI 购物智能体从销售中抽成"
-  },
-  {
-   "id": "7ce5239169bd4195cce778a657fb0fabb628ba50",
-   "site_id": "google-research",
-   "site_name": "Google Research",
-   "source": "Google Research",
-   "title": "Mathematical proof discovery with Gemini",
-   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-   "published_at": "2026-12-18T19:40:00.000Z",
-   "title_zh": "用 Gemini 发现数学证明"
-  },
-  {
-   "id": "a1908c4eee1835839475d948269e46696192221d",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署",
-   "url": "https://wallstreetcn.com/articles/3788468",
-   "published_at": "2026-12-18T19:23:33.000Z",
-   "title_zh": "AI 威胁传统加密体系，微软高管称关乎存亡，年内两度提前部署后量子加密"
-  },
-  {
-   "id": "c82034aacc2357c61874ad727caa2cd8d490d37b",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "Google launches Gemini Helium AI model that can cut coding costs",
-   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "published_at": "2026-12-18T19:20:57.000Z",
-   "title_zh": "Google 推出可降低编程成本的 AI 模型 Gemini Helium"
-  },
-  {
-   "id": "488edef56152c3f15745de9d0055202308f3b267",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "AI makes it cheaper to go global. Politics makes it harder",
-   "url": "https://techxplore.com/news/2026-12-ai-cheaper-global-politics-harder.html",
-   "published_at": "2026-12-18T19:20:13.000Z"
-  },
-  {
-   "id": "5dff4c69c91a52968b3ff5d119c993e89526e9c6",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-   "published_at": "2026-12-18T19:14:55.000Z",
-   "title_zh": "微软因 AI 风险将抗量子加密期限提前至 2027 年底"
-  },
-  {
-   "id": "5e43f9478c3a7f32f34a07e8de5d4e33e7354b16",
-   "site_id": "gh-comfyui",
-   "site_name": "ComfyUI",
-   "source": "ComfyUI",
-   "title": "ComfyUI v0.49.3",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
-   "published_at": "2026-12-18T19:03:43.000Z",
-   "title_zh": "ComfyUI v0.49.3"
-  },
-  {
-   "id": "4c2cf1c51ede66bfe8c85c28c256b8484b80555e",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "AI泡沫重蹈覆辙？伯恩斯坦复盘两百年历史，提出基建泡沫史的五大问题",
-   "url": "https://wallstreetcn.com/articles/3788462",
-   "published_at": "2026-12-18T18:57:30.000Z",
-   "title_zh": "伯恩斯坦复盘两百年历史，提出基建泡沫史五大问题"
-  },
-  {
-   "id": "0c85a9e6bb7847df68f72463ef2ee66ec6498735",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
-   "url": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
-   "published_at": "2026-12-18T18:46:10.000Z",
-   "title_zh": "Sharon AI 以 GPU 作抵押，从 Brookfield 借款 4 亿美元，利率 12.67%"
-  },
-  {
-   "id": "061464f50e7b82160de91cf976aed2a861d5c3fa",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
-   "url": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
-   "published_at": "2026-12-18T18:40:09.000Z"
-  },
-  {
-   "id": "d44b588e15e4a3a16be4a31650d194a0b57f79eb",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Anthropic Adds Dictation and Live Translation Features to Claude",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/",
-   "published_at": "2026-12-18T18:35:42.000Z",
-   "title_zh": "Anthropic 为 Claude 增加听写和实时翻译功能"
-  },
-  {
-   "id": "a377a07b8ee697856764a45a48bdf3907db02c67",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-   "published_at": "2026-12-18T18:34:29.000Z",
-   "title_zh": "谷歌推出 Gemini Helium，面向日常工作和 AI 智能体的快速新模型"
-  },
-  {
-   "id": "2661ac29c38c211c9822f2056f84e02e92996c6e",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Nvidia’s board spoke to Bessent a day after Huang quit, NYT reports",
-   "url": "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt",
-   "published_at": "2026-12-18T18:26:39.000Z",
-   "title_zh": "纽约时报：黄仁勋辞职后一天，英伟达董事会与贝森特沟通"
-  },
-  {
-   "id": "056f282c45abfa791d1a0ff0ff14e872ea11ba8a",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-   "published_at": "2026-12-18T18:16:57.000Z",
-   "title_zh": "消费者测试发现问题后，美国主要零售商下架 AI 聊天机器人玩具"
-  },
-  {
-   "id": "b9654c61bc79830cd62024033ebf4bb0bf861d22",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
-   "url": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-18T18:05:00.000Z",
-   "title_zh": "事实核查：OpenAI 新模型 Astra 不用看就能识别文字"
-  },
-  {
-   "id": "964c096dc9832df6a2968d9315faa25068c2e8b1",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "published_at": "2026-12-18T17:59:32.000Z",
-   "title_zh": "无人机群像海豚一样通信，在猎潜时隐藏军事通信"
-  },
-  {
-   "id": "869b82dace280e092dafcba34405f67bd00fb951",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "NOL8 CEO says AI governance stalls at risk sign-off, not compute",
-   "url": "https://thenextweb.com/news/nol8-jason-brushe-ai-governance-guardrails-interview",
-   "published_at": "2026-12-18T17:58:44.000Z",
-   "title_zh": "NOL8 CEO：AI 治理卡在风险签批，而非算力"
-  },
-  {
-   "id": "df27659361950fffd50f7526431bfd63b6d78862",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-   "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-   "published_at": "2026-12-18T17:52:09.000Z",
-   "title_zh": "ChatGPT 的 300 美元甜甜圈形无屏可动音箱再度延期"
-  },
-  {
-   "id": "f77cb564e22423ac662ffb90bbab260aa0561a71",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-   "published_at": "2026-12-18T17:43:37.000Z",
-   "title_zh": "GPT-Live-1.2 让 ChatGPT 能同时看、听和说"
-  },
-  {
-   "id": "606eaacba607d91ccabfbb6b3b1cbc5a2109d563",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-   "url": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
-   "published_at": "2026-12-18T17:36:06.000Z",
-   "title_zh": "舒默称为 AI 设置护栏将是新一届国会民主党的首要议程"
-  },
-  {
-   "id": "31d2f5c1023b9dbe524fdb90c463b3bce8f0c2ba",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "Kodiak AI launches first driverless truck with Ikea",
-   "url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
-   "published_at": "2026-12-18T17:25:01.000Z",
-   "title_zh": "Kodiak AI 与宜家推出首辆无人驾驶卡车"
-  },
-  {
-   "id": "532da12f3aa06ecd639880843893e52327e9b739",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-   "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
-   "published_at": "2026-12-18T17:01:07.000Z",
-   "title_zh": "NSA 就 AI 威胁发出警告后，微软加快后量子加密改造"
-  },
-  {
-   "id": "469760adb17b849cf9c916ed443617848c80a985",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
-   "url": "https://www.ithome.com/1/044/346.htm",
-   "published_at": "2026-12-18T17:00:45.000Z",
-   "title_zh": "OpenAI 发布可同时听、说、看的 GPT-Live-1.2 语音模型"
-  },
-  {
-   "id": "4d8bcf20ed7b286760afb0ee23a3be7c6f12d2c3",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "published_at": "2026-12-18T17:00:22.000Z",
-   "title_zh": "Anthropic 想要攻克生物学，需要科学家的帮助"
-  },
-  {
-   "id": "fddb1fea5de4abeb72120a78674e496f22382d8a",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: What is the point of LICENCE in the AI age?",
-   "url": "https://news.ycombinator.com/item?id=50954030",
-   "published_at": "2026-12-18T16:59:32.000Z",
-   "title_zh": "Ask HN：AI 时代 LICENCE 文件还有什么意义？"
-  },
-  {
-   "id": "41ae4b14e0976cd066b3bb04174b09f8da1958ca",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-   "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-   "published_at": "2026-12-18T16:54:16.000Z",
-   "title_zh": "Apple Watch 新增 ChatGPT Dots，可处理通话、短信乃至任务"
-  },
-  {
-   "id": "b14cd55ce92343123802fc69ce075237541597d6",
-   "site_id": "google-research",
-   "site_name": "Google Research",
-   "source": "Google Research",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-   "published_at": "2026-12-18T16:53:57.000Z",
-   "title_zh": "Google Research：用 Model Specializer 快速进行 AI 原型设计"
-  },
-  {
-   "id": "99ff0e09c1b39f6920aac26bb3a10c11683e2324",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-   "url": "https://www.ithome.com/1/044/345.htm",
-   "published_at": "2026-12-18T16:46:18.000Z",
-   "title_zh": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最高达 2 倍"
-  },
-  {
-   "id": "9465b9feaea1cd96acfae8d2d2c87206ebef7fb6",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Senators Seek More Funding for NIST, Mandatory AI Testing",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/senators-seek-more-funding-for-nist-mandatory-ai-testing/",
-   "published_at": "2026-12-18T16:42:15.000Z",
-   "title_zh": "参议员要求增加 NIST 资金并强制 AI 测试"
-  },
-  {
-   "id": "a733323c217d5fddfaa41115c585facace96f833",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "published_at": "2026-12-18T16:33:45.000Z",
-   "title_zh": "Gemini Helium 今日上线，取代发布仅一个月的 Gemini 4 Hydrogen"
-  },
-  {
-   "id": "30be574f6391ccf3cb944ac67c55750dfde061c3",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "published_at": "2026-12-18T16:33:12.000Z",
-   "title_zh": "Gemini Helium"
-  },
-  {
-   "id": "84bf6798836c418da056f7e5aebbc90d1fc01145",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Gemini Helium",
-   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-   "published_at": "2026-12-18T16:24:46.000Z",
-   "title_zh": "Gemini Helium"
-  },
-  {
-   "id": "2557b1a50d6deb3eb0b8689b3fe1cb864810c5df",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
-   "published_at": "2026-12-18T16:20:00.000Z",
-   "title_zh": "英伟达 RTX 3070 Ti 限量复产"
-  },
-  {
-   "id": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "published_at": "2026-12-18T16:15:01.000Z",
-   "title_zh": "Anthropic 的 Rattle 语言"
-  },
-  {
-   "id": "f6a07373e18d2f1ffa9c1c71d6ddc3591f4d8545",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "published_at": "2026-12-18T16:04:39.000Z",
-   "title_zh": "支持全双工视频的 GPT-Live-1.2"
-  },
-  {
-   "id": "6fc5b1b9dd986db29c1ead383d1f9376dc42fa1f",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话、能说普通话",
-   "url": "https://wallstreetcn.com/articles/3788467",
-   "published_at": "2026-12-18T16:02:57.000Z",
-   "title_zh": "OpenAI 推出 GPT-Live-1.2，ChatGPT 支持实时视频对话并能说普通话"
   }
  ]
 }
