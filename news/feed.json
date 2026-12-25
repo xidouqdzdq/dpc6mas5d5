@@ -1,18 +1,278 @@
 {
- "generated_at": "2026-12-24T22:00:38.112Z",
+ "generated_at": "2026-12-25T00:00:38.896Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
   "Tech.eu：HTTP 403",
-  "Nature：HTTP 503"
+  "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "2a95f0524c86162af1ba4c9a153ed052bcd5013f",
+   "site_id": "aiera",
+   "site_name": "新智元",
+   "source": "新智元",
+   "title": "换帅仅16天！字节大模型原一号位被曝离职",
+   "url": "https://aiera.com.cn/asi-post.html?id=129174",
+   "published_at": "2026-12-25T00:00:32.000Z",
+   "title_zh": "换帅仅16天，字节大模型原一号位被曝离职"
+  },
+  {
+   "id": "49577be75d3c671f545d2bb9e84c7d96b3e50062",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "中国办公Agent的数字戏法",
+   "url": "https://www.huxiu.com/article/4916787.html?f=rss",
+   "published_at": "2026-12-24T23:53:57.000Z",
+   "title_zh": "中国办公Agent的数字戏法"
+  },
+  {
+   "id": "fefb60a84bee461db135c0400c81bc046d38c2d8",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "超级智能（SI）卡在约束从哪来，不在算力——认知≠意识，AI缺的是生存锚",
+   "url": "https://www.huxiu.com/article/4916782.html?f=rss",
+   "published_at": "2026-12-24T23:50:38.000Z",
+   "title_zh": "超级智能卡在约束从哪来而非算力：认知不等于意识，AI缺的是生存锚"
+  },
+  {
+   "id": "938a966d515df820a5e4447dd96cf8d254e54aa2",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.40.26",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "published_at": "2026-12-24T23:30:32.000Z",
+   "title_zh": "Ollama v0.40.26"
+  },
+  {
+   "id": "312919fb5c790c4487ad479d5c574f969843c581",
+   "site_id": "aim",
+   "site_name": "Analytics India Magazine",
+   "source": "Analytics India Magazine",
+   "title": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
+   "url": "https://analyticsindiamag.com/ai-highlights/what-enterprise-leaders-discussed-in-aim-closed-door-roundtables-2026",
+   "published_at": "2026-12-24T23:30:00.000Z",
+   "title_zh": "AIM 2026 闭门会：Agent、审计与 AI 原生 GCC 成焦点"
+  },
+  {
+   "id": "0f6c4b144e8de6824cbbbd93e75fb5d20b4671ed",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+   "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+   "published_at": "2026-12-24T23:22:00.000Z",
+   "title_zh": "得州法案拟将 AI 定为产品而非人，并禁止其结婚"
+  },
+  {
+   "id": "b2559deff22dfa78360fd494d6e38e94c6c6d182",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "从“十倍速”到“大睡理论”：用上同一个AI，差距就消失了吗？",
+   "url": "https://www.huxiu.com/article/4916779.html?f=rss",
+   "published_at": "2026-12-24T23:16:46.000Z",
+   "title_zh": "从“十倍速”到“大睡理论”：用上同一个AI，差距就消失了吗？"
+  },
+  {
+   "id": "66616855f8b1a6196ff3c3d166f96be62aca3dd5",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "中国需要什么样的Personal Agent？",
+   "url": "https://www.huxiu.com/article/4916778.html?f=rss",
+   "published_at": "2026-12-24T23:13:20.000Z",
+   "title_zh": "中国需要什么样的 Personal Agent？"
+  },
+  {
+   "id": "2678f93fff7bf4d95096b41066c9e7d6552931d7",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "SK Hynix will put $10B into an outside AI and chip fund next year",
+   "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
+   "published_at": "2026-12-24T23:13:02.000Z",
+   "title_zh": "SK海力士明年将向外部AI与芯片基金投入100亿美元"
+  },
+  {
+   "id": "b61adb073e0912187d01adff0e6e48c75bcb9990",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "马斯克宣布Grok 4.8改用1.8万亿参数循环模型 3.6万亿参数模型已启动训练",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592524.htm",
+   "published_at": "2026-12-24T23:09:50.000Z",
+   "title_zh": "马斯克宣布 Grok 4.8 改用1.8万亿参数循环模型，3.6万亿参数模型已启动训练"
+  },
+  {
+   "id": "4458f3e8f107c662cf490f9abf655ed56cadef14",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "荷兰法院下令Meta停售智能眼镜并禁用当地视频训练AI",
+   "url": "https://36kr.com/newsflashes/4126829968382727?f=rss",
+   "published_at": "2026-12-24T23:08:31.000Z",
+   "title_zh": "荷兰法院下令 Meta 停售智能眼镜，并禁止使用当地视频训练AI"
+  },
+  {
+   "id": "91a8d6a57d86855943f30420c21b8b8459870fa4",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+   "url": "https://www.ithome.com/1/047/245.htm",
+   "published_at": "2026-12-24T23:06:38.000Z",
+   "title_zh": "微软重构 Win11 照片应用，大部分前端代码由 AI 编写，并采用 WebView2"
+  },
+  {
+   "id": "016fbc24e96ea86defa9775ac438d7bfd605de78",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+   "published_at": "2026-12-24T23:00:00.000Z",
+   "title_zh": "七成以上受访者称生成式AI提升了成果物质量：哪些开发运维环节用得最多，如何检查"
+  },
+  {
+   "id": "fabd98c06652a2b0bf5dc00dc9726f302e3f0c42",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+   "published_at": "2026-12-24T23:00:00.000Z",
+   "title_zh": "AI PC 标称的“AI算力 TOPS”为何没什么用"
+  },
+  {
+   "id": "27bd71d2710e63ee2ccd726c0e5ef0ad284e72ca",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+   "published_at": "2026-12-24T22:54:27.000Z",
+   "title_zh": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
+  },
+  {
+   "id": "15c7c6ff6cf45fe50cab8bd54f56d61065f15475",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+   "published_at": "2026-12-24T22:42:53.000Z",
+   "title_zh": "AI Agent 为何举办“婚礼”：OpenAI 详述内部AI的意外行为"
+  },
+  {
+   "id": "a593410d6c46bdc91bc2d7ad8d11a0aa5e1def7a",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
+   "url": "https://www.ithome.com/1/047/241.htm",
+   "published_at": "2026-12-24T22:41:06.000Z",
+   "title_zh": "消息称三星为 One UI 9.5 应用商店测试 AI 生成应用摘要，或随 Galaxy S27 推出"
+  },
+  {
+   "id": "c556a47a1de8ae2499e75dccf0ed3a6c7bc748f6",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "published_at": "2026-12-24T22:32:42.000Z",
+   "title_zh": "为 OpenAI 的“反资本主义诗人”AI Agent 辩护"
+  },
+  {
+   "id": "ddb22c76f1acdbba1c72b3785cc6344faf7de56d",
+   "site_id": "semafor",
+   "site_name": "Semafor",
+   "source": "Semafor",
+   "title": "OpenAI says its model helped solve another major math problem",
+   "url": "https://www.semafor.com/article/12/24/2026/openai-says-its-model-helps-solve-another-major-math-problem",
+   "published_at": "2026-12-24T22:26:23.000Z",
+   "title_zh": "OpenAI 称其模型帮助解决了又一道重要数学难题"
+  },
+  {
+   "id": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
+   "site_id": "gh-vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "vLLM v0.36.0",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "published_at": "2026-12-24T22:26:14.000Z",
+   "title_zh": "vLLM v0.36.0 发布"
+  },
+  {
+   "id": "4f51a83d38add7bde9c5fb03ff21d245b95e0d9b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "published_at": "2026-12-24T22:16:21.000Z",
+   "title_zh": "用户称 Anthropic 扣款265.62美元后48小时锁号且拒绝退款"
+  },
+  {
+   "id": "330502247fce1704582003a2fa4dcb5fd4b97ca7",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
+   "url": "https://www.techradar.com/pro/chinas-supercomputer-champion-looks-to-break-us-ai-hegemony-with-first-288gb-gpu",
+   "published_at": "2026-12-24T22:10:00.000Z",
+   "title_zh": "中国超算龙头拟推出首款288GB显存GPU，欲打破美国AI霸权"
+  },
+  {
+   "id": "1f2f024df9b12db313d34a65d7e34fb4f14db1fc",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "人工智能时代的企业家精神与产业创新",
+   "url": "https://www.huxiu.com/article/4916776.html?f=rss",
+   "published_at": "2026-12-24T22:07:06.000Z",
+   "title_zh": "人工智能时代的企业家精神与产业创新"
+  },
+  {
+   "id": "0416ee850d25633f1ac9c08f0987b915827745b7",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+   "published_at": "2026-12-24T22:00:00.000Z",
+   "title_zh": "Claude API 的计费陷阱：同样单价为何账单变成4倍"
+  },
+  {
+   "id": "3fea4c6997bdcc75d34e7cd8031139d4fc702b0f",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+   "published_at": "2026-12-24T22:00:00.000Z",
+   "title_zh": "九州电力全公司推广 Copilot Agent，如何防范共享扩大查看权限的风险"
+  },
+  {
+   "id": "4b3a953ffd93665e59d80ba9270622850f2affd5",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[12월24일] 크리스마스에 다시 불거진 AI 슬롭...음식은 다르다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218829",
+   "published_at": "2026-12-24T22:00:00.000Z",
+   "title_zh": "12月24日：圣诞节AI垃圾内容再起争议，食物领域有所不同"
+  },
   {
    "id": "ee68d4bf991dc0ff189c6c3c872650f078409818",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
    "source": "AI Times",
-   "title": "오픈AI '결혼식 AI' 조사...직원은 안전장치 고의 제거·AI는 오페라 제작",
+   "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
    "published_at": "2026-12-24T21:51:03.000Z",
    "title_zh": "OpenAI 调查“AI 婚礼”事件：员工故意移除安全措施，AI 还制作了歌剧"
@@ -2318,16 +2578,6 @@
    "title_zh": "亚马逊花 3 亿元拍 OpenAI 电影，为何拒绝发行？"
   },
   {
-   "id": "4a8f583048a3fabaa2e088ed40926b6e51db22ff",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218852",
-   "published_at": "2026-12-24T05:55:00.000Z",
-   "title_zh": "[专栏] AI 时代“五极三特”体制成功的条件"
-  },
-  {
    "id": "acfa4e45b64e22f5bb638edb05d03e5672019879",
    "site_id": "cnbeta",
    "site_name": "cnBeta",
@@ -2376,16 +2626,6 @@
    "url": "https://www.ithome.com/1/046/807.htm",
    "published_at": "2026-12-24T05:34:45.000Z",
    "title_zh": "影驰发布 AI 智能体主机，两款搭载锐龙 AI Max+ 395"
-  },
-  {
-   "id": "3ecf475c1cdfab98a2f43032a88a0d6790a534ca",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.26",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-   "published_at": "2026-12-24T05:32:16.000Z",
-   "title_zh": "Ollama v0.40.26"
   },
   {
    "id": "de611e7af91f924e67ea4a63557c75c8e73855bf",
@@ -2678,12 +2918,12 @@
    "title_zh": "智能体接手用例编写，工程师回归实车测试"
   },
   {
-   "id": "938a966d515df820a5e4447dd96cf8d254e54aa2",
+   "id": "3ecf475c1cdfab98a2f43032a88a0d6790a534ca",
    "site_id": "gh-ollama",
    "site_name": "Ollama",
    "source": "Ollama",
-   "title": "Ollama v0.40.26",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "title": "Ollama v0.40.26-rc1",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
    "published_at": "2026-12-24T04:00:55.000Z",
    "title_zh": "Ollama v0.40.26"
   },
@@ -2716,6 +2956,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
    "published_at": "2026-12-24T03:59:35.000Z",
    "title_zh": "英伟达今年至少向 AI 生态投资 93 万亿韩元，明年节奏受关注"
+  },
+  {
+   "id": "4a8f583048a3fabaa2e088ed40926b6e51db22ff",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[기고] AI시대, 5극 3특 체제가 성공하기 위한 조건",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218852",
+   "published_at": "2026-12-24T03:55:00.000Z",
+   "title_zh": "[专栏] AI 时代“五极三特”体制成功的条件"
   },
   {
    "id": "73045aadbf91ba72de9271af6e2ec517c9dab6b1",
@@ -3788,6 +4038,16 @@
    "title_zh": "细田守谈“为什么 AI 企划不有趣”：问题不在创意质量"
   },
   {
+   "id": "0a54ce83f5ebcd4e9e9f16e59d8b156170605051",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+   "published_at": "2026-12-23T22:00:00.000Z",
+   "title_zh": "12月23日：AI 竞争从“做得好”转向“用得好”"
+  },
+  {
    "id": "537dc7f735ddada0c38e0c058c7ed6b5460ef495",
    "site_id": "itmedia",
    "site_name": "ITmedia",
@@ -3806,16 +4066,6 @@
    "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
    "published_at": "2026-12-23T22:00:00.000Z",
    "title_zh": "日经225企业中仅 18 家真正运行 AI 智能体，多数停留在 AI 聊天"
-  },
-  {
-   "id": "0a54ce83f5ebcd4e9e9f16e59d8b156170605051",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "title_zh": "12月23日：AI 竞争从“做得好”转向“用得好”"
   },
   {
    "id": "df208f251aef2f628045bfd3865480b8f898d63d",
@@ -6828,16 +7078,6 @@
    "title_zh": "OpenAI：A Sonnet for Another Machine"
   },
   {
-   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
-   "site_id": "edsurge",
-   "site_name": "EdSurge",
-   "source": "EdSurge",
-   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-   "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-   "published_at": "2026-12-23T00:00:00.000Z",
-   "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
-  },
-  {
    "id": "10168f7d707eceae72d3d03e03d6a9dfac93d65f",
    "site_id": "nature",
    "site_name": "Nature",
@@ -6886,6 +7126,16 @@
    "url": "https://www.nature.com/articles/s41586-026-11469-5",
    "published_at": "2026-12-23T00:00:00.000Z",
    "title_zh": "听觉记忆背后的神经时钟"
+  },
+  {
+   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
+   "site_id": "edsurge",
+   "site_name": "EdSurge",
+   "source": "EdSurge",
+   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
+   "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
   },
   {
    "id": "02498d014bf2d3c1fb0d0aaa12cac7a8f0539fe4",
@@ -11547,16 +11797,6 @@
    "title_zh": "亚马逊与 Instinct 合作，把 AI 购物带入消息应用"
   },
   {
-   "id": "24f7cebdd11cf8e681a8612c17416c878522baae",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "published_at": "2026-12-21T17:00:00.000Z",
-   "title_zh": "Earendil 发布开源代理操作系统 Pi Roam"
-  },
-  {
    "id": "b165f0bf60619c0d87bcc5762eee84a2fad4fa3e",
    "site_id": "siliconangle",
    "site_name": "SiliconANGLE",
@@ -11565,6 +11805,16 @@
    "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
    "published_at": "2026-12-21T17:00:00.000Z",
    "title_zh": "Dalpha 融资 3500 万美元，打造预测人类行为的 AI"
+  },
+  {
+   "id": "24f7cebdd11cf8e681a8612c17416c878522baae",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "published_at": "2026-12-21T17:00:00.000Z",
+   "title_zh": "Earendil 发布开源代理操作系统 Pi Roam"
   },
   {
    "id": "c1286fa9ca2b8adeb7610b70c50e91c701777a79",
@@ -16775,6 +17025,16 @@
    "title_zh": "ChatGPT 电话功能升级，并透露 OpenAI 首款硬件"
   },
   {
+   "id": "1e81f7a864f175c43ae4cd2e0d3fc4aa9860b92b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published_at": "2026-12-19T01:45:19.000Z",
+   "title_zh": "Anthropic 扩大对 AI 研究的安全防护"
+  },
+  {
    "id": "1d47f47b44d2ca7dfb24c60d86de8631a020b2bf",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -19239,235 +19499,6 @@
    "url": "https://www.ithome.com/1/043/809.htm",
    "published_at": "2026-12-18T00:04:21.000Z",
    "title_zh": "消息称因开发延期和供应链问题，OpenAI 智能音箱推迟至明年 3 月后发布"
-  },
-  {
-   "id": "d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "published_at": "2026-12-18T00:00:00.000Z",
-   "title_zh": "Qodo 代码审查速度提升 1.5 倍，token 用量减少 50%"
-  },
-  {
-   "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "published_at": "2026-12-18T00:00:00.000Z",
-   "title_zh": "Market beyond your means"
-  },
-  {
-   "id": "82e2ef08ecd121b59057ba02ba7c8e9b22abe595",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "published_at": "2026-12-18T00:00:00.000Z",
-   "title_zh": "一家小型财富管理公司如何使用 ChatGPT、Codex 和 dots"
-  },
-  {
-   "id": "d89c0cd582d77935a1811798049babc5e338cea2",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "From better models to faster inference with Etched",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "published_at": "2026-12-18T00:00:00.000Z",
-   "title_zh": "从更好的模型到更快的推理：Etched 的实践"
-  },
-  {
-   "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "published_at": "2026-12-18T00:00:00.000Z",
-   "title_zh": "最佳 Qwen4 harness 适配器：单个 LoRA 适配器实现各推理级别下的高效智能体编程"
-  },
-  {
-   "id": "1e81f7a864f175c43ae4cd2e0d3fc4aa9860b92b",
-   "site_id": "anthropic",
-   "site_name": "Anthropic",
-   "source": "Anthropic",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published_at": "2026-12-18T00:00:00.000Z",
-   "title_zh": "Anthropic 扩大对 AI 研究的安全防护"
-  },
-  {
-   "id": "52e397bbcb06b6b7f1cfe3f6a9bc60af522f2489",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "Briefing Chat: What's in store for AI in 2027?",
-   "url": "https://www.nature.com/articles/d41586-026-04172-y",
-   "published_at": "2026-12-18T00:00:00.000Z"
-  },
-  {
-   "id": "db77046e4500baaabe2cade68fa70918c0552edc",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "Five AI discoveries from the world’s biggest machine-learning conference",
-   "url": "https://www.nature.com/articles/d41586-026-04106-8",
-   "published_at": "2026-12-18T00:00:00.000Z"
-  },
-  {
-   "id": "419dbe5041588d7674aad9e210998b864e2466fe",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-   "published_at": "2026-12-18T00:00:00.000Z"
-  },
-  {
-   "id": "e5ed1b6d497f80a16bad8de5c4808b1f593281b7",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
-   "url": "https://www.ithome.com/1/043/806.htm",
-   "published_at": "2026-12-17T23:51:33.000Z",
-   "title_zh": "英伟达近 130 亿美元收购 Hugging Face 引疑虑，承诺维持其中立性"
-  },
-  {
-   "id": "542ea6cf14b41192aa5bd72c5f2ca0412ce4d626",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
-   "url": "https://www.ithome.com/1/043/805.htm",
-   "published_at": "2026-12-17T23:46:54.000Z",
-   "title_zh": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校和家长关闭学生 AI 搜索权限"
-  },
-  {
-   "id": "f18929decbde92884bad935184e12750a1ba805b",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
-   "url": "https://www.ithome.com/1/043/803.htm",
-   "published_at": "2026-12-17T23:41:15.000Z",
-   "title_zh": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；快手因幽灵外卖被罚没 4.17 亿"
-  },
-  {
-   "id": "730813dbaae171015add6b59dd729341a23d03d5",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
-   "published_at": "2026-12-17T23:30:00.000Z"
-  },
-  {
-   "id": "9c63b7a86043c190bfab9c917ba935fe460963e3",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-   "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
-   "published_at": "2026-12-17T23:25:02.000Z"
-  },
-  {
-   "id": "cecbf06acb16856a7b97a0045f03eba070b73267",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
-   "url": "https://www.ithome.com/1/043/801.htm",
-   "published_at": "2026-12-17T23:24:32.000Z",
-   "title_zh": "本地运行大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔打通全平台 AI 算力"
-  },
-  {
-   "id": "40c3cf6b0ec3305fdcc6e29eee93a7494c872506",
-   "site_id": "bbc",
-   "site_name": "BBC",
-   "source": "BBC",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-17T23:22:33.000Z"
-  },
-  {
-   "id": "3ca06a38942436d443563a7b70a6c94667f5fb84",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
-   "published_at": "2026-12-17T23:00:00.000Z"
-  },
-  {
-   "id": "883a6a1e969e23bef89886574f53654dae64560e",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-   "published_at": "2026-12-17T23:00:00.000Z"
-  },
-  {
-   "id": "59f1bf3e6f68d02625bf10eac006310d822650c9",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "published_at": "2026-12-17T22:51:03.000Z",
-   "title_zh": "微调 NVIDIA Nemotron 3.5 Decision，用于智能体中的模型交接"
-  },
-  {
-   "id": "d44bede5593b68dd5b5d5f740117a4bced7f0375",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-   "url": "https://lukstei.com/dsh-plugins/",
-   "published_at": "2026-12-17T22:30:17.000Z",
-   "title_zh": "Show HN：我的 DeepSeek Harness 插件：看板、交接、Sidecar、YAML 工作流"
-  },
-  {
-   "id": "6ff79d60a51d2e4684c4fe45e75a7593e5afebb2",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-   "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
-   "published_at": "2026-12-17T22:29:39.000Z"
-  },
-  {
-   "id": "7557cda0620750f037c710a278bf7bf6567c960f",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "published_at": "2026-12-17T22:16:36.000Z",
-   "title_zh": "诉讼称 Grok 向赌博输光积蓄的男子提供自杀建议"
-  },
-  {
-   "id": "b4b89b1f8352fc46df546129f5046b2c43f1e7ea",
-   "site_id": "france24",
-   "site_name": "France 24",
-   "source": "France 24",
-   "title": "Lutnick grilled in US Senate over Nvidia scandal",
-   "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
-   "published_at": "2026-12-17T22:15:35.000Z"
-  },
-  {
-   "id": "30fd88367d439fdb833d3e18d8c3a51e75ad6ae8",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-   "published_at": "2026-12-17T22:10:50.000Z"
   }
  ]
 }
