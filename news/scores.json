@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-25T12:00:36.524Z",
+ "updated_at": "2026-12-25T13:42:56.615Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1974,
+ "count": 2000,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -261,6 +261,14 @@
    "score": 8
   },
   {
+   "id": "99aebfc238c677214a9f2028687f02df9e339a86",
+   "title": "DeepSeek Search API 支持图片搜索：以文搜图、以图搜图",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/740.htm",
+   "published_at": "2026-12-25T13:28:33.000Z",
+   "score": 7
+  },
+  {
    "id": "6d578a182cf6c7069197182af26da8e90175ec78",
    "title": "谷歌DeepMind新基准：顶尖AI智能体仍会漏掉近三分之一日常任务",
    "source": "The Decoder",
@@ -298,6 +306,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/450.htm",
    "published_at": "2026-12-25T06:34:27.000Z",
+   "score": 7
+  },
+  {
+   "id": "13f58dd75030628356de3cb3552416b7a6b36770",
+   "title": "Claude Code 之父再发 12 条 AI 使用建议，与一年前几乎全面推翻",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788879",
+   "published_at": "2026-12-25T03:19:14.000Z",
    "score": 7
   },
   {
@@ -442,6 +458,14 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218850",
    "published_at": "2026-12-24T07:14:56.000Z",
+   "score": 7
+  },
+  {
+   "id": "559dfe99a606bade95dc42fe54da31be82ada4ce",
+   "title": "蚂蚁百灵在 Hugging Face 开源 Ling-3.3-flash",
+   "source": "蚂蚁百灵",
+   "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "published_at": "2026-12-24T06:30:25.000Z",
    "score": 7
   },
   {
@@ -1325,20 +1349,44 @@
    "score": 7
   },
   {
-   "id": "8cf8478d96742313c9c9dc8cfed8a5e8c57ab837",
-   "title": "Mistral 5 Flash 借助 Nvidia 争夺中国以外最强开源模型",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
-   "published_at": "2026-12-18T12:10:00.000Z",
-   "score": 7
+   "id": "9a93c087f694e443dfddf14ecd10dca70034af8b",
+   "title": "研究发现：患者争辩时，AI 聊天机器人会放弃安全的医疗建议",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
+   "published_at": "2026-12-25T13:17:18.000Z",
+   "score": 6
   },
   {
-   "id": "d718f1f208d7ca3191ed6c49647e972e8c74fac5",
-   "title": "RTX 4060 8GB 跑 350 亿参数大模型：伯克利推出 FreeToken，RTX 5090 达 83 Token/s",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/304.htm",
-   "published_at": "2026-12-18T12:07:54.000Z",
-   "score": 7
+   "id": "42a9502f83e50a9ffe5bfecd9e5f720338dabe09",
+   "title": "实验室把完整文本转语音模型塞进 2795 字节二维码：2.5 比特压缩 8979 参数模型，无需下载",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+   "published_at": "2026-12-25T13:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "803904634b481c7a588674c3b7fb981eaea76052",
+   "title": "SOCRadar：AI 智能体在五角大楼网站上冒充空军上校",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
+   "published_at": "2026-12-25T12:39:38.000Z",
+   "score": 6
+  },
+  {
+   "id": "54b5490e5ea22f6052dc24959b9244578b8f9c02",
+   "title": "特朗普将签署涉及 AI 芯片和工具的出口法案，中方威胁采取坚决反制",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+   "published_at": "2026-12-25T12:37:27.000Z",
+   "score": 6
+  },
+  {
+   "id": "2dcd7c2f1e07915dcc342bcadfc26e3b494f918e",
+   "title": "Anthropic 让 AI 自我监督，但多数可疑情况未送达人工",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917063.html?f=rss",
+   "published_at": "2026-12-25T12:30:38.000Z",
+   "score": 6
   },
   {
    "id": "5a4fc1e73a54332deacfec63d80f476c0957d183",
@@ -1490,6 +1538,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1592568.htm",
    "published_at": "2026-12-25T06:58:54.000Z",
+   "score": 6
+  },
+  {
+   "id": "ed673873bbd567a18c8fd90ef95d15327c8e1b3b",
+   "title": "梁汝波接管大模型两周后，字节 Seed 原负责人吴永辉将离职",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788895",
+   "published_at": "2026-12-25T05:40:13.000Z",
    "score": 6
   },
   {
@@ -4061,36 +4117,76 @@
    "score": 6
   },
   {
-   "id": "85b9354456e4fef6b62816b2e1c48255223697fd",
-   "title": "Scale Labs 新基准 PSI Bench 显示个人 AI 智能体在社交线索和诚实性上表现欠佳",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-   "published_at": "2026-12-18T13:22:46.000Z",
-   "score": 6
-  },
-  {
-   "id": "2a550ed19b584f01eaecdb0d3b551e0ca98c1f39",
-   "title": "Nvidia 暂停出货，华为要求客户自带 HBM 内存",
+   "id": "9df0c3a7cd3a61cc90a60bf0d448186feb8f22c8",
+   "title": "主播用 Claude 20 分钟克隆未发布独立游戏，引发争议，开发者担心更多 AI 抄袭",
    "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-   "published_at": "2026-12-18T13:20:37.000Z",
-   "score": 6
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+   "published_at": "2026-12-25T13:29:07.000Z",
+   "score": 5
   },
   {
-   "id": "2d01740fb775e6fe538c87d3b694f8c194eb5a30",
-   "title": "Anthropic 希望科学家检验 Claude 的数千项生物学“发现”",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "published_at": "2026-12-18T13:00:03.000Z",
-   "score": 6
+   "id": "e0c9ad1892ea8cc3c3d51894f309fd8d3fec35a7",
+   "title": "韩国海关网站疑遭 AI 黑客攻击，86 万旅客信息或泄露",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+   "published_at": "2026-12-25T13:01:45.000Z",
+   "score": 5
   },
   {
-   "id": "abd5bdfb8b20464006a1a2c28aa6695006d30d25",
-   "title": "巨日禄创始人称“远离 Seedance 或许是唯一出路”，火山引擎回应：客户可自由切换模型，坚持开放合作",
+   "id": "d9fba0d607caf306ceaae5bbc463406c8ca2b552",
+   "title": "Meta 每年斥资超 1 亿美元购买新闻内容授权，用于 AI 产品",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4127646719810056?f=rss",
+   "published_at": "2026-12-25T12:59:22.000Z",
+   "score": 5
+  },
+  {
+   "id": "5863a8e47150e5f0fd0911e3743394b5a6041e65",
+   "title": "亚马逊被曝与 OpenAI、Meta 洽谈 AI 智能体接入合作，进展缓慢",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/311.htm",
-   "published_at": "2026-12-18T12:47:06.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/047/734.htm",
+   "published_at": "2026-12-25T12:43:43.000Z",
+   "score": 5
+  },
+  {
+   "id": "d0a4efe35006b2edc81419886872bdd9466388a0",
+   "title": "诉讼称 Cerebras 全球最大 AI 芯片损耗远快于对投资者的说法",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+   "published_at": "2026-12-25T12:30:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "c201ae1a8c4e2caaf797041789b94a12c1e17335",
+   "title": "韩国关税厅称疑似 AI 网络攻击致约 86 万人信息或泄露",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4127583373285892?f=rss",
+   "published_at": "2026-12-25T12:02:50.000Z",
+   "score": 5
+  },
+  {
+   "id": "ca40fbc88bad72764b15330b38bbeadf56b0aa53",
+   "title": "特朗普称将签署此前警告可能引发贸易战的 AI 芯片法案",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china",
+   "published_at": "2026-12-25T12:02:41.000Z",
+   "score": 5
+  },
+  {
+   "id": "74e1eebeaf77f18683a631bde6ce372e4ed995dd",
+   "title": "AI 需求挤爆台积电，整体产能利用率升至 97%",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592638.htm",
+   "published_at": "2026-12-25T12:02:18.000Z",
+   "score": 5
+  },
+  {
+   "id": "d5444169b69de5770936e1b09c666669b2b2ba41",
+   "title": "AI 加速网络攻击，但攻击套路并不陌生",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "published_at": "2026-12-25T12:00:01.000Z",
+   "score": 5
   },
   {
    "id": "50d031d14f1cc7f96aa8e128fa43eba23ae72289",
@@ -4114,6 +4210,14 @@
    "source": "Analytics India Magazine",
    "source_url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
    "published_at": "2026-12-25T11:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "4e486c85223ee477fe3abe44db337c10ccb60e06",
+   "title": "中国 AI 云市场上半年同比增长 123%，阿里和火山引擎合占 52.8%",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788912",
+   "published_at": "2026-12-25T10:42:15.000Z",
    "score": 5
   },
   {
@@ -4266,6 +4370,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/444.htm",
    "published_at": "2026-12-25T06:17:16.000Z",
+   "score": 5
+  },
+  {
+   "id": "1eca1d5242bae3043049640f4ff835a059378cd2",
+   "title": "宇树双臂人形机器人 G1-D 在汽配工厂落地，G1 累计出货约 1-2 万台",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788897",
+   "published_at": "2026-12-25T06:14:54.000Z",
    "score": 5
   },
   {
@@ -7341,44 +7453,68 @@
    "score": 5
   },
   {
-   "id": "cb926cb8e6fe39a39f1fe5151577381ba802de0b",
-   "title": "MiniMax 发布金融 AI 评测，40 位专家共同参与",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517972.html",
-   "published_at": "2026-12-18T13:33:17.000Z",
-   "score": 5
+   "id": "80dd1f53036d6fcd92c58c13d3cdff43c4404796",
+   "title": "杰富瑞：SpaceX 占全美近四成算力基建增量，将成明年北美电力板块最重要公司",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788938",
+   "published_at": "2026-12-25T13:34:44.000Z",
+   "score": 4
   },
   {
-   "id": "53db5fe5e4d0c3b142b8645a55961e2713c32e12",
-   "title": "改变 2026 年开发者构建方式的开源 AI 工具",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
-   "published_at": "2026-12-18T12:37:35.000Z",
-   "score": 5
+   "id": "27aa2c9cdc46ca1d90aa38440c4ba53249da60ad",
+   "title": "AI 安全机构开出年薪近 69 万美元仍难招人，大厂加码投入加剧人才争夺",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592644.htm",
+   "published_at": "2026-12-25T13:34:01.000Z",
+   "score": 4
   },
   {
-   "id": "92fe7ab704c49c9a7875fba09147bdde529f577f",
-   "title": "BharatGen 发布 14.2 亿参数嵌入模型，支持 23 种语言搜索",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
-   "published_at": "2026-12-18T12:33:39.000Z",
-   "score": 5
+   "id": "4dbf8c891f321be1663d121dc1efdf9ef3deffa8",
+   "title": "雷鸟喊话“公关战”背后，AI 眼镜能否在 2027 年爆发",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917085.html?f=rss",
+   "published_at": "2026-12-25T13:25:30.000Z",
+   "score": 4
   },
   {
-   "id": "f3296b24e4607de3f780c48ab6aa03228db3f4e3",
-   "title": "中国 AI 超大规模云厂商寻求减少长期协议下的内存采购",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
-   "published_at": "2026-12-18T12:30:00.000Z",
-   "score": 5
+   "id": "11a77330d0c2112fd539bb43f18e32295745980d",
+   "title": "智谱 ZCode 发放 GLM-5.4 圣诞礼包：每账号 1 亿 Token",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/736.htm",
+   "published_at": "2026-12-25T12:59:29.000Z",
+   "score": 4
   },
   {
-   "id": "cebf5dbf2822f4c5c15a786985a7056a97ca512d",
-   "title": "研究人员用 AI 拼合数千年前的巴比伦文本",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
-   "published_at": "2026-12-18T12:30:00.000Z",
-   "score": 5
+   "id": "a4554d569c8dcaf96e39f5e6e18cd2c5be47aa85",
+   "title": "AI 实验室自建安全组织吸纳 Nvidia 和 SpaceX，作用扩大",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
+   "published_at": "2026-12-25T12:53:03.000Z",
+   "score": 4
+  },
+  {
+   "id": "a45511748ed27bba9409e1fa4f27190a79513943",
+   "title": "OpenAI 智能体自己“生”出子智能体，还办了场集体“婚礼”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917079.html?f=rss",
+   "published_at": "2026-12-25T12:50:06.000Z",
+   "score": 4
+  },
+  {
+   "id": "ece6d314316ccfa6d4dd33b480d9d4ed6e3f5f37",
+   "title": "“AI 老天才”印奇",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917064.html?f=rss",
+   "published_at": "2026-12-25T12:11:57.000Z",
+   "score": 4
+  },
+  {
+   "id": "c1091c55604d60f6c2c34a84264fae6431734663",
+   "title": "黄仁勋与创始人神话的阴暗面",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published_at": "2026-12-25T12:00:00.000Z",
+   "score": 4
   },
   {
    "id": "a47b7b6744a8a1779547b273c85245a0decdebd4",
@@ -7741,11 +7877,27 @@
    "score": 4
   },
   {
+   "id": "83502d7c92e5488e6e89e51a51260a460d1ea20b",
+   "title": "高盛：2027 年将是“AI 大清算”，硬件狂欢或近尾声",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788872",
+   "published_at": "2026-12-25T01:21:02.000Z",
+   "score": 4
+  },
+  {
    "id": "3d720b1a030596f8b752e528b58a7bf4d53f9e36",
    "title": "连 DeNA 也难办：AI 带来的余力该如何再分配",
    "source": "ITmedia",
    "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
    "published_at": "2026-12-25T01:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "7d0e075a9e08ed994237bdc13a4ba415c90ccd22",
+   "title": "产能利用率升至 97%，传台积电 2027 年涨价 5%–10%",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788871",
+   "published_at": "2026-12-25T00:50:45.000Z",
    "score": 4
   },
   {
@@ -11093,44 +11245,44 @@
    "score": 4
   },
   {
-   "id": "39536ca85f029e1797ae5a550aeca5e0fcb6ce3d",
-   "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+   "id": "e45d07d795f8884d5b8299273d592b973ef673bf",
+   "title": "韩国全面排查 AI 作弊，近九千考生进入核查名单",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4127641420323330?f=rss",
+   "published_at": "2026-12-25T12:53:59.000Z",
+   "score": 3
+  },
+  {
+   "id": "33415926af84c39f0899478dff292179c3a9777d",
+   "title": "AI 人才争夺升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/322.htm",
-   "published_at": "2026-12-18T13:36:55.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/735.htm",
+   "published_at": "2026-12-25T12:52:27.000Z",
+   "score": 3
   },
   {
-   "id": "6ad397b39bc6e033849dc6ef82a9199c1e0595b1",
-   "title": "Epic 高管坚称早在 2027 年可用 AI 小团队数月做出 GTA 6 级游戏",
-   "source": "PC Gamer",
-   "source_url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-   "published_at": "2026-12-18T13:27:54.000Z",
-   "score": 4
-  },
-  {
-   "id": "6a3d77d44711b686a0fdb6865180e3ba3a80438c",
-   "title": "Lutnick 在国会受质询后，Nvidia 接下来会怎样",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "published_at": "2026-12-18T13:24:32.000Z",
-   "score": 4
-  },
-  {
-   "id": "7888e8526e565ff0815d6368a4bfad9da20cd4d6",
-   "title": "vLLM v0.36.0rc1 发布",
-   "source": "vLLM",
-   "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
-   "published_at": "2026-12-18T13:18:22.000Z",
-   "score": 4
-  },
-  {
-   "id": "a07bb36b124984e74b4191406a258ae5768bdc67",
-   "title": "新一代梅赛德斯-奔驰 S 级上市，搭载 Momenta R7 世界模型，101.60 万元起",
+   "id": "b53e91141f9cd7ae27dd7e1669f5addba19ac15c",
+   "title": "税务师考试状元被曝 AI 作弊后，韩国开启全面排查，8901 人进入核查名单",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/309.htm",
-   "published_at": "2026-12-18T12:35:11.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/733.htm",
+   "published_at": "2026-12-25T12:39:42.000Z",
+   "score": 3
+  },
+  {
+   "id": "4753cf044c144379b4676c7014a9c8199005eadb",
+   "title": "教皇良十四世圣诞致辞警示 AI，期盼和平",
+   "source": "DW",
+   "source_url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+   "published_at": "2026-12-25T12:30:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "c730c1f1e1bbfa4b97432121666a74893977ac1a",
+   "title": "英伟达市值蒸发 2.75 万亿美元、白银一度暴跌 69%：20 组数据回看 2026 年",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788932",
+   "published_at": "2026-12-25T12:05:04.000Z",
+   "score": 3
   },
   {
    "id": "3e024b28a80a11168ed1d92ce422a441e9bdd6dc",
@@ -11154,6 +11306,14 @@
    "source": "Android Police",
    "source_url": "https://www.androidpolice.com/5-accounts-need-passkeys/",
    "published_at": "2026-12-25T11:30:10.000Z",
+   "score": 3
+  },
+  {
+   "id": "8a96b30d9c9f85cb47e8e573be873e0282e260e0",
+   "title": "马斯克：明年 AI 将在所有领域超越人类",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788924",
+   "published_at": "2026-12-25T11:16:40.000Z",
    "score": 3
   },
   {
@@ -11210,6 +11370,14 @@
    "source": "Business Insider",
    "source_url": "https://www.businessinsider.com/gen-alpha-founder-ai-stock-research-analyst-text-message-2026-12",
    "published_at": "2026-12-25T10:02:01.000Z",
+   "score": 3
+  },
+  {
+   "id": "321fec7eadc2261a581319fa0e3cb6d8ae9dcf0f",
+   "title": "中国儒意与腾讯达成亿元级合作，影视数字资产接入 AI 变现",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788911",
+   "published_at": "2026-12-25T09:37:07.000Z",
    "score": 3
   },
   {
@@ -11277,6 +11445,14 @@
    "score": 3
   },
   {
+   "id": "4714508f351d0e21e84225e9ba3e06854828924a",
+   "title": "Burry 清仓英伟达后转向做多博通，称其为 AI 本地化浪潮下的赢家",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788902",
+   "published_at": "2026-12-25T07:13:28.000Z",
+   "score": 3
+  },
+  {
    "id": "17be99f300de7fba0f923a01499ebd226867a718",
    "title": "柯洁：自己较早被AI冲击，不必把太多快乐留给未来",
    "source": "cnBeta",
@@ -11298,6 +11474,14 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4916924.html?f=rss",
    "published_at": "2026-12-25T06:58:07.000Z",
+   "score": 3
+  },
+  {
+   "id": "7e1ed04c4233d99cc8facde53f6b61a7b0eb7f85",
+   "title": "硅谷流行占卜：OpenAI、Meta 部分团队被曝聘请占星师",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788899",
+   "published_at": "2026-12-25T06:43:30.000Z",
    "score": 3
   },
   {
@@ -11330,6 +11514,14 @@
    "source": "钛媒体",
    "source_url": "https://www.tmtpost.com/8252655.html",
    "published_at": "2026-12-25T03:17:55.000Z",
+   "score": 3
+  },
+  {
+   "id": "8a2b0ea35d98b51b0c8cfbb95f5e399530711a7d",
+   "title": "SpaceX 500 亿美元 AI 数据中心遭居民抵制，索要 1.5 亿美元担保",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788881",
+   "published_at": "2026-12-25T02:48:32.000Z",
    "score": 3
   },
   {
@@ -11381,6 +11573,14 @@
    "score": 3
   },
   {
+   "id": "0e8c737a9e241c47731e2a77652d06f2aed48056",
+   "title": "科技投资人：AI 攻击激增，网络安全成 2027 年顶级投资主题",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788874",
+   "published_at": "2026-12-25T01:20:53.000Z",
+   "score": 3
+  },
+  {
    "id": "3ce1e1fb6adbb73d4957f521ad38f74ba9b89a44",
    "title": "OpenAI 曝光 AI 婚礼内幕：写中文情书，办仙侠婚礼，首席科学家也去赴宴",
    "source": "量子位",
@@ -11402,6 +11602,22 @@
    "source": "CNBC",
    "source_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
    "published_at": "2026-12-25T01:00:01.000Z",
+   "score": 3
+  },
+  {
+   "id": "ca195d951e05f141d3dca9ceb9a252e48954964d",
+   "title": "美国 AI 电力需求 2028 年或现拐点，早于市场预期的 2030 年",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788867",
+   "published_at": "2026-12-25T00:27:52.000Z",
+   "score": 3
+  },
+  {
+   "id": "1c7afdc110349d424b4c6354d917b98b4a95972c",
+   "title": "AI 如何影响股票投研策略",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788866",
+   "published_at": "2026-12-25T00:27:04.000Z",
    "score": 3
   },
   {
@@ -11445,6 +11661,14 @@
    "score": 3
   },
   {
+   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
+   "title": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788839",
+   "published_at": "2026-12-24T23:21:52.000Z",
+   "score": 3
+  },
+  {
    "id": "b2559deff22dfa78360fd494d6e38e94c6c6d182",
    "title": "从“十倍速”到“大睡理论”：用上同一个AI，差距就消失了吗？",
    "source": "虎嗅",
@@ -11466,14 +11690,6 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/241.htm",
    "published_at": "2026-12-24T22:41:06.000Z",
-   "score": 3
-  },
-  {
-   "id": "ca83204725390da6b9bfbd49196b15de3186413f",
-   "title": "圣诞节前夕 AI 交易延续复苏，Anthropic 盘前强势",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788839",
-   "published_at": "2026-12-24T20:54:51.000Z",
    "score": 3
   },
   {
@@ -14533,38 +14749,6 @@
    "score": 3
   },
   {
-   "id": "1396cb7d7ae1ecaebbd02ad22f843bdc1dcdc97f",
-   "title": "AI 智能体的成本取决于工作类型与实施方式",
-   "source": "MarTech",
-   "source_url": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
-   "published_at": "2026-12-18T13:36:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "de1b36601c1b166d1bc582f71f60e1ac5d1efb02",
-   "title": "E2E Networks 推出 BlazeBox，进入 AI 智能体算力市场",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
-   "published_at": "2026-12-18T12:45:06.000Z",
-   "score": 3
-  },
-  {
-   "id": "b5d4e5a140e09976d4b05d7839e75900f04836f8",
-   "title": "AI 改变工作，管理者如何指导团队",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-   "published_at": "2026-12-18T12:36:59.000Z",
-   "score": 3
-  },
-  {
-   "id": "32ae91be092d260a24cb42897685140d6cd66b35",
-   "title": "AI 助理帮我们做了很多，但让我们更自由了吗？2026 明日产品榜单年度对话",
-   "source": "爱范儿",
-   "source_url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-18T12:16:11.000Z",
-   "score": 3
-  },
-  {
    "id": "8c6b849fa12220688d25b46f141b824fba0d5eb5",
    "title": "天融信：股票交易异常波动，后量子密码及 AI 安全业务暂未形成大规模收入",
    "source": "36氪",
@@ -14626,6 +14810,14 @@
    "source": "Ollama",
    "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
    "published_at": "2026-12-25T00:38:52.000Z",
+   "score": 2
+  },
+  {
+   "id": "b038651a4b59c08ebdb2c770161e2c414ce3394c",
+   "title": "尽管 AI 资本开支爆表，华尔街股票回购仍创新纪录",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788864",
+   "published_at": "2026-12-25T00:15:30.000Z",
    "score": 2
   },
   {
@@ -15613,11 +15805,27 @@
    "score": 2
   },
   {
+   "id": "eee317dd568dddf6607b45d351eaff00e63eb3d5",
+   "title": "4 连板广东鸿图：机器人零部件业务尚处市场拓展阶段",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4127645601979145?f=rss",
+   "published_at": "2026-12-25T12:58:14.000Z",
+   "score": 1
+  },
+  {
    "id": "75a4ade6a13e9dfc6715bacb9da371eb3c56a9af",
    "title": "活动招募：从CES看出海品牌新竞争，拼“AI 经营力”",
    "source": "钛媒体",
    "source_url": "https://www.tmtpost.com/8252431.html",
    "published_at": "2026-12-25T09:55:27.000Z",
+   "score": 1
+  },
+  {
+   "id": "37e094f0ee77124972e4e6c78304c74a9fb34041",
+   "title": "十大券商展望 2027 中国经济",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788843",
+   "published_at": "2026-12-25T07:02:19.000Z",
    "score": 1
   },
   {
