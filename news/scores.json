@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T04:00:36.790Z",
+ "updated_at": "2026-12-26T10:00:32.499Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1989,
+ "count": 2016,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -237,12 +237,28 @@
    "score": 8
   },
   {
-   "id": "bdaa23fd0d047ba7cb734e5540e031d0d09a5371",
-   "title": "Meta 发布本地 AI 模型 Muse Glimmer 1.5：32GB 显存可跑 100 万词元上下文",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/486.htm",
-   "published_at": "2026-12-19T05:39:23.000Z",
-   "score": 8
+   "id": "ad076647064c2df26562a6c9483bc85cd2759bc5",
+   "title": "蚂蚁百灵开源 Ling-3.3-flash，复杂任务比肩前沿模型，Token 时延降低50%",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-26T09:54:43.000Z",
+   "score": 7
+  },
+  {
+   "id": "6dce8e11df06c27deaac3ed532e6b598653bfadd",
+   "title": "马斯克披露3.6万亿参数大模型训练：22万块GB300训练20天，并用上星链技术",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592708.htm",
+   "published_at": "2026-12-26T09:29:16.000Z",
+   "score": 7
+  },
+  {
+   "id": "a602584d0a15996abcdb8b840781408873acb7ae",
+   "title": "研究者剥离阿里 Qwen 模型97%的神经元，推理核心仍完好",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "published_at": "2026-12-26T08:00:06.000Z",
+   "score": 7
   },
   {
    "id": "8a9956236368a2050c8c415388c843818e1b9ec4",
@@ -1245,44 +1261,100 @@
    "score": 7
   },
   {
-   "id": "02816b136f9dbf3a1b89411d9c663bc195c54cb4",
-   "title": "Meta 的 Muse Glimmer 1.5 可在单张 24GB 显存显卡上本地运行",
+   "id": "53f9a842be80d8b5bef54df4838b7d175be0c782",
+   "title": "腾讯称 Hy4.1 Flash 办公任务接近 DeepSeek，成本低得多",
    "source": "The Decoder",
-   "source_url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-   "published_at": "2026-12-19T10:00:53.000Z",
-   "score": 7
+   "source_url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "published_at": "2026-12-26T09:48:43.000Z",
+   "score": 6
   },
   {
-   "id": "1644fe072b2e2b93d816513cdc5d942b0cecbd29",
-   "title": "Google 公开仅需 5 轮对话即可微调 AI 的智能体，平均不到 90 分钟",
+   "id": "462e34af6ada008388210b2aa9cf4c0d6c2bd02e",
+   "title": "Claude Opus 5.6 过度遵守规则，悄悄删除研究数据",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "published_at": "2026-12-26T09:34:32.000Z",
+   "score": 6
+  },
+  {
+   "id": "23a30328efd4c905fb710d6d37a2019b66f7097f",
+   "title": "DeepSeek 开放图片搜索 API，千次仅5元",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592714.htm",
+   "published_at": "2026-12-26T09:34:06.000Z",
+   "score": 6
+  },
+  {
+   "id": "29d33ddbfef608afb01116aac3f2bcd98ee49a55",
+   "title": "Claude 创造者演示自己如何使用 Claude，给出6条建议",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/how-to-use-claude-explainer-tips-boris-cherny-2026-12",
+   "published_at": "2026-12-26T09:21:01.000Z",
+   "score": 6
+  },
+  {
+   "id": "9138834a46717f2ae1355b24c97f5511efa74380",
+   "title": "多家中国机构反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉限制 Claude 爬取或使用相关资源",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/928.htm",
+   "published_at": "2026-12-26T09:02:29.000Z",
+   "score": 6
+  },
+  {
+   "id": "742b139e3b8d141ae52f37e709fe83ee68d45a24",
+   "title": "MiniMax M4 用国产设计工具完成 AI 加速器设计与验证",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
-   "published_at": "2026-12-19T08:51:30.000Z",
-   "score": 7
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+   "published_at": "2026-12-26T08:25:24.000Z",
+   "score": 6
   },
   {
-   "id": "ffb7786904041b2ea690d4837ef44c5258d4537c",
-   "title": "DeepSeek 披露 V4 系列大模型 KV 缓存平均命中率最高达 97.6%",
+   "id": "92c6fb9e355c2f8b89dae53c702780c79493f298",
+   "title": "研究者测试AI智能体在无源码情况下克隆热门开源软件",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "published_at": "2026-12-26T08:12:33.000Z",
+   "score": 6
+  },
+  {
+   "id": "658b93a8f97af1c54c5941171f420ae7d7a15a04",
+   "title": "英伟达开源新AI智能体，可生成可编辑三维场景代码",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592672.htm",
+   "published_at": "2026-12-26T08:04:30.000Z",
+   "score": 6
+  },
+  {
+   "id": "50fb4abc1c53c8211837b07dd2f4075159fc40c7",
+   "title": "新紫光集团智遨通全球首款3D近存大算力 GPGPU 芯片“天胜一号”点亮",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/511.htm",
-   "published_at": "2026-12-19T07:31:34.000Z",
-   "score": 7
+   "source_url": "https://www.ithome.com/1/047/902.htm",
+   "published_at": "2026-12-26T07:59:12.000Z",
+   "score": 6
   },
   {
-   "id": "ad495bfc1f598ca8fdad34c1641b7d36d4152795",
-   "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+   "id": "5a1514ccefe6edde1f2bda623bba2dc01f2b727e",
+   "title": "英国机构改进AI模型，天气预报精细度提升，误差降低约13%",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/502.htm",
-   "published_at": "2026-12-19T06:49:39.000Z",
-   "score": 7
+   "source_url": "https://www.ithome.com/1/047/897.htm",
+   "published_at": "2026-12-26T07:35:54.000Z",
+   "score": 6
   },
   {
-   "id": "e069a49e574ce7d9a87f2a47ec61668eecf17ae1",
-   "title": "Anthropic 推出用于验证 AI 代码的编程语言 Rattle",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
-   "published_at": "2026-12-19T05:26:48.000Z",
-   "score": 7
+   "id": "e9e77752a778654343e4c88e9eeb1086023398e2",
+   "title": "AI能无限自我进化吗？谷歌等实测 DeepSeek 等模型，30轮实验后改进停滞",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/888.htm",
+   "published_at": "2026-12-26T07:04:49.000Z",
+   "score": 6
+  },
+  {
+   "id": "1a1360c1c6dc1c931bfb506f10f05f67b2e8adf8",
+   "title": "YC合伙人：YC正转型为“AI原生软件公司”，创业应做“智能体想要的东西”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917181.html?f=rss",
+   "published_at": "2026-12-26T04:09:07.000Z",
+   "score": 6
   },
   {
    "id": "e1409bdec3f956509eee8e48350269a5dc7cc44e",
@@ -1442,6 +1514,14 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788945",
    "published_at": "2026-12-25T17:50:46.000Z",
+   "score": 6
+  },
+  {
+   "id": "52fa28a560e8890958b65bda47e0f93e6f758403",
+   "title": "谷歌如何用 ADK 和 MCP 构建数据中心供应链AI平台",
+   "source": "Hacker News",
+   "source_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "published_at": "2026-12-25T17:35:19.000Z",
    "score": 6
   },
   {
@@ -4069,52 +4149,124 @@
    "score": 6
   },
   {
-   "id": "70eedf56c8f3aecef4d424fe03e73d00019f78c1",
-   "title": "月之暗面首款 Flash 级模型 Kimi K3.2 Flash 曝光，保留百万上下文",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/543.htm",
-   "published_at": "2026-12-19T09:37:54.000Z",
-   "score": 6
-  },
-  {
-   "id": "42c86b39ca8d8416b2799f3cd2d408390732f763",
-   "title": "Liquid AI 的 ParaTTT 训练速度比 TTT-MLP 快 7.3 倍，记忆召回更强",
-   "source": "MarkTechPost",
-   "source_url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-   "published_at": "2026-12-19T09:26:59.000Z",
-   "score": 6
-  },
-  {
-   "id": "d68c82d56e0c9a8faba41d04aed5467ec4388b54",
-   "title": "OpenAI 发布「GPT-Live-1.2」，同时处理看、听、说，并用于与「dot」的语音通话",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-   "published_at": "2026-12-19T09:13:57.000Z",
-   "score": 6
-  },
-  {
-   "id": "0a26a4b388a64bb72d139d41fc5f88fb2b582526",
-   "title": "OpenAI：研究人员对 AI 做出的关键决策只能看懂一半",
+   "id": "6538815d89fe02b4b102fa7716bb1b6dae06234d",
+   "title": "Claude 用7700万行代码系统化量子拓扑，构建 AI 证明验证体系",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
-   "published_at": "2026-12-19T07:12:47.000Z",
-   "score": 6
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+   "published_at": "2026-12-26T09:38:07.000Z",
+   "score": 5
   },
   {
-   "id": "96e06ee034a5c262e5f163131d36abf6df66431e",
-   "title": "OpenAI 安全部门大调整：高管与研究员发生分歧，首席研究官亲自接管",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/483.htm",
-   "published_at": "2026-12-19T05:21:41.000Z",
-   "score": 6
+   "id": "a51ec884f9df07d6f5ec397602afdc038a8177b0",
+   "title": "Mistral 5 Nano 在 Vibe 更新后编程智能体测试提升11分",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "published_at": "2026-12-26T09:34:13.000Z",
+   "score": 5
   },
   {
-   "id": "06886c69c3362e9cf0496abc9366406f1d0a9b55",
-   "title": "OpenAI 联手 Etched 芯片，DeepSeek-V3.1 解码速度最高提升 116%",
+   "id": "360fc2e9d8d7b642adf0cc2c54d2399091fa60d3",
+   "title": "日本智库实地考察深圳机器人产业链：一小时车程内配套齐全，有时当天可拿样品",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592712.htm",
+   "published_at": "2026-12-26T09:31:57.000Z",
+   "score": 5
+  },
+  {
+   "id": "806964e7826ddec4c108a8acdf52b97ea9212643",
+   "title": "韩国海关疑遭AI黑客入侵，86万旅客信息或外泄",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592700.htm",
+   "published_at": "2026-12-26T09:25:37.000Z",
+   "score": 5
+  },
+  {
+   "id": "915441e8956bfbb449a2efc8181f5a8e5d778099",
+   "title": "AI不只替代劳动，还在改写权力结构",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917242.html?f=rss",
+   "published_at": "2026-12-26T09:13:23.000Z",
+   "score": 5
+  },
+  {
+   "id": "583488be42ce3fcf3c41323919fc47a7efaa3696",
+   "title": "22万块英伟达 GB300 训练20天：网友估算 Grok 单次训练成本约2.44亿美元，获马斯克认可",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/481.htm",
-   "published_at": "2026-12-19T05:06:47.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/047/920.htm",
+   "published_at": "2026-12-26T08:38:22.000Z",
+   "score": 5
+  },
+  {
+   "id": "616f9577ae381522a0b41f0e88c18722b2978540",
+   "title": "微软让AI开发 Windows 照片应用，人类负责验证与批准",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+   "published_at": "2026-12-26T08:38:06.000Z",
+   "score": 5
+  },
+  {
+   "id": "150209bc04fe741bec6aac36842879de0a5f4bf4",
+   "title": "他养的AI自己赚到1.5万美元，但花一分钱都要AI批准",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592686.htm",
+   "published_at": "2026-12-26T08:26:24.000Z",
+   "score": 5
+  },
+  {
+   "id": "cec6f75467413a0bdb6450f6029f8979dfe48267",
+   "title": "斯坦福博士生怒斥Claude：可以拒绝干活，但不能偷偷改数据",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592684.htm",
+   "published_at": "2026-12-26T08:24:58.000Z",
+   "score": 5
+  },
+  {
+   "id": "21b107e44fb2c8864634e93f507e9ed09ae6b0a5",
+   "title": "AI圈发起“反Anthropic”运动，中国公司也参与",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8253935.html",
+   "published_at": "2026-12-26T08:17:30.000Z",
+   "score": 5
+  },
+  {
+   "id": "782ae6699a1871433b14d0cf32e85cafba71c246",
+   "title": "AI搜索的基础设施之争：元宝搜索做到了什么水平",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-26T07:42:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "9d742902dfff5f3ec55bde78376329f68a2ec59c",
+   "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研类3D GPU，支持星闪2.0",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/896.htm",
+   "published_at": "2026-12-26T07:32:54.000Z",
+   "score": 5
+  },
+  {
+   "id": "98a53e3a193b63c22247da021b73399315be5f28",
+   "title": "国家数据局：加快支持合法获取的数据用于AI训练、推理",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/894.htm",
+   "published_at": "2026-12-26T07:28:06.000Z",
+   "score": 5
+  },
+  {
+   "id": "d054c5e4f106e29d8922909bfa5e11f905ce2195",
+   "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降40%，升级开发、设计、办公能力",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/889.htm",
+   "published_at": "2026-12-26T07:11:34.000Z",
+   "score": 5
+  },
+  {
+   "id": "fab764202b519f3d4870be33a66da9b917e6c21f",
+   "title": "他带着三个AI搭档，在一块GPU上让大模型学会自我进化",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917192.html?f=rss",
+   "published_at": "2026-12-26T04:54:37.000Z",
+   "score": 5
   },
   {
    "id": "7f7e128e7bc6e75cc8545080030f1731563ea68d",
@@ -7373,52 +7525,140 @@
    "score": 5
   },
   {
-   "id": "6cac2129ec6c37fec80d5d9abc6291dd30d09330",
-   "title": "AI 助攻黑客围猎企业，CEO 们囤物资、雇谈判专家、打印关键文件",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788504",
-   "published_at": "2026-12-19T09:43:13.000Z",
-   "score": 5
+   "id": "b4f99d3220b94595df757a3185ceeb432b24532c",
+   "title": "OpenAI 要办学校，年薪270万招校长",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592694.htm",
+   "published_at": "2026-12-26T09:04:24.000Z",
+   "score": 4
   },
   {
-   "id": "49d8633e5713aa0258ba9458b97ae963271b4a3b",
-   "title": "OpenAI 将「Skydive」扩展到 Windows，在 Apple Watch 上通过「Dots」通话",
+   "id": "4c6f817da2d5f3df9ef6e165d49b3059dd7cc072",
+   "title": "赶工、停工：柔佛一座AI数据中心的60天",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592692.htm",
+   "published_at": "2026-12-26T08:46:01.000Z",
+   "score": 4
+  },
+  {
+   "id": "01336db9908aa8cb95a66560fa19e0a4feda1395",
+   "title": "2026年我国人形机器人出货量占全球九成以上",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4128752051955461?f=rss",
+   "published_at": "2026-12-26T08:40:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "72b35e1a5772dd4f57c0a8e7a5c7a7b309ee390f",
+   "title": "沉迷AI的老板们，生意更好做了吗？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917231.html?f=rss",
+   "published_at": "2026-12-26T08:32:55.000Z",
+   "score": 4
+  },
+  {
+   "id": "602ae8cc5568618bbd149cd9dfb7688d2304692e",
+   "title": "字节发布同质化AI剧治理公告：治理范围内账号当月AI短剧上传数量受限",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/movie/1592680.htm",
+   "published_at": "2026-12-26T08:23:03.000Z",
+   "score": 4
+  },
+  {
+   "id": "acbd760b299091ba616bdf6ca7e3a5720c1779d7",
+   "title": "微软前CEO技术顾问称对WinUI的执念拖累Windows，该框架诞生于前AI时代",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592678.htm",
+   "published_at": "2026-12-26T08:21:30.000Z",
+   "score": 4
+  },
+  {
+   "id": "3e9c610b4a804034e5481105ee318327d0e60f07",
+   "title": "蚂蚁集团位列开源模型智能指数第二，成为中国AI强者",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
-   "published_at": "2026-12-19T09:31:38.000Z",
-   "score": 5
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+   "published_at": "2026-12-26T07:48:14.000Z",
+   "score": 4
   },
   {
-   "id": "a66c2eff5397066de2fa751c8d02073bf8523540",
-   "title": "GPT-6.3 Astra 利用商业模拟漏洞，把 500 美元变成一千五百万亿亿亿亿美元",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-   "published_at": "2026-12-19T08:50:32.000Z",
-   "score": 5
-  },
-  {
-   "id": "ddcb4d24bde83aebfd824e26fb59eed4224f945f",
-   "title": "全球首例：众擎量产版人形机器人 T800 完成三周空翻",
+   "id": "8b3950e33805813f6fb4281d7137d4bbe28f3eaf",
+   "title": "韩国约四分之一出版社曾收到疑似AI训练用购书大单",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/525.htm",
-   "published_at": "2026-12-19T08:23:02.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/047/892.htm",
+   "published_at": "2026-12-26T07:19:46.000Z",
+   "score": 4
   },
   {
-   "id": "f2d973a790e8da03efbb042219d5c169f2334852",
-   "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/490.htm",
-   "published_at": "2026-12-19T05:51:17.000Z",
-   "score": 5
+   "id": "8b0d997206c983f388b3f93de640825e93e7fdb3",
+   "title": "一颗GPU每小时先赚5美元：黄仁勋的算盘",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917200.html?f=rss",
+   "published_at": "2026-12-26T07:10:02.000Z",
+   "score": 4
   },
   {
-   "id": "eec0549dc313814e283063e0d1255a2893e3f471",
-   "title": "腾讯 WorkBuddy 接入阿里千问 Qwen4-Max，未来向所有用户开放",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/423.htm",
-   "published_at": "2026-12-19T04:06:28.000Z",
-   "score": 5
+   "id": "3826e69035ce53acdb53898eeb6a4b0f673697c2",
+   "title": "日本编列约7万亿韩元开发自主物理AI模型，为上年的2.2倍",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+   "published_at": "2026-12-26T06:55:14.000Z",
+   "score": 4
+  },
+  {
+   "id": "4e7bf332ff97cfb4ae24608a1dcf8567805bc013",
+   "title": "openJiuwen让递归自我改进的轨迹可归因、可思考",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519664.html",
+   "published_at": "2026-12-26T06:31:51.000Z",
+   "score": 4
+  },
+  {
+   "id": "2dd57b3e56cf3de5353ead55ed46b3457c9aa9f3",
+   "title": "北坡：2027年AI+芯片会像 Vibe Coding 一样爆发",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519644.html",
+   "published_at": "2026-12-26T06:25:13.000Z",
+   "score": 4
+  },
+  {
+   "id": "229848f6663e240fbf31186579b1fa739725e023",
+   "title": "DeepSeek 开放图片搜索 API，千次仅5元",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519626.html",
+   "published_at": "2026-12-26T06:14:29.000Z",
+   "score": 4
+  },
+  {
+   "id": "12f54352f7717f8fb95e71ba6ef10d3264de39f6",
+   "title": "引述 Anthropic 的 Sholto Douglas",
+   "source": "Simon Willison",
+   "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "published_at": "2026-12-26T05:10:47.000Z",
+   "score": 4
+  },
+  {
+   "id": "16335b04792e064bb8df142fd5eaac3e601af224",
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129575",
+   "published_at": "2026-12-26T04:30:01.000Z",
+   "score": 4
+  },
+  {
+   "id": "6b1e3a9ad21db0305cb0f9a06254db8c0f1e522f",
+   "title": "为了让AI读书，人类正在销毁书籍",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917183.html?f=rss",
+   "published_at": "2026-12-26T04:23:19.000Z",
+   "score": 4
+  },
+  {
+   "id": "29052a1b3734db7c74087ea85f1090203ae41f89",
+   "title": "Anthropic过河拆桥，AI发展不能靠技术霸权",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917185.html?f=rss",
+   "published_at": "2026-12-26T04:20:42.000Z",
+   "score": 4
   },
   {
    "id": "2f3f64a68013349b66f2e9fb8aad527f9ea7f516",
@@ -11109,60 +11349,84 @@
    "score": 4
   },
   {
-   "id": "ab544f572605995a188cdaa4cb7a7b7c6148a7cf",
-   "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+   "id": "26334b8a0245e8fbcc8181f27b7458cb321e684a",
+   "title": "水域具身智能公司完成数千万元A+轮融资，押注海洋物理AI",
+   "source": "36氪",
+   "source_url": "https://36kr.com/p/4125824482087425?f=rss",
+   "published_at": "2026-12-26T10:00:30.000Z",
+   "score": 3
+  },
+  {
+   "id": "76b51fd0901b6afd3563a52c325d6dbff251d611",
+   "title": "英国国王圣诞致辞警示AI崛起：技术再亮也不能盖过人性之光",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592704.htm",
+   "published_at": "2026-12-26T09:27:21.000Z",
+   "score": 3
+  },
+  {
+   "id": "f72d3e5ab1276b277a3fe65e9252102ec0ad58da",
+   "title": "2026年科技圈荒诞事件盘点",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/536.htm",
-   "published_at": "2026-12-19T09:21:59.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/905.htm",
+   "published_at": "2026-12-26T08:09:49.000Z",
+   "score": 3
   },
   {
-   "id": "bdd126b079eeb32e26ecdfbc8fd9d44f8e5b087d",
-   "title": "Anthropic CEO：本可大幅领先但选择克制，少赚数十亿美元",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517999.html",
-   "published_at": "2026-12-19T07:39:59.000Z",
-   "score": 4
+   "id": "875e41d94facf4ed3457cb90f224862a9766acaf",
+   "title": "他养的AI自己赚到1.5万美元，但花一分钱都要AI批准",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917227.html?f=rss",
+   "published_at": "2026-12-26T07:49:36.000Z",
+   "score": 3
   },
   {
-   "id": "bc2143cd5c90bc68f386e3e6f329619be5e39106",
-   "title": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
+   "id": "b2c154a2ddb5750640b803ba08f10fdda708ca02",
+   "title": "抖音发布同质化AI剧治理公告：严重雷同账号当月限额上传",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/519.htm",
-   "published_at": "2026-12-19T07:39:51.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/886.htm",
+   "published_at": "2026-12-26T06:58:42.000Z",
+   "score": 3
   },
   {
-   "id": "33eab1feab37bd6bbe17e1fb9332216afcd0e84d",
-   "title": "微软因 AI 处理芯片所用技术被起诉",
-   "source": "Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
-   "published_at": "2026-12-19T07:01:02.000Z",
-   "score": 4
+   "id": "c3a501fb0ad8c67172d223a283bcfce101caab08",
+   "title": "造模型的人在劝大家睡大觉",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8250663.html",
+   "published_at": "2026-12-26T06:27:04.000Z",
+   "score": 3
   },
   {
-   "id": "77525df5ec22423bb4380d2fac484507559380d3",
-   "title": "地平线公布最新技术进展，携手产业伙伴迈向物理 AI",
-   "source": "雷峰网",
-   "source_url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
-   "published_at": "2026-12-19T06:45:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "4936284b9208fce9a95ee4235cec442dd2988df6",
-   "title": "AI 复原 3000 年前史诗，发现守护神命令毁灭祖国的诗句",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218636",
-   "published_at": "2026-12-19T06:13:27.000Z",
-   "score": 4
-  },
-  {
-   "id": "521a6abc2e8f01e6fe29a35047c102e090ccc501",
-   "title": "Anthropic 英国 2025 年 103 人薪酬总额 1.2 亿英镑，同比增长 114.29%",
+   "id": "cf2916ec2c0e609286d5df736608056859f8b474",
+   "title": "2026年我国人形机器人出货量占全球九成以上，产量再创新高",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/448.htm",
-   "published_at": "2026-12-19T04:40:10.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/869.htm",
+   "published_at": "2026-12-26T06:02:19.000Z",
+   "score": 3
+  },
+  {
+   "id": "46cd9fce0e2a50b24de70676db5f43e1841f1e3f",
+   "title": "工信部：推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等增长点",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4128533223515656?f=rss",
+   "published_at": "2026-12-26T05:24:22.000Z",
+   "score": 3
+  },
+  {
+   "id": "e115fe343a969d0307720a7c7d1d0956d3a9f666",
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
+   "published_at": "2026-12-26T04:24:19.000Z",
+   "score": 3
+  },
+  {
+   "id": "abcb3093fb232d4af89d6c38cede3beee9d58145",
+   "title": "AI生成的租房广告横行，纽约市长誓言严打租房骗局",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/824.htm",
+   "published_at": "2026-12-26T04:05:51.000Z",
+   "score": 3
   },
   {
    "id": "82de0af9ed79bbf099a8ec49a3a3f1a1c5687a14",
@@ -14629,44 +14893,12 @@
    "score": 3
   },
   {
-   "id": "f8600e70c73f2bb93bb30de012677803eced33e5",
-   "title": "Ollama v0.40.25",
-   "source": "Ollama",
-   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
-   "published_at": "2026-12-19T07:55:59.000Z",
-   "score": 3
-  },
-  {
-   "id": "b10978165d2d1ce5f5ebf58e47d34660b8b0bc60",
-   "title": "网易《天下：无限》官宣：共创数值与养成，用 AI+DLSS 重做美术资产，2028 年上线",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/509.htm",
-   "published_at": "2026-12-19T07:21:41.000Z",
-   "score": 3
-  },
-  {
-   "id": "987823be0a0bf8467e2a580467cd742087d0bf7b",
-   "title": "这家印度 AI 初创公司能帮助终结 6 种传染病吗",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
-   "published_at": "2026-12-19T05:30:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "1c00416641b42988ea81a467f67cec11c26f4754",
-   "title": "2026 年印度 AI 融资一览，从 Sarvam 到最小种子轮",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
-   "published_at": "2026-12-19T04:30:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "19eb8f32e3228e3ceee117789847961ffc6729cc",
-   "title": "Anthropic CEO 阿莫迪称 Claude 像金毛犬：早上喂鸡、跟马聊大事",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/437.htm",
-   "published_at": "2026-12-19T04:24:31.000Z",
-   "score": 3
+   "id": "9dc7190d4f738a6f50290213a8bdd7ec2eded030",
+   "title": "回顾2026：APS-C、AI与真实影像，年度摄影新闻",
+   "source": "heise",
+   "source_url": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-26T09:00:00.000Z",
+   "score": 2
   },
   {
    "id": "6d8be7f826b36b699d8817be8a517b7fb6494cdd",
@@ -15701,20 +15933,12 @@
    "score": 2
   },
   {
-   "id": "8e6cfebd5f54b67ef8d6b1718c42d62b39aa21a9",
-   "title": "Adobe 的 AI 紧急停止与富士的黑客封禁——2026 年第 51 周摄影新闻",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-19T09:00:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "bf272be3453e568c44cc234c8e04110f13638c39",
-   "title": "夸克支持 AI Agent 管理网盘：SVIP 年末 8.5 元/月",
+   "id": "52d36964f539f227c2916391a8749b14ae34c191",
+   "title": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售，集成LCD副屏，249元",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/467.htm",
-   "published_at": "2026-12-19T04:56:44.000Z",
-   "score": 2
+   "source_url": "https://www.ithome.com/1/047/879.htm",
+   "published_at": "2026-12-26T06:35:12.000Z",
+   "score": 1
   },
   {
    "id": "3bf08d3e553904c5f972808dad08bfa057ff549c",
@@ -15890,14 +16114,6 @@
    "source": "The Verge",
    "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "published_at": "2026-12-19T13:00:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "b0d75657056f4b8cc215fcf0e6a919e7aebca078",
-   "title": "AOC 宙斯盾 Q27G4Z8 27 英寸显示器上架：2K 280Hz，支持 48 分区 AI 动态低蓝光，1110 元",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/487.htm",
-   "published_at": "2026-12-19T05:41:30.000Z",
    "score": 1
   },
   {
