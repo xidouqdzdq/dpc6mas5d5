@@ -1,12 +1,62 @@
 {
- "generated_at": "2026-12-26T20:00:37.816Z",
+ "generated_at": "2026-12-26T22:00:35.065Z",
  "window_hours": 168,
  "failed": [
-  "雷峰网：HTTP 502",
+  "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403",
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "b0163fea608bcaaa53dddd6915eaa6469dd9e460",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+   "url": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap/",
+   "published_at": "2026-12-26T22:00:10.000Z",
+   "title_zh": "让 Gemini 用谷歌各应用数据回顾我的 2026，它比我自己记得还多"
+  },
+  {
+   "id": "890dd63f4cea3f56a22ea27dcbf86ec1077b8ab5",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "朝鲜黑客加密盗窃被曝借力人工智能与社交工程",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592742.htm",
+   "published_at": "2026-12-26T21:36:39.000Z",
+   "title_zh": "朝鲜黑客加密盗窃被曝借力人工智能与社交工程"
+  },
+  {
+   "id": "1088c21ad7967c5ba272d4488667b2a0c781f16d",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published_at": "2026-12-26T21:30:32.000Z",
+   "title_zh": "报道称朝鲜加密货币黑客攻击借助 AI 与社交工程"
+  },
+  {
+   "id": "b122da2f9f191db393b3aba1e6ba224e19a644b3",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
+   "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
+   "published_at": "2026-12-26T21:05:00.000Z",
+   "title_zh": "Nadella 呼吁让网络安全专家以更低成本使用 AI，以应对 AI 带来的威胁"
+  },
+  {
+   "id": "e32dfa5a3ab3f92fa25c49f7d84ffa005fce151b",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
+   "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini/",
+   "published_at": "2026-12-26T20:15:10.000Z",
+   "title_zh": "谷歌搜索现可编辑照片，我将其与 Google Photos 和 Gemini 做了对比测试"
+  },
   {
    "id": "1966eb498244dbc536c1ee0c4f61ec584f1d2474",
    "site_id": "cnbeta",
@@ -86,6 +136,16 @@
    "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
    "published_at": "2026-12-26T17:29:10.000Z",
    "title_zh": "Reid Hoffman 称开源权重 AI 将引发“网络安全末日”"
+  },
+  {
+   "id": "cba9a4f4f7ff15f13d9c03e9fe1e649ea5e3ea24",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "published_at": "2026-12-26T17:23:59.000Z",
+   "title_zh": "Ask HN：AI 时代你打算如何创业？"
   },
   {
    "id": "76af67898a46b139d74b5cbb119e5ee9996111fb",
@@ -1956,6 +2016,16 @@
    "url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
    "published_at": "2026-12-25T20:03:11.000Z",
    "title_zh": "中文播客主机 WavPub 以 11,857 次爬虫请求为由屏蔽 Claude"
+  },
+  {
+   "id": "1358ab1601ad676f3823b35da3d809d93856f934",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Building a Private AI Homelab",
+   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+   "published_at": "2026-12-25T19:46:29.000Z",
+   "title_zh": "搭建私有 AI 家庭实验室"
   },
   {
    "id": "f55a00b6c71061805a3191b7d6f454255cf9a696",
@@ -20549,56 +20619,6 @@
    "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
    "published_at": "2026-12-19T22:04:59.000Z",
    "title_zh": "央行官员也呼吁备足现金，AI 驱动的网络攻击加大金融业风险"
-  },
-  {
-   "id": "23904829fbf7a2e6afee86374c0ea1ba515370ab",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Cancel Claude and Keep AI Research Open",
-   "url": "https://dumpclaude.com/",
-   "published_at": "2026-12-19T21:29:21.000Z",
-   "title_zh": "取消 Claude 订阅，保持 AI 研究开放"
-  },
-  {
-   "id": "f185a6907ff39945ad64dcc90e77d4d6eda0fa2d",
-   "site_id": "gh-ollama",
-   "site_name": "Ollama",
-   "source": "Ollama",
-   "title": "Ollama v0.40.25",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-   "published_at": "2026-12-19T21:04:12.000Z",
-   "title_zh": "Ollama v0.40.25 发布"
-  },
-  {
-   "id": "ec58ed4a7e9cc211d44fec85aece39d35ebefc41",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "published_at": "2026-12-19T20:43:28.000Z",
-   "title_zh": "FAA 举报人称 AI 部署让空管员感到困惑和沮丧"
-  },
-  {
-   "id": "a064e7997338f178ed8617a61d3ce1b3d359eb59",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "published_at": "2026-12-19T20:05:57.000Z",
-   "title_zh": "Anthropic 限制 AI 研究是出于安全，还是为了打压竞争对手？"
-  },
-  {
-   "id": "e9db5f52764e749131a4c109d9619aedd6cd8f65",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-   "published_at": "2026-12-19T20:04:52.000Z",
-   "title_zh": "年轻人担心 AI 抢走工作，越来越多证据表明他们是对的"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:00:37.816Z",
+ "updated_at": "2026-12-26T22:00:35.065Z",
  "min_mentions": 3,
  "count": 67,
  "items": [
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 266
+   "mentions_7d": 264
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 64
+   "mentions_7d": 66
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 42
+   "mentions_7d": 43
   },
   {
    "name": "DeepSeek",
@@ -485,17 +485,6 @@
    "mentions_7d": 5
   },
   {
-   "name": "Ollama",
-   "zh": "Ollama",
-   "aliases": [
-    "Ollama"
-   ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 4
-  },
-  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -579,6 +568,17 @@
    "cc": "TW",
    "ticker": "2330.TW",
    "mentions_7d": 4
+  },
+  {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 3
   },
   {
    "name": "Perplexity",
