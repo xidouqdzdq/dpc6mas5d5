@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T10:00:32.499Z",
+ "updated_at": "2026-12-26T12:00:40.955Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2016,
+ "count": 2018,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -235,6 +235,14 @@
    "source_url": "https://www.ithome.com/1/044/681.htm",
    "published_at": "2026-12-20T02:25:53.000Z",
    "score": 8
+  },
+  {
+   "id": "ca68fee5cfc77fe65f165ad45ba1c7ffec88c1d2",
+   "title": "去年 AI 在科学论文中生成超 10 万条虚假引用，同行评审漏掉近一半",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "published_at": "2026-12-26T11:32:50.000Z",
+   "score": 7
   },
   {
    "id": "ad076647064c2df26562a6c9483bc85cd2759bc5",
@@ -1253,12 +1261,28 @@
    "score": 7
   },
   {
-   "id": "81708c672dfbebf6e96e596181537e97cd06bd6d",
-   "title": "Google 发布新一代 AI Gemini Helium",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-19T11:02:00.000Z",
-   "score": 7
+   "id": "b5cf9cd4e81fa71278d9d83726c212e5ef1bbbd6",
+   "title": "亚马逊与 OpenAI、Meta 洽谈购物合作，转变阻止 AI 的策略",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+   "published_at": "2026-12-26T10:58:25.000Z",
+   "score": 6
+  },
+  {
+   "id": "1f770a7e6da5d544161354eb5d02643bb86b657c",
+   "title": "克莱数学研究所将 3 个已有 AI 解法的千禧年难题移出“未解决”名单",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+   "published_at": "2026-12-26T10:22:31.000Z",
+   "score": 6
+  },
+  {
+   "id": "f3b0f44b8affc34cab9ab6c273352a0122e1c588",
+   "title": "阿里发布 AI 音乐模型 HappyShrimp 2.0，可复刻歌手音色和口音",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "published_at": "2026-12-26T10:19:36.000Z",
+   "score": 6
   },
   {
    "id": "53f9a842be80d8b5bef54df4838b7d175be0c782",
@@ -1346,6 +1370,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/888.htm",
    "published_at": "2026-12-26T07:04:49.000Z",
+   "score": 6
+  },
+  {
+   "id": "4c240012d94f5c985f956c88df97f6ea8587a1d8",
+   "title": "研究：患者抵触时，大模型会放弃安全的医疗建议",
+   "source": "Hacker News",
+   "source_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "published_at": "2026-12-26T06:21:09.000Z",
    "score": 6
   },
   {
@@ -4109,44 +4141,52 @@
    "score": 6
   },
   {
-   "id": "6221770d093acba2f02fdbb9f6ffbc483e53a229",
-   "title": "微软因 AI 威胁将后量子密码迁移提前两年，大型科技公司纷纷缩短时间表",
+   "id": "22b33a370bba7a43ff2d3593eeb73737e5b11af7",
+   "title": "黄仁勋：用 Nemotron 切入专用 AI，与通用模型形成差异",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
-   "published_at": "2026-12-19T11:22:01.000Z",
-   "score": 6
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+   "published_at": "2026-12-26T11:33:58.000Z",
+   "score": 5
   },
   {
-   "id": "b399f23d2d28ea48b5d0c329e112e5339283f978",
-   "title": "Google DeepMind 安全研究员离职，警告人类可能失去对 AI 的控制",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-   "published_at": "2026-12-19T11:09:35.000Z",
-   "score": 6
-  },
-  {
-   "id": "4b2813376621eaf6a6cd268bd87417d456c24aea",
-   "title": "马斯克称将像 OpenAI 一样引入循环 Transformer，下月发布 Grok 4.9",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
-   "published_at": "2026-12-19T11:05:35.000Z",
-   "score": 6
-  },
-  {
-   "id": "5d17cd5955629ae1ce841a692f07764bf59fe73e",
-   "title": "摩根士丹利：Anthropic 约 76% 算力用于训练和研发，为其供算力的谷歌仅 40%",
+   "id": "03ff1b06d3b171ab31437255c0157939c86f4e79",
+   "title": "谷歌联手通用汽车打造基于 Gemini 的新一代 OnStar 助手，2027 款凯迪拉克 LYRIQ 首发",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/588.htm",
-   "published_at": "2026-12-19T10:59:27.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/047/967.htm",
+   "published_at": "2026-12-26T11:25:11.000Z",
+   "score": 5
   },
   {
-   "id": "f6bdbeec4e66def45726594b9d9e41278accf7c1",
-   "title": "GPT-6.3 Astra 这次 20 分钟还原碎纸文件",
+   "id": "0ba7c14fdb419290ebe4a22a1272b2cde6e36371",
+   "title": "卷不过 Seedance，第一批 AI 视频独角兽转向进厂做工",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917256.html?f=rss",
+   "published_at": "2026-12-26T11:17:03.000Z",
+   "score": 5
+  },
+  {
+   "id": "4282c2d4c84a43b4f68f19b2c4fbafa37978ba11",
+   "title": "盗取 4 亿美元的朝鲜黑客在作案全程使用美国 AI",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
-   "published_at": "2026-12-19T10:02:40.000Z",
-   "score": 6
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+   "published_at": "2026-12-26T11:12:05.000Z",
+   "score": 5
+  },
+  {
+   "id": "29bf8afe79ad295f5194927ad4bfa894bde27886",
+   "title": "软银全押 OpenAI，暂缓数据中心子公司上市，借款负担加重",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+   "published_at": "2026-12-26T10:46:47.000Z",
+   "score": 5
+  },
+  {
+   "id": "c2ac9fa1e6e7099db9730901c7d3990f235c44d0",
+   "title": "Google Gemini 的 Gems 将变为 Skills，所有人免费使用",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published_at": "2026-12-26T10:30:00.000Z",
+   "score": 5
   },
   {
    "id": "6538815d89fe02b4b102fa7716bb1b6dae06234d",
@@ -7509,20 +7549,12 @@
    "score": 5
   },
   {
-   "id": "b834b55fa4fc31b9c3d1bb1e5a024da83507d5e3",
-   "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍在 Vending-Bench 3 上领跑，赚钱能力远超 Claude Fable 5.2",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/589.htm",
-   "published_at": "2026-12-19T11:01:00.000Z",
-   "score": 5
-  },
-  {
-   "id": "b91ebff396a24dc51e2720ec0ba826f2e423e670",
-   "title": "OpenAI 与 Anthropic 前研究员：安全验证只是模型发布的流程",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
-   "published_at": "2026-12-19T10:20:00.000Z",
-   "score": 5
+   "id": "19079e728e5c93cf50b4e4bbadea7b0d43a5c5b2",
+   "title": "程序员在意想不到的领域寻找不会被 AI 取代的职业",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+   "published_at": "2026-12-26T10:00:02.000Z",
+   "score": 4
   },
   {
    "id": "b4f99d3220b94595df757a3185ceeb432b24532c",
@@ -11317,36 +11349,36 @@
    "score": 4
   },
   {
-   "id": "e82189538dfcf9953143e4701389a307c2119f87",
-   "title": "英伟达风波：美国准备起诉 Alice Huang",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-19T11:56:00.000Z",
-   "score": 4
+   "id": "0faaedf0101e7bbd120c9dcd750e4d14f4784b2c",
+   "title": "得克萨斯州拟禁止 AI 结婚和拥有财产，称其“不是人而是产品”",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+   "published_at": "2026-12-26T11:52:36.000Z",
+   "score": 3
   },
   {
-   "id": "74cb95fcdd4c3a3e8a6192cb1d8c3a44d105bbb9",
-   "title": "高盛点名决定美国 AI 基建成败的数据中心建设关键州",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788496",
-   "published_at": "2026-12-19T11:48:35.000Z",
-   "score": 4
+   "id": "767ea598722f7e7eb3781855136d4bece8ff56e5",
+   "title": "人人都是 AI 建设者",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917259.html?f=rss",
+   "published_at": "2026-12-26T11:43:40.000Z",
+   "score": 3
   },
   {
-   "id": "7ee0fa0bf21050aa04161a9c5f418d3d94173ae1",
-   "title": "美民主党拟在新一届国会优先推动 AI 监管立法",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788515",
-   "published_at": "2026-12-19T11:34:13.000Z",
-   "score": 4
+   "id": "b046d7f2d46c0b6ceb4941e448746aa6a579e26f",
+   "title": "Snapmaker 3D 打印机内置屏幕以 30 帧运行 Doom 3，也可玩 Quake III 和 Diablo",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+   "published_at": "2026-12-26T11:00:00.000Z",
+   "score": 3
   },
   {
-   "id": "1056cbd4c7dc828cfe4884a789463837d16e3c3f",
-   "title": "世界人工智能合作组织总部设于上海，进入实体化运行新阶段",
+   "id": "6c02b62e141d9a4e17bf0e6fe5d569d139d92601",
+   "title": "传三星人形机器人将在 CES 2027 上跳 K-POP 舞，已邀编舞师指导训练",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/591.htm",
-   "published_at": "2026-12-19T11:22:28.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/960.htm",
+   "published_at": "2026-12-26T10:32:20.000Z",
+   "score": 3
   },
   {
    "id": "26334b8a0245e8fbcc8181f27b7458cb321e684a",
@@ -14885,14 +14917,6 @@
    "score": 3
   },
   {
-   "id": "a3cb4b3514e2c5198d9b9697701684057087eaa1",
-   "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/548.htm",
-   "published_at": "2026-12-19T10:04:45.000Z",
-   "score": 3
-  },
-  {
    "id": "9dc7190d4f738a6f50290213a8bdd7ec2eded030",
    "title": "回顾2026：APS-C、AI与真实影像，年度摄影新闻",
    "source": "heise",
@@ -15917,20 +15941,12 @@
    "score": 2
   },
   {
-   "id": "6c06f5a7f5cf90259bc76066284e3da6be3e45ec",
-   "title": "免费开源工具修复卡在 210 MHz、功耗读数显示 752W 的英伟达游戏本",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
-   "published_at": "2026-12-19T11:05:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "72f6cb9016f9410a7fb5933f5768c00698f72ff4",
-   "title": "《沙丘》宇宙憎恨 AI 武器，我们也该如此",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-   "published_at": "2026-12-19T11:00:00.000Z",
-   "score": 2
+   "id": "5a43c6838bb9495353309d493b64fa2c48a75216",
+   "title": "仅需 64.97 美元，一站式使用 ChatGPT、Claude、Gemini 等的终身应用",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
+   "published_at": "2026-12-26T10:00:00.000Z",
+   "score": 1
   },
   {
    "id": "52d36964f539f227c2916391a8749b14ae34c191",

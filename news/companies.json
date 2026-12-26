@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:00:32.499Z",
+ "updated_at": "2026-12-26T12:00:40.955Z",
  "min_mentions": 3,
  "count": 67,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 308
+   "mentions_7d": 306
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 272
+   "mentions_7d": 269
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 129
+   "mentions_7d": 127
   },
   {
    "name": "Google",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 50
+   "mentions_7d": 51
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 44
+   "mentions_7d": 43
   },
   {
    "name": "DeepSeek",
@@ -105,19 +105,6 @@
    "mentions_7d": 23
   },
   {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
-   "mentions_7d": 22
-  },
-  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -130,6 +117,19 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
+   "mentions_7d": 23
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
    "mentions_7d": 22
   },
   {
@@ -156,7 +156,7 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 19
+   "mentions_7d": 20
   },
   {
    "name": "Ant Group",
@@ -188,6 +188,19 @@
    "mentions_7d": 17
   },
   {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 15
+  },
+  {
    "name": "Hugging Face",
    "zh": "抱抱脸",
    "aliases": [
@@ -202,17 +215,18 @@
    "mentions_7d": 15
   },
   {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
+   "name": "Samsung",
+   "zh": "三星",
    "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
+    "三星",
+    "三星电子",
+    "Samsung",
+    "Samsung Electronics"
    ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 14
+   "domain": "samsung.com",
+   "cc": "KR",
+   "ticker": "005930.KS",
+   "mentions_7d": 13
   },
   {
    "name": "xAI",
@@ -226,21 +240,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 14
-  },
-  {
-   "name": "Samsung",
-   "zh": "三星",
-   "aliases": [
-    "三星",
-    "三星电子",
-    "Samsung",
-    "Samsung Electronics"
-   ],
-   "domain": "samsung.com",
-   "cc": "KR",
-   "ticker": "005930.KS",
-   "mentions_7d": 12
+   "mentions_7d": 13
   },
   {
    "name": "AMD",
@@ -257,20 +257,6 @@
    "mentions_7d": 11
   },
   {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 11
-  },
-  {
    "name": "Intel",
    "zh": "英特尔",
    "aliases": [
@@ -282,6 +268,20 @@
    "cc": "US",
    "ticker": "INTC",
    "mentions_7d": 11
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 10
   },
   {
    "name": "Huawei",
@@ -336,34 +336,6 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 7
-  },
-  {
-   "name": "Google DeepMind",
-   "zh": "谷歌DeepMind",
-   "aliases": [
-    "谷歌DeepMind",
-    "谷歌 DeepMind",
-    "DeepMind",
-    "Google DeepMind",
-    "Google Deepmind"
-   ],
-   "domain": "deepmind.google",
-   "cc": "GB",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
-   "name": "Morgan Stanley",
-   "zh": "摩根士丹利",
-   "aliases": [
-    "摩根士丹利",
-    "Morgan Stanley",
-    "MS"
-   ],
-   "domain": "morganstanley.com",
-   "cc": "US",
-   "ticker": "MS",
-   "mentions_7d": 6
   },
   {
    "name": "S&P Global",
@@ -424,6 +396,34 @@
    "mentions_7d": 5
   },
   {
+   "name": "Google DeepMind",
+   "zh": "谷歌DeepMind",
+   "aliases": [
+    "谷歌DeepMind",
+    "谷歌 DeepMind",
+    "DeepMind",
+    "Google DeepMind",
+    "Google Deepmind"
+   ],
+   "domain": "deepmind.google",
+   "cc": "GB",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Morgan Stanley",
+   "zh": "摩根士丹利",
+   "aliases": [
+    "摩根士丹利",
+    "Morgan Stanley",
+    "MS"
+   ],
+   "domain": "morganstanley.com",
+   "cc": "US",
+   "ticker": "MS",
+   "mentions_7d": 5
+  },
+  {
    "name": "Zhipu AI",
    "zh": "智谱",
    "aliases": [
@@ -466,6 +466,22 @@
    "domain": "xiaopeng.com",
    "cc": "CN",
    "ticker": "XPEV",
+   "mentions_7d": 5
+  },
+  {
+   "name": "SoftBank",
+   "zh": "软银",
+   "aliases": [
+    "软银",
+    "SoftBank",
+    "SoftBank Group",
+    "软银集团",
+    "SBG",
+    "Softbank Corp"
+   ],
+   "domain": "softbank.jp",
+   "cc": "JP",
+   "ticker": "9984.T",
    "mentions_7d": 5
   },
   {
@@ -546,22 +562,6 @@
    "domain": "skhynix.com",
    "cc": "KR",
    "ticker": "000660.KS",
-   "mentions_7d": 4
-  },
-  {
-   "name": "SoftBank",
-   "zh": "软银",
-   "aliases": [
-    "软银",
-    "SoftBank",
-    "SoftBank Group",
-    "软银集团",
-    "SBG",
-    "Softbank Corp"
-   ],
-   "domain": "softbank.jp",
-   "cc": "JP",
-   "ticker": "9984.T",
    "mentions_7d": 4
   },
   {
@@ -824,6 +824,35 @@
    "mentions_7d": 2
   },
   {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Arm",
+   "zh": "Arm",
+   "aliases": [
+    "Arm",
+    "ARM",
+    "Arm Holdings",
+    "安谋",
+    "安谋控股"
+   ],
+   "domain": "arm.com",
+   "cc": "GB",
+   "ticker": "ARM",
+   "mentions_7d": 2
+  },
+  {
    "name": "LG",
    "zh": "乐金",
    "aliases": [
@@ -880,35 +909,6 @@
    "cc": "TW",
    "ticker": "2317.TW",
    "mentions_7d": 2
-  },
-  {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 1
-  },
-  {
-   "name": "Arm",
-   "zh": "Arm",
-   "aliases": [
-    "Arm",
-    "ARM",
-    "Arm Holdings",
-    "安谋",
-    "安谋控股"
-   ],
-   "domain": "arm.com",
-   "cc": "GB",
-   "ticker": "ARM",
-   "mentions_7d": 1
   },
   {
    "name": "Seres",
