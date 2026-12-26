@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:00:54.345Z",
+ "updated_at": "2026-12-26T00:00:57.630Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
  "count": 1978,
@@ -35,6 +35,14 @@
    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "published_at": "2026-12-21T00:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "f86fb0db228cf633734b760a13ab27825d9e6f09",
+   "title": "英伟达129亿美元收购 Hugging Face：开发者担心的不是被封禁",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129419",
+   "published_at": "2026-12-26T00:00:54.000Z",
+   "score": 8
   },
   {
    "id": "0d0517cf1ab99855c94e0d8039f671dc7590727b",
@@ -1285,20 +1293,28 @@
    "score": 7
   },
   {
-   "id": "05c011eb194ee24c03dd157487af84b938e0cc35",
-   "title": "OpenAI 出题测试内部研究人员能否判断 AI 的关键决策，正确率仅刚过半",
+   "id": "f674a82a40e8ba0b70cc5fe105c081afc466d3f6",
+   "title": "英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/362.htm",
-   "published_at": "2026-12-18T23:40:22.000Z",
-   "score": 7
+   "source_url": "https://www.ithome.com/1/047/775.htm",
+   "published_at": "2026-12-25T23:45:18.000Z",
+   "score": 6
   },
   {
-   "id": "e22fa6bccc87b4a9fba21b2268833e4530bed0ef",
-   "title": "股价暴涨 12% 创新高：Anthropic 市值突破 2 万亿美元，成为全球第七大上市公司",
+   "id": "451751479c33f00db296fa7fcff861987858eb5e",
+   "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，被反对后超八成改口",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/349.htm",
-   "published_at": "2026-12-18T22:43:42.000Z",
-   "score": 7
+   "source_url": "https://www.ithome.com/1/047/774.htm",
+   "published_at": "2026-12-25T23:40:43.000Z",
+   "score": 6
+  },
+  {
+   "id": "4da703428e00c2a69af03b8935c2bbaf91bb48c9",
+   "title": "马斯克：22万张 GB300 并用，约20天训完3.6T 参数循环 Grok 模型",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/767.htm",
+   "published_at": "2026-12-25T22:59:49.000Z",
+   "score": 6
   },
   {
    "id": "294289296a653a686cdf5c5f895ec10b8db32814",
@@ -4045,28 +4061,20 @@
    "score": 6
   },
   {
-   "id": "15ce303eeb7441406ed456e2a4f09dcc8b752bc2",
-   "title": "OpenAI 内部自曝：AI 做科研开始自作主张，一半关键操作未告知人类",
+   "id": "502dfa41f4b3605002f9b04026bd1376ac4ee220",
+   "title": "“全球最大最快商用 AI 芯片”寿命存争议，Cerebras 遭投资者集体诉讼",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/347.htm",
-   "published_at": "2026-12-18T22:54:36.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/047/776.htm",
+   "published_at": "2026-12-25T23:54:37.000Z",
+   "score": 5
   },
   {
-   "id": "b659c1ad4c0a6d11e7192201221dd1d434edf2b2",
-   "title": "Google 发布「Gemini Helium」，快速低成本处理复杂任务，免费用户也可用",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-   "published_at": "2026-12-18T22:33:36.000Z",
-   "score": 6
-  },
-  {
-   "id": "3f6d47e6f2b9c4a9f39ea246f2bda0a186343826",
-   "title": "Anthropic 股价大涨 12%，市值首次收于 2 万亿美元之上",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "published_at": "2026-12-18T22:13:40.000Z",
-   "score": 6
+   "id": "9728f6abace99ebf937650057f8741abdb06b503",
+   "title": "韩国关税厅遭疑似 AI 黑客攻击，86万旅客个人信息泄露",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+   "published_at": "2026-12-25T21:52:28.000Z",
+   "score": 5
   },
   {
    "id": "809204507c2abb9b4d65e44fc85cf580b79f032d",
@@ -4634,6 +4642,14 @@
    "source": "Tom's Hardware",
    "source_url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
    "published_at": "2026-12-24T21:30:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "098250aaf39b340d4435b026310f22aa4d20d0be",
+   "title": "本地日常主力模型：Qwen 4 35B-A3B 与 Muse Glimmer 1.5",
+   "source": "Hacker News",
+   "source_url": "https://devnull.land/qwen4-glimmer-dec",
+   "published_at": "2026-12-24T21:12:20.000Z",
    "score": 5
   },
   {
@@ -7333,44 +7349,44 @@
    "score": 5
   },
   {
-   "id": "2cdcfbd5f187b6d6ecb16291f97dded65da42c9d",
-   "title": "a16z 的 Martin Casado：为什么我们不必担心 AI 安全末日",
+   "id": "a8120882957d17982b4861ed04d0b31dc8673f5a",
+   "title": "2026年，AI“摸鱼式离职”成为一种现象",
    "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "published_at": "2026-12-18T23:43:27.000Z",
-   "score": 5
+   "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published_at": "2026-12-25T23:25:29.000Z",
+   "score": 4
   },
   {
-   "id": "3cb3ef82214d06f84ee31f5ae32c7d98b52b8eb9",
-   "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
-   "source": "Hacker News",
-   "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "published_at": "2026-12-18T23:17:24.000Z",
-   "score": 5
+   "id": "8f8bad195ed565f7a8115c3239f2b3fd691f8829",
+   "title": "OpenAI 额度二次重置最迟北京时间明日8时落地",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/771.htm",
+   "published_at": "2026-12-25T23:24:27.000Z",
+   "score": 4
   },
   {
-   "id": "d2f963af8d6bf8f74da0861fe4daabdf86577f5e",
-   "title": "FTC 与司法部称反向收购式招揽人才需接受反垄断审查",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "published_at": "2026-12-18T22:37:33.000Z",
-   "score": 5
+   "id": "d39a21db73febb6fbcd318da27df2701cf582637",
+   "title": "英国初创公司 Humanoid 的人形机器人将赴德国工厂“打工”，每天工作16小时",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/770.htm",
+   "published_at": "2026-12-25T23:20:57.000Z",
+   "score": 4
   },
   {
-   "id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc",
-   "title": "EFF 呼吁谷歌允许所有人关闭搜索中的 AI，并推出 AI 移除扩展",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "published_at": "2026-12-18T22:19:44.000Z",
-   "score": 5
+   "id": "6dddb1e8376538832badd3a11edf5d1867c40e19",
+   "title": "逐次人工审批成瓶颈？每次都确认 AI 智能体操作的企业 ROI 难以提升",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "published_at": "2026-12-25T23:00:00.000Z",
+   "score": 4
   },
   {
-   "id": "7adb1b2fe86a9e2ec448301d8968fbf2acdb5da0",
-   "title": "Google Research：欧洲搜索数据共享强制规定为何危及用户隐私",
-   "source": "Google Research",
-   "source_url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-   "published_at": "2026-12-18T22:05:00.000Z",
-   "score": 5
+   "id": "e03cf6cafebb87122954ce24ac8b08759c738288",
+   "title": "专访 NEC 社长：“物理 AI”的胜算与“AI・DX 业务达1万亿日元”的挑战",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "published_at": "2026-12-25T22:00:00.000Z",
+   "score": 4
   },
   {
    "id": "56f9ba95c26f175858adf04d72d8e39d96d4a04e",
@@ -11093,36 +11109,20 @@
    "score": 4
   },
   {
-   "id": "9b7fd07a99f8b1dbb5f00d8a0d3098dfcbfc8f99",
-   "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+   "id": "7ee13bbd95847b8aa9bc346d077e06f07f131ebd",
+   "title": "IT早报 1226：雷军称小米10年内不造摩托车；iPhone 20 Pro 曲面盖板曝光；2026国内十大科技新闻揭晓",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/356.htm",
-   "published_at": "2026-12-18T23:20:46.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/773.htm",
+   "published_at": "2026-12-25T23:28:10.000Z",
+   "score": 3
   },
   {
-   "id": "2fe628f83eba969fa66464b849053e1454add39a",
-   "title": "ChatGPT 的 Skydive 语音控制功能登陆 Windows",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "published_at": "2026-12-18T23:04:08.000Z",
-   "score": 4
-  },
-  {
-   "id": "6d8c233e91c18cc4e8450ce831c9cd9111d506a6",
-   "title": "美光财报后重挫，美股指三连涨，Anthropic 市值首破 2 万亿美元",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788416",
-   "published_at": "2026-12-18T22:47:03.000Z",
-   "score": 4
-  },
-  {
-   "id": "e5fdcec4c44ce200e33950b4c13bbfc9421864ce",
-   "title": "华纳兄弟探索频道用七个 AI 智能体处理发票错误",
-   "source": "PYMNTS",
-   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/",
-   "published_at": "2026-12-18T22:03:52.000Z",
-   "score": 4
+   "id": "f0e8b721248e99e8ef1a8f9d6ec288810087386d",
+   "title": "教皇与查尔斯国王在圣诞致辞中警示 AI：人类应是技术发展的标准",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+   "published_at": "2026-12-25T22:40:15.000Z",
+   "score": 3
   },
   {
    "id": "508170075a666659cb484d68eac87fc64c63d6ce",
@@ -14589,12 +14589,12 @@
    "score": 3
   },
   {
-   "id": "cd4902867cd48a5768af32d56979095d31b4205f",
-   "title": "IT早报 1219：123 云盘免费用户基础服务保留；Anthropic 市值破 2 万亿美元等",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/361.htm",
-   "published_at": "2026-12-18T23:39:50.000Z",
-   "score": 3
+   "id": "76f29a6eb12ac50f59a73c72bbc06c2d2fdc4eb8",
+   "title": "1885 人报名显示开发者对品牌主办 AI 工作坊的期待（2026）",
+   "source": "Analytics India Magazine",
+   "source_url": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
+   "published_at": "2026-12-25T23:30:00.000Z",
+   "score": 2
   },
   {
    "id": "4b510a6f71de3ac7e67bd50eaf868c91ab88fa1b",
