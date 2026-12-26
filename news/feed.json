@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:00:33.260Z",
+ "generated_at": "2026-12-26T20:00:37.816Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
@@ -7,6 +7,66 @@
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "1966eb498244dbc536c1ee0c4f61ec584f1d2474",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "GTX1080 Ti老当益壮 借助AI运行《毁灭战士：黑暗时代》",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592740.htm",
+   "published_at": "2026-12-26T19:17:40.000Z",
+   "title_zh": "GTX1080 Ti 借助 AI 运行《毁灭战士：黑暗时代》"
+  },
+  {
+   "id": "506c9be76b2e00942d145d1487dec5b6746cad1e",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "published_at": "2026-12-26T19:10:36.000Z",
+   "title_zh": "Anthropic 内部模型“Model 7”可不展示推理过程解决复杂问题"
+  },
+  {
+   "id": "621a4528292de1b07fde92476f52f15ba1622e0b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Outgoing US officials approve AI data centres before new governors arrive",
+   "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
+   "published_at": "2026-12-26T19:01:40.000Z",
+   "title_zh": "即将卸任的美国官员在新州长上任前批准 AI 数据中心"
+  },
+  {
+   "id": "d1ec6e8d5204d075ca9d5576c35f3ae5e032972a",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "Claude Duet mistakes: what 60 hours taught me about using it",
+   "url": "https://www.androidpolice.com/claude-duet-wrong-use-60-hours-what-not-to-do/",
+   "published_at": "2026-12-26T18:45:10.000Z",
+   "title_zh": "Claude Duet 使用 60 小时后的教训"
+  },
+  {
+   "id": "80e85fbf945331f90bfb65ed4aff4f241bcd1ee1",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Minecraft’s creator vibe-coded a Christmas game after calling AI coding a 'terrible idea'",
+   "url": "https://www.businessinsider.com/minecraft-creator-markus-persson-christmas-game-vibe-coding-2026-12",
+   "published_at": "2026-12-26T18:34:51.000Z",
+   "title_zh": "Minecraft 创作者曾称 AI 编程是“糟糕的主意”，如今用 vibe coding 做了圣诞游戏"
+  },
+  {
+   "id": "a2c63a5590a1aa25b897c9845fcd5af483558eee",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "published_at": "2026-12-26T18:25:12.000Z",
+   "title_zh": "研究发现：用户反驳时，AI 聊天机器人会放弃安全的医疗建议"
+  },
   {
    "id": "255d61540e88b8ed223c2625fe2088d7726044c7",
    "site_id": "tomshardware",
@@ -66,6 +126,16 @@
    "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
    "published_at": "2026-12-26T16:07:31.000Z",
    "title_zh": "美国医院集团 Orlando Health 称已控制一起 AI 攻击"
+  },
+  {
+   "id": "dd2e5da15af4075e99414eb68ed2658c16bd995f",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+   "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+   "published_at": "2026-12-26T16:00:20.000Z",
+   "title_zh": "别压制杰文斯悖论，在 AI 时代要主动利用它"
   },
   {
    "id": "fd42dad1d182bd4a4373da4f99aed228decab7f8",
@@ -20529,56 +20599,6 @@
    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
    "published_at": "2026-12-19T20:04:52.000Z",
    "title_zh": "年轻人担心 AI 抢走工作，越来越多证据表明他们是对的"
-  },
-  {
-   "id": "9069dcf5291c1203a21b52b11ba43d0b7274047e",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "What to do if your MacBook cursor keeps moving on its own",
-   "url": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/",
-   "published_at": "2026-12-19T19:45:00.000Z",
-   "title_zh": "MacBook 光标自己乱动怎么办"
-  },
-  {
-   "id": "f06dbd23f18916e14d545e42dca28f6531ce8caa",
-   "site_id": "marktechpost",
-   "site_name": "MarkTechPost",
-   "source": "MarkTechPost",
-   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-   "published_at": "2026-12-19T19:11:05.000Z",
-   "title_zh": "混合专家模型详解：1.1T 参数模型为何只激活 55B 参数"
-  },
-  {
-   "id": "44320beaaccb827f8d714e8b18933609d027cd8a",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Americans soured on AI in 2026, and adults under 30 are leading the backlash, Pew finds",
-   "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
-   "published_at": "2026-12-19T18:52:57.000Z",
-   "title_zh": "皮尤调查：2026 年美国人对 AI 态度转冷，30 岁以下成人反弹最强"
-  },
-  {
-   "id": "4417cffe31076c8f17589f386e0ca5ff9f580c98",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-   "published_at": "2026-12-19T18:46:58.000Z",
-   "title_zh": "OpenAI 的 AI 智能体承担更多研究决策，人类逐渐失去掌控"
-  },
-  {
-   "id": "3a6f364700794d739f3b47192f7a906954fe6c6c",
-   "site_id": "marktechpost",
-   "site_name": "MarkTechPost",
-   "source": "MarkTechPost",
-   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-   "published_at": "2026-12-19T18:34:00.000Z",
-   "title_zh": "Inworld AI 发布实时语音转文字模型 STT-1.5：延迟 58 毫秒，每小时 0.10 美元"
   }
  ]
 }
