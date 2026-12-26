@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:00:40.955Z",
+ "updated_at": "2026-12-26T14:00:36.617Z",
  "min_mentions": 3,
  "count": 67,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 306
+   "mentions_7d": 307
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 269
+   "mentions_7d": 268
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 127
+   "mentions_7d": 128
   },
   {
    "name": "Google",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 43
+   "mentions_7d": 42
   },
   {
    "name": "DeepSeek",
@@ -91,20 +91,6 @@
    "mentions_7d": 26
   },
   {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 23
-  },
-  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -117,6 +103,20 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
+   "mentions_7d": 24
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
    "mentions_7d": 23
   },
   {
@@ -215,6 +215,20 @@
    "mentions_7d": 15
   },
   {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 15
+  },
+  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -229,20 +243,6 @@
    "mentions_7d": 13
   },
   {
-   "name": "xAI",
-   "zh": "xAI",
-   "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
-   ],
-   "domain": "x.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 13
-  },
-  {
    "name": "AMD",
    "zh": "AMD",
    "aliases": [
@@ -254,7 +254,7 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
-   "mentions_7d": 11
+   "mentions_7d": 12
   },
   {
    "name": "Intel",
@@ -382,20 +382,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
-   "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
-   ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
-   "mentions_7d": 5
-  },
-  {
    "name": "Google DeepMind",
    "zh": "谷歌DeepMind",
    "aliases": [
@@ -507,6 +493,20 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Horizon Robotics",
+   "zh": "地平线",
+   "aliases": [
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
+   ],
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
    "mentions_7d": 4
   },
   {

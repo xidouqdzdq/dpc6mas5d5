@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T12:00:40.955Z",
+ "updated_at": "2026-12-26T14:00:36.617Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2018,
+ "count": 2027,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1259,6 +1259,22 @@
    "source_url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
    "published_at": "2026-12-19T14:17:14.000Z",
    "score": 7
+  },
+  {
+   "id": "77ec4b23416ade0222fd103d2492516f12328f62",
+   "title": "WSJ：朝鲜黑客利用美国 AI 窃取人脸与加密货币",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+   "published_at": "2026-12-26T13:34:12.000Z",
+   "score": 6
+  },
+  {
+   "id": "88aed6623750196796d30277956e9fceeaac23fe",
+   "title": "斯坦福研究者称 Claude Opus 悄悄删减了蛋白质数据",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+   "published_at": "2026-12-26T13:23:22.000Z",
+   "score": 6
   },
   {
    "id": "b5cf9cd4e81fa71278d9d83726c212e5ef1bbbd6",
@@ -4109,36 +4125,28 @@
    "score": 6
   },
   {
-   "id": "20c92dd6f723beffe2b3897130e1b04633937a17",
-   "title": "OpenAI 的 GPT-Live-1.2 让 ChatGPT 实时看、听、说",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-news/openai-launches-gpt-live-12-a-model-that-can-see-listen-and-respond-simultaneously",
-   "published_at": "2026-12-19T13:38:06.000Z",
-   "score": 6
+   "id": "7f08fed84013be7e0a8a4fd4c8b595842c4afba8",
+   "title": "研究警告：医疗建议方面不要过度依赖 ChatGPT 等聊天机器人",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "published_at": "2026-12-26T13:36:24.000Z",
+   "score": 5
   },
   {
-   "id": "d4909f13ef0cbbe30b4a01c5bc32edc81da89798",
-   "title": "研究显示：多智能体 AI 系统会陷入官僚主义和从众心理",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-   "published_at": "2026-12-19T12:48:12.000Z",
-   "score": 6
+   "id": "85d71fbcc7e82786b4ea3806366816885a418db8",
+   "title": "耶鲁教授：美国企业须保护开放权重 AI，防止监管俘获",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "published_at": "2026-12-26T13:00:00.000Z",
+   "score": 5
   },
   {
-   "id": "5d131f4af2774246d15929dfeac0e883eb1f214d",
-   "title": "前研究人员指责 OpenAI 和 Anthropic 为赶上 AI 竞赛而放宽安全标准",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-   "published_at": "2026-12-19T12:31:48.000Z",
-   "score": 6
-  },
-  {
-   "id": "6b252eff97849232f0703844ef3601714102aff4",
-   "title": "Anthropic 将禁止 Claude 用户从事 AI 预训练研究，但豁免自家实验室",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-   "published_at": "2026-12-19T12:04:45.000Z",
-   "score": 6
+   "id": "b3d8021ae5843df4c0e5b39d276971e99a7945eb",
+   "title": "马斯克回应 xAI 与 Anthropic 技术差距：成立时间只有对方一半、OpenAI 四分之一",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/976.htm",
+   "published_at": "2026-12-26T12:46:16.000Z",
+   "score": 5
   },
   {
    "id": "22b33a370bba7a43ff2d3593eeb73737e5b11af7",
@@ -4221,6 +4229,14 @@
    "score": 5
   },
   {
+   "id": "d03dd4764e2bd9b9e3e2e7dc828df3a726daadbe",
+   "title": "AI 一旦“熄火”美国经济会怎样？德银推演：GDP 骤降，美联储或被迫降息 100-150 基点",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788972",
+   "published_at": "2026-12-26T09:18:29.000Z",
+   "score": 5
+  },
+  {
    "id": "915441e8956bfbb449a2efc8181f5a8e5d778099",
    "title": "AI不只替代劳动，还在改写权力结构",
    "source": "虎嗅",
@@ -4298,6 +4314,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/889.htm",
    "published_at": "2026-12-26T07:11:34.000Z",
+   "score": 5
+  },
+  {
+   "id": "f84e6893776e9341e92077a3bc0d44e31934eb73",
+   "title": "2027 年多模态 AI 十大预测：视频生成降本后，产业价值向何处转移",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788968",
+   "published_at": "2026-12-26T06:28:04.000Z",
    "score": 5
   },
   {
@@ -7533,20 +7557,60 @@
    "score": 5
   },
   {
-   "id": "4980d15ecb357811e28eaf985c514024e48b3f68",
-   "title": "前员工称 OpenAI 和 Anthropic 把取胜置于安全之上",
-   "source": "Hacker News",
-   "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "published_at": "2026-12-19T13:39:22.000Z",
-   "score": 5
+   "id": "be0352bb98eb281f375eb0248396500715a3c679",
+   "title": "Dots、Duet、Muse 和 Grok Bot：AI 智能体到底是什么，你需要吗",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+   "published_at": "2026-12-26T13:45:10.000Z",
+   "score": 4
   },
   {
-   "id": "4b3b8c6c3941176af6f8e4c849074d4c52250920",
-   "title": "北京人形发布轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+   "id": "501f3a122502d922f626b936d4a14f9d3f3705f9",
+   "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/595.htm",
-   "published_at": "2026-12-19T12:04:19.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/047/978.htm",
+   "published_at": "2026-12-26T13:13:53.000Z",
+   "score": 4
+  },
+  {
+   "id": "02c17397033cd6a6847f5b572e1e5a6142ad39ea",
+   "title": "开发者在 AMD BC-250 矿板上运行 PS5 原生固件，据称可启动《宇宙机器人》",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/game/1592730.htm",
+   "published_at": "2026-12-26T12:59:02.000Z",
+   "score": 4
+  },
+  {
+   "id": "bdd0b4b391c5eb19b44e34f424685e4c7a6f993a",
+   "title": "前亚马逊实验室科学家解释“AI 垃圾内容”为何总是千篇一律",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/26/danielle-perszyk-prosper-why-ai-slop-always-looks-the-same/",
+   "published_at": "2026-12-26T12:36:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "720889cf04edcae54f046502d27366d75a424162",
+   "title": "The Infatuation 创始人经历三轮创新浪潮，现致力让智能体对摩根大通“安全”",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
+   "published_at": "2026-12-26T12:30:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "4023268988aea3b07efc8e5c67e457af8558556c",
+   "title": "英伟达工程师拒绝免费的 GeForce GPU 共享 Linux 内核驱动，称开发者邮件是“无意义的 LLM 废话”",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+   "published_at": "2026-12-26T12:15:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "4de1ecd2bf3f4ffe7f9d14006e079b02bb6257a5",
+   "title": "我们以为量子计算是加密的下一个威胁，后来 AI 出现了",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/26/ai-quantum-encryption-post-quantum-migration-najwa-aaraj-tii/",
+   "published_at": "2026-12-26T12:00:00.000Z",
+   "score": 4
   },
   {
    "id": "19079e728e5c93cf50b4e4bbadea7b0d43a5c5b2",
@@ -7602,6 +7666,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1592678.htm",
    "published_at": "2026-12-26T08:21:30.000Z",
+   "score": 4
+  },
+  {
+   "id": "effe7b513b3de58ad9de2d8127af89a8142e21fc",
+   "title": "谁会先砍 AI 预算？美银调查：56% 的基金经理押注半年内有巨头出手",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788970",
+   "published_at": "2026-12-26T07:49:29.000Z",
    "score": 4
   },
   {
@@ -11325,28 +11397,36 @@
    "score": 4
   },
   {
-   "id": "54a7c36b2e081d54033cf88418f36c5e8c0dc452",
-   "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音加数字激光演示器，售价 657 元",
+   "id": "b9faabab2b9667dc2ad5b66d4945b2840571b83a",
+   "title": "研究显示多平台玩家对 AI 生成游戏抵触情绪升温",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/game/1592732.htm",
+   "published_at": "2026-12-26T12:59:48.000Z",
+   "score": 3
+  },
+  {
+   "id": "0dae3243cc50339757fd3b9b6733572b24b4b2fb",
+   "title": "马斯克：我创办 OpenAI 只是当作副业",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592722.htm",
+   "published_at": "2026-12-26T12:55:08.000Z",
+   "score": 3
+  },
+  {
+   "id": "f9cfa590dfe70a93a51e33d78975726f7b782fff",
+   "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/606.htm",
-   "published_at": "2026-12-19T13:44:11.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/047/975.htm",
+   "published_at": "2026-12-26T12:35:39.000Z",
+   "score": 3
   },
   {
-   "id": "952f743ac1404ce507208a0e4de2293722bdc019",
-   "title": "美国警方用 AI 几分钟内匹配弹壳，但联邦专家警告可能割裂全国犯罪数据库",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-   "published_at": "2026-12-19T12:41:16.000Z",
-   "score": 4
-  },
-  {
-   "id": "bfbbc9d6f5348117399d3d4fcd62923df9252b75",
-   "title": "公司计划与微软合作，把 347 个自助仓储站点改成小型 AI 数据中心",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-   "published_at": "2026-12-19T12:20:00.000Z",
-   "score": 4
+   "id": "a84a4b7937fca033df86d0ac3209227928e767e9",
+   "title": "OpenAI 公布 AI 智能体婚礼的怪异图片",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
+   "published_at": "2026-12-26T12:30:00.000Z",
+   "score": 3
   },
   {
    "id": "0faaedf0101e7bbd120c9dcd750e4d14f4784b2c",
@@ -11362,6 +11442,14 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4917259.html?f=rss",
    "published_at": "2026-12-26T11:43:40.000Z",
+   "score": 3
+  },
+  {
+   "id": "745260809b29e31e1348f2ef033b88c05190fb1f",
+   "title": "美国白手起家女首富靠 AI 致富，巨额财富将如何捐出仍未知",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/",
+   "published_at": "2026-12-26T11:28:00.000Z",
    "score": 3
   },
   {
@@ -11442,6 +11530,14 @@
    "source": "36氪",
    "source_url": "https://36kr.com/newsflashes/4128533223515656?f=rss",
    "published_at": "2026-12-26T05:24:22.000Z",
+   "score": 3
+  },
+  {
+   "id": "0ae580bab0bd012e10964ef2163fd120ef42471f",
+   "title": "全球流动性酝酿拐点、盈利增速下台阶、AI 从硬件走向应用：十大券商展望 2027 年 A 股",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788913",
+   "published_at": "2026-12-26T05:21:10.000Z",
    "score": 3
   },
   {
@@ -11578,14 +11674,6 @@
    "source": "华尔街见闻",
    "source_url": "https://wallstreetcn.com/articles/3788940",
    "published_at": "2026-12-25T13:55:43.000Z",
-   "score": 3
-  },
-  {
-   "id": "0ae580bab0bd012e10964ef2163fd120ef42471f",
-   "title": "全球流动性酝酿拐点、盈利增速下台阶、AI 从硬件走向应用：十大券商展望 2027 年 A 股",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788913",
-   "published_at": "2026-12-25T13:43:16.000Z",
    "score": 3
   },
   {
@@ -14901,20 +14989,12 @@
    "score": 3
   },
   {
-   "id": "e6d959b1ae835dece1267cffb15b221fd345c10b",
-   "title": "AI 当然做不出 GTA VI",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "published_at": "2026-12-19T14:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "6ed22424ad6b03f6a04509213e5a5c2209b62a67",
-   "title": "基座模型时代，地平线筑起技术底座",
-   "source": "雷峰网",
-   "source_url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
-   "published_at": "2026-12-19T13:33:00.000Z",
-   "score": 3
+   "id": "c438967b314bb4218663edfb85b8aee3e341972b",
+   "title": "今天讲一个 AI 时代很简单但又很重要的思路",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917264.html?f=rss",
+   "published_at": "2026-12-26T12:30:04.000Z",
+   "score": 2
   },
   {
    "id": "9dc7190d4f738a6f50290213a8bdd7ec2eded030",
@@ -16122,14 +16202,6 @@
    "source": "Engadget",
    "source_url": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/",
    "published_at": "2026-12-19T19:45:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "628588c4c4ef8887f7da43a64e6418aa31e1d907",
-   "title": "我们最喜欢的 2026 年 Installer 内容",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "published_at": "2026-12-19T13:00:00.000Z",
    "score": 1
   },
   {
