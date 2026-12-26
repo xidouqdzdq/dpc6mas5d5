@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:00:36.617Z",
+ "updated_at": "2026-12-26T16:00:37.549Z",
  "min_mentions": 3,
  "count": 67,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 307
+   "mentions_7d": 306
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 268
+   "mentions_7d": 265
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 64
+   "mentions_7d": 65
   },
   {
    "name": "Meta",
@@ -91,6 +91,20 @@
    "mentions_7d": 26
   },
   {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 25
+  },
+  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -103,21 +117,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 24
-  },
-  {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 23
+   "mentions_7d": 25
   },
   {
    "name": "Tencent",
@@ -254,7 +254,7 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
-   "mentions_7d": 12
+   "mentions_7d": 11
   },
   {
    "name": "Intel",
@@ -382,6 +382,20 @@
    "mentions_7d": 6
   },
   {
+   "name": "JD.com",
+   "zh": "京东",
+   "aliases": [
+    "京东",
+    "JD.com",
+    "JD",
+    "京东集团"
+   ],
+   "domain": "jd.com",
+   "cc": "CN",
+   "ticker": "JD",
+   "mentions_7d": 6
+  },
+  {
    "name": "Google DeepMind",
    "zh": "谷歌DeepMind",
    "aliases": [
@@ -423,20 +437,6 @@
    "domain": "zhipuai.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 5
-  },
-  {
-   "name": "JD.com",
-   "zh": "京东",
-   "aliases": [
-    "京东",
-    "JD.com",
-    "JD",
-    "京东集团"
-   ],
-   "domain": "jd.com",
-   "cc": "CN",
-   "ticker": "JD",
    "mentions_7d": 5
   },
   {
@@ -594,20 +594,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Rockstar Games",
-   "zh": "Rockstar Games",
-   "aliases": [
-    "Rockstar Games",
-    "Rockstar",
-    "R星",
-    "Rockstar 游戏"
-   ],
-   "domain": "rockstargames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "Megaspeed",
    "zh": "Megaspeed",
    "aliases": [
@@ -740,20 +726,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Lenovo",
-   "zh": "联想",
-   "aliases": [
-    "联想",
-    "联想集团",
-    "Lenovo",
-    "Lenovo Group"
-   ],
-   "domain": "lenovo.com",
-   "cc": "CN",
-   "ticker": "0992.HK",
-   "mentions_7d": 3
-  },
-  {
    "name": "Dreame",
    "zh": "追觅",
    "aliases": [
@@ -869,6 +841,20 @@
    "mentions_7d": 2
   },
   {
+   "name": "Rockstar Games",
+   "zh": "Rockstar Games",
+   "aliases": [
+    "Rockstar Games",
+    "Rockstar",
+    "R星",
+    "Rockstar 游戏"
+   ],
+   "domain": "rockstargames.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
    "name": "IBM",
    "zh": "IBM",
    "aliases": [
@@ -908,6 +894,20 @@
    "domain": "foxconn.com",
    "cc": "TW",
    "ticker": "2317.TW",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Lenovo",
+   "zh": "联想",
+   "aliases": [
+    "联想",
+    "联想集团",
+    "Lenovo",
+    "Lenovo Group"
+   ],
+   "domain": "lenovo.com",
+   "cc": "CN",
+   "ticker": "0992.HK",
    "mentions_7d": 2
   },
   {

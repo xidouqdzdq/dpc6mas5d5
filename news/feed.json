@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:00:36.617Z",
+ "generated_at": "2026-12-26T16:00:37.549Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
@@ -7,6 +7,126 @@
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+   "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+   "published_at": "2026-12-26T15:25:39.000Z",
+   "title_zh": "据 FT：亚马逊拟向 Meta 和 OpenAI 的智能体开放其商城"
+  },
+  {
+   "id": "b4cfba99e17e2a6ffca5b5a743ef397cceae7eb0",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
+   "url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
+   "published_at": "2026-12-26T15:09:33.000Z",
+   "title_zh": "据 Axios：美国众议院拟增加法案起草人员以应对 AI 带来的法案激增"
+  },
+  {
+   "id": "8b8420b9b570032fb2277ca5c01f1298071e6e42",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-26T15:07:00.000Z",
+   "title_zh": "工业：形势趋紧，AI 是一次机遇"
+  },
+  {
+   "id": "b1b684ec699bad9d842443d3dfd370c9d0b68819",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+   "url": "https://www.ithome.com/1/047/989.htm",
+   "published_at": "2026-12-26T15:04:11.000Z",
+   "title_zh": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意环节应由人类完成"
+  },
+  {
+   "id": "22eda277df482a071a651edf73078947054cac23",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "China speeds up AI data rules that could spare models built on flawed data",
+   "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+   "published_at": "2026-12-26T15:02:44.000Z",
+   "title_zh": "中国加快制定 AI 数据规则，或使基于缺陷数据训练的模型免受追责"
+  },
+  {
+   "id": "c156218f85392ef9c9a0d02e3c9b76ebdc133cc0",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
+   "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+   "published_at": "2026-12-26T14:55:11.000Z",
+   "title_zh": "开发者用 iPhone 摄像头和 GPT-6.3 Astra 播放黑胶唱片"
+  },
+  {
+   "id": "4679af7c3f61c5fd0a1f9e0631a85a1518135f7d",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "German voice actors split over Netflix deal that still allows AI training",
+   "url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
+   "published_at": "2026-12-26T14:42:32.000Z",
+   "title_zh": "德国配音演员对 Netflix 协议意见分歧，协议仍允许 AI 训练"
+  },
+  {
+   "id": "c18b3295ed0cc3588d40aa444e786c158e6731ad",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "Claude can build custom Android widgets with a sentence; here's how I use it",
+   "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude/",
+   "published_at": "2026-12-26T14:30:10.000Z",
+   "title_zh": "Claude 可用一句话生成自定义 Android 小组件，附使用方法"
+  },
+  {
+   "id": "0d34b8f2a1971cf6f20f22457126ec1dba232107",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
+   "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
+   "published_at": "2026-12-26T14:30:00.000Z",
+   "title_zh": "OpenAI GPT-6.3 Astra 新技巧：从视频中播放黑胶唱片"
+  },
+  {
+   "id": "97fd98fcf9806dca0d7add523759fb28c58b0de3",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "京东开始让AI帮用户付款",
+   "url": "https://www.huxiu.com/article/4917280.html?f=rss",
+   "published_at": "2026-12-26T14:14:49.000Z",
+   "title_zh": "京东开始让 AI 帮用户付款"
+  },
+  {
+   "id": "e5be04fc1eb3c024864449ab993a5b800f27fc97",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+   "url": "https://www.ithome.com/1/047/982.htm",
+   "published_at": "2026-12-26T14:00:34.000Z",
+   "title_zh": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业"
+  },
+  {
+   "id": "2b0e4f6e1f98e7d683c4e13c6338ec7fac73b40b",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+   "published_at": "2026-12-26T14:00:00.000Z",
+   "title_zh": "AI 初创公司把 264 亿参数推理模型压进 4.8GB，可在无风扇 MacBook Air 和 8GB 英伟达显卡上运行"
+  },
   {
    "id": "be0352bb98eb281f375eb0248396500715a3c679",
    "site_id": "androidpolice",
@@ -20486,156 +20606,6 @@
    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
    "published_at": "2026-12-19T16:08:32.000Z",
    "title_zh": "Linux in the Land of LLMs（视频）"
-  },
-  {
-   "id": "97ebb147f2c47e861e110f4a7dfa8711b49465e9",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-   "url": "https://www.qbitai.com/2026/12/518011.html",
-   "published_at": "2026-12-19T15:59:08.000Z",
-   "title_zh": "清华数学系退学转码做 3A 游戏，他带着 1 亿元投身游戏圈"
-  },
-  {
-   "id": "b02263a62ba67d913dc4641cda8496cee850d3ff",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-   "url": "https://www.qbitai.com/2026/12/518009.html",
-   "published_at": "2026-12-19T15:56:44.000Z",
-   "title_zh": "GPT-6.3 Astra 学会汽修，听声音就能诊断故障"
-  },
-  {
-   "id": "572ac9e291bf7222646be8597b527bcdcf2e3f5b",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-   "published_at": "2026-12-19T15:50:00.000Z",
-   "title_zh": "英伟达新规要求 AI 云厂商追踪谁在真正租用其 GPU"
-  },
-  {
-   "id": "cca2f26da5c2efa5fc724472def8e41c1477d235",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
-   "url": "https://www.ithome.com/1/044/632.htm",
-   "published_at": "2026-12-19T15:40:38.000Z",
-   "title_zh": "OpenAI GPT-6.3 Astra 学会汽修，听声就能修"
-  },
-  {
-   "id": "f595eb2636fcbbf5e8d75ad4e556109975216daf",
-   "site_id": "bleeping",
-   "site_name": "BleepingComputer",
-   "source": "BleepingComputer",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "published_at": "2026-12-19T15:26:32.000Z",
-   "title_zh": "OpenAI Codex、Claude Code 的 GitHub Issues 中出现假修复，传播恶意软件"
-  },
-  {
-   "id": "982a1746f256cead5f14b0c45c943996241ae309",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "Anthropic Wants to Stop Claude From Building Better AI Models",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models",
-   "published_at": "2026-12-19T15:19:12.000Z",
-   "title_zh": "Anthropic 想阻止 Claude 构建更好的 AI 模型"
-  },
-  {
-   "id": "62ac0a4ffafce5f9cc0df7c4afc54232647085e5",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "published_at": "2026-12-19T15:00:00.000Z",
-   "title_zh": "AI 进步的一年，反对声浪也更强烈"
-  },
-  {
-   "id": "cebcd543758a1dcd609a2118b94be90a41a0083d",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "published_at": "2026-12-19T14:59:19.000Z",
-   "title_zh": "仅限主机的盗版《GTA VI》如何借助 AI 在 PC 上运行"
-  },
-  {
-   "id": "3aff0f2d3cb7bde2c66133924d2f064e3a234d6f",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
-   "url": "https://www.ithome.com/1/044/616.htm",
-   "published_at": "2026-12-19T14:50:23.000Z",
-   "title_zh": "Anthropic 开源面向 AI 编程的类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型"
-  },
-  {
-   "id": "12a16a49333c323ed10d94546021acd478a8ea3c",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
-   "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
-   "published_at": "2026-12-19T14:50:00.000Z",
-   "title_zh": "塞进户外空调外壳的游戏 PC，RTX 3080 温度低 30 度"
-  },
-  {
-   "id": "b7ec5f09b0d671c272e7ccd97b6aa73a150cb7c3",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "published_at": "2026-12-19T14:30:32.000Z",
-   "title_zh": "OpenAI 推出 Skydive，让 ChatGPT 通过实时视频控制电脑"
-  },
-  {
-   "id": "4e9da7ecefa57628407c0b5ec734a5818ce9c61e",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is emerging as a new challenger to Mark Zuckerberg’s Muse",
-   "url": "https://fortune.com/article/meet-noah-shinn-the-24-year-old-college-dropout-whose-viral-ai-assistant-is-emerging-as-a-new-challenger-to-mark-zuckerberg-meta/",
-   "published_at": "2026-12-19T14:24:37.000Z",
-   "title_zh": "24 岁辍学生 Noah Shinn：其爆火 AI 助手成为扎克伯格 Muse 的新挑战者"
-  },
-  {
-   "id": "9db0f213c0de4dccbd03c3b53a462824a4c3a282",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
-   "url": "https://www.ithome.com/1/044/610.htm",
-   "published_at": "2026-12-19T14:21:58.000Z",
-   "title_zh": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16GB+500GB 存储，售价 2999 元"
-  },
-  {
-   "id": "a08493666aee1b82ca962a88475899790b1dea76",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-   "published_at": "2026-12-19T14:17:14.000Z",
-   "title_zh": "Anthropic 推出类 Rust 语言 Rattle，可将代码形式化验证到机器层面"
-  },
-  {
-   "id": "8bb718d2be3e573a5da9934458ea14a4d13b5225",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "DC needs a playbook for frontier AI lab financial distress",
-   "url": "https://www.semafor.com/article/12/18/2026/dc-needs-a-playbook-for-frontier-ai-lab-financial-distress",
-   "published_at": "2026-12-19T14:15:14.000Z",
-   "title_zh": "华盛顿需要应对前沿 AI 实验室财务困境的预案"
   }
  ]
 }
