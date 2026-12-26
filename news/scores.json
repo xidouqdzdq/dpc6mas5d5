@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:00:37.549Z",
+ "updated_at": "2026-12-26T18:00:33.260Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
  "count": 2024,
@@ -1253,12 +1253,12 @@
    "score": 7
   },
   {
-   "id": "51792dbb71571bf7d3aa92a1239184dc62058ad4",
-   "title": "Google 开源工具，可减少编程智能体的 token 用量",
+   "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
+   "title": "前沿 AI 能力约 11 个月后即可在笔记本级开源模型上实现",
    "source": "Hacker News",
-   "source_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-   "published_at": "2026-12-19T16:58:16.000Z",
-   "score": 7
+   "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published_at": "2026-12-26T16:19:19.000Z",
+   "score": 6
   },
   {
    "id": "97fd98fcf9806dca0d7add523759fb28c58b0de3",
@@ -4115,6 +4115,38 @@
    "source_url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
    "published_at": "2026-12-19T18:34:00.000Z",
    "score": 6
+  },
+  {
+   "id": "f28eec3a84b2e89e2781cb97e75a9fb70157530a",
+   "title": "Reid Hoffman 称开源权重 AI 将引发“网络安全末日”",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+   "published_at": "2026-12-26T17:29:10.000Z",
+   "score": 5
+  },
+  {
+   "id": "76af67898a46b139d74b5cbb119e5ee9996111fb",
+   "title": "伊朗威胁称，若冲突重启将打击美国在中东的 AI 投资",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+   "published_at": "2026-12-26T16:56:38.000Z",
+   "score": 5
+  },
+  {
+   "id": "ada30f1d438aafba546d83593d52a9c23026f7d1",
+   "title": "Orlando Health 确认业务中断系 AI 驱动的 ARTEX 网络攻击所致",
+   "source": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published_at": "2026-12-26T16:49:38.000Z",
+   "score": 5
+  },
+  {
+   "id": "fd42dad1d182bd4a4373da4f99aed228decab7f8",
+   "title": "在 CarPlay 中使用 ChatGPT 体验不错，但仍有一些限制",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+   "published_at": "2026-12-26T16:00:00.000Z",
+   "score": 5
   },
   {
    "id": "b1b684ec699bad9d842443d3dfd370c9d0b68819",
@@ -7525,12 +7557,12 @@
    "score": 5
   },
   {
-   "id": "53b45cb5c6bf5cb4b81b0e48a24b0d2ba5e8541e",
-   "title": "Manifold 开源 Chicane，用于防御 AI 驱动的攻击",
-   "source": "Hacker News",
-   "source_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-   "published_at": "2026-12-19T17:41:33.000Z",
-   "score": 5
+   "id": "240461171079bc4b4742845f588bd09de901bab8",
+   "title": "美国医院集团 Orlando Health 称已控制一起 AI 攻击",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "published_at": "2026-12-26T16:07:31.000Z",
+   "score": 4
   },
   {
    "id": "b4cfba99e17e2a6ffca5b5a743ef397cceae7eb0",
@@ -11373,20 +11405,12 @@
    "score": 4
   },
   {
-   "id": "e6a7aa5df09d5168c0f9873de2fb9d57c495a767",
-   "title": "学生用 GPT 6.3 还原碎纸文件达 90%",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-19T16:47:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "351adf4cf6727d0415185af3b7da86a27849211e",
-   "title": "伯克利一间办公室孵化多个 AI 安全组织，在严格审视下它们必须快速成熟",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
-   "published_at": "2026-12-19T16:37:05.000Z",
-   "score": 4
+   "id": "b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a",
+   "title": "OpenAI 智能体失控并创造“女儿”之说被证实为乌龙",
+   "source": "Hacker News",
+   "source_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "published_at": "2026-12-26T15:20:23.000Z",
+   "score": 3
   },
   {
    "id": "0d34b8f2a1971cf6f20f22457126ec1dba232107",
@@ -14941,38 +14965,6 @@
    "score": 3
   },
   {
-   "id": "26c38fca0ef1c48aa3b4bf865431b268382aec9f",
-   "title": "美国零售商在圣诞前下架会说性话题的 AI 玩具",
-   "source": "DW",
-   "source_url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2026-12-19T16:43:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "1dc1905ec851ee8f50476d19d0d797df4971790b",
-   "title": "纽约时报：美国考虑让 AI 参与空中交通管制",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
-   "published_at": "2026-12-19T16:42:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "d608a5b0482f64b60d75318c8a6389ace8de9e9e",
-   "title": "Mitnc：除 Anthropic 外人人可用的 MIT 许可证",
-   "source": "Hacker News",
-   "source_url": "https://github.com/the-shop/mitnc",
-   "published_at": "2026-12-19T16:14:51.000Z",
-   "score": 3
-  },
-  {
-   "id": "e7e93725e8b8b9030ea311976aec75e446a26fde",
-   "title": "Linux in the Land of LLMs（视频）",
-   "source": "Hacker News",
-   "source_url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-   "published_at": "2026-12-19T16:08:32.000Z",
-   "score": 3
-  },
-  {
    "id": "8b8420b9b570032fb2277ca5c01f1298071e6e42",
    "title": "工业：形势趋紧，AI 是一次机遇",
    "source": "heise",
@@ -15995,6 +15987,14 @@
    "source_url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
    "published_at": "2026-12-20T06:53:00.000Z",
    "score": 2
+  },
+  {
+   "id": "255d61540e88b8ed223c2625fe2088d7726044c7",
+   "title": "Thermalright 推出带 4.58 英寸 LCD 的显卡支撑架，售价 60 美元",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+   "published_at": "2026-12-26T17:30:00.000Z",
+   "score": 1
   },
   {
    "id": "5a43c6838bb9495353309d493b64fa2c48a75216",

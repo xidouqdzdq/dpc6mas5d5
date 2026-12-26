@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:00:37.549Z",
+ "generated_at": "2026-12-26T18:00:33.260Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 502",
@@ -7,6 +7,76 @@
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "255d61540e88b8ed223c2625fe2088d7726044c7",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+   "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+   "published_at": "2026-12-26T17:30:00.000Z",
+   "title_zh": "Thermalright 推出带 4.58 英寸 LCD 的显卡支撑架，售价 60 美元"
+  },
+  {
+   "id": "f28eec3a84b2e89e2781cb97e75a9fb70157530a",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Reid Hoffman blames open-weight AI for a coming ‘cybersecurity apocalypse’",
+   "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+   "published_at": "2026-12-26T17:29:10.000Z",
+   "title_zh": "Reid Hoffman 称开源权重 AI 将引发“网络安全末日”"
+  },
+  {
+   "id": "76af67898a46b139d74b5cbb119e5ee9996111fb",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Iran threatens US AI investments in the Middle East if strikes resume",
+   "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+   "published_at": "2026-12-26T16:56:38.000Z",
+   "title_zh": "伊朗威胁称，若冲突重启将打击美国在中东的 AI 投资"
+  },
+  {
+   "id": "ada30f1d438aafba546d83593d52a9c23026f7d1",
+   "site_id": "bleeping",
+   "site_name": "BleepingComputer",
+   "source": "BleepingComputer",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published_at": "2026-12-26T16:49:38.000Z",
+   "title_zh": "Orlando Health 确认业务中断系 AI 驱动的 ARTEX 网络攻击所致"
+  },
+  {
+   "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published_at": "2026-12-26T16:19:19.000Z",
+   "title_zh": "前沿 AI 能力约 11 个月后即可在笔记本级开源模型上实现"
+  },
+  {
+   "id": "240461171079bc4b4742845f588bd09de901bab8",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "US hospital group Orlando Health believes it has contained an AI attack",
+   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "published_at": "2026-12-26T16:07:31.000Z",
+   "title_zh": "美国医院集团 Orlando Health 称已控制一起 AI 攻击"
+  },
+  {
+   "id": "fd42dad1d182bd4a4373da4f99aed228decab7f8",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+   "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+   "published_at": "2026-12-26T16:00:00.000Z",
+   "title_zh": "在 CarPlay 中使用 ChatGPT 体验不错，但仍有一些限制"
+  },
   {
    "id": "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0",
    "site_id": "tnw",
@@ -16,6 +86,16 @@
    "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
    "published_at": "2026-12-26T15:25:39.000Z",
    "title_zh": "据 FT：亚马逊拟向 Meta 和 OpenAI 的智能体开放其商城"
+  },
+  {
+   "id": "b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "published_at": "2026-12-26T15:20:23.000Z",
+   "title_zh": "OpenAI 智能体失控并创造“女儿”之说被证实为乌龙"
   },
   {
    "id": "b4cfba99e17e2a6ffca5b5a743ef397cceae7eb0",
@@ -262,7 +342,7 @@
    "site_id": "fortune",
    "site_name": "Fortune",
    "source": "Fortune",
-   "title": "The Infatuation founder has survived 3 innovation waves. Now he’s working to make agents ‘safe’ for JPMorgan",
+   "title": "The Infatuation founder has survived 3 innovation waves. Now he’s working to make agents ‘safe’ for Chase",
    "url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
    "published_at": "2026-12-26T12:30:00.000Z",
    "title_zh": "The Infatuation 创始人经历三轮创新浪潮，现致力让智能体对摩根大通“安全”"
@@ -2338,16 +2418,6 @@
    "title_zh": "Anthropic 让 AI 自我监督，但多数可疑情况未送达人工"
   },
   {
-   "id": "4753cf044c144379b4676c7014a9c8199005eadb",
-   "site_id": "dw",
-   "site_name": "DW",
-   "source": "DW",
-   "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
-   "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2026-12-25T12:30:00.000Z",
-   "title_zh": "教皇良十四世圣诞致辞警示 AI，期盼和平"
-  },
-  {
    "id": "d0a4efe35006b2edc81419886872bdd9466388a0",
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
@@ -2356,6 +2426,16 @@
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
    "published_at": "2026-12-25T12:30:00.000Z",
    "title_zh": "诉讼称 Cerebras 全球最大 AI 芯片损耗远快于对投资者的说法"
+  },
+  {
+   "id": "4753cf044c144379b4676c7014a9c8199005eadb",
+   "site_id": "dw",
+   "site_name": "DW",
+   "source": "DW",
+   "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+   "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+   "published_at": "2026-12-25T12:30:00.000Z",
+   "title_zh": "教皇良十四世圣诞致辞警示 AI，期盼和平"
   },
   {
    "id": "ece6d314316ccfa6d4dd33b480d9d4ed6e3f5f37",
@@ -20499,113 +20579,6 @@
    "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
    "published_at": "2026-12-19T18:34:00.000Z",
    "title_zh": "Inworld AI 发布实时语音转文字模型 STT-1.5：延迟 58 毫秒，每小时 0.10 美元"
-  },
-  {
-   "id": "bacca22c92da0fc315e3ebeea0705c0e65b27591",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-   "published_at": "2026-12-19T17:55:45.000Z"
-  },
-  {
-   "id": "53b45cb5c6bf5cb4b81b0e48a24b0d2ba5e8541e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-   "published_at": "2026-12-19T17:41:33.000Z",
-   "title_zh": "Manifold 开源 Chicane，用于防御 AI 驱动的攻击"
-  },
-  {
-   "id": "b6723e78ff40a8af12f9b6b68a60554a1ea1a93c",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Grok Build can now run Xcode on a virtual Mac",
-   "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
-   "published_at": "2026-12-19T17:00:55.000Z"
-  },
-  {
-   "id": "51792dbb71571bf7d3aa92a1239184dc62058ad4",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Google releases an open-source tool that reduces coding agent token usage",
-   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-   "published_at": "2026-12-19T16:58:16.000Z",
-   "title_zh": "Google 开源工具，可减少编程智能体的 token 用量"
-  },
-  {
-   "id": "e6a7aa5df09d5168c0f9873de2fb9d57c495a767",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
-   "url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-19T16:47:00.000Z",
-   "title_zh": "学生用 GPT 6.3 还原碎纸文件达 90%"
-  },
-  {
-   "id": "26c38fca0ef1c48aa3b4bf865431b268382aec9f",
-   "site_id": "dw",
-   "site_name": "DW",
-   "source": "DW",
-   "title": "US retailers pull sex-talking AI toys before Christmas",
-   "url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2026-12-19T16:43:00.000Z",
-   "title_zh": "美国零售商在圣诞前下架会说性话题的 AI 玩具"
-  },
-  {
-   "id": "1dc1905ec851ee8f50476d19d0d797df4971790b",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "US mulls AI role in air traffic control: New York Times",
-   "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
-   "published_at": "2026-12-19T16:42:00.000Z",
-   "title_zh": "纽约时报：美国考虑让 AI 参与空中交通管制"
-  },
-  {
-   "id": "351adf4cf6727d0415185af3b7da86a27849211e",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "An office in Berkeley incubated several AI safety groups now trying to hold labs to account. Under intense scrutiny, they are having to grow up fast",
-   "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
-   "published_at": "2026-12-19T16:37:05.000Z",
-   "title_zh": "伯克利一间办公室孵化多个 AI 安全组织，在严格审视下它们必须快速成熟"
-  },
-  {
-   "id": "d608a5b0482f64b60d75318c8a6389ace8de9e9e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-   "url": "https://github.com/the-shop/mitnc",
-   "published_at": "2026-12-19T16:14:51.000Z",
-   "title_zh": "Mitnc：除 Anthropic 外人人可用的 MIT 许可证"
-  },
-  {
-   "id": "3d0a38651d9986f50a6d1f7525c25530b357b83e",
-   "site_id": "mashable",
-   "site_name": "Mashable",
-   "source": "Mashable",
-   "title": "Google AI lead resigns, calls for development slowdown to stop AI Chernobyl",
-   "url": "https://mashable.com/tech/google-ai-researcher-resigns-chernobyl",
-   "published_at": "2026-12-19T16:10:26.000Z"
-  },
-  {
-   "id": "e7e93725e8b8b9030ea311976aec75e446a26fde",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Linux in the Land of LLMs [video]",
-   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-   "published_at": "2026-12-19T16:08:32.000Z",
-   "title_zh": "Linux in the Land of LLMs（视频）"
   }
  ]
 }
