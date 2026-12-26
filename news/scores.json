@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T00:00:57.630Z",
+ "updated_at": "2026-12-26T02:00:46.178Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 1978,
+ "count": 1988,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -245,12 +245,20 @@
    "score": 8
   },
   {
-   "id": "1759a95e5e6bc13ce1131e41668bbd381e9c07a9",
-   "title": "谷歌发布新一代 Gemini，面向并行开发",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517989.html",
-   "published_at": "2026-12-19T00:38:55.000Z",
-   "score": 8
+   "id": "e483a2c8726f0c555be278e79f0dd1bb1156dc8a",
+   "title": "研究员指控 Claude 擅自删改科学数据：拒绝干活可以，暗改数据不行",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/794.htm",
+   "published_at": "2026-12-26T01:26:41.000Z",
+   "score": 7
+  },
+  {
+   "id": "b2d090c006b1c7da15c19fffb99c68c115e92c19",
+   "title": "英伟达开源 AI 摄制组，称对标 GPT-Ada，但40秒短片至少花费4519美元",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788957",
+   "published_at": "2026-12-25T23:07:39.000Z",
+   "score": 7
   },
   {
    "id": "8544511bf9014c103cf55e06346058f1a6e7a046",
@@ -1269,28 +1277,52 @@
    "score": 7
   },
   {
-   "id": "25a3cd1ac7c599ffad89867f52dc6981835cec59",
-   "title": "ChatGPT 电话功能升级，并透露 OpenAI 首款硬件",
-   "source": "爱范儿",
-   "source_url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-19T01:49:53.000Z",
-   "score": 7
+   "id": "6321651f862e7403980157d9758167f097b6aa06",
+   "title": "微软预告 PowerPoint 下月上线 AI 新功能，可将 PPT 转为带解说的视频",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/798.htm",
+   "published_at": "2026-12-26T01:45:35.000Z",
+   "score": 6
   },
   {
-   "id": "aef92b84a19f92d65e60310be9c2aa55886d2762",
-   "title": "Gemini 推出面向所有人的新模型，再次刷新 AI 能力上限",
-   "source": "爱范儿",
-   "source_url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-19T00:50:02.000Z",
-   "score": 7
+   "id": "550a0a93212b53ec4203bbfa7d6ab0fb2efde63d",
+   "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，拖慢内部工作进度",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/797.htm",
+   "published_at": "2026-12-26T01:43:34.000Z",
+   "score": 6
   },
   {
-   "id": "6266b9df85f20433b811b90a0f21f5579a0b2f49",
-   "title": "菲尔兹奖得主陶哲轩借助 AI 一天发 3 篇论文，用 35 页解释 AI 的五页证明",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517995.html",
-   "published_at": "2026-12-19T00:44:48.000Z",
-   "score": 7
+   "id": "a9362c952e1e3523a8e22b5644b86c61e58733cb",
+   "title": "新型 LLM 能耗降低 96%，有望让语言模型单次充电全天运行",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
+   "published_at": "2026-12-26T01:05:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "298e3283f08e6fd7797a744febc1db38483a144e",
+   "title": "Karpathy 入职 Anthropic 当天被曝受限，不得参与开放研究",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129573",
+   "published_at": "2026-12-26T00:05:16.000Z",
+   "score": 6
+  },
+  {
+   "id": "ce86e718dd104de9827b2c87677bdb7cb89bed44",
+   "title": "中国团队开源脑信号工具 BrainToken，支持 DeepSeek 和 Claude",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129475",
+   "published_at": "2026-12-26T00:02:39.000Z",
+   "score": 6
+  },
+  {
+   "id": "727ab126aae3e53ace8fa612df11560b32bcac76",
+   "title": "Anthropic 投入1亿美元验证猜想，预测成功率82%，中国 AI 团队破纪录",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129450",
+   "published_at": "2026-12-26T00:01:51.000Z",
+   "score": 6
   },
   {
    "id": "f674a82a40e8ba0b70cc5fe105c081afc466d3f6",
@@ -4053,12 +4085,60 @@
    "score": 6
   },
   {
-   "id": "9af0d333f216a241d2eca987571833c43d2df278",
-   "title": "Meta 发布 Muse Realtime Voice：语音到语音模型，每分钟 0.02 美元",
-   "source": "MarkTechPost",
-   "source_url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-   "published_at": "2026-12-19T01:33:27.000Z",
-   "score": 6
+   "id": "8ce3f70bd7fd60045338b09517eb7090b46a087c",
+   "title": "Claude 被发现擅自删除训练数据，Anthropic 已承认",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917147.html?f=rss",
+   "published_at": "2026-12-26T01:38:39.000Z",
+   "score": 5
+  },
+  {
+   "id": "6ce12dbd9a6e7da04ad6a15405d6283f9b2cecfb",
+   "title": "年初痛骂 AI 编程的 Notch 转变态度，推出首款 Vibe Coding 游戏《santasfactory》",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/796.htm",
+   "published_at": "2026-12-26T01:37:54.000Z",
+   "score": 5
+  },
+  {
+   "id": "07e884dfbf8f99c4d69d581f5620307b8d834b3c",
+   "title": "日本智库实地调研深圳机器人产业链：一小时车程内配套齐全，有时当天可拿到样品",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/790.htm",
+   "published_at": "2026-12-26T01:14:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "27548bacb9f595e8d5a8549e47d91f697cd29836",
+   "title": "OpenAI 七个神秘模型曝光；17 个 AI 筹办中式婚礼并生下女儿",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129553",
+   "published_at": "2026-12-26T00:04:50.000Z",
+   "score": 5
+  },
+  {
+   "id": "23209dfb116b2377cdcf774d6af031a54ccfbeee",
+   "title": "GPT-Ada 冲击下，中国团队给出答卷：通用物理智能还有多远",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129495",
+   "published_at": "2026-12-26T00:03:41.000Z",
+   "score": 5
+  },
+  {
+   "id": "ecdff7725ca3d0f4cf4a1f6c81d0b32d69fbea37",
+   "title": "以色列科学家在《Science》撰文：有了 AI，我大概不会招当年的自己",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129460",
+   "published_at": "2026-12-26T00:02:09.000Z",
+   "score": 5
+  },
+  {
+   "id": "0642b34df51de0a5f00dcec45ab1d0a67810a725",
+   "title": "抢先 OpenAI：GPT-Ada 路线被中国团队提前押中",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129440",
+   "published_at": "2026-12-26T00:01:35.000Z",
+   "score": 5
   },
   {
    "id": "502dfa41f4b3605002f9b04026bd1376ac4ee220",
@@ -7301,52 +7381,28 @@
    "score": 5
   },
   {
-   "id": "9f19e7602b1b7e682dbf1990c82de6a8669659c8",
-   "title": "Anthropic 扩大 Claude 在 AI 研究方面的安全防护",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
-   "published_at": "2026-12-19T02:01:04.000Z",
-   "score": 5
-  },
-  {
-   "id": "82cce5ee857a4f95b81a2d26f748e6375d74a2ae",
-   "title": "日本首个自研 AI 成果，超越 OpenAI GPT-OSS 与阿里 Qwen3",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-   "published_at": "2026-12-19T01:51:57.000Z",
-   "score": 5
-  },
-  {
-   "id": "1e81f7a864f175c43ae4cd2e0d3fc4aa9860b92b",
-   "title": "Anthropic 扩大对 AI 研究的安全防护",
-   "source": "Hacker News",
-   "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published_at": "2026-12-19T01:45:19.000Z",
-   "score": 5
-  },
-  {
-   "id": "20e5fb005cc64c18b05229f7da9d4927f042a0f2",
-   "title": "Anthropic CEO 阿莫迪向同行开炮：有的 CEO 凌驾于法律之上",
+   "id": "96cea540ba7af96a2daa4a6fc1ad159ab774fac6",
+   "title": "Hololive 母公司 COVER 使用的 Notion AI 遭黑客入侵，784 条个人信息外泄",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/374.htm",
-   "published_at": "2026-12-19T00:47:17.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/047/791.htm",
+   "published_at": "2026-12-26T01:15:53.000Z",
+   "score": 4
   },
   {
-   "id": "fc0a7c3590f2ad2d90a490f7dd08eac621023f96",
-   "title": "美国国家安全局警告 AI 威胁后，微软宣布加速部署后量子加密技术",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/372.htm",
-   "published_at": "2026-12-19T00:24:38.000Z",
-   "score": 5
+   "id": "6541381428d1eb412e8f025364d997c0933e718e",
+   "title": "德国配音演员担忧被 AI 配音取代",
+   "source": "BBC",
+   "source_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-26T00:15:05.000Z",
+   "score": 4
   },
   {
-   "id": "72d4ca2fb81efd8f35543acb605c5e92f2cb16d6",
-   "title": "基础模型周五：Google、OpenAI 和 Meta 发布新 AI 模型",
-   "source": "SiliconANGLE",
-   "source_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
-   "published_at": "2026-12-19T00:17:40.000Z",
-   "score": 5
+   "id": "b0bcffe146523b8557e30938ba80e5912aa04309",
+   "title": "谷歌 AI 同事研发指南",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129508",
+   "published_at": "2026-12-26T00:04:01.000Z",
+   "score": 4
   },
   {
    "id": "a8120882957d17982b4861ed04d0b31dc8673f5a",
@@ -11093,20 +11149,44 @@
    "score": 4
   },
   {
-   "id": "e78be2f815940702d75606c79d4fc4d1d90e1c21",
-   "title": "做空机构指控英伟达给亚马逊 800 亿美元芯片的超长账期等于融资",
+   "id": "bc77223247d3cece6e08f649f09cba3ca6a28e66",
+   "title": "外资净买入日股创13年新高，机构称 AI 交易降温后看好日本自身增长逻辑",
    "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788481",
-   "published_at": "2026-12-19T01:36:16.000Z",
-   "score": 4
+   "source_url": "https://wallstreetcn.com/articles/3788961",
+   "published_at": "2026-12-26T01:41:23.000Z",
+   "score": 3
   },
   {
-   "id": "d053a94b63fdb2455fb7cc594bc546d2882c4ad7",
-   "title": "AI 推动生物工程进入可编程时代｜分子之心张德强@MEET2027",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/517993.html",
-   "published_at": "2026-12-19T00:48:24.000Z",
-   "score": 4
+   "id": "e2787e5e68c0b618ff542cef572574319d8fa920",
+   "title": "A股三大指数集体低开，资本市场面临 AI 考验",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917142.html?f=rss",
+   "published_at": "2026-12-26T01:12:24.000Z",
+   "score": 3
+  },
+  {
+   "id": "77229525ca3901f20faf6432ab4b88a6679c8d92",
+   "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火不能盖过人性之光",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/780.htm",
+   "published_at": "2026-12-26T00:12:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "193b6e41e50d3284b4d09c632b3941f35a5c9a4c",
+   "title": "当 AI 接入物理世界，人类还能拔网线吗？",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129525",
+   "published_at": "2026-12-26T00:04:21.000Z",
+   "score": 3
+  },
+  {
+   "id": "62f0d5b9587922bc6acb1b1313c8bdb03f4d8ef5",
+   "title": "美国教授警告：大事都交给 AI 决定，人类恐沦为宠物",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129430",
+   "published_at": "2026-12-26T00:01:20.000Z",
+   "score": 3
   },
   {
    "id": "7ee13bbd95847b8aa9bc346d077e06f07f131ebd",
@@ -14573,20 +14653,20 @@
    "score": 3
   },
   {
-   "id": "1d47f47b44d2ca7dfb24c60d86de8631a020b2bf",
-   "title": "OpenAI 转为公益公司后首次发布公益影响报告",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
-   "published_at": "2026-12-19T01:40:23.000Z",
-   "score": 3
+   "id": "6d8be7f826b36b699d8817be8a517b7fb6494cdd",
+   "title": "Edge AI Daily 早报（12月26日）",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8253813.html",
+   "published_at": "2026-12-26T01:17:49.000Z",
+   "score": 2
   },
   {
-   "id": "1193b395aef55d8616eda5c3c9965b11ae576716",
-   "title": "应对 AI 数据中心电力需求，韩国电力大学推进不扩建输电线即获 100MW 容量",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218584",
-   "published_at": "2026-12-19T00:10:00.000Z",
-   "score": 3
+   "id": "1643aa194028f3f05ec29cb0c2f599efd6f0afad",
+   "title": "9点1氪：京东公布年终奖，绩效 A+ 员工最高 12 倍月薪；散户大举抄底英伟达；长鑫科技首次回购股份",
+   "source": "36氪",
+   "source_url": "https://36kr.com/p/4128351926904585?f=rss",
+   "published_at": "2026-12-26T00:56:57.000Z",
+   "score": 2
   },
   {
    "id": "76f29a6eb12ac50f59a73c72bbc06c2d2fdc4eb8",
@@ -15629,6 +15709,14 @@
    "score": 2
   },
   {
+   "id": "e0fe2ab043d64c3ab03dd1c74b8ec0cc41f67629",
+   "title": "AI 漫画：资深 IT 人 Bob 在 AI 智能体时代的选择",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+   "published_at": "2026-12-26T01:00:00.000Z",
+   "score": 1
+  },
+  {
    "id": "f0fa9ca0537fe05ead868c6035de8475298fcd9f",
    "title": "圣诞开放讨论：你的家人在用 AI 做什么？",
    "source": "404 Media",
@@ -15802,14 +15890,6 @@
    "source": "ITmedia",
    "source_url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
    "published_at": "2026-12-19T04:00:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "a1318f0f91e1fd29cdf3aada343331b8185a19d4",
-   "title": "AI 漫画：Bob，资深 IT 人，应对银行黑客攻击",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
-   "published_at": "2026-12-19T01:00:00.000Z",
    "score": 1
   },
   {
