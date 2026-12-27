@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T18:00:34.968Z",
+ "updated_at": "2026-12-27T20:00:33.734Z",
  "min_mentions": 3,
  "count": 74,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 298
+   "mentions_7d": 300
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 263
+   "mentions_7d": 264
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 65
+   "mentions_7d": 67
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 28
+   "mentions_7d": 27
   },
   {
    "name": "Amazon",
@@ -484,6 +484,21 @@
    "mentions_7d": 5
   },
   {
+   "name": "Google DeepMind",
+   "zh": "谷歌DeepMind",
+   "aliases": [
+    "谷歌DeepMind",
+    "谷歌 DeepMind",
+    "DeepMind",
+    "Google DeepMind",
+    "Google Deepmind"
+   ],
+   "domain": "deepmind.google",
+   "cc": "GB",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
    "name": "Oracle",
    "zh": "甲骨文",
    "aliases": [
@@ -580,21 +595,6 @@
    "domain": "horizonrobotics.com",
    "cc": "CN",
    "ticker": "9660.HK",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Google DeepMind",
-   "zh": "谷歌DeepMind",
-   "aliases": [
-    "谷歌DeepMind",
-    "谷歌 DeepMind",
-    "DeepMind",
-    "Google DeepMind",
-    "Google Deepmind"
-   ],
-   "domain": "deepmind.google",
-   "cc": "GB",
-   "ticker": null,
    "mentions_7d": 3
   },
   {

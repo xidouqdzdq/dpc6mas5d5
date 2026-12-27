@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:00:34.968Z",
+ "generated_at": "2026-12-27T20:00:33.734Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：fetch failed ENOTFOUND",
@@ -7,6 +7,106 @@
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "4c817ea975f1c5e37dc8fa5752047808e8bc340c",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+   "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+   "published_at": "2026-12-27T19:34:25.000Z",
+   "title_zh": "谷歌限制 Gemini 的密码学研究，与 Anthropic、OpenAI 做法一致"
+  },
+  {
+   "id": "8e170930ce66db7455a19962fb10fdd6fe4fde1a",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "published_at": "2026-12-27T19:32:22.000Z",
+   "title_zh": "谷歌称为 Gemini 增设防护，防止其削弱密码学安全"
+  },
+  {
+   "id": "eca9e2a2285087cd3f7ad16920cde547bb9f9d38",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
+   "url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+   "published_at": "2026-12-27T19:30:52.000Z",
+   "title_zh": "投资人 Michael Moritz 称 AI 初创公司明年将面临融资收紧"
+  },
+  {
+   "id": "7275d1d0bcde564c392b76f7e5ab031d2d3f5168",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
+   "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
+   "published_at": "2026-12-27T18:58:03.000Z",
+   "title_zh": "小企业用 AI 制作广告，但画面显得由 AI 生成时 74% 的人会失去兴趣"
+  },
+  {
+   "id": "f69cb279ba9e36b3642d80d56322a6c00f1c7632",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+   "url": "https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking/",
+   "published_at": "2026-12-27T18:45:10.000Z",
+   "title_zh": "Obsidian 搭配 Claude 整理笔记，比我折腾数月都有效"
+  },
+  {
+   "id": "ee8c86c5cccd84377c7867ec16325bb7e64e68f5",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "published_at": "2026-12-27T18:35:03.000Z",
+   "title_zh": "Google DeepMind 推出新防护措施，阻止 Gemini 协助破解加密"
+  },
+  {
+   "id": "15e09b3f1c4adfb8170fcaf1cb66bfb168afd235",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Google为Gemini新增密码分析防护措施 防止AI破解加密系统",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592822.htm",
+   "published_at": "2026-12-27T18:28:52.000Z",
+   "title_zh": "Google 为 Gemini 新增密码分析防护措施，防止 AI 破解加密系统"
+  },
+  {
+   "id": "a4e45115f00bd22552b41484422e419d4d1654ad",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "国模配国芯，国产算力正在迎来“换道时刻”",
+   "url": "https://www.huxiu.com/article/4917464.html?f=rss",
+   "published_at": "2026-12-27T18:22:11.000Z",
+   "title_zh": "国模配国芯，国产算力迎来“换道时刻”"
+  },
+  {
+   "id": "5da5a40dba6ba7826160bcec20f794cb4c423e1a",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "The important ChatGPT security settings you should be using",
+   "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+   "published_at": "2026-12-27T18:15:00.000Z",
+   "title_zh": "你应该启用的重要 ChatGPT 安全设置"
+  },
+  {
+   "id": "93e52070990ba348193914f8d912a8b38b162293",
+   "site_id": "mashable",
+   "site_name": "Mashable",
+   "source": "Mashable",
+   "title": "New poll finds U.S., Europe are pessimistic about AI",
+   "url": "https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe",
+   "published_at": "2026-12-27T17:57:58.000Z",
+   "title_zh": "新民调显示美国和欧洲对 AI 持悲观态度"
+  },
   {
    "id": "85552ffaf0c14487aef04b4fc09a446c416e14b9",
    "site_id": "tnw",
@@ -82,7 +182,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
+   "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
    "published_at": "2026-12-27T16:05:00.000Z",
    "title_zh": "日本年度词汇是“被 AI 抢了工作的人”的俚语“Gyurareru”"
@@ -168,16 +268,6 @@
    "title_zh": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证"
   },
   {
-   "id": "39ebe498434c53fd68c65c7625749e2a6afd8f35",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "Claude Or ChatGPT? Here's why you should actually use both",
-   "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
-   "published_at": "2026-12-27T14:00:00.000Z",
-   "title_zh": "Claude 还是 ChatGPT？为什么应该两个都用"
-  },
-  {
    "id": "bc5745a1f958e3186ba988fabfc0526b89c7880d",
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
@@ -186,6 +276,16 @@
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
    "published_at": "2026-12-27T14:00:00.000Z",
    "title_zh": "英伟达计划成为前沿模型公司，将出租 AI 硬件并长期监控芯片"
+  },
+  {
+   "id": "39ebe498434c53fd68c65c7625749e2a6afd8f35",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Claude Or ChatGPT? Here's why you should actually use both",
+   "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+   "published_at": "2026-12-27T14:00:00.000Z",
+   "title_zh": "Claude 还是 ChatGPT？为什么应该两个都用"
   },
   {
    "id": "3c839e92fc49ee844bf56678a36c893f522d8ade",
@@ -21192,46 +21292,6 @@
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "published_at": "2026-12-20T20:06:14.000Z",
    "title_zh": "英伟达丑闻之际，参议院通过芯片出口管制法案并送交众议院"
-  },
-  {
-   "id": "a0e914825c36ed113264c473058eabec67a98aed",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "published_at": "2026-12-20T19:52:05.000Z",
-   "title_zh": "我拿到了所有人 Gemini 聊天标题的实时数据流"
-  },
-  {
-   "id": "3a890a3bc44d0783f431ce4991032823eccd2e10",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "3 cool AI features you can try on your Apple Watch",
-   "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-   "published_at": "2026-12-20T19:30:00.000Z",
-   "title_zh": "可在 Apple Watch 上尝试的 3 个 AI 功能"
-  },
-  {
-   "id": "8a5c28870afea679468e834964660f8c1ea93649",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
-   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
-   "published_at": "2026-12-20T18:15:08.000Z",
-   "title_zh": "美国参议院通过 AI 芯片出口限制法案，众议院或于周一表决"
-  },
-  {
-   "id": "8159dae216ab648e60454a8eeb80de5266e3e822",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Anthropic tops $2tn on the eve of its Nasdaq 100 entry",
-   "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman",
-   "published_at": "2026-12-20T18:01:39.000Z",
-   "title_zh": "Anthropic 市值突破 2 万亿美元，即将进入纳斯达克 100 指数"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T18:00:34.968Z",
+ "updated_at": "2026-12-27T20:00:33.734Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2092,
+ "count": 2098,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -211,6 +211,14 @@
    "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
    "published_at": "2026-12-21T00:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "8e170930ce66db7455a19962fb10fdd6fe4fde1a",
+   "title": "谷歌称为 Gemini 增设防护，防止其削弱密码学安全",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "published_at": "2026-12-27T19:32:22.000Z",
+   "score": 7
   },
   {
    "id": "72bf380eb4b16425c665e04cdeea6733cb782944",
@@ -1275,6 +1283,22 @@
    "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
    "published_at": "2026-12-20T23:29:15.000Z",
    "score": 7
+  },
+  {
+   "id": "4c817ea975f1c5e37dc8fa5752047808e8bc340c",
+   "title": "谷歌限制 Gemini 的密码学研究，与 Anthropic、OpenAI 做法一致",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+   "published_at": "2026-12-27T19:34:25.000Z",
+   "score": 6
+  },
+  {
+   "id": "ee8c86c5cccd84377c7867ec16325bb7e64e68f5",
+   "title": "Google DeepMind 推出新防护措施，阻止 Gemini 协助破解加密",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "published_at": "2026-12-27T18:35:03.000Z",
+   "score": 6
   },
   {
    "id": "42a317fe849a3e9186692f8af4a8950c24344a90",
@@ -4205,20 +4229,20 @@
    "score": 6
   },
   {
-   "id": "8a5c28870afea679468e834964660f8c1ea93649",
-   "title": "美国参议院通过 AI 芯片出口限制法案，众议院或于周一表决",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
-   "published_at": "2026-12-20T18:15:08.000Z",
-   "score": 6
+   "id": "15e09b3f1c4adfb8170fcaf1cb66bfb168afd235",
+   "title": "Google 为 Gemini 新增密码分析防护措施，防止 AI 破解加密系统",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592822.htm",
+   "published_at": "2026-12-27T18:28:52.000Z",
+   "score": 5
   },
   {
-   "id": "8159dae216ab648e60454a8eeb80de5266e3e822",
-   "title": "Anthropic 市值突破 2 万亿美元，即将进入纳斯达克 100 指数",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman",
-   "published_at": "2026-12-20T18:01:39.000Z",
-   "score": 6
+   "id": "a4e45115f00bd22552b41484422e419d4d1654ad",
+   "title": "国模配国芯，国产算力迎来“换道时刻”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917464.html?f=rss",
+   "published_at": "2026-12-27T18:22:11.000Z",
+   "score": 5
   },
   {
    "id": "b04ce91f667f03fca3bd611f2116a2206c6559c0",
@@ -7725,12 +7749,28 @@
    "score": 5
   },
   {
-   "id": "a0e914825c36ed113264c473058eabec67a98aed",
-   "title": "我拿到了所有人 Gemini 聊天标题的实时数据流",
-   "source": "Hacker News",
-   "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "published_at": "2026-12-20T19:52:05.000Z",
-   "score": 5
+   "id": "eca9e2a2285087cd3f7ad16920cde547bb9f9d38",
+   "title": "投资人 Michael Moritz 称 AI 初创公司明年将面临融资收紧",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+   "published_at": "2026-12-27T19:30:52.000Z",
+   "score": 4
+  },
+  {
+   "id": "f69cb279ba9e36b3642d80d56322a6c00f1c7632",
+   "title": "Obsidian 搭配 Claude 整理笔记，比我折腾数月都有效",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking/",
+   "published_at": "2026-12-27T18:45:10.000Z",
+   "score": 4
+  },
+  {
+   "id": "5da5a40dba6ba7826160bcec20f794cb4c423e1a",
+   "title": "你应该启用的重要 ChatGPT 安全设置",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+   "published_at": "2026-12-27T18:15:00.000Z",
+   "score": 4
   },
   {
    "id": "85552ffaf0c14487aef04b4fc09a446c416e14b9",
@@ -11787,6 +11827,22 @@
    "source_url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
    "published_at": "2026-12-20T22:00:00.000Z",
    "score": 4
+  },
+  {
+   "id": "7275d1d0bcde564c392b76f7e5ab031d2d3f5168",
+   "title": "小企业用 AI 制作广告，但画面显得由 AI 生成时 74% 的人会失去兴趣",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
+   "published_at": "2026-12-27T18:58:03.000Z",
+   "score": 3
+  },
+  {
+   "id": "93e52070990ba348193914f8d912a8b38b162293",
+   "title": "新民调显示美国和欧洲对 AI 持悲观态度",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe",
+   "published_at": "2026-12-27T17:57:58.000Z",
+   "score": 3
   },
   {
    "id": "27efa4f483e1f51dd2b1daca3c33d1ae26f01a86",
@@ -16530,14 +16586,6 @@
    "source": "Variety",
    "source_url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
    "published_at": "2026-12-20T20:17:19.000Z",
-   "score": 2
-  },
-  {
-   "id": "3a890a3bc44d0783f431ce4991032823eccd2e10",
-   "title": "可在 Apple Watch 上尝试的 3 个 AI 功能",
-   "source": "Engadget",
-   "source_url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-   "published_at": "2026-12-20T19:30:00.000Z",
    "score": 2
   },
   {
