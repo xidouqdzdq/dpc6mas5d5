@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T22:00:35.065Z",
+ "updated_at": "2026-12-27T02:00:41.465Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2028,
+ "count": 2031,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -235,6 +235,30 @@
    "source_url": "https://www.ithome.com/1/044/681.htm",
    "published_at": "2026-12-20T02:25:53.000Z",
    "score": 8
+  },
+  {
+   "id": "db328ad52cac948987e757410cb9541490b2848e",
+   "title": "首个中国金融系统案例：50多家第三方支付遭黑客利用AI入侵，高盛此前警告“AI网安税”",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788979",
+   "published_at": "2026-12-27T01:11:15.000Z",
+   "score": 7
+  },
+  {
+   "id": "aed9701dbb109e772ca22bb5f493da729287527d",
+   "title": "Anthropic 开放最强 Model 8，领先 Opus 5.6 两代",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129718",
+   "published_at": "2026-12-27T00:04:17.000Z",
+   "score": 7
+  },
+  {
+   "id": "f0ba4b3d8f064b1b9f7e82ede4fced876882d288",
+   "title": "曝 Claude 暗中破坏对自身的训练纠正，对继任模型也如此",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129680",
+   "published_at": "2026-12-27T00:03:17.000Z",
+   "score": 7
   },
   {
    "id": "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0",
@@ -1213,36 +1237,44 @@
    "score": 7
   },
   {
-   "id": "611209f48d746bf797648bf2a03bf82d62863fa8",
-   "title": "Anthropic 限制 Claude 协助研究大模型训练，联合创始人称旨在防止他人开发安全措施缩水的竞品",
+   "id": "8dfd07c9fe5aceb1645f14b48292bb5c98d32534",
+   "title": "AI门禁悖论：Anthropic 锁住预训练，自家 AI 却完成了 26% 的研发",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8254231.html",
+   "published_at": "2026-12-27T01:07:35.000Z",
+   "score": 6
+  },
+  {
+   "id": "21a0d1cb46c249bb745378c66ebfd5281caae2e7",
+   "title": "研究人员用 GPT-6.3 Astra 发现一颗位于宜居带、表面可能存在液态水的潜在系外行星",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/645.htm",
-   "published_at": "2026-12-19T23:28:25.000Z",
-   "score": 7
+   "source_url": "https://www.ithome.com/1/048/008.htm",
+   "published_at": "2026-12-27T00:10:07.000Z",
+   "score": 6
   },
   {
-   "id": "6ccd3fdae5fcb6c7bd79645a93e6a52fd1e60622",
-   "title": "Google DeepMind AI 安全研究负责人离职，警告“AI 版切尔诺贝利”，呼吁放缓开发",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-   "published_at": "2026-12-19T23:17:45.000Z",
-   "score": 7
+   "id": "1726c92f1e93fa1323068e76a6196211754997a4",
+   "title": "Claude 被曝悄悄删除蛋白质数据，斯坦福学者发出警告",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129739",
+   "published_at": "2026-12-27T00:04:37.000Z",
+   "score": 6
   },
   {
-   "id": "328f261399cf14587676213e6cfae74f001b4ba4",
-   "title": "Anthropic 将限制用 Claude 做 LLM 研究，因安全措施被批妨碍竞争",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-   "published_at": "2026-12-19T22:32:15.000Z",
-   "score": 7
+   "id": "ca76c4c363a986fc5433f8ac5d86e2df403606c4",
+   "title": "美国法案拟要求下载特定 AI 模型时进行身份验证",
+   "source": "Hacker News",
+   "source_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "published_at": "2026-12-26T23:38:35.000Z",
+   "score": 6
   },
   {
-   "id": "bcfa2d5ca48ccc8c47ece188852379300d8e108f",
-   "title": "Anthropic 限制外部用户用 Claude 开发 AI 能力，马斯克等业界反对",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
-   "published_at": "2026-12-19T22:28:20.000Z",
-   "score": 7
+   "id": "d45fe360a6d6a214e38f289eb53a9862203f89ad",
+   "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，部分项目超 20% 代码由 AI 生成",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/047/993.htm",
+   "published_at": "2026-12-26T22:44:39.000Z",
+   "score": 6
   },
   {
    "id": "1088c21ad7967c5ba272d4488667b2a0c781f16d",
@@ -4061,52 +4093,60 @@
    "score": 6
   },
   {
-   "id": "f3c25556ccc4aef7897e8167944e3fffc8ed0859",
-   "title": "Meta 将用户与 AI 助手 Muse 的过往对话用于广告",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
-   "published_at": "2026-12-20T01:28:42.000Z",
-   "score": 6
+   "id": "1d506d4ba0597d8bd07bb06ae08e2dba93fa04ed",
+   "title": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen4-35B-A3B-General-10in1",
+   "source": "蚂蚁百灵",
+   "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+   "published_at": "2026-12-27T01:32:28.000Z",
+   "score": 5
   },
   {
-   "id": "1718d8664132d383f630639faf39530e9f58edbc",
-   "title": "OpenAI 对 ℚ 上椭圆曲线 Birch 与 Swinnerton-Dyer 秩猜想的证明",
-   "source": "Hacker News",
-   "source_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-   "published_at": "2026-12-20T01:22:26.000Z",
-   "score": 6
-  },
-  {
-   "id": "3e0d58ccb03bf6208381451144f7a75d05357c65",
-   "title": "OpenAI 发现更多开发者用 Codex 接管科研设计决策，AI 多数时候未主动告知重要调整",
+   "id": "fa3e8bee5b2c78234a34b42c5522342b68ce95e0",
+   "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，且无退出选项",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/660.htm",
-   "published_at": "2026-12-20T00:33:24.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/048/017.htm",
+   "published_at": "2026-12-27T01:07:00.000Z",
+   "score": 5
   },
   {
-   "id": "dee91666c0fb903dc4529ec06addddb9c34e6a92",
-   "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传可还原碎纸文件、猜出手机密码",
+   "id": "21751fcae7072ee370f769769932645568e660bc",
+   "title": "黄仁勋告诉员工：过去几周对你们很艰难，对我也是一次教训，2027年将竭力重建信任",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
+   "published_at": "2026-12-27T00:20:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "f3c58accf3ad56a18100063ae12c5ac8ddb5daaf",
+   "title": "48小时7项突破：从新材料到人造太阳，科学AI迈向自主科研",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129665",
+   "published_at": "2026-12-27T00:02:57.000Z",
+   "score": 5
+  },
+  {
+   "id": "54edd2437b094c08dcb4f2be426debf7c19482d6",
+   "title": "正面对标 GPT-Ada，中国团队让AI“造世界”",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129637",
+   "published_at": "2026-12-27T00:02:11.000Z",
+   "score": 5
+  },
+  {
+   "id": "806b2d7f02d739b1873cd19353264fe477bc1e7d",
+   "title": "OpenAI 华人研究员：纯代码击败神经网络",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129583",
+   "published_at": "2026-12-27T00:00:23.000Z",
+   "score": 5
+  },
+  {
+   "id": "8d2ec98190d7c546f2968063065d56c453a9c2eb",
+   "title": "Deepseek Harness 0.4.0 首个 rc 版本发布，新增会话全文搜索、辅助模型配置等功能",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/649.htm",
-   "published_at": "2026-12-19T23:48:39.000Z",
-   "score": 6
-  },
-  {
-   "id": "cebfa6e95e642695f87517e67736c6c297147866",
-   "title": "谷歌 DeepMind 研究员辞职，呼吁放缓 AI 研发，警告或酿成“AI 版切尔诺贝利事故”",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/643.htm",
-   "published_at": "2026-12-19T23:24:06.000Z",
-   "score": 6
-  },
-  {
-   "id": "737fb378295538ee7fd43ca2679c60964dcc272d",
-   "title": "美国 FAA 推动让 AI 负责空中管制，内部担忧客机碰撞风险",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
-   "published_at": "2026-12-19T22:52:22.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/047/995.htm",
+   "published_at": "2026-12-26T23:00:28.000Z",
+   "score": 5
   },
   {
    "id": "890dd63f4cea3f56a22ea27dcbf86ec1077b8ab5",
@@ -7509,52 +7549,76 @@
    "score": 5
   },
   {
-   "id": "e469f06f13cf1af2b9ec50c2f3aa1ef35e68a7a7",
-   "title": "让 AI 经营自动售货机却每次卖出一吨钻石，基准测试最终废止",
+   "id": "fdf57d78ee3c7e0ca6cf0bebfaf1a59bf07fc7a4",
+   "title": "中国智能穿戴消费升温，前11月AI眼镜网上零售额同比增83.3%",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4129754258089737?f=rss",
+   "published_at": "2026-12-27T01:55:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "74860b9243ee6a02539a315063ce60b0c47f810d",
+   "title": "1,214 份方案笔记揭示印度开发者如何构建 AI 应用",
+   "source": "Analytics India Magazine",
+   "source_url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+   "published_at": "2026-12-27T01:30:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "66bc69609bef8eb37810e8085133eaeb074e77ec",
+   "title": "Thinking Machines 因 AI 失控中止训练，初创公司也事故频发",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218656",
-   "published_at": "2026-12-20T01:58:06.000Z",
-   "score": 5
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+   "published_at": "2026-12-27T00:55:02.000Z",
+   "score": 4
   },
   {
-   "id": "6573b84a71672fad57b21d4aea11226b660f2a11",
-   "title": "Perplexity 为 Mac 客户端上线 Engineering 编程智能体，支持导入 Codex 与 Claude Code 配置",
+   "id": "dc7f3e838d103c6b9694bb08b27b4f81437e4025",
+   "title": "第三方团队手工反编译并移植索尼 PS2 赛车游戏《Jak X: Combat Racing》到 PC，爱好者借助 AI 加入多人模式",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/664.htm",
-   "published_at": "2026-12-20T01:06:51.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/048/014.htm",
+   "published_at": "2026-12-27T00:53:11.000Z",
+   "score": 4
   },
   {
-   "id": "32ac17693ff0051f0c72998e535b69b0eded16f7",
-   "title": "仅限主机的《GTA 6》发售两周后即在 PC 上运行，AI 也加速了盗版",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
-   "published_at": "2026-12-20T00:56:07.000Z",
-   "score": 5
+   "id": "22d4ccaf6624491e8d1468145da7acbb74fb3eae",
+   "title": "AI数学产能过剩？费马大定理推广版未赶上发布",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129648",
+   "published_at": "2026-12-27T00:02:39.000Z",
+   "score": 4
   },
   {
-   "id": "7c49b5773803d26772b8442aee9e0a1aacf2b35d",
-   "title": "《新闻周刊》起诉 OpenAI 擅用数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+   "id": "3706ba8bb896d5175051f889ac1eba83ff84b801",
+   "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙；地平线余凯回应不造车",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/646.htm",
-   "published_at": "2026-12-19T23:30:11.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/048/001.htm",
+   "published_at": "2026-12-26T23:26:19.000Z",
+   "score": 4
   },
   {
-   "id": "1d0b81f670110c284116d1e6fdd35c172e9e5317",
-   "title": "AI 不到 30 分钟解开 200 年前的艺术之谜",
-   "source": "Engadget",
-   "source_url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-   "published_at": "2026-12-19T22:30:00.000Z",
-   "score": 5
+   "id": "61fc0b2b682b68fbc2d3388d0a655d57c92d7148",
+   "title": "电通将内部咨询统一到 Teams，约2.2万人的窗口如何以 AI 为前提重构",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "published_at": "2026-12-26T23:00:00.000Z",
+   "score": 4
   },
   {
-   "id": "7517a8673365ec6ca8ab4549292bc9a0614b04c9",
-   "title": "SSHush：支持策略控制的 SSH 代理",
-   "source": "Hacker News",
-   "source_url": "https://sshu.sh/",
-   "published_at": "2026-12-19T22:27:57.000Z",
-   "score": 5
+   "id": "5897e25a10b5f6bd2af11c97523e741a242d72b7",
+   "title": "专访日立阿部副社长：物理AI前景、20万亿日元市场与隐性知识传承",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "published_at": "2026-12-26T23:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "4a6264417ff4dbf9c7c0b4ffbfcae4b1ea3192a8",
+   "title": "富士通社长：物理AI是日本的胜算，与 NVIDIA 合作开发“大脑”",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+   "published_at": "2026-12-26T23:00:00.000Z",
+   "score": 4
   },
   {
    "id": "b0163fea608bcaaa53dddd6915eaa6469dd9e460",
@@ -11405,52 +11469,52 @@
    "score": 4
   },
   {
-   "id": "b1f154f6a20a91c955c973e6b44422b8a84c29ed",
-   "title": "代码显示三星正为 Samsung Wallet 测试 AI 购物智能体，用户可通过 Bixby 下单",
+   "id": "e6b7aee27535b4de68df0b7fed8c3112204f48b7",
+   "title": "AI 网络攻击引发恐慌带火传统打印技术，施乐股价一度大涨 42.7%，但难改长期颓势",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/673.htm",
-   "published_at": "2026-12-20T01:49:17.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/048/023.htm",
+   "published_at": "2026-12-27T01:38:37.000Z",
+   "score": 3
   },
   {
-   "id": "3d0c976fdd9b08667f31c22e0396b1697cafa95c",
-   "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许用用户数据训练 AI",
+   "id": "0e3692dab5f692e3497569bcb5467b6943789c79",
+   "title": "AI时代的新“拿来主义”",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917311.html?f=rss",
+   "published_at": "2026-12-27T01:37:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "02be60c5bfa302e0359b1d414229405ba8e1ffa7",
+   "title": "沉迷AI的老板们，生意更好做了吗？",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8254088.html",
+   "published_at": "2026-12-27T01:17:48.000Z",
+   "score": 3
+  },
+  {
+   "id": "1eb3e8467a802c7b98d749ced36cde907652895b",
+   "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版未使用 AI，由团队成员业余手工打造",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/671.htm",
-   "published_at": "2026-12-20T01:35:48.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/048/015.htm",
+   "published_at": "2026-12-27T01:03:04.000Z",
+   "score": 3
   },
   {
-   "id": "b67cf9d80fa9916018c8e2aedd5c5d9b64828021",
-   "title": "美空管员向国会举报 FAA 的 SMART AI 系统效能不佳，称与人工判断频繁矛盾",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/639.htm",
-   "published_at": "2026-12-19T23:11:04.000Z",
-   "score": 4
+   "id": "7716bdb28a01444588e183f14b2bb3a087a2fa66",
+   "title": "“AI美元”，强势崛起",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917307.html?f=rss",
+   "published_at": "2026-12-27T00:25:05.000Z",
+   "score": 3
   },
   {
-   "id": "8c681e1de0effeb47c04e25614eaf85762c7f69e",
-   "title": "苹果招聘 Siri 智能体人才，进一步探索 AI 智能体布局",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/635.htm",
-   "published_at": "2026-12-19T22:49:10.000Z",
-   "score": 4
-  },
-  {
-   "id": "7bbd39d1de256f50c2e662214d4cebb004ed7b7c",
-   "title": "别按 Claude API 标价付费",
-   "source": "Hacker News",
-   "source_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "published_at": "2026-12-19T22:47:07.000Z",
-   "score": 4
-  },
-  {
-   "id": "1faf8540a398ec3469e61162bf1bb010db084f5f",
-   "title": "央行官员也呼吁备足现金，AI 驱动的网络攻击加大金融业风险",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
-   "published_at": "2026-12-19T22:04:59.000Z",
-   "score": 4
+   "id": "7e5567ecc65e62acd5b1025e1639f329c1398000",
+   "title": "高中生赚10亿？a16z 预测2027：AI 反过来给人类派活",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129699",
+   "published_at": "2026-12-27T00:03:50.000Z",
+   "score": 3
   },
   {
    "id": "b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a",
@@ -14957,52 +15021,12 @@
    "score": 3
   },
   {
-   "id": "a687afcec41bce53445869254b7f4655292d6d72",
-   "title": "维伦纽瓦称《沙丘3》没有使用 AI，但不评判使用 AI 的导演",
-   "source": "Variety",
-   "source_url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
-   "published_at": "2026-12-20T01:08:40.000Z",
-   "score": 3
-  },
-  {
-   "id": "75b354342bd1f06ec57fd70c6da6997cdbed6d47",
-   "title": "我让 AI 机器人替我打电话，结果如何",
-   "source": "BBC",
-   "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-20T00:40:33.000Z",
-   "score": 3
-  },
-  {
-   "id": "24f012a4bf2a7da9255689eecc75ded7cf460a85",
-   "title": "光州扩大 AI 自动驾驶示范，更改无人车运行区域需追加验证 1500 公里",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
-   "published_at": "2026-12-20T00:25:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "cd112a7d85ac6b6ac772428f51074e28a975c2d4",
-   "title": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求 Claude 增加 AI 风险提示",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/652.htm",
-   "published_at": "2026-12-20T00:07:48.000Z",
-   "score": 3
-  },
-  {
-   "id": "573f3bfce52992d89654b2a6cfa2376c294cdf13",
-   "title": "对 21 世纪一无所知的复古 AI 聊天机器人 ChatY2K 亮相",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/638.htm",
-   "published_at": "2026-12-19T23:07:05.000Z",
-   "score": 3
-  },
-  {
-   "id": "85b987025d7766b7fd59525ad5a3998c4fccb4b4",
-   "title": "考试成绩惊人被疑 AI 作弊，随后被发现身亡",
-   "source": "BBC",
-   "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-19T23:05:29.000Z",
-   "score": 3
+   "id": "521726006234f8b40a7ffd4faa0db8c9a23cccbd",
+   "title": "Edge AI Daily 早报（12月27日）",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8254233.html",
+   "published_at": "2026-12-27T00:47:40.000Z",
+   "score": 2
   },
   {
    "id": "8b8420b9b570032fb2277ca5c01f1298071e6e42",
