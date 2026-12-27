@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:00:30.816Z",
+ "updated_at": "2026-12-27T18:00:34.968Z",
  "min_mentions": 3,
  "count": 74,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 300
+   "mentions_7d": 298
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 135
+   "mentions_7d": 134
   },
   {
    "name": "Google",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 50
+   "mentions_7d": 49
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 48
+   "mentions_7d": 47
   },
   {
    "name": "Apple",
@@ -383,6 +383,20 @@
    "mentions_7d": 6
   },
   {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 5
+  },
+  {
    "name": "Morgan Stanley",
    "zh": "摩根士丹利",
    "aliases": [
@@ -468,20 +482,6 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 5
-  },
-  {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 4
   },
   {
    "name": "Oracle",
