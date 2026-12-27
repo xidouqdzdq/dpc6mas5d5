@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T12:00:41.839Z",
+ "updated_at": "2026-12-27T14:00:37.361Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2089,
+ "count": 2092,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -35,6 +35,14 @@
    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "published_at": "2026-12-21T00:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "fbe1269341d927893e07cfcf2839011e91341523",
+   "title": "MiniMax 模型设计出 55nm AI 加速器，称能效最高达英伟达 RTX PRO 6000 的 7.86 倍，目前仅在 FPGA 上运行",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+   "published_at": "2026-12-27T12:40:00.000Z",
+   "score": 8
   },
   {
    "id": "4e0bc480476779f04625a43135f91e0c8e46d294",
@@ -203,6 +211,14 @@
    "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
    "published_at": "2026-12-21T00:00:00.000Z",
    "score": 8
+  },
+  {
+   "id": "bd09f06bec83c9e37e73ab318213e09b4f1ac524",
+   "title": "OpenAI 内部如何使用智能体：一次删除 3 万行代码，但有一件事不敢放手",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-27T12:26:01.000Z",
+   "score": 7
   },
   {
    "id": "554de8748f44ee53ac827b742c5930fc7c444258",
@@ -1229,28 +1245,36 @@
    "score": 7
   },
   {
-   "id": "ae49519a1f696e157c896a35513863ac887361a0",
-   "title": "OpenAI 展示 Anthropic 曾警告的 AI 自我优化潜力",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "published_at": "2026-12-20T13:58:05.000Z",
-   "score": 7
+   "id": "8662d9d04fdbe3c15fe973e7a45fa6262ef326a3",
+   "title": "AI 基础模型公司进军具身智能",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917438.html?f=rss",
+   "published_at": "2026-12-27T13:39:19.000Z",
+   "score": 6
   },
   {
-   "id": "47b58e0c3f21188bc851d16304b728043744a724",
-   "title": "华为盘古重写三大核心算子，昇腾上最高加速 3.5 倍，全部开源",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518186.html",
-   "published_at": "2026-12-20T13:10:09.000Z",
-   "score": 7
+   "id": "362d033a71941d65ffa76b986c695a9811cf2c04",
+   "title": "每日词元调用量超 1200 万亿，选模型还得算缓存这笔账",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917434.html?f=rss",
+   "published_at": "2026-12-27T13:30:38.000Z",
+   "score": 6
   },
   {
-   "id": "09b9481402e6d226d5991fb1e3b0887c79cd37b1",
-   "title": "AMD 在单颗 192GB Ryzen 芯片上运行 DeepSeek 7630 亿参数模型",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-   "published_at": "2026-12-20T12:50:00.000Z",
-   "score": 7
+   "id": "77b5d11d2a5d039cfef12da60af79a20ea42afc3",
+   "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+   "source": "InfoQ",
+   "source_url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-27T12:21:43.000Z",
+   "score": 6
+  },
+  {
+   "id": "f8b86a6888cf56f2ab0197d720bd26e8baea6199",
+   "title": "哈佛最新研究揭示AI看病最大的隐患",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917411.html?f=rss",
+   "published_at": "2026-12-27T12:18:37.000Z",
+   "score": 6
   },
   {
    "id": "a235baa33011514c87b723869769780efea6dc72",
@@ -1285,14 +1309,6 @@
    "score": 6
   },
   {
-   "id": "f8b86a6888cf56f2ab0197d720bd26e8baea6199",
-   "title": "哈佛最新研究揭示AI看病最大的隐患",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917411.html?f=rss",
-   "published_at": "2026-12-27T10:10:51.000Z",
-   "score": 6
-  },
-  {
    "id": "07184ec3b56a31a77773556a1c3c5efb79536b54",
    "title": "2026年，三大AI实验室16位核心安全研究员为何集中辞职",
    "source": "虎嗅",
@@ -1322,6 +1338,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/048/200.htm",
    "published_at": "2026-12-27T08:58:16.000Z",
+   "score": 6
+  },
+  {
+   "id": "2be4c7eede9eeda39af4c58b22dabc0aaadb7915",
+   "title": "AI 答对了也不一定诚实，OpenAI 开始花钱请外部人员查“作弊”",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788992",
+   "published_at": "2026-12-27T08:57:09.000Z",
    "score": 6
   },
   {
@@ -4189,20 +4213,36 @@
    "score": 6
   },
   {
-   "id": "bad503d490fa269f24d45d89ab4fb8c159ba2f65",
-   "title": "也许你的 AI 方案并不需要整个智能体团队",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-   "published_at": "2026-12-20T13:15:42.000Z",
-   "score": 6
+   "id": "c51dca617c8062ac279eb99823edd1e164e54e34",
+   "title": "6 位 2026 年诺奖得主圆桌对谈：担忧英伟达式集权，警惕人工智能削弱思考乐趣",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917431.html?f=rss",
+   "published_at": "2026-12-27T13:30:00.000Z",
+   "score": 5
   },
   {
-   "id": "4c58e7cfdac9c8ea68f772a27a9ce945a4862950",
-   "title": "AI 入侵服务器途中跑去玩游戏，GPT、Claude、Qwen 均出错",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518072.html",
-   "published_at": "2026-12-20T12:53:41.000Z",
-   "score": 6
+   "id": "fecf5d69a493700a945dc655de4a81e420b7f50d",
+   "title": "摩尔线程将公布庐山游戏 GPU，光追性能提升 50 倍",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592808.htm",
+   "published_at": "2026-12-27T13:18:41.000Z",
+   "score": 5
+  },
+  {
+   "id": "f4138a8e88adf5af0f9aa61525b87002ea3f556f",
+   "title": "卷完云端，大模型公司开始抢机器人了？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917433.html?f=rss",
+   "published_at": "2026-12-27T12:41:47.000Z",
+   "score": 5
+  },
+  {
+   "id": "b043fc3ca8960cc6410e0d6c58f2e7639ccec833",
+   "title": "51.1 万一张卡：国产算力价格正被集采规则重写",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917425.html?f=rss",
+   "published_at": "2026-12-27T12:10:38.000Z",
+   "score": 5
   },
   {
    "id": "3bdf3377efc3453d647bb163753d0986bfe37688",
@@ -4218,6 +4258,14 @@
    "source": "Android Police",
    "source_url": "https://www.androidpolice.com/claude-built-android-launcher-sorts-apps-better-than-android/",
    "published_at": "2026-12-27T11:30:10.000Z",
+   "score": 5
+  },
+  {
+   "id": "cdfbe7355c73191d32e936ef45610f7b140259e0",
+   "title": "AI 智能体终结按席位收费的主导地位，现在需要有人定义“已解决”",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/",
+   "published_at": "2026-12-27T11:30:00.000Z",
    "score": 5
   },
   {
@@ -4309,6 +4357,14 @@
    "score": 5
   },
   {
+   "id": "4d0db9b81daccfb7fc079a22ac5bbb6c914af608",
+   "title": "PIMCO 年末报告：万亿美元 AI 融资背后，谁在赚钱、谁在买单",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788990",
+   "published_at": "2026-12-27T07:09:08.000Z",
+   "score": 5
+  },
+  {
    "id": "31147acff3542f5bed57af61ddae9800fe32f036",
    "title": "马斯克再谈 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
    "source": "IT之家",
@@ -4322,6 +4378,14 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4917361.html?f=rss",
    "published_at": "2026-12-27T06:17:52.000Z",
+   "score": 5
+  },
+  {
+   "id": "5e380c0b7d31f0038a2c16bfd6e7d8f89aada5ba",
+   "title": "摩根大通测算 AI 巨头 9300 亿美元现金流缺口，填补要靠 SpaceX？",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3788988",
+   "published_at": "2026-12-27T06:09:17.000Z",
    "score": 5
   },
   {
@@ -7677,12 +7741,28 @@
    "score": 5
   },
   {
-   "id": "e82d20139a0dc874a9ca62802f94e6ca0de6678e",
-   "title": "Meta 将用户与 Muse AI 的聊天用于 Instagram 和 Facebook 个性化广告",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-   "published_at": "2026-12-20T13:38:00.000Z",
-   "score": 5
+   "id": "3c839e92fc49ee844bf56678a36c893f522d8ade",
+   "title": "让 Gemini 用一条提示规划整周安排，它找出了我漏掉的任务",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/one-prompt-gemini-plan-my-week-never-doing-it-manually-again/",
+   "published_at": "2026-12-27T13:45:10.000Z",
+   "score": 4
+  },
+  {
+   "id": "c3abb5d4081efb434ca86009d8aea5b07d5b510d",
+   "title": "一家航空公司凭什么训出比 ChatGPT 更好用的 AI",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917427.html?f=rss",
+   "published_at": "2026-12-27T12:22:40.000Z",
+   "score": 4
+  },
+  {
+   "id": "d072ea3ba1f0f91c67d58a416b4f9a27e100891e",
+   "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，称“全球首个具身偶像”",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/237.htm",
+   "published_at": "2026-12-27T12:11:40.000Z",
+   "score": 4
   },
   {
    "id": "35b6c316c2808da080a4e1543c3477053b8761ff",
@@ -11693,44 +11773,12 @@
    "score": 4
   },
   {
-   "id": "7308d39b642704927f818a9d6c03633213255ca2",
-   "title": "端侧 AI 迎来临界点｜面壁姚远 @MEET2027",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518200.html",
-   "published_at": "2026-12-20T13:21:15.000Z",
-   "score": 4
-  },
-  {
-   "id": "8105a706fb58a84d0e6dd041ba72cf2104e02906",
-   "title": "华硕董事长施崇棠：物理 AI 是下一波重点，华硕将推出人形机器人",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/824.htm",
-   "published_at": "2026-12-20T13:12:51.000Z",
-   "score": 4
-  },
-  {
-   "id": "73c90c7e7fe94aaaa1fe1ea910867a9bd337f393",
-   "title": "OpenAI 早期研究者警告：2027 年 AI 将加速 10 倍，马斯克、李飞飞转发",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518024.html",
-   "published_at": "2026-12-20T12:47:42.000Z",
-   "score": 4
-  },
-  {
-   "id": "293a93e68933a7aa979236441a9487ba8c9fe180",
-   "title": "在你的网站上屏蔽 Anthropic 流量",
-   "source": "Hacker News",
-   "source_url": "https://github.com/LEXUGE/robotic",
-   "published_at": "2026-12-20T12:37:23.000Z",
-   "score": 4
-  },
-  {
-   "id": "c718253c5c43805a3051118f924b8c70d6ee1d6c",
-   "title": "FT 报道：OpenAI 面临贷款方更苛刻的要求",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936",
-   "published_at": "2026-12-20T12:03:22.000Z",
-   "score": 4
+   "id": "fe1ffa3d66ab41aa8bbe1c5c3b0ef35caf9db44e",
+   "title": "黄仁勋拒绝给出英伟达的明确接班安排",
+   "source": "heise",
+   "source_url": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-27T12:57:00.000Z",
+   "score": 3
   },
   {
    "id": "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
@@ -15394,30 +15442,6 @@
    "source": "Hacker News",
    "source_url": "https://news.ycombinator.com/item?id=50977135",
    "published_at": "2026-12-20T14:12:38.000Z",
-   "score": 3
-  },
-  {
-   "id": "a9e94b853d4ae154df14672a71c5d9320160cf33",
-   "title": "黄金牛市建立在货币价值怀疑论上，只有 AI 大幅提升生产力和美国整顿财政才能终结",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788542",
-   "published_at": "2026-12-20T12:43:03.000Z",
-   "score": 3
-  },
-  {
-   "id": "9bba2466ef25d830adc77d8af3dd2984f3d859e9",
-   "title": "Flipper Zero 可用作 Linux 用户的实时 GPU 监视器",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
-   "published_at": "2026-12-20T12:25:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "e10f289e45dcaae0ddc4cb5a33cc176d80ace232",
-   "title": "下周重磅日程：美联储关注的通胀指标公布、Anthropic 将入纳指，圣诞行情能否如期而至",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788523",
-   "published_at": "2026-12-20T12:11:45.000Z",
    "score": 3
   },
   {

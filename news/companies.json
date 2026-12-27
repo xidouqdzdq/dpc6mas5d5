@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T12:00:41.839Z",
+ "updated_at": "2026-12-27T14:00:37.361Z",
  "min_mentions": 3,
- "count": 72,
+ "count": 73,
  "items": [
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 266
+   "mentions_7d": 262
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 132
+   "mentions_7d": 135
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 62
+   "mentions_7d": 63
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 51
+   "mentions_7d": 50
   },
   {
    "name": "Microsoft",
@@ -93,18 +93,6 @@
    "mentions_7d": 28
   },
   {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 26
-  },
-  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -118,6 +106,18 @@
    "cc": "US",
    "ticker": "AMZN",
    "mentions_7d": 26
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 25
   },
   {
    "name": "Tencent",
@@ -143,7 +143,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 24
+   "mentions_7d": 25
   },
   {
    "name": "ByteDance",
@@ -226,7 +226,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 15
+   "mentions_7d": 14
   },
   {
    "name": "xAI",
@@ -267,19 +267,6 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
-   "mentions_7d": 11
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 10
   },
   {
@@ -295,6 +282,19 @@
    "cc": "US",
    "ticker": "GS",
    "mentions_7d": 10
+  },
+  {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 9
   },
   {
    "name": "SK Hynix",
@@ -326,19 +326,6 @@
    "mentions_7d": 8
   },
   {
-   "name": "Cloudflare",
-   "zh": "Cloudflare",
-   "aliases": [
-    "Cloudflare",
-    "Cloudflare, Inc.",
-    "Cloudflare 公司"
-   ],
-   "domain": "cloudflare.com",
-   "cc": "US",
-   "ticker": "NET",
-   "mentions_7d": 7
-  },
-  {
    "name": "MiniMax",
    "zh": "MiniMax",
    "aliases": [
@@ -350,6 +337,19 @@
    "domain": "minimax.io",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 8
+  },
+  {
+   "name": "Cloudflare",
+   "zh": "Cloudflare",
+   "aliases": [
+    "Cloudflare",
+    "Cloudflare, Inc.",
+    "Cloudflare 公司"
+   ],
+   "domain": "cloudflare.com",
+   "cc": "US",
+   "ticker": "NET",
    "mentions_7d": 7
   },
   {
@@ -366,19 +366,6 @@
    "domain": "spglobal.com",
    "cc": "US",
    "ticker": "SPGI",
-   "mentions_7d": 6
-  },
-  {
-   "name": "ModelBest",
-   "zh": "面壁智能",
-   "aliases": [
-    "面壁智能",
-    "ModelBest",
-    "面壁智能科技"
-   ],
-   "domain": "modelbest.cn",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 6
   },
   {
@@ -420,6 +407,19 @@
     "Z.ai"
    ],
    "domain": "zhipuai.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "ModelBest",
+   "zh": "面壁智能",
+   "aliases": [
+    "面壁智能",
+    "ModelBest",
+    "面壁智能科技"
+   ],
+   "domain": "modelbest.cn",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 5
@@ -539,6 +539,22 @@
    "domain": "sony.com",
    "cc": "JP",
    "ticker": "6758.T",
+   "mentions_7d": 4
+  },
+  {
+   "name": "JPMorgan",
+   "zh": "摩根大通",
+   "aliases": [
+    "JPMorgan",
+    "JP Morgan",
+    "J.P. Morgan",
+    "JPMorgan Chase",
+    "摩根大通",
+    "摩根"
+   ],
+   "domain": "jpmorganchase.com",
+   "cc": "US",
+   "ticker": "JPM",
    "mentions_7d": 4
   },
   {
@@ -797,22 +813,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "JPMorgan",
-   "zh": "摩根大通",
-   "aliases": [
-    "JPMorgan",
-    "JP Morgan",
-    "J.P. Morgan",
-    "JPMorgan Chase",
-    "摩根大通",
-    "摩根"
-   ],
-   "domain": "jpmorganchase.com",
-   "cc": "US",
-   "ticker": "JPM",
-   "mentions_7d": 3
-  },
-  {
    "name": "Xerox",
    "zh": "施乐",
    "aliases": [
@@ -822,6 +822,19 @@
    "domain": "xerox.com",
    "cc": "US",
    "ticker": "XRX",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Moore Threads",
+   "zh": "摩尔线程",
+   "aliases": [
+    "摩尔线程",
+    "Moore Threads",
+    "MTT"
+   ],
+   "domain": "mthreads.com",
+   "cc": "CN",
+   "ticker": "688795.SS",
    "mentions_7d": 3
   },
   {
