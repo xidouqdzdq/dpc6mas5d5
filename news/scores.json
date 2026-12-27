@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T06:00:36.986Z",
+ "updated_at": "2026-12-27T08:00:39.679Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2044,
+ "count": 2054,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -213,6 +213,14 @@
    "score": 8
   },
   {
+   "id": "0bd361b8b5eaa4370804db0d41ac0d190edfe476",
+   "title": "237行纯代码击败神经网络，OpenAI 翁家翌颠覆 AI 圈常识",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519778.html",
+   "published_at": "2026-12-27T04:32:38.000Z",
+   "score": 7
+  },
+  {
    "id": "7f4dd37d7a8a8407cf0d34869c1f27811cc540f6",
    "title": "吸干流量却零分成：Meta 版权诉讼法庭文件解封，内部员工承认 AI 正截留出版商流量",
    "source": "IT之家",
@@ -226,6 +234,14 @@
    "source": "钛媒体",
    "source_url": "https://www.tmtpost.com/8252991.html",
    "published_at": "2026-12-27T02:24:07.000Z",
+   "score": 7
+  },
+  {
+   "id": "0c47152d6c8b9ed17ab35559eec9510cec2d39ab",
+   "title": "Claude Code 之父：多 Agent 没有涌现，RAG 不如纯文本，好框架都在删减 Harness",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519770.html",
+   "published_at": "2026-12-27T02:20:08.000Z",
    "score": 7
   },
   {
@@ -282,6 +298,14 @@
    "source": "Tom's Hardware",
    "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
    "published_at": "2026-12-26T14:00:00.000Z",
+   "score": 7
+  },
+  {
+   "id": "c925bd0f32229bb5ca514a987c96e807e616c523",
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519715.html",
+   "published_at": "2026-12-26T11:41:30.000Z",
    "score": 7
   },
   {
@@ -1213,12 +1237,20 @@
    "score": 7
   },
   {
-   "id": "1a487b7e7c7e93436e9b0734c5d9933757ab8fe9",
-   "title": "OpenAI 宣称攻克 BSD 秩猜想，继黎曼猜想后又一千禧年难题",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788531",
-   "published_at": "2026-12-20T07:43:07.000Z",
-   "score": 7
+   "id": "f393c06d2826498b6a8a6089cafccf5132215093",
+   "title": "微软 OneDrive 与 SharePoint 团队开始借助 AI 智能体编写代码",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592756.htm",
+   "published_at": "2026-12-27T07:58:39.000Z",
+   "score": 6
+  },
+  {
+   "id": "498d2dcdb97ce058207e8d1130db62b6fc62339e",
+   "title": "Omdia：2027 年 HBM 供应价格预计比今年高 50% 至 90%，英伟达份额预计降至 43%",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/124.htm",
+   "published_at": "2026-12-27T06:38:02.000Z",
+   "score": 6
   },
   {
    "id": "d75c0e6c98cdb4794e908b7e51b974b56fef28f3",
@@ -1274,6 +1306,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/048/031.htm",
    "published_at": "2026-12-27T02:28:07.000Z",
+   "score": 6
+  },
+  {
+   "id": "ddf377e7c25dd9f977a62937615c5c3e2adc2462",
+   "title": "OpenAI 找到数学猜想的通用解法？",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519757.html",
+   "published_at": "2026-12-27T02:15:14.000Z",
    "score": 6
   },
   {
@@ -4077,28 +4117,36 @@
    "score": 6
   },
   {
-   "id": "44d8c45066a30e034a8bd0f8787160246df442e9",
-   "title": "论文被引超 10 万次，普林斯顿教授刘壮开源十年顶会写作心得",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518022.html",
-   "published_at": "2026-12-20T07:11:46.000Z",
-   "score": 6
+   "id": "ec5092d0ab161fb16d7efe63e2da8fee90b353a6",
+   "title": "AI 生成的虚假论文引用激增，同行评审近半数未能发现",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+   "published_at": "2026-12-27T07:52:01.000Z",
+   "score": 5
   },
   {
-   "id": "0a8fb6042f7e32d93b144adfd3264a85a3932237",
-   "title": "Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+   "id": "a6dac376ea389d34f73d9d684399c5d2300293bb",
+   "title": "特斯拉 FSD v15.2 在北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/716.htm",
-   "published_at": "2026-12-20T06:49:52.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/048/161.htm",
+   "published_at": "2026-12-27T07:12:36.000Z",
+   "score": 5
   },
   {
-   "id": "c44dcadb7c63786bccdd7b8c40506ec445147a9e",
-   "title": "Google Research 发布面向智能体大模型微调的 Model Specializer",
-   "source": "MarkTechPost",
-   "source_url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-   "published_at": "2026-12-20T06:17:58.000Z",
-   "score": 6
+   "id": "31147acff3542f5bed57af61ddae9800fe32f036",
+   "title": "马斯克再谈 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/139.htm",
+   "published_at": "2026-12-27T06:47:24.000Z",
+   "score": 5
+  },
+  {
+   "id": "4cdcb91668c9b162a39d4b70ad58636ba7be0fd3",
+   "title": "企业志｜OpenEvidence，美国医生最喜欢的 AI 医疗产品",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917361.html?f=rss",
+   "published_at": "2026-12-27T06:17:52.000Z",
+   "score": 5
   },
   {
    "id": "3fdcdb9c4513584d8a191df9ef0d5113d859e31c",
@@ -7533,44 +7581,36 @@
    "score": 5
   },
   {
-   "id": "f32f5d83670b7f76074c595744e75e422dbd67f3",
-   "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+   "id": "881075a6183485ec70441a28f04bfb02eaeb5e20",
+   "title": "怀疑科研成果被 Anthropic 偷用，首尔大学一教授宣布停用 Claude",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/724.htm",
-   "published_at": "2026-12-20T07:09:23.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/048/160.htm",
+   "published_at": "2026-12-27T07:12:09.000Z",
+   "score": 4
   },
   {
-   "id": "9266080e6ef9fe045f571ab31cf25012869a7780",
-   "title": "谷歌财经应用登陆 iOS，提供 AI 金融问答功能",
+   "id": "23d75bc48195ff16f39de41b2357182786bdf8c1",
+   "title": "今年前10个月全国上线微短剧近55万部，是去年全年近17倍，AI 剧超94%",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/723.htm",
-   "published_at": "2026-12-20T07:06:09.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/048/119.htm",
+   "published_at": "2026-12-27T06:36:35.000Z",
+   "score": 4
   },
   {
-   "id": "19cf8512cb231d376cdf97eed5e1152f7c8852f0",
-   "title": "Anthropic 对外限速对内放行，下一代 Opus 不许外部用于大模型预训练",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518018.html",
-   "published_at": "2026-12-20T07:02:36.000Z",
-   "score": 5
+   "id": "3232d585fe16b42bcaad7040b80e98112c27a3ec",
+   "title": "企业志｜全诊医学：AI 写病历是不是门好生意？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917363.html?f=rss",
+   "published_at": "2026-12-27T06:25:59.000Z",
+   "score": 4
   },
   {
-   "id": "086a6687341907af5621e8221110b0a21f113464",
-   "title": "英伟达董事会称恢复黄仁勋职务是“别无选择”，符合公司和股东最大利益",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/715.htm",
-   "published_at": "2026-12-20T06:49:19.000Z",
-   "score": 5
-  },
-  {
-   "id": "6f9523e7c8d39cbe3c681f680527027ef87b1312",
-   "title": "谷歌遭美国高中生母亲起诉，称 Gemini 多次怂恿其女儿离家出走",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/712.htm",
-   "published_at": "2026-12-20T06:22:41.000Z",
-   "score": 5
+   "id": "5d6c3ee951e9915bbc8645f855dc315e296b7f17",
+   "title": "腾讯这份 AI 影视协议，到底买什么？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917359.html?f=rss",
+   "published_at": "2026-12-27T05:55:37.000Z",
+   "score": 4
   },
   {
    "id": "8d219dcd21c5e1caec81e0e82981e2f8c3d29ecd",
@@ -7594,6 +7634,14 @@
    "source": "36氪",
    "source_url": "https://36kr.com/newsflashes/4129913871050240?f=rss",
    "published_at": "2026-12-27T05:15:28.000Z",
+   "score": 4
+  },
+  {
+   "id": "026135c38645bff4df7e04f19b7539daa29388a8",
+   "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519794.html",
+   "published_at": "2026-12-27T04:35:02.000Z",
    "score": 4
   },
   {
@@ -7821,6 +7869,14 @@
    "score": 4
   },
   {
+   "id": "91e4af790948fe785b9d21c807761d3e4925bf2c",
+   "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519737.html",
+   "published_at": "2026-12-26T13:50:45.000Z",
+   "score": 4
+  },
+  {
    "id": "be0352bb98eb281f375eb0248396500715a3c679",
    "title": "Dots、Duet、Muse 和 Grok Bot：AI 智能体到底是什么，你需要吗",
    "source": "Android Police",
@@ -7970,6 +8026,14 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
    "published_at": "2026-12-26T06:55:14.000Z",
+   "score": 4
+  },
+  {
+   "id": "3fff20c0374576b4c882f88339eb553e67f9e24a",
+   "title": "OpenAI 要办学校了，年薪270万招校长",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519708.html",
+   "published_at": "2026-12-26T06:43:31.000Z",
    "score": 4
   },
   {
@@ -11525,20 +11589,28 @@
    "score": 4
   },
   {
-   "id": "a2b4f7a5334626c5b76bc738c989ee7aa3378582",
-   "title": "AI 时代，档案馆还能保持开放吗？",
-   "source": "Hacker News",
-   "source_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-   "published_at": "2026-12-20T07:51:46.000Z",
-   "score": 4
+   "id": "7a3bec5d8ab0bd3e827e3248f8d0ad741256c2ed",
+   "title": "华兴玻璃王平：1分钟300只瓶子的瑕疵，交给AI查",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917369.html?f=rss",
+   "published_at": "2026-12-27T06:57:16.000Z",
+   "score": 3
   },
   {
-   "id": "725d67044b60d3afbbde4bb8742f9c1a80fc7bbd",
-   "title": "优必选 Thinker-RSI：机器人持续学习与自我进化的新范式",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518015.html",
-   "published_at": "2026-12-20T07:04:25.000Z",
-   "score": 4
+   "id": "e10c36281dafa3f8133bcb67f55892d620cb0764",
+   "title": "三星会长李在镕将举行新年 CEO 晚宴，研讨 AI、机器人等业务方向",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4130044468651523?f=rss",
+   "published_at": "2026-12-27T06:50:19.000Z",
+   "score": 3
+  },
+  {
+   "id": "9b4b35d1ba722aa5aad1e1ca81b6d8bf370fa487",
+   "title": "中国加快制定 AI 训练与推理数据规定，细化使用与补偿标准",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+   "published_at": "2026-12-27T06:24:14.000Z",
+   "score": 3
   },
   {
    "id": "81acc19ec8e964b8278250101dffe6c309b88be3",
@@ -11762,6 +11834,14 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/047/886.htm",
    "published_at": "2026-12-26T06:58:42.000Z",
+   "score": 3
+  },
+  {
+   "id": "a42a2743e11d12218b07c8d8b1bf361eee58623b",
+   "title": "下一代 Agent 想要打开世界的大门？得需要这把钥匙",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2026/12/519693.html",
+   "published_at": "2026-12-26T06:40:41.000Z",
    "score": 3
   },
   {
@@ -15093,28 +15173,28 @@
    "score": 3
   },
   {
-   "id": "7770fca9484b78ac148cb31592390aa47bba3e66",
-   "title": "散户抛弃杠杆美国芯片 ETF，转向英伟达",
-   "source": "Korea Herald",
-   "source_url": "https://www.koreaherald.com/article/10975175",
-   "published_at": "2026-12-20T08:01:37.000Z",
-   "score": 3
+   "id": "3cc906a2cdd92e8a2dacd6f5e59b469951798d55",
+   "title": "微软回应 Windows XP 经典壁纸 Bliss 重制版争议：并非 AI 生成",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592754.htm",
+   "published_at": "2026-12-27T07:57:18.000Z",
+   "score": 2
   },
   {
-   "id": "a028c0b563b8661f1964084169287dd8dda21377",
-   "title": "台积电罗镇球：先进工艺助力 AI 时代智能汽车",
-   "source": "雷峰网",
-   "source_url": "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
-   "published_at": "2026-12-20T06:38:00.000Z",
-   "score": 3
+   "id": "5d4272d348ddf148ea5ed1b2b0f365316a51f05e",
+   "title": "银河证券：港股建议关注物理 AI 与机器人、AI 应用端和算力硬件等",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4130043065181957?f=rss",
+   "published_at": "2026-12-27T07:56:00.000Z",
+   "score": 2
   },
   {
-   "id": "fe494926633e1310ab016af02484e57df35e988e",
-   "title": "Timothée Chalamet 在《SNL》结尾发表激烈反 AI 演讲",
-   "source": "Variety",
-   "source_url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-   "published_at": "2026-12-20T06:07:43.000Z",
-   "score": 3
+   "id": "816bcb30c597dd0e1d0f7e4b7733da6d179cc08d",
+   "title": "爆仓300亿后，25岁“AI股神”再放暴论：2027过后，人类再无正常日子",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917376.html?f=rss",
+   "published_at": "2026-12-27T07:42:50.000Z",
+   "score": 2
   },
   {
    "id": "566673d53822b0fc1d4ac6cce8ac540e70cc4d58",
@@ -15122,6 +15202,14 @@
    "source": "Analytics India Magazine",
    "source_url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
    "published_at": "2026-12-27T05:30:00.000Z",
+   "score": 2
+  },
+  {
+   "id": "af9ca7a55eaacc319ab51338291cf2def012dc78",
+   "title": "Ask HN：AI 闻起来会是什么味道？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51069669",
+   "published_at": "2026-12-27T02:48:26.000Z",
    "score": 2
   },
   {
@@ -16146,14 +16234,6 @@
    "source": "雷峰网",
    "source_url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
    "published_at": "2026-12-20T11:12:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "e7eaa77a75be756676597cd405d518483fa319ac",
-   "title": "第二届地平线技术生态大会举办，探讨整车智能与物理 AI",
-   "source": "雷峰网",
-   "source_url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
-   "published_at": "2026-12-20T06:53:00.000Z",
    "score": 2
   },
   {

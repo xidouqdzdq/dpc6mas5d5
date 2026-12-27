@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T06:00:36.986Z",
+ "updated_at": "2026-12-27T08:00:39.679Z",
  "min_mentions": 3,
- "count": 70,
+ "count": 71,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 297
+   "mentions_7d": 298
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 132
+   "mentions_7d": 131
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 65
+   "mentions_7d": 63
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 46
+   "mentions_7d": 48
   },
   {
    "name": "DeepSeek",
@@ -130,7 +130,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 22
+   "mentions_7d": 23
   },
   {
    "name": "SpaceX",
@@ -171,7 +171,7 @@
    "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 19
+   "mentions_7d": 20
   },
   {
    "name": "Moonshot AI",
@@ -226,7 +226,7 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 14
+   "mentions_7d": 15
   },
   {
    "name": "xAI",
@@ -240,7 +240,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 14
+   "mentions_7d": 15
   },
   {
    "name": "AMD",
@@ -470,20 +470,6 @@
    "mentions_7d": 5
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
-   "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
-   ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
-   "mentions_7d": 4
-  },
-  {
    "name": "Friend",
    "zh": "Friend",
    "aliases": [
@@ -512,22 +498,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "TSMC",
-   "zh": "台积电",
-   "aliases": [
-    "台积电",
-    "台積電",
-    "TSMC",
-    "Taiwan Semiconductor",
-    "台积",
-    "TSM"
-   ],
-   "domain": "tsmc.com",
-   "cc": "TW",
-   "ticker": "2330.TW",
-   "mentions_7d": 4
-  },
-  {
    "name": "Sony",
    "zh": "索尼",
    "aliases": [
@@ -551,6 +521,20 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Horizon Robotics",
+   "zh": "地平线",
+   "aliases": [
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
+   ],
+   "domain": "horizonrobotics.com",
+   "cc": "CN",
+   "ticker": "9660.HK",
    "mentions_7d": 3
   },
   {
@@ -742,6 +726,22 @@
    "mentions_7d": 3
   },
   {
+   "name": "TSMC",
+   "zh": "台积电",
+   "aliases": [
+    "台积电",
+    "台積電",
+    "TSMC",
+    "Taiwan Semiconductor",
+    "台积",
+    "TSM"
+   ],
+   "domain": "tsmc.com",
+   "cc": "TW",
+   "ticker": "2330.TW",
+   "mentions_7d": 3
+  },
+  {
    "name": "Mizuho",
    "zh": "瑞穗金融集团",
    "aliases": [
@@ -796,17 +796,17 @@
    "mentions_7d": 3
   },
   {
-   "name": "UBTech",
-   "zh": "优必选",
+   "name": "Tesla",
+   "zh": "特斯拉",
    "aliases": [
-    "优必选",
-    "UBTech",
-    "UBTECH",
-    "优必选科技"
+    "特斯拉",
+    "Tesla",
+    "Tesla Inc.",
+    "Tesla, Inc."
    ],
-   "domain": "ubtrobot.com",
-   "cc": "CN",
-   "ticker": "9880.HK",
+   "domain": "tesla.com",
+   "cc": "US",
+   "ticker": "TSLA",
    "mentions_7d": 3
   },
   {
@@ -934,6 +934,20 @@
    "domain": "lenovo.com",
    "cc": "CN",
    "ticker": "0992.HK",
+   "mentions_7d": 2
+  },
+  {
+   "name": "UBTech",
+   "zh": "优必选",
+   "aliases": [
+    "优必选",
+    "UBTech",
+    "UBTECH",
+    "优必选科技"
+   ],
+   "domain": "ubtrobot.com",
+   "cc": "CN",
+   "ticker": "9880.HK",
    "mentions_7d": 2
   },
   {
