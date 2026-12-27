@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:00:37.361Z",
+ "generated_at": "2026-12-27T16:00:30.816Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：fetch failed ENOTFOUND",
@@ -7,6 +7,106 @@
   "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "42a317fe849a3e9186692f8af4a8950c24344a90",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+   "url": "https://www.ithome.com/1/048/264.htm",
+   "published_at": "2026-12-27T15:20:24.000Z",
+   "title_zh": "多家支付机构银企直联端口遭 AI 入侵，有机构称近期确实受到攻击"
+  },
+  {
+   "id": "b5d6cc4248ebe572fbd515b9db37e2f6da7454ca",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "published_at": "2026-12-27T15:09:44.000Z",
+   "title_zh": "AI 模型觉得 GPT-6.2 Astra 很好笑，人类并不觉得"
+  },
+  {
+   "id": "90dd8f206a51b2ff19caccc36665fe2241bf833d",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+   "url": "https://www.ithome.com/1/048/262.htm",
+   "published_at": "2026-12-27T15:05:29.000Z",
+   "title_zh": "谷歌为 Gemini 新增密码分析防护，禁止利用模型破解常用加密体系"
+  },
+  {
+   "id": "7ae5d5093d752f77148182d20e5ace6f61412d32",
+   "site_id": "deepmind",
+   "site_name": "Google DeepMind",
+   "source": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published_at": "2026-12-27T14:50:31.000Z",
+   "title_zh": "Gemini 的专门密码分析防护措施"
+  },
+  {
+   "id": "b2b7366018d7629ed858d097a5fa508bff4dc900",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+   "url": "https://www.ithome.com/1/048/260.htm",
+   "published_at": "2026-12-27T14:42:08.000Z",
+   "title_zh": "OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天"
+  },
+  {
+   "id": "7a2db6fe8c35b8093b1bd16b50f6a7b0cf7131ad",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
+   "url": "https://www.androidpolice.com/i-asked-chatgpt-gemini-and-claude-what-they-know-about-me-one-answer-made-me-change-my-settings/",
+   "published_at": "2026-12-27T14:30:10.000Z",
+   "title_zh": "我问 ChatGPT、Gemini 和 Claude 它们了解我什么，其中一个回答让我改了设置"
+  },
+  {
+   "id": "52b431f486e5dc8fecce352983fb5cc56b3be12d",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "published_at": "2026-12-27T14:19:17.000Z",
+   "title_zh": "「无毒投毒」：仅微调训练提示词即可在 AI 模型中植入后门"
+  },
+  {
+   "id": "08e5ea09adde371da87a8aa08e3588cb82ea1b41",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+   "url": "https://www.ithome.com/1/048/254.htm",
+   "published_at": "2026-12-27T14:07:02.000Z",
+   "title_zh": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证"
+  },
+  {
+   "id": "39ebe498434c53fd68c65c7625749e2a6afd8f35",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Claude Or ChatGPT? Here's why you should actually use both",
+   "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+   "published_at": "2026-12-27T14:00:00.000Z",
+   "title_zh": "Claude 还是 ChatGPT？为什么应该两个都用"
+  },
+  {
+   "id": "bc5745a1f958e3186ba988fabfc0526b89c7880d",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "published_at": "2026-12-27T14:00:00.000Z",
+   "title_zh": "英伟达计划成为前沿模型公司，将出租 AI 硬件并长期监控芯片"
+  },
   {
    "id": "3c839e92fc49ee844bf56678a36c893f522d8ade",
    "site_id": "androidpolice",
@@ -48,6 +148,16 @@
    "title_zh": "6 位 2026 年诺奖得主圆桌对谈：担忧英伟达式集权，警惕人工智能削弱思考乐趣"
   },
   {
+   "id": "c77dd231b87ca5c8dbc171d20b87810f81a80af2",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Actress behind AI avatar Emma says she licensed her face, not sold it",
+   "url": "https://thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence",
+   "published_at": "2026-12-27T13:23:22.000Z",
+   "title_zh": "AI 虚拟形象 Emma 背后的演员称，她授权的是面孔而非卖断"
+  },
+  {
    "id": "fecf5d69a493700a945dc655de4a81e420b7f50d",
    "site_id": "cnbeta",
    "site_name": "cnBeta",
@@ -82,7 +192,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
    "published_at": "2026-12-27T12:40:00.000Z",
    "title_zh": "MiniMax 模型设计出 55nm AI 加速器，称能效最高达英伟达 RTX PRO 6000 的 7.86 倍，目前仅在 FPGA 上运行"
@@ -212,7 +322,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+   "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
    "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
    "published_at": "2026-12-27T11:20:00.000Z",
    "title_zh": "独立开发者在 RTX 4070 上以 60 FPS 运行完整神经路径追踪，Neushade 引擎用仅 1 万权重的小型神经网络着色"
@@ -21151,105 +21261,6 @@
    "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
    "published_at": "2026-12-20T16:03:37.000Z",
    "title_zh": "据报道，担忧的贷款机构不再提供 OpenAI 五年期贷款"
-  },
-  {
-   "id": "a512cb8a42b9c2492e326f0af7870ca55c33e414",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Tech companies are using terms of service to block independent AI tests",
-   "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-   "published_at": "2026-12-20T15:54:23.000Z",
-   "title_zh": "科技公司用服务条款阻止独立 AI 测试"
-  },
-  {
-   "id": "2763a6accb0b97fd5845986c32365bce44cfaa6b",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
-   "published_at": "2026-12-20T15:45:00.000Z",
-   "title_zh": "EFF 发布开源浏览器扩展，屏蔽谷歌搜索 AI 概览"
-  },
-  {
-   "id": "c93473d2fd362c59750af20b5f1e0abf9f0d2560",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-   "published_at": "2026-12-20T15:10:00.000Z",
-   "title_zh": "研究人员开发节能大模型，能耗降低 96%，生成每秒 100 词仅需 2.5 瓦"
-  },
-  {
-   "id": "1f683835a8c82ec921777869bec770eda36bbe64",
-   "site_id": "mashable",
-   "site_name": "Mashable",
-   "source": "Mashable",
-   "title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
-   "url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-   "published_at": "2026-12-20T15:00:21.000Z"
-  },
-  {
-   "id": "0ec5defdc4865d2e3b46f3db90b3fdfa93bc9985",
-   "site_id": "france24",
-   "site_name": "France 24",
-   "source": "France 24",
-   "title": "Tops and flops: Which AI predictions came true in 2026?",
-   "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
-   "published_at": "2026-12-20T14:58:21.000Z",
-   "title_zh": "盘点 2026 年哪些 AI 预测成真、哪些落空"
-  },
-  {
-   "id": "3ebbcb71597254631f3f3e0f3112cafee0a4196b",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
-   "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
-   "published_at": "2026-12-20T14:50:00.000Z",
-   "title_zh": "开发者做出不依赖 AI 的拓竹打印监控，用于及时发现失败打印"
-  },
-  {
-   "id": "50bc0fcb4c46cae6f518562bd22791d3ad21b198",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
-   "url": "https://www.ithome.com/1/044/836.htm",
-   "published_at": "2026-12-20T14:45:04.000Z",
-   "title_zh": "Anthropic 宣布限制 AI 研究后，英伟达官号称“试图限制研究让我们困惑”"
-  },
-  {
-   "id": "3c4e806ce87690b4859d0c854544f3c9c1d9ef7b",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
-   "url": "https://www.ithome.com/1/044/835.htm",
-   "published_at": "2026-12-20T14:24:29.000Z",
-   "title_zh": "北京人形机器人中试验证平台实现“机器人造机器人”，涵盖 7 项核心工艺"
-  },
-  {
-   "id": "8bb62a1bcd12f9ad3cee3816e96e3a324a64cb42",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: Future of AI?",
-   "url": "https://news.ycombinator.com/item?id=50977135",
-   "published_at": "2026-12-20T14:12:38.000Z",
-   "title_zh": "AI 的未来"
-  },
-  {
-   "id": "4964ec3f43acf0cbe7b805ddd753fd995cf74555",
-   "site_id": "medcity",
-   "site_name": "MedCity News",
-   "source": "MedCity News",
-   "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
-   "url": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
-   "published_at": "2026-12-20T14:08:00.000Z",
-   "title_zh": "Elucid 融资 8000 万美元，推进心血管疾病 AI 影像平台"
   }
  ]
 }

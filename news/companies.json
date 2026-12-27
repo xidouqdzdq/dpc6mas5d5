@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T14:00:37.361Z",
+ "updated_at": "2026-12-27T16:00:30.816Z",
  "min_mentions": 3,
- "count": 73,
+ "count": 74,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 296
+   "mentions_7d": 300
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 262
+   "mentions_7d": 263
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 63
+   "mentions_7d": 65
   },
   {
    "name": "Meta",
@@ -835,6 +835,21 @@
    "domain": "mthreads.com",
    "cc": "CN",
    "ticker": "688795.SS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Baidu",
+   "zh": "百度",
+   "aliases": [
+    "百度",
+    "Baidu",
+    "Baidu Inc.",
+    "百度公司",
+    "Baidu, Inc."
+   ],
+   "domain": "baidu.com",
+   "cc": "CN",
+   "ticker": "BIDU",
    "mentions_7d": 3
   },
   {
