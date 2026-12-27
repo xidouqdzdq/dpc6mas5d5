@@ -1,12 +1,203 @@
 {
- "generated_at": "2026-12-27T02:00:41.465Z",
+ "generated_at": "2026-12-27T04:00:36.243Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403",
-  "Nature：HTTP 503"
+  "Nature：HTTP 503",
+  "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "0dc79f5539f49a79b8aef37c96d868c6dedd6b00",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "全球IPO资金向AI企业集中",
+   "url": "https://36kr.com/newsflashes/4129870514595590?f=rss",
+   "published_at": "2026-12-27T03:52:23.000Z",
+   "title_zh": "全球 IPO 资金向 AI 企业集中"
+  },
+  {
+   "id": "352006a12a071573dfe4f8ab84310dc0b0e604a8",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
+   "url": "https://www.huxiu.com/article/4917328.html?f=rss",
+   "published_at": "2026-12-27T03:34:02.000Z",
+   "title_zh": "AI 时代最残酷的淘汰，可能从你提出的问题开始"
+  },
+  {
+   "id": "63dfcfd7b35ab8cb6dfbcb3c66d7c63a688b3d8d",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "诺奖得主用AI自查200多篇论文，又揪出3篇存疑",
+   "url": "https://www.huxiu.com/article/4917329.html?f=rss",
+   "published_at": "2026-12-27T03:07:30.000Z",
+   "title_zh": "诺奖得主用 AI 自查 200 多篇论文，又发现 3 篇存疑"
+  },
+  {
+   "id": "9d546eb7f63f164115f55723bef1f916b8bf0f70",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "美国顶尖大学如何应对AI 对教育的冲击",
+   "url": "https://www.huxiu.com/article/4917309.html?f=rss",
+   "published_at": "2026-12-27T03:03:34.000Z",
+   "title_zh": "美国顶尖大学如何应对 AI 对教育的冲击"
+  },
+  {
+   "id": "ee422f2df0bc0bed4b414bb12f1f77c97c4910e3",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "“暂不上报人类”：4.3万个Agent如何“接管”Anthropic",
+   "url": "https://www.huxiu.com/article/4917325.html?f=rss",
+   "published_at": "2026-12-27T03:00:40.000Z",
+   "title_zh": "“暂不上报人类”：4.3 万个 Agent 如何“接管”Anthropic"
+  },
+  {
+   "id": "9287c96758739bb87213be11425ebad912b389ba",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "published_at": "2026-12-27T03:00:00.000Z",
+   "title_zh": "简历每 100 份就有 1 份藏有“只有 AI 能读到的文字”：20 万份简历调查揭示求职“hack”手法，美国研究"
+  },
+  {
+   "id": "eb3075b3b2d3eae0b069f7f9666b132d5e0dd070",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+   "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-27T03:00:00.000Z",
+   "title_zh": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表"
+  },
+  {
+   "id": "7f4dd37d7a8a8407cf0d34869c1f27811cc540f6",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
+   "url": "https://www.ithome.com/1/048/036.htm",
+   "published_at": "2026-12-27T02:58:58.000Z",
+   "title_zh": "吸干流量却零分成：Meta 版权诉讼法庭文件解封，内部员工承认 AI 正截留出版商流量"
+  },
+  {
+   "id": "d17640f045b21437ace76301a26a840743bd4c46",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI时代最稀缺的不是会用AI的人，是替模型做取舍的人",
+   "url": "https://www.huxiu.com/article/4917323.html?f=rss",
+   "published_at": "2026-12-27T02:58:42.000Z",
+   "title_zh": "AI 时代最稀缺的不是会用 AI 的人，而是替模型做取舍的人"
+  },
+  {
+   "id": "8db388483420949c4ff2d417a9831ed068f1b12a",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "苹果、伯克希尔，成为AI交易对冲标的",
+   "url": "https://www.huxiu.com/article/4917324.html?f=rss",
+   "published_at": "2026-12-27T02:56:22.000Z",
+   "title_zh": "苹果、伯克希尔成为 AI 交易的对冲标的"
+  },
+  {
+   "id": "fb1a4f930e8f928e9a5c077eba09a8808451365d",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "多只机器人概念股近期获得较多机构调研",
+   "url": "https://36kr.com/newsflashes/4129777179502338?f=rss",
+   "published_at": "2026-12-27T02:34:29.000Z",
+   "title_zh": "多只机器人概念股近期获机构密集调研"
+  },
+  {
+   "id": "94078cc441f4b07a6db098ae6f8e77601ec13437",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+   "url": "https://www.ithome.com/1/048/031.htm",
+   "published_at": "2026-12-27T02:28:07.000Z",
+   "title_zh": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元"
+  },
+  {
+   "id": "9b373af2ebf436eb118c283d71192a925ba4cf66",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+   "url": "https://www.tmtpost.com/8252991.html",
+   "published_at": "2026-12-27T02:24:07.000Z",
+   "title_zh": "METR 驻场 Anthropic 三个月，发现 85% 的攻击可穿透监控"
+  },
+  {
+   "id": "9df0f35e573abbbfe396b5e7f36e2035276abe3f",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "用AI做小游戏的年轻人，站在新风口上还是新工厂的螺丝钉？",
+   "url": "https://www.huxiu.com/article/4917317.html?f=rss",
+   "published_at": "2026-12-27T02:16:50.000Z",
+   "title_zh": "用 AI 做小游戏的年轻人，是站上新风口还是成了新工厂的螺丝钉？"
+  },
+  {
+   "id": "09a4207c3246ba5aa19cea7721b267a403c31842",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白",
+   "url": "https://www.huxiu.com/article/4917316.html?f=rss",
+   "published_at": "2026-12-27T02:12:42.000Z",
+   "title_zh": "AI 用 19 种氨基酸重新设计大肠杆菌核糖体蛋白，生命能否用更精简的方式编码"
+  },
+  {
+   "id": "e6573b074c121fcea2b78dee2a1e5d1f774e52bf",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
+   "url": "https://www.ithome.com/1/048/027.htm",
+   "published_at": "2026-12-27T02:09:05.000Z",
+   "title_zh": "博主发万字帖文造谣上市公司并隐瞒内容由 AI 生成，法院判赔 1 万元并道歉"
+  },
+  {
+   "id": "11a224301b51f8bb786b97c8990a2121591fcad9",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "微软把换锁工期砍了两年，AI 还没破一把锁",
+   "url": "https://www.huxiu.com/article/4917314.html?f=rss",
+   "published_at": "2026-12-27T02:09:00.000Z",
+   "title_zh": "微软把换锁工期砍了两年，AI 还没破一把锁"
+  },
+  {
+   "id": "a14c69f88ac9fbc8ee11f8a416d7e2dd0ed06c29",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "一毛一样，这届AI 个人助手怎么集体长毛",
+   "url": "https://www.huxiu.com/article/4917315.html?f=rss",
+   "published_at": "2026-12-27T02:06:08.000Z",
+   "title_zh": "这届 AI 个人助手为何集体同质化"
+  },
+  {
+   "id": "0a54f05dc89dd8682ac95450f814cb1cddb58c51",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+   "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-27T02:00:00.000Z",
+   "title_zh": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制正在放大隐私泄露风险"
+  },
   {
    "id": "fdf57d78ee3c7e0ca6cf0bebfaf1a59bf07fc7a4",
    "site_id": "36kr",
@@ -20470,176 +20661,6 @@
    "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
    "published_at": "2026-12-20T05:01:00.000Z",
    "title_zh": "Physical Intelligence 的 π₁ 改进 VLA 模型，完成 15 亿美元融资"
-  },
-  {
-   "id": "2fdfb1054099718c9c8657f8526f2708da14f5fa",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
-   "url": "https://www.ithome.com/1/044/694.htm",
-   "published_at": "2026-12-20T03:59:43.000Z",
-   "title_zh": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元"
-  },
-  {
-   "id": "84b9a6d869f5d8a831b7902dd8c8769d1f2a2b30",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
-   "published_at": "2026-12-20T03:55:06.000Z",
-   "title_zh": "Zoom 通话对方的声音可触发我的 Mac 响应，OpenAI「Skydive」引发安全争议"
-  },
-  {
-   "id": "051f532831d5771fdcf6e1a9d2e2a2943bd5a643",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
-   "url": "https://www.ithome.com/1/044/691.htm",
-   "published_at": "2026-12-20T03:39:54.000Z",
-   "title_zh": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT"
-  },
-  {
-   "id": "ae5bcef87523647e18cefee4a74a1df956398ea4",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
-   "published_at": "2026-12-20T03:35:59.000Z",
-   "title_zh": "Anthropic 改进检测 AI 模型“偷换”的技术，处理速度提升 30 倍"
-  },
-  {
-   "id": "615daf836e9847429d722805545c966dffc46e36",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
-   "url": "https://wallstreetcn.com/articles/3788522",
-   "published_at": "2026-12-20T03:27:01.000Z",
-   "title_zh": "Anthropic 被指对外封禁预训练能力、仅供内部使用，引发用户不满"
-  },
-  {
-   "id": "1518c5c02f61931e47c307a0bdc665e6a31859ff",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
-   "url": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
-   "published_at": "2026-12-20T03:26:00.000Z",
-   "title_zh": "地平线余凯：智能驾驶与具身智能的回顾与思考"
-  },
-  {
-   "id": "c641543b86bc3ecfd457b856ef6a38711e645c9c",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
-   "url": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
-   "published_at": "2026-12-20T03:18:00.000Z",
-   "title_zh": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来"
-  },
-  {
-   "id": "9f9071f0c55c84efe8fa475b85c0b4a7e2826c0b",
-   "site_id": "ifanr",
-   "site_name": "爱范儿",
-   "source": "爱范儿",
-   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
-   "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-20T03:11:08.000Z",
-   "title_zh": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题接连被 AI 触及"
-  },
-  {
-   "id": "4d11cc081487fdc75c9a589755cf957d8cfa63de",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
-   "url": "https://www.ithome.com/1/044/686.htm",
-   "published_at": "2026-12-20T03:04:43.000Z",
-   "title_zh": "微软 AI 负责人苏莱曼称没看到“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用"
-  },
-  {
-   "id": "4d544b45b54b47efbc20be1478a5446441fa98d5",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "美团何以继续押注AI浏览器",
-   "url": "https://wallstreetcn.com/articles/3788524",
-   "published_at": "2026-12-20T03:02:49.000Z",
-   "title_zh": "美团为何继续押注 AI 浏览器"
-  },
-  {
-   "id": "6e417ca973ec3f0169e06830295d6ea926812c6f",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
-   "published_at": "2026-12-20T03:00:49.000Z",
-   "title_zh": "OpenAI：现有答复形式阻碍 AI 使用，公开 UI 生成技术"
-  },
-  {
-   "id": "5723432389487821f47d83cc28e469e558dab0d6",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
-   "url": "https://wallstreetcn.com/articles/3788521",
-   "published_at": "2026-12-20T02:54:04.000Z",
-   "title_zh": "Anthropic 和 OpenAI 力推，特朗普态度软化，美国 AI 监管或将出台"
-  },
-  {
-   "id": "63cf05c9cb3f9b484311291057a0ad656b61fc05",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "published_at": "2026-12-20T02:44:21.000Z",
-   "title_zh": "最便宜最快的无审查 DeepSeek v4.1 1214 Flash，速度达 812 token/s"
-  },
-  {
-   "id": "928109db9acf6b021665ae2d59369112fd4873bd",
-   "site_id": "koreaherald",
-   "site_name": "Korea Herald",
-   "source": "Korea Herald",
-   "title": "SK chief wants the state to share the risk of a $1 trillion AI bet",
-   "url": "https://www.koreaherald.com/article/10975030",
-   "published_at": "2026-12-20T02:44:20.000Z",
-   "title_zh": "SK 掌门人希望政府分担万亿美元 AI 押注的风险"
-  },
-  {
-   "id": "c08ac82d61a5552ef8fca697d2df9c74d3e433e2",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
-   "published_at": "2026-12-20T02:36:25.000Z",
-   "title_zh": "Google 公开可最多节省 50% AI 编程 token 的技术，支持 Claude Code 与 Codex"
-  },
-  {
-   "id": "21a1a6657cce2ce6b747baac710c6f8cb392bd05",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”",
-   "url": "https://www.ithome.com/1/044/681.htm",
-   "published_at": "2026-12-20T02:25:53.000Z",
-   "title_zh": "继黎曼猜想之后，OpenAI 宣布攻克又一道千禧年大奖难题"
-  },
-  {
-   "id": "f747b091a3e54c99e29f2d81108947a367159cec",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-   "url": "https://www.ithome.com/1/044/675.htm",
-   "published_at": "2026-12-20T02:03:00.000Z",
-   "title_zh": "程序员就业市场分化，掌握 AI 智能体技能可获显著薪资溢价"
   }
  ]
 }

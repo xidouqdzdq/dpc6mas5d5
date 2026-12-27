@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T02:00:41.465Z",
+ "updated_at": "2026-12-27T04:00:36.243Z",
  "min_mentions": 3,
- "count": 68,
+ "count": 69,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 304
+   "mentions_7d": 297
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 263
+   "mentions_7d": 260
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 66
+   "mentions_7d": 65
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 50
+   "mentions_7d": 51
   },
   {
    "name": "Microsoft",
@@ -88,7 +88,21 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 27
+   "mentions_7d": 26
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 25
   },
   {
    "name": "Amazon",
@@ -104,20 +118,6 @@
    "cc": "US",
    "ticker": "AMZN",
    "mentions_7d": 25
-  },
-  {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 24
   },
   {
    "name": "Tencent",
@@ -396,20 +396,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Horizon Robotics",
-   "zh": "地平线",
-   "aliases": [
-    "地平线",
-    "地平线机器人",
-    "Horizon Robotics",
-    "Horizon"
-   ],
-   "domain": "horizonrobotics.com",
-   "cc": "CN",
-   "ticker": "9660.HK",
-   "mentions_7d": 5
-  },
-  {
    "name": "Morgan Stanley",
    "zh": "摩根士丹利",
    "aliases": [
@@ -484,30 +470,17 @@
    "mentions_7d": 5
   },
   {
-   "name": "BYD",
-   "zh": "比亚迪",
+   "name": "Horizon Robotics",
+   "zh": "地平线",
    "aliases": [
-    "BYD",
-    "比亚迪",
-    "BYD Company"
+    "地平线",
+    "地平线机器人",
+    "Horizon Robotics",
+    "Horizon"
    ],
-   "domain": "byd.com",
+   "domain": "horizonrobotics.com",
    "cc": "CN",
-   "ticker": "002594.SZ",
-   "mentions_7d": 4
-  },
-  {
-   "name": "Meituan",
-   "zh": "美团",
-   "aliases": [
-    "美团",
-    "Meituan",
-    "Meituan Dianping",
-    "美团点评"
-   ],
-   "domain": "meituan.com",
-   "cc": "CN",
-   "ticker": "3690.HK",
+   "ticker": "9660.HK",
    "mentions_7d": 4
   },
   {
@@ -596,6 +569,19 @@
    "mentions_7d": 3
   },
   {
+   "name": "BYD",
+   "zh": "比亚迪",
+   "aliases": [
+    "BYD",
+    "比亚迪",
+    "BYD Company"
+   ],
+   "domain": "byd.com",
+   "cc": "CN",
+   "ticker": "002594.SZ",
+   "mentions_7d": 3
+  },
+  {
    "name": "Megaspeed",
    "zh": "Megaspeed",
    "aliases": [
@@ -604,6 +590,20 @@
    "domain": null,
    "cc": "SG",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Meituan",
+   "zh": "美团",
+   "aliases": [
+    "美团",
+    "Meituan",
+    "Meituan Dianping",
+    "美团点评"
+   ],
+   "domain": "meituan.com",
+   "cc": "CN",
+   "ticker": "3690.HK",
    "mentions_7d": 3
   },
   {
@@ -782,6 +782,17 @@
    "domain": "gigabyte.com",
    "cc": "TW",
    "ticker": "2376.TW",
+   "mentions_7d": 3
+  },
+  {
+   "name": "METR",
+   "zh": "METR",
+   "aliases": [
+    "METR"
+   ],
+   "domain": "metr.org",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 3
   },
   {
