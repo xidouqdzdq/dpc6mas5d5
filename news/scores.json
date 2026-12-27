@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T10:00:33.190Z",
+ "updated_at": "2026-12-27T12:00:41.839Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2069,
+ "count": 2089,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -35,6 +35,14 @@
    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "published_at": "2026-12-21T00:00:00.000Z",
    "score": 9
+  },
+  {
+   "id": "4e0bc480476779f04625a43135f91e0c8e46d294",
+   "title": "OpenAI 称其 AI 已解决千禧年大奖难题的更强版本",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "published_at": "2026-12-27T10:45:24.000Z",
+   "score": 8
   },
   {
    "id": "fd1532bd72bed68c749a300ab3d78eeafe66aaf3",
@@ -197,20 +205,28 @@
    "score": 8
   },
   {
-   "id": "c42d35410246bad74cda176b2faac3ccdc216c1a",
-   "title": "OpenAI 称已解决又一道千禧年大奖数学难题",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "published_at": "2026-12-20T11:59:15.000Z",
-   "score": 8
+   "id": "554de8748f44ee53ac827b742c5930fc7c444258",
+   "title": "独立开发者在 RTX 4070 上以 60 FPS 运行完整神经路径追踪，Neushade 引擎用仅 1 万权重的小型神经网络着色",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+   "published_at": "2026-12-27T11:20:00.000Z",
+   "score": 7
   },
   {
-   "id": "983c357237d3d7c2f2c7051dea40430014b11414",
-   "title": "OpenAI 称其内部 AI 模型破解了又一个数学未解难题",
+   "id": "e4d2ca5e12a2a5be2d64d1aa6378e653da2ba4ea",
+   "title": "OpenAI 披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8253360.html",
+   "published_at": "2026-12-27T10:52:32.000Z",
+   "score": 7
+  },
+  {
+   "id": "633cd20443bd12ed0297c44cf798a161ba4d99b6",
+   "title": "腾讯 Hy World 3 可将文字或图片转为可编辑的3D世界",
    "source": "The Decoder",
-   "source_url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-   "published_at": "2026-12-20T11:15:08.000Z",
-   "score": 8
+   "source_url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "published_at": "2026-12-27T09:54:10.000Z",
+   "score": 7
   },
   {
    "id": "0a7d19755feb89b8fc25624cccd1d330fced442e",
@@ -1235,6 +1251,54 @@
    "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
    "published_at": "2026-12-20T12:50:00.000Z",
    "score": 7
+  },
+  {
+   "id": "a235baa33011514c87b723869769780efea6dc72",
+   "title": "Claude 自行修改 harness 提升性能，7 种 AI 均实现自我改进",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+   "published_at": "2026-12-27T10:47:27.000Z",
+   "score": 6
+  },
+  {
+   "id": "c8076d654bdee3979ac8caebddf77c19fd4273a1",
+   "title": "封堵个人智能体一年多后，亚马逊首次向一家创业公司松口",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917414.html?f=rss",
+   "published_at": "2026-12-27T10:25:52.000Z",
+   "score": 6
+  },
+  {
+   "id": "0223a5f3e6ecee06cb6a8ecd05ece0b2f2af0d27",
+   "title": "圣诞假期黑客借 AI 发起大规模攻击，英国网络安全团队不堪重负",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/215.htm",
+   "published_at": "2026-12-27T10:24:42.000Z",
+   "score": 6
+  },
+  {
+   "id": "38f3f9c96342676ec6bedaf24f7505a0708bd052",
+   "title": "Windows 负责人称 AI 智能体成为新用户，微软推进安全管控",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/214.htm",
+   "published_at": "2026-12-27T10:21:40.000Z",
+   "score": 6
+  },
+  {
+   "id": "f8b86a6888cf56f2ab0197d720bd26e8baea6199",
+   "title": "哈佛最新研究揭示AI看病最大的隐患",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917411.html?f=rss",
+   "published_at": "2026-12-27T10:10:51.000Z",
+   "score": 6
+  },
+  {
+   "id": "07184ec3b56a31a77773556a1c3c5efb79536b54",
+   "title": "2026年，三大AI实验室16位核心安全研究员为何集中辞职",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917408.html?f=rss",
+   "published_at": "2026-12-27T10:06:00.000Z",
+   "score": 6
   },
   {
    "id": "2b8a3daa8fee7a3ffc22754a2961c52421b0d56d",
@@ -4141,28 +4205,52 @@
    "score": 6
   },
   {
-   "id": "a5b95e5ef7eb251383b361934eff6b9ad3df999c",
-   "title": "AI 模型 Token 价格量价齐升：闭源模型均价不到一个月上涨 35%，复杂 AI 任务推高付费意愿",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788541",
-   "published_at": "2026-12-20T11:54:59.000Z",
-   "score": 6
+   "id": "3bdf3377efc3453d647bb163753d0986bfe37688",
+   "title": "摩根大通测算AI巨头存在9300亿美元现金流缺口，填补要靠SpaceX？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917422.html?f=rss",
+   "published_at": "2026-12-27T11:41:05.000Z",
+   "score": 5
   },
   {
-   "id": "77f0aee425cbb5dac74ea18b26a52a349b4c3d0b",
-   "title": "我让 OpenAI 的 Skydive 在 iPhone 上自由运行，几乎跟不上它的节奏",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-   "published_at": "2026-12-20T10:30:00.000Z",
-   "score": 6
+   "id": "0d5c1ed002a07ccdc4ad5314fa640cd14d84d401",
+   "title": "Claude 为我做了一个比 Android 自带更会整理应用的启动器",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/claude-built-android-launcher-sorts-apps-better-than-android/",
+   "published_at": "2026-12-27T11:30:10.000Z",
+   "score": 5
   },
   {
-   "id": "9a31c81201a149c4dd2ace69133dc6c96b52ea10",
-   "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "id": "4f9887a9775ff990c89c7d7207c35d9f31a20141",
+   "title": "Anthropic CEO Dario Amodei 如何用 Claude 做公司决策",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
+   "published_at": "2026-12-27T11:14:01.000Z",
+   "score": 5
+  },
+  {
+   "id": "9b28798437c4d4728aec5f42ad11d9bbd2312904",
+   "title": "欧盟不愿在前沿AI竞赛中向中美认输，应用与模型双线发力",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/790.htm",
-   "published_at": "2026-12-20T10:02:48.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/048/220.htm",
+   "published_at": "2026-12-27T11:08:55.000Z",
+   "score": 5
+  },
+  {
+   "id": "b8b2ac93750f20937d7d553e5e89a1544ef11c54",
+   "title": "资本押注AI影视工具一年，谁赚钱、谁受益、谁痛苦",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917405.html?f=rss",
+   "published_at": "2026-12-27T10:35:41.000Z",
+   "score": 5
+  },
+  {
+   "id": "e9b9b0824a715c587984e5ac217767481817f4c2",
+   "title": "欧盟自研AI“Europa”数月内公开，挑战中美顶尖模型",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+   "published_at": "2026-12-27T09:46:39.000Z",
+   "score": 5
   },
   {
    "id": "bd3bf2a1e13d529f7414d999cb0652f9739e1503",
@@ -4178,6 +4266,14 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4917399.html?f=rss",
    "published_at": "2026-12-27T09:17:11.000Z",
+   "score": 5
+  },
+  {
+   "id": "50291c54e352d3cabd704fe8a35f0b5f34a63f62",
+   "title": "州政府机构证实 Nscale 为 Anthropic 建设的数据中心工地发生坍塌",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
+   "published_at": "2026-12-27T09:07:53.000Z",
    "score": 5
   },
   {
@@ -7589,52 +7685,36 @@
    "score": 5
   },
   {
-   "id": "f65b349a0494627157adda652fcf5b6a24b81ff1",
-   "title": "Neil Lawrence：AI 已能处理人类做过的几乎任何抽象演绎思维",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-   "published_at": "2026-12-20T11:56:11.000Z",
-   "score": 5
+   "id": "35b6c316c2808da080a4e1543c3477053b8761ff",
+   "title": "三星把电视 AI 与屏幕追踪绑定，连一道常识问答也要开启",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/samsung-frame-ai-tracking-tradeoff/",
+   "published_at": "2026-12-27T12:00:10.000Z",
+   "score": 4
   },
   {
-   "id": "c22b18277aa4eb622d5ccaa5e772d810474b3df3",
-   "title": "Grist 报告：美国 130 座 AI 数据中心燃气电厂的排放可能媲美加拿大 2024 年全年排放",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
-   "published_at": "2026-12-20T11:50:00.000Z",
-   "score": 5
-  },
-  {
-   "id": "ffe45c804f4e0bf2df81ce2337ca0633f744520a",
-   "title": "打造 AI 的竞赛正变成管控 AI 的竞赛",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
-   "published_at": "2026-12-20T11:00:00.000Z",
-   "score": 5
-  },
-  {
-   "id": "d87f4863681179b105f0e090381098ac643d3720",
-   "title": "AI 科学家接连受检：能做实验，却会漏掉测量误差和风险信号",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
-   "published_at": "2026-12-20T10:36:04.000Z",
-   "score": 5
-  },
-  {
-   "id": "af258b0fd4e3cf121e467f65da37553a6e2b79d0",
-   "title": "中国“世界人工智能合作组织”在上海正式开始运作",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-   "published_at": "2026-12-20T10:35:53.000Z",
-   "score": 5
-  },
-  {
-   "id": "f10ecf8ff3c4b53c35a42c59f6a8824d91319649",
-   "title": "Meta 将为 Muse 智能体推出“兴趣”连接器，利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
+   "id": "9f505eac489f6de16bb0777d2077fc71b9b60b39",
+   "title": "韩国“全民 AI”上线 12 天频出常识错误，如 9.11 比 9.9 大",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/796.htm",
-   "published_at": "2026-12-20T10:09:33.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/048/223.htm",
+   "published_at": "2026-12-27T11:33:15.000Z",
+   "score": 4
+  },
+  {
+   "id": "94362028897aadb620e62d2fc70066a250923964",
+   "title": "越来越多人因 AI 建议拨打中毒急救热线",
+   "source": "heise",
+   "source_url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-27T10:42:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "8b5e1b04a6b6f6dc16da855ba4e78848f5a8213a",
+   "title": "算力基建大变局，AI竞赛迎来新拐点？",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8254386.html",
+   "published_at": "2026-12-27T10:40:26.000Z",
+   "score": 4
   },
   {
    "id": "aaa8e33ed1fd458f700b6888788019cb617c69a9",
@@ -7730,6 +7810,14 @@
    "source": "36氪",
    "source_url": "https://36kr.com/newsflashes/4129913871050240?f=rss",
    "published_at": "2026-12-27T05:15:28.000Z",
+   "score": 4
+  },
+  {
+   "id": "acd902f271f8f23329fdaaedf297fcb25118f1cd",
+   "title": "Intel GPU D270：软件已为不断演进的AI模型做好准备",
+   "source": "Hacker News",
+   "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "published_at": "2026-12-27T04:46:00.000Z",
    "score": 4
   },
   {
@@ -11645,28 +11733,84 @@
    "score": 4
   },
   {
-   "id": "d898daa695b78d01d10869ef410667db76214737",
-   "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能的十年 AI Infra 之路",
-   "source": "雷峰网",
-   "source_url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
-   "published_at": "2026-12-20T11:38:00.000Z",
-   "score": 4
+   "id": "924bb16dff7aad9e04ed5980ad8f863e4bba44f1",
+   "title": "日本年度词汇评选出“被AI抢走工作”一词",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+   "published_at": "2026-12-27T11:30:00.000Z",
+   "score": 3
   },
   {
-   "id": "f108f9c7e53bc321318ef1b8e6929d2d1ae99a12",
-   "title": "OpenAI 被曝面临更严苛融资条件，贷款期限由 5 年缩短至 3 年",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/808.htm",
-   "published_at": "2026-12-20T11:19:40.000Z",
-   "score": 4
+   "id": "06a09fa90d43167b3841bc40294d5b2c8cacf0c6",
+   "title": "同岗位三月降薪一万，AI导演不再吃香",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917420.html?f=rss",
+   "published_at": "2026-12-27T11:10:35.000Z",
+   "score": 3
   },
   {
-   "id": "65b7fe875bc30392dbe835152b4951788108c1bd",
-   "title": "6G 工业场景技术试验在湖北武汉启动，让产线机械臂和机器人摆脱有线连接",
+   "id": "fa53d6d1672553d2b0e8ecd4b22dbe6390291e57",
+   "title": "AI 时代面试怎么出彩？Bose CEO：热情最重要",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/806.htm",
-   "published_at": "2026-12-20T10:57:00.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/048/218.htm",
+   "published_at": "2026-12-27T10:54:23.000Z",
+   "score": 3
+  },
+  {
+   "id": "404df8ff331f316dd4abe8262aa1a57ef0e8e209",
+   "title": "女股神看错了AI周期",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917417.html?f=rss",
+   "published_at": "2026-12-27T10:42:10.000Z",
+   "score": 3
+  },
+  {
+   "id": "0d9677665af2828ee40cda584445dbc2f216c23f",
+   "title": "限速与大睡，AI时代的“囚徒困境”",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8254449.html",
+   "published_at": "2026-12-27T10:40:33.000Z",
+   "score": 3
+  },
+  {
+   "id": "dab2ff0ea4f82a02e2b9aaba49a0f901113c601c",
+   "title": "投行点出9只科技股，称今年是AI交易“成败攸关之年”",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12",
+   "published_at": "2026-12-27T10:35:01.000Z",
+   "score": 3
+  },
+  {
+   "id": "2fb2992739c49cc5e337c9cbdbbf0fee5caebb14",
+   "title": "我的员工都对着AI说话，公司的电话亭总是满的",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/startup-needs-phone-booths-workers-talk-to-ai-2026-12",
+   "published_at": "2026-12-27T10:18:01.000Z",
+   "score": 3
+  },
+  {
+   "id": "64bac0a3a87e24c9ce7787659d8172946a221efc",
+   "title": "为了防AI，美国人把柯达和施乐买爆了",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917409.html?f=rss",
+   "published_at": "2026-12-27T10:09:32.000Z",
+   "score": 3
+  },
+  {
+   "id": "45244d20fbab5f900e0bad8533d2d0e950a6bb42",
+   "title": "AI时代最可靠的离线备份，藏在百年老胶片里",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917410.html?f=rss",
+   "published_at": "2026-12-27T10:07:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "c7279e32cc1be759eabe66b2f6878d0ccc8eb0c6",
+   "title": "27岁Z世代创始人称AI公司出价最高1万美元购买其手绘作品",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/27/gen-z-founder-casey-rickey-ai-companies-handmade-art-linkedin/",
+   "published_at": "2026-12-27T10:00:00.000Z",
+   "score": 3
   },
   {
    "id": "124861f90cf638eb8a18a34aab8864c291bb0614",
@@ -11674,6 +11818,14 @@
    "source": "heise",
    "source_url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-27T09:48:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "d796101a652659e8ed8b6c789aa902e67e79005e",
+   "title": "日本年度词汇“gyurareru”，指被AI抢走工作",
+   "source": "Hacker News",
+   "source_url": "https://www.nippon.com/en/articles/-/58275",
+   "published_at": "2026-12-27T09:16:39.000Z",
    "score": 3
   },
   {
@@ -15269,12 +15421,28 @@
    "score": 3
   },
   {
-   "id": "d12783a6c12fb6553b1ab40685db5d845933e895",
-   "title": "LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本，16 英寸机型不足 1kg",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/812.htm",
-   "published_at": "2026-12-20T11:39:23.000Z",
-   "score": 3
+   "id": "3a8d5b7fa80adb96d7c6d7489d7523273ff1c029",
+   "title": "科技领袖和CEO们在屏幕时间、家务与AI上的育儿建议",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/tech-ceo-parenting-advice-screen-time-chores-for-kids-2024-8",
+   "published_at": "2026-12-27T10:26:01.000Z",
+   "score": 2
+  },
+  {
+   "id": "4b0fdca3dc65e253fb79f13697072e7d2a8f504d",
+   "title": "AI解决马桶水溅屁股难题",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917413.html?f=rss",
+   "published_at": "2026-12-27T10:14:19.000Z",
+   "score": 2
+  },
+  {
+   "id": "b93573762abdc157f9ac6417e64128d055ba5126",
+   "title": "Bose CEO 称AI改变了她对第一印象的看法",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/bose-ceo-first-impression-ai-2026-12",
+   "published_at": "2026-12-27T10:00:01.000Z",
+   "score": 2
   },
   {
    "id": "a0b363d26f77d86283b369f66916d1fcf96d0acc",
@@ -16349,12 +16517,12 @@
    "score": 2
   },
   {
-   "id": "756b8473d0de608e10626072c6e6715c37a56f84",
-   "title": "北京首个人工智能安全产业园在朝阳开园",
-   "source": "雷峰网",
-   "source_url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
-   "published_at": "2026-12-20T11:12:00.000Z",
-   "score": 2
+   "id": "392d9d53ece6a04d9b7ac71322a05c4609b75ce9",
+   "title": "2027年做更挑剔的AI用户，这款27.97美元工具可助一臂之力",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/dec-27-askanymodel-ai-pro-plan-lifetime-subscription",
+   "published_at": "2026-12-27T10:00:00.000Z",
+   "score": 1
   },
   {
    "id": "973f333cc77e29981d9ed131ee2b62e54961b21a",
@@ -16530,14 +16698,6 @@
    "source": "雷峰网",
    "source_url": "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html",
    "published_at": "2026-12-21T11:11:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "8db54ec32a23e06cdaace111125df3c709230d26",
-   "title": "AI 议题趋势：赵熙大弹劾、李相敏判刑确定之际，“全民 AI”与美国政府遭黑客攻击受关注",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
-   "published_at": "2026-12-20T10:33:17.000Z",
    "score": 1
   },
   {
