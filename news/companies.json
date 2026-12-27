@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T08:00:39.679Z",
+ "updated_at": "2026-12-27T10:00:33.190Z",
  "min_mentions": 3,
- "count": 71,
+ "count": 70,
  "items": [
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 259
+   "mentions_7d": 262
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 63
+   "mentions_7d": 62
   },
   {
    "name": "Meta",
@@ -63,7 +63,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 51
+   "mentions_7d": 52
   },
   {
    "name": "Microsoft",
@@ -76,19 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 48
-  },
-  {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 26
+   "mentions_7d": 47
   },
   {
    "name": "Apple",
@@ -102,6 +90,18 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
+   "mentions_7d": 28
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 26
   },
   {
@@ -130,7 +130,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 23
+   "mentions_7d": 24
   },
   {
    "name": "SpaceX",
@@ -143,7 +143,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 22
+   "mentions_7d": 23
   },
   {
    "name": "ByteDance",
@@ -188,6 +188,20 @@
    "mentions_7d": 17
   },
   {
+   "name": "Samsung",
+   "zh": "三星",
+   "aliases": [
+    "三星",
+    "三星电子",
+    "Samsung",
+    "Samsung Electronics"
+   ],
+   "domain": "samsung.com",
+   "cc": "KR",
+   "ticker": "005930.KS",
+   "mentions_7d": 16
+  },
+  {
    "name": "Hugging Face",
    "zh": "抱抱脸",
    "aliases": [
@@ -215,20 +229,6 @@
    "mentions_7d": 15
   },
   {
-   "name": "Samsung",
-   "zh": "三星",
-   "aliases": [
-    "三星",
-    "三星电子",
-    "Samsung",
-    "Samsung Electronics"
-   ],
-   "domain": "samsung.com",
-   "cc": "KR",
-   "ticker": "005930.KS",
-   "mentions_7d": 15
-  },
-  {
    "name": "xAI",
    "zh": "xAI",
    "aliases": [
@@ -240,7 +240,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 15
+   "mentions_7d": 14
   },
   {
    "name": "AMD",
@@ -254,20 +254,6 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
-   "mentions_7d": 11
-  },
-  {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
    "mentions_7d": 11
   },
   {
@@ -297,18 +283,18 @@
    "mentions_7d": 10
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
+   "name": "Goldman Sachs",
+   "zh": "高盛",
    "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
    ],
-   "domain": "epicgames.com",
+   "domain": "goldmansachs.com",
    "cc": "US",
-   "ticker": null,
-   "mentions_7d": 8
+   "ticker": "GS",
+   "mentions_7d": 10
   },
   {
    "name": "SK Hynix",
@@ -323,6 +309,20 @@
    "domain": "skhynix.com",
    "cc": "KR",
    "ticker": "000660.KS",
+   "mentions_7d": 9
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 8
   },
   {
@@ -470,6 +470,35 @@
    "mentions_7d": 5
   },
   {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 4
+  },
+  {
+   "name": "Oracle",
+   "zh": "甲骨文",
+   "aliases": [
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
+   ],
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
+   "mentions_7d": 4
+  },
+  {
    "name": "Friend",
    "zh": "Friend",
    "aliases": [
@@ -553,19 +582,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "BYD",
-   "zh": "比亚迪",
-   "aliases": [
-    "BYD",
-    "比亚迪",
-    "BYD Company"
-   ],
-   "domain": "byd.com",
-   "cc": "CN",
-   "ticker": "002594.SZ",
-   "mentions_7d": 3
-  },
-  {
    "name": "Megaspeed",
    "zh": "Megaspeed",
    "aliases": [
@@ -603,21 +619,6 @@
    "domain": "hcltech.com",
    "cc": "IN",
    "ticker": "HCLTECH.NS",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
    "mentions_7d": 3
   },
   {
@@ -823,20 +824,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 2
-  },
-  {
    "name": "Arm",
    "zh": "Arm",
    "aliases": [
@@ -852,16 +839,16 @@
    "mentions_7d": 2
   },
   {
-   "name": "Perplexity",
-   "zh": "Perplexity",
+   "name": "BYD",
+   "zh": "比亚迪",
    "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
+    "BYD",
+    "比亚迪",
+    "BYD Company"
    ],
-   "domain": "perplexity.ai",
-   "cc": "US",
-   "ticker": null,
+   "domain": "byd.com",
+   "cc": "CN",
+   "ticker": "002594.SZ",
    "mentions_7d": 2
   },
   {
@@ -951,18 +938,16 @@
    "mentions_7d": 2
   },
   {
-   "name": "Seres",
-   "zh": "赛力斯",
+   "name": "Perplexity",
+   "zh": "Perplexity",
    "aliases": [
-    "赛力斯",
-    "Seres",
-    "Seres Group",
-    "赛力斯集团",
-    "SERES"
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
    ],
-   "domain": "seres.cn",
-   "cc": "CN",
-   "ticker": "601127.SS",
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 1
   },
   {

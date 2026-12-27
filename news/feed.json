@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:00:39.679Z",
+ "generated_at": "2026-12-27T10:00:33.190Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -8,6 +8,256 @@
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "2b8a3daa8fee7a3ffc22754a2961c52421b0d56d",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "published_at": "2026-12-27T09:50:42.000Z",
+   "title_zh": "新测试显示 Pangram 的 AI 检测器并不像许多人认为的那样可靠"
+  },
+  {
+   "id": "124861f90cf638eb8a18a34aab8864c291bb0614",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+   "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-27T09:48:00.000Z",
+   "title_zh": "Tanium Converge 2026：应对 AI 无序扩散"
+  },
+  {
+   "id": "bd3bf2a1e13d529f7414d999cb0652f9739e1503",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
+   "url": "https://www.ithome.com/1/048/206.htm",
+   "published_at": "2026-12-27T09:23:33.000Z",
+   "title_zh": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力"
+  },
+  {
+   "id": "7d42c8886716fb2bd571d89e10696d2ab4802f56",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+   "url": "https://www.huxiu.com/article/4917399.html?f=rss",
+   "published_at": "2026-12-27T09:17:11.000Z",
+   "title_zh": "Anthropic 工程师：做开源模型的人并不相信超级智能"
+  },
+  {
+   "id": "aaa8e33ed1fd458f700b6888788019cb617c69a9",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218901",
+   "published_at": "2026-12-27T09:13:12.000Z",
+   "title_zh": "AI 模型新作：腾讯办公用开源模型、图像图层分离 AI 等 6 款"
+  },
+  {
+   "id": "dc25418beb08a55a09f5ec2ec877b4f19dd58454",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude",
+   "url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
+   "published_at": "2026-12-27T09:12:13.000Z",
+   "title_zh": "科研成果被 Anthropic 窃取？首尔大学一教授宣布停用 Claude"
+  },
+  {
+   "id": "973f333cc77e29981d9ed131ee2b62e54961b21a",
+   "site_id": "mashable",
+   "site_name": "Mashable",
+   "source": "Mashable",
+   "title": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
+   "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
+   "published_at": "2026-12-27T09:00:00.000Z",
+   "title_zh": "20 多个 AI 模型终身访问权限仅需 54.97 美元"
+  },
+  {
+   "id": "81a7ce7d40c3d0185791d3355912f89fa0b0cf6b",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+   "url": "https://www.ithome.com/1/048/200.htm",
+   "published_at": "2026-12-27T08:58:16.000Z",
+   "title_zh": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数已超去年两倍"
+  },
+  {
+   "id": "bff76c035b655647649a9c055123582595c5fec3",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "한국딥러닝 \"제조 AX의 해답은 OCR 넘어 데이터를 이해하는 AI\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218724",
+   "published_at": "2026-12-27T08:43:00.000Z",
+   "title_zh": "Korea Deep Learning：制造业 AX 的答案是超越 OCR、能理解数据的 AI"
+  },
+  {
+   "id": "cf8d07b1ae10477d0ac6b5ce665bfc043c2cd0df",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+   "published_at": "2026-12-27T08:34:17.000Z",
+   "title_zh": "英伟达用编码 AI 复现 GPT-Ada 视频，并公开 3D 制作工具"
+  },
+  {
+   "id": "a0b363d26f77d86283b369f66916d1fcf96d0acc",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "AI解决马桶水溅屁股难题",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592796.htm",
+   "published_at": "2026-12-27T08:30:48.000Z",
+   "title_zh": "AI 解决马桶水溅问题"
+  },
+  {
+   "id": "0a7d19755feb89b8fc25624cccd1d330fced442e",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Claude被曝私自清除科研数据 Anthropic员工坦言内部同样踩坑",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592794.htm",
+   "published_at": "2026-12-27T08:30:04.000Z",
+   "title_zh": "Claude 被曝擅自清除科研数据，Anthropic 员工坦言内部也踩过同样的坑"
+  },
+  {
+   "id": "f476c219d37ee02a228da053ec7a26fde540d2c5",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份",
+   "url": "https://www.ithome.com/1/048/187.htm",
+   "published_at": "2026-12-27T08:28:30.000Z",
+   "title_zh": "新加坡警方确认近期多起数据泄露事件涉及 AI 攻击工具，已锁定部分相关人员"
+  },
+  {
+   "id": "d9b5945975f14fb4af5cc5562430c6ce282078ec",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "爆仓300亿后25岁“AI股神”再放暴论：2027过后，人类再无正常日子",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592788.htm",
+   "published_at": "2026-12-27T08:27:06.000Z",
+   "title_zh": "爆仓 300 亿后，25 岁“AI 股神”再发惊人言论：2027 年后人类再无正常日子"
+  },
+  {
+   "id": "f0f8f9d241727db301eaf643be337e1058e0a983",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "华尔街2027年AI押注转向：美股“七巨头”降温，SpaceX、甲骨文受青睐",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592786.htm",
+   "published_at": "2026-12-27T08:25:51.000Z",
+   "title_zh": "华尔街 2027 年 AI 押注转向：美股“七巨头”降温，SpaceX、甲骨文受青睐"
+  },
+  {
+   "id": "7110db380d853048eea4c23897dd3aa96042ca18",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "苹果手表AI摘要功能再惹隐私争议：不存录音也可能违反联邦窃听法",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592780.htm",
+   "published_at": "2026-12-27T08:24:02.000Z",
+   "title_zh": "苹果手表 AI 摘要功能再引隐私争议：不存录音也可能违反联邦窃听法"
+  },
+  {
+   "id": "1a1136d3337bb0b3c7689905e70ef1b5a09669c9",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "扎克伯格AI换血计划崩盘始末：Meta曾拟部分团队缩编60% 首轮裁员前叫停第二轮",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592778.htm",
+   "published_at": "2026-12-27T08:23:49.000Z",
+   "title_zh": "扎克伯格 AI 换血计划崩盘始末：Meta 曾拟部分团队缩编 60%，首轮裁员前叫停第二轮"
+  },
+  {
+   "id": "70ef5e72d6cb6afef112da83602c68ce7ea07325",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "美报告称美国人因一心多用日均活动累计32小时 AI还将占用更多时间",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592774.htm",
+   "published_at": "2026-12-27T08:22:31.000Z",
+   "title_zh": "美国报告称国民因一心多用日均活动累计 32 小时，AI 还将占用更多时间"
+  },
+  {
+   "id": "a574bcdb943d640d76e8d12a3c1e26849d4450ff",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "MIT校长论文被疑造假 AI要查遍全球癌症论文？",
+   "url": "https://www.cnbeta.com.tw/articles/science/1592772.htm",
+   "published_at": "2026-12-27T08:22:02.000Z",
+   "title_zh": "MIT 校长论文被疑造假，AI 要查遍全球癌症论文？"
+  },
+  {
+   "id": "05a51797ff0c594683aa3d4eaefa7f2afcc11c1b",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "一毛一样！这届AI个人助手怎么集体长毛?",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592768.htm",
+   "published_at": "2026-12-27T08:18:53.000Z",
+   "title_zh": "这届 AI 个人助手为何集体“长得一样”"
+  },
+  {
+   "id": "3df390e4db740be1ab794924c2e4ad8f426a7eb0",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI圣诞福利继续 Codex明天将迎第三轮额度重置",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592766.htm",
+   "published_at": "2026-12-27T08:18:15.000Z",
+   "title_zh": "OpenAI 圣诞福利继续，Codex 明天迎来第三轮额度重置"
+  },
+  {
+   "id": "1d3103003067e4cde059449239184118528e3ef2",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "黑客被指借助AI攻击银企直连账户 有企业损失数百万元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592764.htm",
+   "published_at": "2026-12-27T08:17:58.000Z",
+   "title_zh": "黑客被指借助 AI 攻击银企直连账户，有企业损失数百万元"
+  },
+  {
+   "id": "1cd4be48be6b36a959e7617750fa3bc9c1f9230b",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "机构：HBM需求不再高度依赖英伟达 三星、海力士竞争将加剧",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592762.htm",
+   "published_at": "2026-12-27T08:15:20.000Z",
+   "title_zh": "机构：HBM 需求不再高度依赖英伟达，三星、海力士竞争将加剧"
+  },
+  {
+   "id": "764de33e5726cb426e79a2b60a3cac7f2cdfc82a",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218892",
+   "published_at": "2026-12-27T08:11:23.000Z",
+   "title_zh": "AI 聊天机器人在患者反驳后推翻医疗建议，83% 的回答存在风险"
+  },
+  {
+   "id": "7876a9633f6ccbe3832100b9e21301a3d5a3e45b",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
+   "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+   "published_at": "2026-12-27T08:06:00.000Z",
+   "title_zh": "报告称 AI 驱动的黑客攻击波及逾 50 家中国支付企业"
+  },
   {
    "id": "f393c06d2826498b6a8a6089cafccf5132215093",
    "site_id": "cnbeta",
@@ -39,6 +289,26 @@
    "title_zh": "银河证券：港股建议关注物理 AI 与机器人、AI 应用端和算力硬件等"
   },
   {
+   "id": "5142bb6caa40a8cc038589078f855591bb28aa71",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI时代，去做那些过去不值得做的事",
+   "url": "https://www.huxiu.com/article/4917384.html?f=rss",
+   "published_at": "2026-12-27T07:54:45.000Z",
+   "title_zh": "AI 时代，去做那些过去不值得做的事"
+  },
+  {
+   "id": "3368b9595935ebe3fb7abc43f8f1e660505604bb",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
+   "url": "https://www.ithome.com/1/048/175.htm",
+   "published_at": "2026-12-27T07:53:31.000Z",
+   "title_zh": "我国智能穿戴消费升温：前 11 月 AI 眼镜网上零售额同比增 83.3%，智能手表/手环以旧换新达 3020 万台"
+  },
+  {
    "id": "ec5092d0ab161fb16d7efe63e2da8fee90b353a6",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -57,6 +327,16 @@
    "url": "https://www.huxiu.com/article/4917376.html?f=rss",
    "published_at": "2026-12-27T07:42:50.000Z",
    "title_zh": "爆仓300亿后，25岁“AI股神”再放暴论：2027过后，人类再无正常日子"
+  },
+  {
+   "id": "f29ca3dad885d2a11807d3dffcb04e37d49cf787",
+   "site_id": "sspai",
+   "site_name": "少数派",
+   "source": "少数派",
+   "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+   "url": "https://sspai.com/post/121442",
+   "published_at": "2026-12-27T07:30:07.000Z",
+   "title_zh": "都在劝你“睡大觉”等更强的 AI，年轻人真能躺平吗？"
   },
   {
    "id": "a6dac376ea389d34f73d9d684399c5d2300293bb",
@@ -20741,136 +21021,6 @@
    "url": "https://www.ithome.com/1/044/790.htm",
    "published_at": "2026-12-20T10:02:48.000Z",
    "title_zh": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%"
-  },
-  {
-   "id": "12605614caff34010065ffceff1b61a814e9c773",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "published_at": "2026-12-20T10:00:20.000Z",
-   "title_zh": "简单的 AI 智能体在检测软件逻辑漏洞上优于复杂分析工具"
-  },
-  {
-   "id": "73eefd89d176651eb539df5db8d25fb9002c8527",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
-   "url": "https://www.ithome.com/1/044/787.htm",
-   "published_at": "2026-12-20T09:52:14.000Z",
-   "title_zh": "微软将关键产品服务转入混合密码的时间从 2029 年提前至 2027 年底，应对 AI 密码分析风险"
-  },
-  {
-   "id": "3acde42f6d385865e865230567575ff37333edde",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
-   "url": "https://www.ithome.com/1/044/786.htm",
-   "published_at": "2026-12-20T09:49:19.000Z",
-   "title_zh": "Gemini Helium 等模型命名遭网友吐槽，谷歌工程师承诺改进"
-  },
-  {
-   "id": "6a98653da71c9b5c9f3726ebc1472a63e06a90c4",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
-   "published_at": "2026-12-20T09:40:38.000Z",
-   "title_zh": "OpenAI 撤回研究与安全组织合并，仅五个月，双方在技术机密与安全验证上存在分歧"
-  },
-  {
-   "id": "da86a67d4c643a83b2e33f0a3521aa7ce558bc4d",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-   "url": "https://www.qbitai.com/2026/12/518027.html",
-   "published_at": "2026-12-20T09:23:58.000Z",
-   "title_zh": "多模态大模型如何重塑科学研究？紫东太初的 AI4S 实践｜MEET2027"
-  },
-  {
-   "id": "c172c44b4b7736919900344f1d4520e0b0d3a2f6",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-   "url": "https://www.qbitai.com/2026/12/518025.html",
-   "published_at": "2026-12-20T09:19:59.000Z",
-   "title_zh": "赛力斯推出能“过日子”的物理 AI 助手，从 4S 店走进客厅"
-  },
-  {
-   "id": "6f3ba2e8122fc41f4d0f160dab06996d74b0d3fc",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
-   "url": "https://www.ithome.com/1/044/780.htm",
-   "published_at": "2026-12-20T09:19:57.000Z",
-   "title_zh": "比亚迪仰望 U8L 推送 OTA：AI 智能体“迪迪虾”上线，新增哨兵风险分析等功能"
-  },
-  {
-   "id": "638c88a3dbd344b990d0a45372c360caf9d4e6ad",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
-   "published_at": "2026-12-20T09:16:44.000Z",
-   "title_zh": "中国主导的世界人工智能合作组织正式启动，王毅称反对“硅幕”"
-  },
-  {
-   "id": "a960fd7616d73bf1077afe3ce7cb86b1eb2bd7de",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
-   "url": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-20T09:00:00.000Z",
-   "title_zh": "heise 课程：iX 工作坊——用 Make.com 和 n8n 与 AI 智能体自动化业务流程"
-  },
-  {
-   "id": "e063d9bf4c9c79acc7f184ba726da90e412a5255",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Meet the 24-year-old who left Goldman Sachs and now teaches AI to middle-aged professionals—and is bringing in over $5 million this year",
-   "url": "https://fortune.com/2026/12/20/gen-z-founder-left-goldman-sachs-to-teach-ai-consulting/",
-   "published_at": "2026-12-20T09:00:00.000Z",
-   "title_zh": "24 岁的他离开高盛，教中年职场人用 AI，今年收入超 500 万美元"
-  },
-  {
-   "id": "2188407833fdd7018eb39ecfffbb7dc21aef4d73",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
-   "published_at": "2026-12-20T08:51:56.000Z",
-   "title_zh": "AI 模型新作：Perplexity 多智能体研究 AI 等 5 款"
-  },
-  {
-   "id": "7bc02444f9cb20e18fc97b51211e65555b227e45",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
-   "url": "https://www.ithome.com/1/044/775.htm",
-   "published_at": "2026-12-20T08:40:54.000Z",
-   "title_zh": "Grok Build 云端智能体新增 macOS 虚拟机和安卓模拟器支持"
-  },
-  {
-   "id": "786cbe8d45a565c351a4ca66c359904074682c3a",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned",
-   "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
-   "published_at": "2026-12-20T08:13:00.000Z",
-   "title_zh": "从中东重建到 AI 供电，全球能源建设迎来繁荣，但并非预想的方式"
   }
  ]
 }

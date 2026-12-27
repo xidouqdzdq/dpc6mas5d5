@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T08:00:39.679Z",
+ "updated_at": "2026-12-27T10:00:33.190Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2054,
+ "count": 2069,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -211,6 +211,14 @@
    "source_url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
    "published_at": "2026-12-20T11:15:08.000Z",
    "score": 8
+  },
+  {
+   "id": "0a7d19755feb89b8fc25624cccd1d330fced442e",
+   "title": "Claude 被曝擅自清除科研数据，Anthropic 员工坦言内部也踩过同样的坑",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592794.htm",
+   "published_at": "2026-12-27T08:30:04.000Z",
+   "score": 7
   },
   {
    "id": "0bd361b8b5eaa4370804db0d41ac0d190edfe476",
@@ -1229,12 +1237,76 @@
    "score": 7
   },
   {
-   "id": "6a98653da71c9b5c9f3726ebc1472a63e06a90c4",
-   "title": "OpenAI 撤回研究与安全组织合并，仅五个月，双方在技术机密与安全验证上存在分歧",
+   "id": "2b8a3daa8fee7a3ffc22754a2961c52421b0d56d",
+   "title": "新测试显示 Pangram 的 AI 检测器并不像许多人认为的那样可靠",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "published_at": "2026-12-27T09:50:42.000Z",
+   "score": 6
+  },
+  {
+   "id": "dc25418beb08a55a09f5ec2ec877b4f19dd58454",
+   "title": "科研成果被 Anthropic 窃取？首尔大学一教授宣布停用 Claude",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
+   "published_at": "2026-12-27T09:12:13.000Z",
+   "score": 6
+  },
+  {
+   "id": "81a7ce7d40c3d0185791d3355912f89fa0b0cf6b",
+   "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数已超去年两倍",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/200.htm",
+   "published_at": "2026-12-27T08:58:16.000Z",
+   "score": 6
+  },
+  {
+   "id": "cf8d07b1ae10477d0ac6b5ce665bfc043c2cd0df",
+   "title": "英伟达用编码 AI 复现 GPT-Ada 视频，并公开 3D 制作工具",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
-   "published_at": "2026-12-20T09:40:38.000Z",
-   "score": 7
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+   "published_at": "2026-12-27T08:34:17.000Z",
+   "score": 6
+  },
+  {
+   "id": "1a1136d3337bb0b3c7689905e70ef1b5a09669c9",
+   "title": "扎克伯格 AI 换血计划崩盘始末：Meta 曾拟部分团队缩编 60%，首轮裁员前叫停第二轮",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592778.htm",
+   "published_at": "2026-12-27T08:23:49.000Z",
+   "score": 6
+  },
+  {
+   "id": "1d3103003067e4cde059449239184118528e3ef2",
+   "title": "黑客被指借助 AI 攻击银企直连账户，有企业损失数百万元",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592764.htm",
+   "published_at": "2026-12-27T08:17:58.000Z",
+   "score": 6
+  },
+  {
+   "id": "1cd4be48be6b36a959e7617750fa3bc9c1f9230b",
+   "title": "机构：HBM 需求不再高度依赖英伟达，三星、海力士竞争将加剧",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592762.htm",
+   "published_at": "2026-12-27T08:15:20.000Z",
+   "score": 6
+  },
+  {
+   "id": "764de33e5726cb426e79a2b60a3cac7f2cdfc82a",
+   "title": "AI 聊天机器人在患者反驳后推翻医疗建议，83% 的回答存在风险",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218892",
+   "published_at": "2026-12-27T08:11:23.000Z",
+   "score": 6
+  },
+  {
+   "id": "7876a9633f6ccbe3832100b9e21301a3d5a3e45b",
+   "title": "报告称 AI 驱动的黑客攻击波及逾 50 家中国支付企业",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+   "published_at": "2026-12-27T08:06:00.000Z",
+   "score": 6
   },
   {
    "id": "f393c06d2826498b6a8a6089cafccf5132215093",
@@ -4093,28 +4165,36 @@
    "score": 6
   },
   {
-   "id": "12605614caff34010065ffceff1b61a814e9c773",
-   "title": "简单的 AI 智能体在检测软件逻辑漏洞上优于复杂分析工具",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "published_at": "2026-12-20T10:00:20.000Z",
-   "score": 6
+   "id": "bd3bf2a1e13d529f7414d999cb0652f9739e1503",
+   "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/206.htm",
+   "published_at": "2026-12-27T09:23:33.000Z",
+   "score": 5
   },
   {
-   "id": "73eefd89d176651eb539df5db8d25fb9002c8527",
-   "title": "微软将关键产品服务转入混合密码的时间从 2029 年提前至 2027 年底，应对 AI 密码分析风险",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/787.htm",
-   "published_at": "2026-12-20T09:52:14.000Z",
-   "score": 6
+   "id": "7d42c8886716fb2bd571d89e10696d2ab4802f56",
+   "title": "Anthropic 工程师：做开源模型的人并不相信超级智能",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917399.html?f=rss",
+   "published_at": "2026-12-27T09:17:11.000Z",
+   "score": 5
   },
   {
-   "id": "7bc02444f9cb20e18fc97b51211e65555b227e45",
-   "title": "Grok Build 云端智能体新增 macOS 虚拟机和安卓模拟器支持",
+   "id": "f476c219d37ee02a228da053ec7a26fde540d2c5",
+   "title": "新加坡警方确认近期多起数据泄露事件涉及 AI 攻击工具，已锁定部分相关人员",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/775.htm",
-   "published_at": "2026-12-20T08:40:54.000Z",
-   "score": 6
+   "source_url": "https://www.ithome.com/1/048/187.htm",
+   "published_at": "2026-12-27T08:28:30.000Z",
+   "score": 5
+  },
+  {
+   "id": "a574bcdb943d640d76e8d12a3c1e26849d4450ff",
+   "title": "MIT 校长论文被疑造假，AI 要查遍全球癌症论文？",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/science/1592772.htm",
+   "published_at": "2026-12-27T08:22:02.000Z",
+   "score": 5
   },
   {
    "id": "ec5092d0ab161fb16d7efe63e2da8fee90b353a6",
@@ -7557,28 +7637,44 @@
    "score": 5
   },
   {
-   "id": "da86a67d4c643a83b2e33f0a3521aa7ce558bc4d",
-   "title": "多模态大模型如何重塑科学研究？紫东太初的 AI4S 实践｜MEET2027",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518027.html",
-   "published_at": "2026-12-20T09:23:58.000Z",
-   "score": 5
+   "id": "aaa8e33ed1fd458f700b6888788019cb617c69a9",
+   "title": "AI 模型新作：腾讯办公用开源模型、图像图层分离 AI 等 6 款",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218901",
+   "published_at": "2026-12-27T09:13:12.000Z",
+   "score": 4
   },
   {
-   "id": "638c88a3dbd344b990d0a45372c360caf9d4e6ad",
-   "title": "中国主导的世界人工智能合作组织正式启动，王毅称反对“硅幕”",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
-   "published_at": "2026-12-20T09:16:44.000Z",
-   "score": 5
+   "id": "f0f8f9d241727db301eaf643be337e1058e0a983",
+   "title": "华尔街 2027 年 AI 押注转向：美股“七巨头”降温，SpaceX、甲骨文受青睐",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592786.htm",
+   "published_at": "2026-12-27T08:25:51.000Z",
+   "score": 4
   },
   {
-   "id": "2188407833fdd7018eb39ecfffbb7dc21aef4d73",
-   "title": "AI 模型新作：Perplexity 多智能体研究 AI 等 5 款",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
-   "published_at": "2026-12-20T08:51:56.000Z",
-   "score": 5
+   "id": "7110db380d853048eea4c23897dd3aa96042ca18",
+   "title": "苹果手表 AI 摘要功能再引隐私争议：不存录音也可能违反联邦窃听法",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592780.htm",
+   "published_at": "2026-12-27T08:24:02.000Z",
+   "score": 4
+  },
+  {
+   "id": "3df390e4db740be1ab794924c2e4ad8f426a7eb0",
+   "title": "OpenAI 圣诞福利继续，Codex 明天迎来第三轮额度重置",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592766.htm",
+   "published_at": "2026-12-27T08:18:15.000Z",
+   "score": 4
+  },
+  {
+   "id": "5142bb6caa40a8cc038589078f855591bb28aa71",
+   "title": "AI 时代，去做那些过去不值得做的事",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917384.html?f=rss",
+   "published_at": "2026-12-27T07:54:45.000Z",
+   "score": 4
   },
   {
    "id": "881075a6183485ec70441a28f04bfb02eaeb5e20",
@@ -11573,20 +11669,52 @@
    "score": 4
   },
   {
-   "id": "c172c44b4b7736919900344f1d4520e0b0d3a2f6",
-   "title": "赛力斯推出能“过日子”的物理 AI 助手，从 4S 店走进客厅",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518025.html",
-   "published_at": "2026-12-20T09:19:59.000Z",
-   "score": 4
+   "id": "124861f90cf638eb8a18a34aab8864c291bb0614",
+   "title": "Tanium Converge 2026：应对 AI 无序扩散",
+   "source": "heise",
+   "source_url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-27T09:48:00.000Z",
+   "score": 3
   },
   {
-   "id": "6f3ba2e8122fc41f4d0f160dab06996d74b0d3fc",
-   "title": "比亚迪仰望 U8L 推送 OTA：AI 智能体“迪迪虾”上线，新增哨兵风险分析等功能",
+   "id": "bff76c035b655647649a9c055123582595c5fec3",
+   "title": "Korea Deep Learning：制造业 AX 的答案是超越 OCR、能理解数据的 AI",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218724",
+   "published_at": "2026-12-27T08:43:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "70ef5e72d6cb6afef112da83602c68ce7ea07325",
+   "title": "美国报告称国民因一心多用日均活动累计 32 小时，AI 还将占用更多时间",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592774.htm",
+   "published_at": "2026-12-27T08:22:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "05a51797ff0c594683aa3d4eaefa7f2afcc11c1b",
+   "title": "这届 AI 个人助手为何集体“长得一样”",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592768.htm",
+   "published_at": "2026-12-27T08:18:53.000Z",
+   "score": 3
+  },
+  {
+   "id": "3368b9595935ebe3fb7abc43f8f1e660505604bb",
+   "title": "我国智能穿戴消费升温：前 11 月 AI 眼镜网上零售额同比增 83.3%，智能手表/手环以旧换新达 3020 万台",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/780.htm",
-   "published_at": "2026-12-20T09:19:57.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/048/175.htm",
+   "published_at": "2026-12-27T07:53:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "f29ca3dad885d2a11807d3dffcb04e37d49cf787",
+   "title": "都在劝你“睡大觉”等更强的 AI，年轻人真能躺平吗？",
+   "source": "少数派",
+   "source_url": "https://sspai.com/post/121442",
+   "published_at": "2026-12-27T07:30:07.000Z",
+   "score": 3
   },
   {
    "id": "7a3bec5d8ab0bd3e827e3248f8d0ad741256c2ed",
@@ -15149,28 +15277,20 @@
    "score": 3
   },
   {
-   "id": "3acde42f6d385865e865230567575ff37333edde",
-   "title": "Gemini Helium 等模型命名遭网友吐槽，谷歌工程师承诺改进",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/786.htm",
-   "published_at": "2026-12-20T09:49:19.000Z",
-   "score": 3
+   "id": "a0b363d26f77d86283b369f66916d1fcf96d0acc",
+   "title": "AI 解决马桶水溅问题",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/science/1592796.htm",
+   "published_at": "2026-12-27T08:30:48.000Z",
+   "score": 2
   },
   {
-   "id": "e063d9bf4c9c79acc7f184ba726da90e412a5255",
-   "title": "24 岁的他离开高盛，教中年职场人用 AI，今年收入超 500 万美元",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/20/gen-z-founder-left-goldman-sachs-to-teach-ai-consulting/",
-   "published_at": "2026-12-20T09:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "786cbe8d45a565c351a4ca66c359904074682c3a",
-   "title": "从中东重建到 AI 供电，全球能源建设迎来繁荣，但并非预想的方式",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
-   "published_at": "2026-12-20T08:13:00.000Z",
-   "score": 3
+   "id": "d9b5945975f14fb4af5cc5562430c6ce282078ec",
+   "title": "爆仓 300 亿后，25 岁“AI 股神”再发惊人言论：2027 年后人类再无正常日子",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592788.htm",
+   "published_at": "2026-12-27T08:27:06.000Z",
+   "score": 2
   },
   {
    "id": "3cc906a2cdd92e8a2dacd6f5e59b469951798d55",
@@ -16237,6 +16357,14 @@
    "score": 2
   },
   {
+   "id": "973f333cc77e29981d9ed131ee2b62e54961b21a",
+   "title": "20 多个 AI 模型终身访问权限仅需 54.97 美元",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
+   "published_at": "2026-12-27T09:00:00.000Z",
+   "score": 1
+  },
+  {
    "id": "255d61540e88b8ed223c2625fe2088d7726044c7",
    "title": "Thermalright 推出带 4.58 英寸 LCD 的显卡支撑架，售价 60 美元",
    "source": "Tom's Hardware",
@@ -16410,14 +16538,6 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
    "published_at": "2026-12-20T10:33:17.000Z",
-   "score": 1
-  },
-  {
-   "id": "a960fd7616d73bf1077afe3ce7cb86b1eb2bd7de",
-   "title": "heise 课程：iX 工作坊——用 Make.com 和 n8n 与 AI 智能体自动化业务流程",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-20T09:00:00.000Z",
    "score": 1
   },
   {
