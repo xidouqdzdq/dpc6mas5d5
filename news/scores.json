@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T20:00:33.734Z",
+ "updated_at": "2026-12-27T22:00:55.897Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2098,
+ "count": 2101,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1283,6 +1283,22 @@
    "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
    "published_at": "2026-12-20T23:29:15.000Z",
    "score": 7
+  },
+  {
+   "id": "e74f2ebc74d15331e9a7656b312839ceb25c1c20",
+   "title": "Google 为 Gemini 推出新防护措施以遏制密码学风险",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661",
+   "published_at": "2026-12-27T21:36:37.000Z",
+   "score": 6
+  },
+  {
+   "id": "026035ee2265231652cc19d5ce1e4d6f7b9bb13f",
+   "title": "Claude Code 的创造者表示已经很久没有读过每一处代码改动",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
+   "published_at": "2026-12-27T20:10:27.000Z",
+   "score": 6
   },
   {
    "id": "4c817ea975f1c5e37dc8fa5752047808e8bc340c",
@@ -4221,12 +4237,36 @@
    "score": 6
   },
   {
-   "id": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
-   "title": "美国参议院通过新的芯片出口管制法案",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "published_at": "2026-12-20T21:05:06.000Z",
-   "score": 6
+   "id": "59c60df11ecd1b647cca5c5eb9e2f3b19831b9c5",
+   "title": "如何在 Claude、ChatGPT 和 Gemini 之间切换而不丢失上下文",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
+   "published_at": "2026-12-27T22:00:10.000Z",
+   "score": 5
+  },
+  {
+   "id": "c468bf4a485a86007e0902b10bb484b18e529cfc",
+   "title": "微软 CEO 纳德拉不确定 AI 是否会让人们过得更好",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+   "published_at": "2026-12-27T21:44:31.000Z",
+   "score": 5
+  },
+  {
+   "id": "224f8efb3ba03e92196fd1c14af8569ea388264c",
+   "title": "从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917468.html?f=rss",
+   "published_at": "2026-12-27T21:22:52.000Z",
+   "score": 5
+  },
+  {
+   "id": "1aaf3cbed4e52da9119581afc3a18a7e15ab1e9d",
+   "title": "AI 债务保险成本飙升至历史新高",
+   "source": "Hacker News",
+   "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published_at": "2026-12-27T19:28:49.000Z",
+   "score": 5
   },
   {
    "id": "15e09b3f1c4adfb8170fcaf1cb66bfb168afd235",
@@ -7733,20 +7773,20 @@
    "score": 5
   },
   {
-   "id": "d44c3f8d91b2e438b494e0aecf6063d25302bd34",
-   "title": "AI 药物发现先驱反驳“慢性病将很快消失”的说法：找到治愈方法很难",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
-   "published_at": "2026-12-20T22:00:00.000Z",
-   "score": 5
+   "id": "7328311011e15b9de8e2832dbed588fccc0aedfb",
+   "title": "马斯克的 X 平台或将因平台调整在信息流中大量推送 AI 生成文章",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/elon-musk-x-articles-all-users-ai-generated-content-problem",
+   "published_at": "2026-12-27T19:49:48.000Z",
+   "score": 4
   },
   {
-   "id": "4c2dbfcacf0b45b9c672865749eb3e38b572bfbd",
-   "title": "英伟达丑闻之际，参议院通过芯片出口管制法案并送交众议院",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "published_at": "2026-12-20T20:06:14.000Z",
-   "score": 5
+   "id": "71db194eb526a353e1a0b08ac29bb80a1900df38",
+   "title": "“AI 教父”称若回到 20 世纪 80 年代仍会做同样的事，也谈到唯一的遗憾",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/",
+   "published_at": "2026-12-27T19:41:21.000Z",
+   "score": 4
   },
   {
    "id": "eca9e2a2285087cd3f7ad16920cde547bb9f9d38",
@@ -11821,12 +11861,20 @@
    "score": 4
   },
   {
-   "id": "1f8e993752868a4c03196c0fbaa654c5bd0a5634",
-   "title": "iOS 为何在 AI 编辑过的照片中加入隐形水印",
-   "source": "Engadget",
-   "source_url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
-   "published_at": "2026-12-20T22:00:00.000Z",
-   "score": 4
+   "id": "b99155b1af50502a1b6df051521382fba2097df5",
+   "title": "表示“AI 抢了我的工作”的俚语入选日本年度词汇",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/gyurareru-japan-word-of-the-year-2026",
+   "published_at": "2026-12-27T20:15:03.000Z",
+   "score": 3
+  },
+  {
+   "id": "e2a0e82354326e856e9bed7d9c4f5d2d5b83fc6d",
+   "title": "2027 年 AI 仍不会做的事",
+   "source": "Hacker News",
+   "source_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "published_at": "2026-12-27T19:18:59.000Z",
+   "score": 3
   },
   {
    "id": "7275d1d0bcde564c392b76f7e5ab031d2d3f5168",
@@ -12146,6 +12194,14 @@
    "source": "TechRadar",
    "source_url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
    "published_at": "2026-12-26T14:30:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "50a8c245c7a53f4db65a1bad18c6def432254674",
+   "title": "Ask HN：AI 上一次诚实地回答“我不知道”是什么时候",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51060903",
+   "published_at": "2026-12-26T13:37:46.000Z",
    "score": 3
   },
   {
@@ -15477,28 +15533,12 @@
    "score": 3
   },
   {
-   "id": "9478946ef9aabeb184156151795f54c582cafeb0",
-   "title": "减少等待与繁琐设置：信息系统部门值得关注的 AI 更新汇总",
-   "source": "ITmedia",
-   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
-   "published_at": "2026-12-20T22:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "a7de0e012d46f7b30302360786e311a705ecfa9d",
-   "title": "《沙丘》导演称电影中没有 AI",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "published_at": "2026-12-20T21:48:42.000Z",
-   "score": 3
-  },
-  {
-   "id": "082c8e252e82607c2a70d2ef64dc5ccbe63550e4",
-   "title": "彼得·辛格：防止 AI 末日",
+   "id": "66fd4d6a08f3c399e78bb550bd3df7209913efb9",
+   "title": "[金万基] 轮到我们向学生学习了",
    "source": "Korea Herald",
-   "source_url": "https://www.koreaherald.com/article/10975184",
-   "published_at": "2026-12-20T20:30:00.000Z",
-   "score": 3
+   "source_url": "https://www.koreaherald.com/article/10980971",
+   "published_at": "2026-12-27T20:30:00.000Z",
+   "score": 2
   },
   {
    "id": "cc0a3e19648e4646f49facf5a50ef63f53850630",
@@ -16570,22 +16610,6 @@
    "source": "Korea Herald",
    "source_url": "https://www.koreaherald.com/article/10975276",
    "published_at": "2026-12-20T23:00:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "0ea8be050a482fcb3bf7ef5058a26e60f83dcd66",
-   "title": "AI 的紧迫性不应凌驾于财政规则",
-   "source": "Korea Herald",
-   "source_url": "https://www.koreaherald.com/article/10975183",
-   "published_at": "2026-12-20T20:30:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "76932c2e3ea4e931973fed515fd69bcdd5d7a235",
-   "title": "查拉梅在《SNL》的反 AI 演讲获沃伦、舒默等人称赞",
-   "source": "Variety",
-   "source_url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
-   "published_at": "2026-12-20T20:17:19.000Z",
    "score": 2
   },
   {
