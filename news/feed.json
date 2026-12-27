@@ -1,13 +1,132 @@
 {
- "generated_at": "2026-12-27T04:00:36.243Z",
+ "generated_at": "2026-12-27T06:00:36.986Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403",
-  "Nature：HTTP 503",
-  "华尔街见闻：The operation was aborted due to timeout"
+  "Nature：HTTP 503"
  ],
  "items": [
+  {
+   "id": "d75c0e6c98cdb4794e908b7e51b974b56fef28f3",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "机构：HBM需求不再高度依赖英伟达，三星、海力士竞争将加剧",
+   "url": "https://36kr.com/newsflashes/4129973515757313?f=rss",
+   "published_at": "2026-12-27T05:50:12.000Z",
+   "title_zh": "机构：HBM 需求不再高度依赖英伟达，三星与海力士竞争将加剧"
+  },
+  {
+   "id": "8d219dcd21c5e1caec81e0e82981e2f8c3d29ecd",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI巨头们的大串门理论",
+   "url": "https://www.huxiu.com/article/4917358.html?f=rss",
+   "published_at": "2026-12-27T05:47:07.000Z",
+   "title_zh": "AI 巨头们的大串门理论"
+  },
+  {
+   "id": "566673d53822b0fc1d4ac6cce8ac540e70cc4d58",
+   "site_id": "aim",
+   "site_name": "Analytics India Magazine",
+   "source": "Analytics India Magazine",
+   "title": "The Best of AIM 2026: 25 Stories on India’s AI, Space, and Tech Turning Points",
+   "url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
+   "published_at": "2026-12-27T05:30:00.000Z",
+   "title_zh": "The Best of AIM 2026：25 篇报道回顾印度 AI、航天与科技转折点"
+  },
+  {
+   "id": "95767313bdfd635a80fdf9e67b4ee0753768c1d3",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "玩了这个“千禧年模型”，治愈了我的AI 焦虑",
+   "url": "https://www.huxiu.com/article/4917353.html?f=rss",
+   "published_at": "2026-12-27T05:15:57.000Z",
+   "title_zh": "玩了这个“千禧年模型”，治愈了我的 AI 焦虑"
+  },
+  {
+   "id": "5392d0b00ceec71c0cceab88b1c396ee881e7eb6",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "苹果、伯克希尔成为AI交易对冲标的",
+   "url": "https://36kr.com/newsflashes/4129913871050240?f=rss",
+   "published_at": "2026-12-27T05:15:28.000Z",
+   "title_zh": "苹果、伯克希尔成为 AI 交易对冲标的"
+  },
+  {
+   "id": "3fdcdb9c4513584d8a191df9ef0d5113d859e31c",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "当智能体进入工作流：人类如何做好“数字工头”",
+   "url": "https://www.huxiu.com/article/4917350.html?f=rss",
+   "published_at": "2026-12-27T04:56:30.000Z",
+   "title_zh": "当智能体进入工作流：人类如何做好“数字工头”"
+  },
+  {
+   "id": "d264889dc86f1ee0d86767870fa390d90cc5ebe6",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI眼镜线上卖三副退一副，200个功能没留住人",
+   "url": "https://www.huxiu.com/article/4917341.html?f=rss",
+   "published_at": "2026-12-27T04:30:38.000Z",
+   "title_zh": "AI 眼镜线上卖三副退一副，200 个功能没留住用户"
+  },
+  {
+   "id": "4c33fd24b604c4703464575ce42c573d13a8d627",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI硬件第一批卖起来的，大多是旧东西加了个AI",
+   "url": "https://www.huxiu.com/article/4917344.html?f=rss",
+   "published_at": "2026-12-27T04:04:05.000Z",
+   "title_zh": "AI 硬件第一批卖起来的，大多是旧产品加了 AI"
+  },
+  {
+   "id": "90d34e7561bd6495e1648dabaaed1ec4bc7de166",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "学习平板卖不动了，AI学习机均价却在涨",
+   "url": "https://www.huxiu.com/article/4917339.html?f=rss",
+   "published_at": "2026-12-27T04:01:17.000Z",
+   "title_zh": "学习平板销量下滑，AI 学习机均价却在上涨"
+  },
+  {
+   "id": "3975fe8f6569141b10d893a822e4f898d0f2e15f",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+   "url": "https://www.ithome.com/1/048/097.htm",
+   "published_at": "2026-12-27T04:01:00.000Z",
+   "title_zh": "优必选工业人形机器人累计下线破 5000 台，从第 1000 台到第 5000 台仅用一年"
+  },
+  {
+   "id": "81acc19ec8e964b8278250101dffe6c309b88be3",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "割草机器人卖到240万台，货不一定都在草坪上",
+   "url": "https://www.huxiu.com/article/4917338.html?f=rss",
+   "published_at": "2026-12-27T03:56:39.000Z",
+   "title_zh": "割草机器人销量达 240 万台，但并非都用在草坪上"
+  },
+  {
+   "id": "e9b70e6b1721d82bc2665df4a7340949644107a7",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "算力基建大变局，AI竞赛迎来新拐点？",
+   "url": "https://www.huxiu.com/article/4917337.html?f=rss",
+   "published_at": "2026-12-27T03:52:50.000Z",
+   "title_zh": "算力基建大变局，AI 竞赛迎来新拐点？"
+  },
   {
    "id": "0dc79f5539f49a79b8aef37c96d868c6dedd6b00",
    "site_id": "36kr",
@@ -17,6 +136,16 @@
    "url": "https://36kr.com/newsflashes/4129870514595590?f=rss",
    "published_at": "2026-12-27T03:52:23.000Z",
    "title_zh": "全球 IPO 资金向 AI 企业集中"
+  },
+  {
+   "id": "3e022ecb6fecd9521805136bb0dd793aab034299",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量",
+   "url": "https://wallstreetcn.com/articles/3788986",
+   "published_at": "2026-12-27T03:38:04.000Z",
+   "title_zh": "SK 海力士抢先布局 HBM4E，三星加速追赶，英伟达下一代 AI 芯片成关键变量"
   },
   {
    "id": "352006a12a071573dfe4f8ab84310dc0b0e604a8",
@@ -20641,26 +20770,6 @@
    "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
    "published_at": "2026-12-20T06:07:43.000Z",
    "title_zh": "Timothée Chalamet 在《SNL》结尾发表激烈反 AI 演讲"
-  },
-  {
-   "id": "c7445a1ed70e223a568b8e7f8968aafb78772d73",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
-   "url": "https://www.ithome.com/1/044/706.htm",
-   "published_at": "2026-12-20T05:10:38.000Z",
-   "title_zh": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，多位科技人士反对"
-  },
-  {
-   "id": "41e4e3b9d6c16487232b5b3aaea90d7d64daae87",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
-   "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
-   "published_at": "2026-12-20T05:01:00.000Z",
-   "title_zh": "Physical Intelligence 的 π₁ 改进 VLA 模型，完成 15 亿美元融资"
   }
  ]
 }
