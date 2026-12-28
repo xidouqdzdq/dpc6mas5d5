@@ -1,11 +1,10 @@
 {
- "generated_at": "2026-12-28T19:44:41.842Z",
+ "generated_at": "2026-12-28T19:51:19.299Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT",
-  "Nature：HTTP 503",
-  "MarTech：HTTP 429"
+  "Tech.eu：HTTP 403",
+  "Nature：HTTP 503"
  ],
  "items": [
   {
@@ -109,6 +108,16 @@
    "title_zh": "GitHub 热门项目 linkedin-skills：12 个用于撰写 LinkedIn 内容的 Claude Code/Codex 技能"
   },
   {
+   "id": "2a323786ca27dc8bf2a82c900e0d0857597eaed4",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
+   "url": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-28T19:42:00.000Z",
+   "title_zh": "不看 AI 生成文本的搜索：Google 和 Bing 可以这样简单做到"
+  },
+  {
    "id": "6b1cb4ba0f457ed83807816521ccf2d895d3cc03",
    "site_id": "variety",
    "site_name": "Variety",
@@ -159,6 +168,16 @@
    "title_zh": "ChatGPT 现可直接在 iPhone 上原型设计 iPhone 应用"
   },
   {
+   "id": "9607c7caf4937028997a75ae167463e32d5f2ce5",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "published_at": "2026-12-28T18:41:12.000Z",
+   "title_zh": "新基准显示：模糊的提示词拖了 AI 编程智能体的后腿"
+  },
+  {
    "id": "6dd9b5dbc23d232eb3ff6d1a2450a2c00efcab1f",
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
@@ -203,7 +222,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+   "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
    "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
    "published_at": "2026-12-28T17:35:00.000Z",
    "title_zh": "爱尔兰 Kinahan 贩毒集团被曝向英伟达资深员工行贿 10 万美元现金，换取 AI 芯片供应"
@@ -22536,26 +22555,6 @@
    "url": "https://commontraces.org/",
    "published_at": "2026-12-21T19:52:37.000Z",
    "title_zh": "上传你的代理日志，加速开源大模型研究"
-  },
-  {
-   "id": "cf8a3c5963f3c23596343823b20b38987167d4ef",
-   "site_id": "variety",
-   "site_name": "Variety",
-   "source": "Variety",
-   "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
-   "url": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
-   "published_at": "2026-12-21T19:48:05.000Z",
-   "title_zh": "Skydance 法务团队就位，称首要任务是把 AI 融入工作"
-  },
-  {
-   "id": "d312b6f11bfc833414547471245bfaf6f7b54330",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
-   "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
-   "published_at": "2026-12-21T19:47:31.000Z",
-   "title_zh": "94% 使用 AI 的中小企业负责人称节省大量时间"
   }
  ]
 }
