@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T02:00:36.632Z",
+ "updated_at": "2026-12-28T04:00:36.088Z",
  "min_mentions": 3,
  "count": 77,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 297
+   "mentions_7d": 295
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 261
+   "mentions_7d": 264
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 132
+   "mentions_7d": 133
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 73
+   "mentions_7d": 75
   },
   {
    "name": "Microsoft",
@@ -94,6 +94,19 @@
    "mentions_7d": 27
   },
   {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 26
+  },
+  {
    "name": "Apple",
    "zh": "苹果",
    "aliases": [
@@ -108,31 +121,6 @@
    "mentions_7d": 26
   },
   {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 25
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
-   "mentions_7d": 25
-  },
-  {
    "name": "SpaceX",
    "zh": "SpaceX",
    "aliases": [
@@ -142,6 +130,18 @@
    ],
    "domain": "spacex.com",
    "cc": "US",
+   "ticker": null,
+   "mentions_7d": 26
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
    "ticker": null,
    "mentions_7d": 25
   },
@@ -216,19 +216,6 @@
    "mentions_7d": 16
   },
   {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 14
-  },
-  {
    "name": "xAI",
    "zh": "xAI",
    "aliases": [
@@ -240,6 +227,19 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 15
+  },
+  {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
    "mentions_7d": 14
   },
   {
@@ -353,6 +353,34 @@
    "mentions_7d": 7
   },
   {
+   "name": "XPeng",
+   "zh": "小鹏",
+   "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
+   ],
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
+   "mentions_7d": 7
+  },
+  {
+   "name": "Morgan Stanley",
+   "zh": "摩根士丹利",
+   "aliases": [
+    "摩根士丹利",
+    "Morgan Stanley",
+    "MS"
+   ],
+   "domain": "morganstanley.com",
+   "cc": "US",
+   "ticker": "MS",
+   "mentions_7d": 6
+  },
+  {
    "name": "S&P Global",
    "zh": "标普全球",
    "aliases": [
@@ -383,21 +411,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "XPeng",
-   "zh": "小鹏",
-   "aliases": [
-    "小鹏",
-    "小鹏汽车",
-    "XPeng",
-    "XPeng Motors",
-    "XPeng Inc."
-   ],
-   "domain": "xiaopeng.com",
-   "cc": "CN",
-   "ticker": "XPEV",
-   "mentions_7d": 6
-  },
-  {
    "name": "NVIDIA",
    "zh": "英伟达",
    "aliases": [
@@ -412,16 +425,18 @@
    "mentions_7d": 5
   },
   {
-   "name": "Morgan Stanley",
-   "zh": "摩根士丹利",
+   "name": "Oracle",
+   "zh": "甲骨文",
    "aliases": [
-    "摩根士丹利",
-    "Morgan Stanley",
-    "MS"
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
    ],
-   "domain": "morganstanley.com",
+   "domain": "oracle.com",
    "cc": "US",
-   "ticker": "MS",
+   "ticker": "ORCL",
    "mentions_7d": 5
   },
   {
@@ -484,6 +499,33 @@
    "mentions_7d": 5
   },
   {
+   "name": "Sony",
+   "zh": "索尼",
+   "aliases": [
+    "索尼",
+    "Sony",
+    "Sony Group",
+    "Sony Corporation",
+    "索尼集团"
+   ],
+   "domain": "sony.com",
+   "cc": "JP",
+   "ticker": "6758.T",
+   "mentions_7d": 5
+  },
+  {
+   "name": "Mistral",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral",
+    "Mistral AI"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -512,21 +554,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
-   "mentions_7d": 4
-  },
-  {
    "name": "Friend",
    "zh": "Friend",
    "aliases": [
@@ -552,21 +579,6 @@
    "domain": "skhynix.com",
    "cc": "KR",
    "ticker": "000660.KS",
-   "mentions_7d": 4
-  },
-  {
-   "name": "Sony",
-   "zh": "索尼",
-   "aliases": [
-    "索尼",
-    "Sony",
-    "Sony Group",
-    "Sony Corporation",
-    "索尼集团"
-   ],
-   "domain": "sony.com",
-   "cc": "JP",
-   "ticker": "6758.T",
    "mentions_7d": 4
   },
   {
@@ -894,18 +906,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Mistral",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral",
-    "Mistral AI"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "Arm",
    "zh": "Arm",
    "aliases": [
@@ -943,6 +943,20 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
+   "mentions_7d": 2
+  },
+  {
+   "name": "NIO",
+   "zh": "蔚来",
+   "aliases": [
+    "蔚来",
+    "蔚来汽车",
+    "NIO",
+    "NIO Inc."
+   ],
+   "domain": "nio.com",
+   "cc": "CN",
+   "ticker": "NIO",
    "mentions_7d": 2
   },
   {
@@ -1030,20 +1044,6 @@
    "domain": "rockstargames.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 1
-  },
-  {
-   "name": "NIO",
-   "zh": "蔚来",
-   "aliases": [
-    "蔚来",
-    "蔚来汽车",
-    "NIO",
-    "NIO Inc."
-   ],
-   "domain": "nio.com",
-   "cc": "CN",
-   "ticker": "NIO",
    "mentions_7d": 1
   },
   {
