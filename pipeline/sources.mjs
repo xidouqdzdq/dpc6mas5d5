@@ -230,7 +230,7 @@ export async function fetchSource([siteId, name, url, kind, tz], now = Date.now(
     // 每日论文：只要点赞多的
     rows = JSON.parse(await get(url)).filter((p) => p.paper?.upvotes >= PAPER_UP).map((p) => ({ title: p.title || p.paper.title, url: `https://huggingface.co/papers/${p.paper.id}`, time: iso(p.paper.submittedOnDailyAt || p.publishedAt), text: p.paper.summary?.length >= FULL_MIN ? p.paper.summary : undefined }));
   } else if (kind === 'trending') {
-    rows = parseTrending(await get(url)).filter((r) => r.stars >= TREND_UP && isAI(r.title)).map((r) => ({ ...r, time: new Date(now).toISOString() }));
+    rows = parseTrending(await get(url)).filter((r) => r.stars >= TREND_UP && isAI(r.title)).sort((a, b) => b.stars - a.stars).slice(0, 3).map((r) => ({ ...r, time: new Date(now).toISOString() }));
   } else if (kind === 'wp') {
     // WordPress 公开接口：标题、时间、正文都在里面
     rows = JSON.parse(await get(url)).map((p) => ({ title: decode(p.title.rendered), url: p.link, time: iso(p.date_gmt), ...feedText([p.content.rendered], FULL_MIN) })).filter((r) => isAI(r.title));

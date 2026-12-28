@@ -147,3 +147,9 @@ test('精读核实：原句唯一才替换；挑文章看分数、作者间隔�
 test('GitHub 热门：仓库名、简介、今日星数', () => {
   assert.deepEqual(parseTrending('<article><h2 class="a"><a href="/o/r"></a></h2><p class="b">An <b>AI</b> tool</p><span>1,234 stars today</span></article><article>x</article>'), [{ title: 'GitHub 今日热门项目 o/r：An AI tool', url: 'https://github.com/o/r', stars: 1234 }]);
 });
+test('GitHub 热门每天最多留 3 个，再上榜的按第一次的时间算', () => {
+  const now = Date.parse('2026-12-29T04:00:00Z'), g = (id, h) => ({ id, site_id: 'gh-hot', published_at: `2026-12-29T0${h}:00:00Z` });
+  const out = mergeFeed([g('a', 3), g('b', 3)], [g('a', 1), g('c', 1), g('d', 1), { id: 'n', site_id: 'x', published_at: '2026-12-29T00:00:00Z' }], 7 * 864e5, now);
+  assert.deepEqual(out.map((x) => x.id).sort(), ['a', 'b', 'c', 'n']);
+  assert.equal(out.find((x) => x.id === 'a').published_at, '2026-12-29T01:00:00Z');
+});

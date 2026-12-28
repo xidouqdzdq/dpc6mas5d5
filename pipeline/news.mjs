@@ -88,7 +88,8 @@ export function mergeFeed(fresh, old = [], windowMs, now = Date.now()) {
   const was = new Map(old.map((it) => [it.id, it.published_at]));
   fresh = fresh.map((it) => (it.site_id === 'gh-hot' && was.has(it.id) ? { ...it, published_at: was.get(it.id) } : it)); // 热门项目按第一次上榜算时间，不然每轮都排最前
   const ids = new Set(fresh.map((it) => it.id));
-  return [...fresh, ...old.filter((it) => !ids.has(it.id) && now - Date.parse(it.published_at) < windowMs)].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+  const hot = {}; // 热门项目每天最多留 3 个，免得占满列表
+  return [...fresh, ...old.filter((it) => !ids.has(it.id) && now - Date.parse(it.published_at) < windowMs)].filter((it) => it.site_id !== 'gh-hot' || (hot[day(it.published_at)] = (hot[day(it.published_at)] || 0) + 1) <= 3).sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
 }
 
 // 公司资料清洗：别名会拼进站点的匹配正则、域名会被抓图标，都要限长限字符
@@ -270,6 +271,7 @@ async function main() {
   // 12-17：上一次的条目在 7 天窗口内继续保留。IT之家这类 RSS 只列最新几十条，不累积的话滚出去就从站上消失了
   feed.items = mergeFeed(feed.items, existsSync(`${DIR}/feed.json`) ? JSON.parse(readFileSync(`${DIR}/feed.json`, 'utf8')).items : [], feed.window_hours * 3600e3);
   feed.items = feed.items.filter(keep);
+  for (const it of feed.items) if (it.site_id === 'gh-hot' && cache.scores[it.id] > 5) cache.scores[it.id] = 5;
   const recent = feed.items.filter((it) => Date.now() - Date.parse(it.published_at) < RECENT_MS);
 
   // 1. 新条目分批打分，顺带译中文标题、找出提到的公司（12-17 加公司；没有 co 的旧条目重打一次补上）
@@ -280,7 +282,7 @@ async function main() {
     if (r)
       batch.forEach((it, n) => {
         const [s, zh, co, ind] = scoreOf(r[n + 1]);
-        cache.scores[it.id] = s;
+        cache.scores[it.id] = it.site_id === 'gh-hot' ? Math.min(5, s) : s; // 热门项目多半不是新闻，不上头版
         if (zh) cache.zh[it.id] = zh;
         cache.co[it.id] = co;
         if (ind) cache.ind[it.id] = ind;
