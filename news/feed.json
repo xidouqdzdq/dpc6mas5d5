@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:54:25.213Z",
+ "generated_at": "2026-12-28T20:04:13.007Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -8,74 +8,24 @@
  ],
  "items": [
   {
-   "id": "89c956ab1bb35fa4e16ef4254820514b7a030265",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-   "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 agent-sprite-forge：用智能体技能把需求变成 2D 游戏素材乃至可在浏览器玩的完整游戏"
+   "id": "0d17b50ee5e43cb9ce18b4efa46009f4d0ffc206",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI为Codex Cloud上线iPhone应用实时预览 手机上实现原型开发",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593002.htm",
+   "published_at": "2026-12-28T20:02:10.000Z",
+   "title_zh": "OpenAI 为 Codex Cloud 上线 iPhone 应用实时预览，手机上即可做原型开发"
   },
   {
-   "id": "9490666391e9013bb5ec3487757fe64b479f4a3e",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-   "url": "https://github.com/Thysrael/Horizon",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 Horizon：用 AI 构建个人专属新闻雷达"
-  },
-  {
-   "id": "f1d229086fa491eae5656980f1d808d370ad105f",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-   "url": "https://github.com/thisnick/agent-wechat",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 agent-wechat：开源微信客户端替代方案，支持桌面、CLI、API 与 AI 智能体"
-  },
-  {
-   "id": "48e2323d9000979b86bb8cb085a0bf7547053818",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 Decepticon：面向红队的自主黑客智能体"
-  },
-  {
-   "id": "e58161aef9b2aa1efac7151d89a8e314951edee4",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-   "url": "https://github.com/NVIDIA/warp",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 NVIDIA Warp：用于 GPU 加速仿真、机器人和机器学习的 Python 框架"
-  },
-  {
-   "id": "57ab4b0422e2c21436e7e570b4f71dc2561cbfde",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 lusor-ai/lusor：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-   "url": "https://github.com/lusor-ai/lusor",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 lusor：在云端大规模部署真实 iPhone 和 Android 设备供智能体使用"
-  },
-  {
-   "id": "8abd18d318e8ccc5f3734ec2018a184f40b37943",
-   "site_id": "gh-hot",
-   "site_name": "GitHub",
-   "source": "GitHub",
-   "title": "GitHub 今日热门项目 yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravi",
-   "url": "https://github.com/yushui2022/Moltskin-Browser",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 Moltskin-Browser：基于 Chromium 补丁的开源指纹浏览器，供 AI 智能体使用"
+   "id": "13ed3187de75c5b0e41ec216de3f08dcafafbacf",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+   "published_at": "2026-12-28T20:00:00.000Z",
+   "title_zh": "AI 红绿灯在蒙特利尔郊区购物高峰期引发严重拥堵，市政称车流量超出试点系统承载"
   },
   {
    "id": "d00d272b2b99c11feb829323113461cd03bcf38e",
@@ -88,24 +38,24 @@
    "title_zh": "GitHub 热门项目 Agent-Reach：让 AI 智能体通过一个 CLI 免 API 费用读取和搜索主流网站"
   },
   {
-   "id": "86cd17b5526e6d46f9257b6d5ab740a49a0f55fa",
+   "id": "9490666391e9013bb5ec3487757fe64b479f4a3e",
    "site_id": "gh-hot",
    "site_name": "GitHub",
    "source": "GitHub",
-   "title": "GitHub 今日热门项目 opendatalab/MinerU：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "url": "https://github.com/opendatalab/MinerU",
+   "title": "GitHub 今日热门项目 Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "url": "https://github.com/Thysrael/Horizon",
    "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 MinerU：把 PDF、Office 等复杂文档转为适合大模型的 Markdown/JSON"
+   "title_zh": "GitHub 热门项目 Horizon：用 AI 构建个人专属新闻雷达"
   },
   {
-   "id": "59cf31811ff840800f4458943c73673bc0c33fbe",
+   "id": "48e2323d9000979b86bb8cb085a0bf7547053818",
    "site_id": "gh-hot",
    "site_name": "GitHub",
    "source": "GitHub",
-   "title": "GitHub 今日热门项目 sergebulaev/linkedin-skills：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and ",
-   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "title": "GitHub 今日热门项目 BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
    "published_at": "2026-12-28T19:44:41.842Z",
-   "title_zh": "GitHub 热门项目 linkedin-skills：12 个用于撰写 LinkedIn 内容的 Claude Code/Codex 技能"
+   "title_zh": "GitHub 热门项目 Decepticon：面向红队的自主黑客智能体"
   },
   {
    "id": "2a323786ca27dc8bf2a82c900e0d0857597eaed4",
@@ -116,6 +66,16 @@
    "url": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-28T19:42:00.000Z",
    "title_zh": "不看 AI 生成文本的搜索：Google 和 Bing 可以这样简单做到"
+  },
+  {
+   "id": "14f17eec8977748d31fb1114b82169b4a399469c",
+   "site_id": "variety",
+   "site_name": "Variety",
+   "source": "Variety",
+   "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+   "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "published_at": "2026-12-28T19:34:01.000Z",
+   "title_zh": "索尼以侵犯版权为由下架 AI 生成的《鬼灭之刃》同人电影"
   },
   {
    "id": "6b1cb4ba0f457ed83807816521ccf2d895d3cc03",
@@ -182,7 +142,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+   "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
    "published_at": "2026-12-28T18:38:36.000Z",
    "title_zh": "特朗普称不会签署或否决新的对华 AI 芯片限制，但该法案仍将成为法律"
@@ -22487,64 +22447,6 @@
    "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
    "published_at": "2026-12-21T20:09:14.000Z",
    "title_zh": "黄仁勋誓言努力重获信任，公布致员工节日信"
-  },
-  {
-   "id": "f3436fda255a58bfecc79d88d91695f228257e36",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
-   "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
-   "published_at": "2026-12-21T20:01:35.000Z",
-   "title_zh": "安卓手机或可用“Hey ChatGPT”唤醒"
-  },
-  {
-   "id": "81cff40ba8605c84c3fb420c2fbe3656b8399a56",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "Partners in thought: AI helps humans search through memory",
-   "url": "https://techxplore.com/news/2026-12-partners-thought-ai-humans-memory.html",
-   "published_at": "2026-12-21T20:00:01.000Z"
-  },
-  {
-   "id": "0e03dd1187b3ee6fe8c1a5aa9d08c8d505764497",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-   "published_at": "2026-12-21T20:00:00.000Z",
-   "title_zh": "OpenAI Voyager 亮相，用于 AI 辅助芯片设计和下一代游戏开发"
-  },
-  {
-   "id": "f4ac9bd1297d9492a9e4ec60f8eab7a154e87634",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
-   "published_at": "2026-12-21T20:00:00.000Z",
-   "title_zh": "明年还继续做软件开发吗？AI 让人离职、转型或倦怠"
-  },
-  {
-   "id": "4abcfe27aea459aa2029219323910f9f4fe162c0",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
-   "published_at": "2026-12-21T20:00:00.000Z",
-   "title_zh": "AI 为何说“应禁止卖冰淇淋”：混淆相关与因果的陷阱"
-  },
-  {
-   "id": "3570c275a4c5063e8c9ea44a57d6a0aee5fe3edd",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Apple asks court to pause discovery in OpenAI’s countersuit",
-   "url": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/",
-   "published_at": "2026-12-21T19:58:25.000Z"
   }
  ]
 }

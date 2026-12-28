@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T19:54:25.213Z",
+ "updated_at": "2026-12-28T20:04:13.007Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2217,
+ "count": 2209,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1157,19 +1157,11 @@
    "score": 7
   },
   {
-   "id": "e58161aef9b2aa1efac7151d89a8e314951edee4",
-   "title": "GitHub 热门项目 NVIDIA Warp：用于 GPU 加速仿真、机器人和机器学习的 Python 框架",
-   "source": "GitHub",
-   "source_url": "https://github.com/NVIDIA/warp",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "score": 6
-  },
-  {
-   "id": "86cd17b5526e6d46f9257b6d5ab740a49a0f55fa",
-   "title": "GitHub 热门项目 MinerU：把 PDF、Office 等复杂文档转为适合大模型的 Markdown/JSON",
-   "source": "GitHub",
-   "source_url": "https://github.com/opendatalab/MinerU",
-   "published_at": "2026-12-28T19:44:41.842Z",
+   "id": "0d17b50ee5e43cb9ce18b4efa46009f4d0ffc206",
+   "title": "OpenAI 为 Codex Cloud 上线 iPhone 应用实时预览，手机上即可做原型开发",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593002.htm",
+   "published_at": "2026-12-28T20:02:10.000Z",
    "score": 6
   },
   {
@@ -4293,18 +4285,10 @@
    "score": 6
   },
   {
-   "id": "0e03dd1187b3ee6fe8c1a5aa9d08c8d505764497",
-   "title": "OpenAI Voyager 亮相，用于 AI 辅助芯片设计和下一代游戏开发",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-   "published_at": "2026-12-21T20:00:00.000Z",
-   "score": 6
-  },
-  {
-   "id": "f1d229086fa491eae5656980f1d808d370ad105f",
-   "title": "GitHub 热门项目 agent-wechat：开源微信客户端替代方案，支持桌面、CLI、API 与 AI 智能体",
+   "id": "d00d272b2b99c11feb829323113461cd03bcf38e",
+   "title": "GitHub 热门项目 Agent-Reach：让 AI 智能体通过一个 CLI 免 API 费用读取和搜索主流网站",
    "source": "GitHub",
-   "source_url": "https://github.com/thisnick/agent-wechat",
+   "source_url": "https://github.com/Panniantong/Agent-Reach",
    "published_at": "2026-12-28T19:44:41.842Z",
    "score": 5
   },
@@ -4313,14 +4297,6 @@
    "title": "GitHub 热门项目 Decepticon：面向红队的自主黑客智能体",
    "source": "GitHub",
    "source_url": "https://github.com/BitterSecurity/Decepticon",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "score": 5
-  },
-  {
-   "id": "d00d272b2b99c11feb829323113461cd03bcf38e",
-   "title": "GitHub 热门项目 Agent-Reach：让 AI 智能体通过一个 CLI 免 API 费用读取和搜索主流网站",
-   "source": "GitHub",
-   "source_url": "https://github.com/Panniantong/Agent-Reach",
    "published_at": "2026-12-28T19:44:41.842Z",
    "score": 5
   },
@@ -8109,11 +8085,11 @@
    "score": 5
   },
   {
-   "id": "89c956ab1bb35fa4e16ef4254820514b7a030265",
-   "title": "GitHub 热门项目 agent-sprite-forge：用智能体技能把需求变成 2D 游戏素材乃至可在浏览器玩的完整游戏",
-   "source": "GitHub",
-   "source_url": "https://github.com/0x0funky/agent-sprite-forge",
-   "published_at": "2026-12-28T19:44:41.842Z",
+   "id": "13ed3187de75c5b0e41ec216de3f08dcafafbacf",
+   "title": "AI 红绿灯在蒙特利尔郊区购物高峰期引发严重拥堵，市政称车流量超出试点系统承载",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+   "published_at": "2026-12-28T20:00:00.000Z",
    "score": 4
   },
   {
@@ -8125,11 +8101,11 @@
    "score": 4
   },
   {
-   "id": "57ab4b0422e2c21436e7e570b4f71dc2561cbfde",
-   "title": "GitHub 热门项目 lusor：在云端大规模部署真实 iPhone 和 Android 设备供智能体使用",
-   "source": "GitHub",
-   "source_url": "https://github.com/lusor-ai/lusor",
-   "published_at": "2026-12-28T19:44:41.842Z",
+   "id": "14f17eec8977748d31fb1114b82169b4a399469c",
+   "title": "索尼以侵犯版权为由下架 AI 生成的《鬼灭之刃》同人电影",
+   "source": "Variety",
+   "source_url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "published_at": "2026-12-28T19:34:01.000Z",
    "score": 4
   },
   {
@@ -12461,30 +12437,6 @@
    "score": 4
   },
   {
-   "id": "4abcfe27aea459aa2029219323910f9f4fe162c0",
-   "title": "AI 为何说“应禁止卖冰淇淋”：混淆相关与因果的陷阱",
-   "source": "ITmedia",
-   "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
-   "published_at": "2026-12-21T20:00:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "8abd18d318e8ccc5f3734ec2018a184f40b37943",
-   "title": "GitHub 热门项目 Moltskin-Browser：基于 Chromium 补丁的开源指纹浏览器，供 AI 智能体使用",
-   "source": "GitHub",
-   "source_url": "https://github.com/yushui2022/Moltskin-Browser",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "score": 3
-  },
-  {
-   "id": "59cf31811ff840800f4458943c73673bc0c33fbe",
-   "title": "GitHub 热门项目 linkedin-skills：12 个用于撰写 LinkedIn 内容的 Claude Code/Codex 技能",
-   "source": "GitHub",
-   "source_url": "https://github.com/sergebulaev/linkedin-skills",
-   "published_at": "2026-12-28T19:44:41.842Z",
-   "score": 3
-  },
-  {
    "id": "2a323786ca27dc8bf2a82c900e0d0857597eaed4",
    "title": "不看 AI 生成文本的搜索：Google 和 Bing 可以这样简单做到",
    "source": "heise",
@@ -16346,22 +16298,6 @@
    "source": "CNBC",
    "source_url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
    "published_at": "2026-12-21T20:09:14.000Z",
-   "score": 3
-  },
-  {
-   "id": "f3436fda255a58bfecc79d88d91695f228257e36",
-   "title": "安卓手机或可用“Hey ChatGPT”唤醒",
-   "source": "ZDNet",
-   "source_url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
-   "published_at": "2026-12-21T20:01:35.000Z",
-   "score": 3
-  },
-  {
-   "id": "f4ac9bd1297d9492a9e4ec60f8eab7a154e87634",
-   "title": "明年还继续做软件开发吗？AI 让人离职、转型或倦怠",
-   "source": "ITmedia",
-   "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
-   "published_at": "2026-12-21T20:00:00.000Z",
    "score": 3
   },
   {

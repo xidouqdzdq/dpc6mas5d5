@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T19:54:25.213Z",
+ "updated_at": "2026-12-28T20:04:13.007Z",
  "min_mentions": 3,
  "count": 79,
  "items": [
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 264
+   "mentions_7d": 263
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 77
+   "mentions_7d": 76
   },
   {
    "name": "Microsoft",
@@ -242,20 +242,6 @@
    "mentions_7d": 14
   },
   {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 12
-  },
-  {
    "name": "Goldman Sachs",
    "zh": "高盛",
    "aliases": [
@@ -281,6 +267,20 @@
    "domain": "huggingface.co",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 11
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
    "mentions_7d": 11
   },
   {
@@ -422,6 +422,21 @@
    "mentions_7d": 7
   },
   {
+   "name": "Sony",
+   "zh": "索尼",
+   "aliases": [
+    "索尼",
+    "Sony",
+    "Sony Group",
+    "Sony Corporation",
+    "索尼集团"
+   ],
+   "domain": "sony.com",
+   "cc": "JP",
+   "ticker": "6758.T",
+   "mentions_7d": 7
+  },
+  {
    "name": "Morgan Stanley",
    "zh": "摩根士丹利",
    "aliases": [
@@ -462,21 +477,6 @@
    "domain": "jd.com",
    "cc": "CN",
    "ticker": "JD",
-   "mentions_7d": 6
-  },
-  {
-   "name": "Sony",
-   "zh": "索尼",
-   "aliases": [
-    "索尼",
-    "Sony",
-    "Sony Group",
-    "Sony Corporation",
-    "索尼集团"
-   ],
-   "domain": "sony.com",
-   "cc": "JP",
-   "ticker": "6758.T",
    "mentions_7d": 6
   },
   {
