@@ -4,8 +4,8 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { parseFeed } from './sources.mjs';
 
 export const BLOG_MODEL = process.env.BLOG_MODEL || 'claude-opus-5-6';
-const DAILY = 3, MIN = 7, FRESH = 5 * 864e5, FIRST = 14 * 864e5, UA = 'Mozilla/5.0 (compatible; news-bot/0.1)'; // 每天最多 3 篇，7 分以上才写；宁缺毋滥
-// [id, 作者, 订阅源, 博客名, 首页, 一句话介绍]。明确不许转载的（Martin Fowler）、整站收费的不放
+const RULES = 2, DAILY = 3, MIN = 7, FRESH = 5 * 864e5, FIRST = 14 * 864e5, UA = 'Mozilla/5.0 (compatible; news-bot/0.1)'; // 每天最多 3 篇，7 分以上才写；宁缺毋滥
+// [id, 作者, 订阅源, 博客名, 首页, 一句话介绍]。只放个人写的，机构报告不放；明确不许转载的（Martin Fowler）、整站收费的不放
 export const AUTHORS = [
   ['mollick', 'Ethan Mollick', 'https://www.oneusefulthing.org/feed', 'One Useful Thing', 'https://www.oneusefulthing.org/', '沃顿商学院教授，教创业、研究创业，常年写普通人怎么把 AI 用进工作和课堂。'],
   ['altman', 'Sam Altman', 'https://blog.samaltman.com/posts.atom', '个人博客', 'https://blog.samaltman.com/', 'OpenAI 联合创始人。'],
@@ -29,17 +29,14 @@ export const AUTHORS = [
   ['marcus', 'Gary Marcus', 'https://garymarcus.substack.com/feed', 'Marcus on AI', 'https://garymarcus.substack.com/', '认知科学家，最有名的 AI 泼冷水的人。'],
   ['zvi', 'Zvi Mowshowitz', 'https://thezvi.substack.com/feed', "Don't Worry About the Vase", 'https://thezvi.substack.com/', '每周把 AI 圈的事从头捋一遍的写作者。'],
   ['normal', 'Arvind Narayanan 和 Sayash Kapoor', 'https://www.normaltech.ai/feed', 'AI as Normal Technology', 'https://www.normaltech.ai/', '普林斯顿的计算机学者，《AI Snake Oil》作者。'],
-  ['semi', 'SemiAnalysis', 'https://newsletter.semianalysis.com/feed', 'SemiAnalysis', 'https://newsletter.semianalysis.com/', '专看芯片和数据中心的研究团队。'],
-  ['latent', 'Latent Space', 'https://www.latent.space/feed', 'Latent Space', 'https://www.latent.space/', '写给 AI 工程师的博客和访谈。'],
-  ['epoch', 'Epoch AI', 'https://epochai.substack.com/feed', 'Epoch AI', 'https://epoch.ai/', '用数据研究 AI 发展速度的机构。'],
-  ['metr', 'METR', 'https://metr.org/feed.xml', 'METR', 'https://metr.org/', '专门测 AI 能独立干多长活的机构。'],
 ];
 
-const SCORE = (a, t, text, n) => `给一篇英文科技博客打 0-10 分，决定要不要介绍给中文读者。读者是关注 AI 的普通人和从业者，想看名家的真见解。
+const SCORE = (a, t, text, n) => `给一篇英文科技博客打 0-10 分，决定要不要介绍给中文读者。读者多数是用 AI 干活的普通人和程序员，想看名家的真见解：AI 怎么用、工作怎么变、行业往哪走。
 看文章本身，不看作者名气：
 - 9-10：有原创见解，证据扎实或是亲手做过，读完会改变看法
 - 7-8：讲得深、有具体经历或数据，换个场合也用得上
 - 5-6：讲清楚了但不新鲜，或只有很窄的人用得上
+- 最多 6：只有圈内人才关心的，比如 AI 安全评估的细节、模型训练和芯片的技术细节、投资和供应链、某个小工具的更新
 - 0-4：公告、周报、链接合集、播客文字稿、课程和付费推销、个人近况、只有开头几段的收费文章
 以政治、选举、国家对抗、政策争论为主的，一律 0 分；和 AI、软件、芯片、互联网无关的，一律 0 分。
 只输出 JSON：{"score":数字}
@@ -50,17 +47,21 @@ const SCORE = (a, t, text, n) => `给一篇英文科技博客打 0-10 分，决�
 内容（可能截断）：
 ${text}`;
 
-const WRITE = (a, t, text, links) => `你是中文科技编辑。把下面这篇英文博客写成一篇“中文精读”，让没读过原文的人几分钟看懂作者说了什么、凭什么这么说、对自己有什么用。
+const WRITE = (a, t, text, links, recent) => `你是中文科技编辑。把下面这篇英文博客写成一篇“中文精读”，让没读过原文的人几分钟看懂作者说了什么、凭什么这么说、对自己有什么用。
 
 怎么写：
 - 用你自己的话重新讲，不要逐句翻译，不要照着原文段落顺序复述，也不要直接引用原句。可以重新组织，把最有意思的放前面。
 - 大白话，短句。专有名词第一次出现时用几个字说明是什么；产品名、型号、人名保留原文。不用感叹号，不写“值得注意的是”“总而言之”“不是……而是……”这类套话。
 - 作者的观点要写明是作者的看法（用“他”“她”“作者”都行，不确定性别就用姓名或“作者”），不加你自己的评价和推测。
 - 事实和数字必须都来自原文，不确定就不写。作者自己承认的局限、反面证据要写进去。
-- 写给普通读者：能举原文里的具体例子就不讲抽象道理。
+- 写给普通读者：能举原文里的具体例子就不讲抽象道理。只挑最有意思的三四点讲透，不求面面俱到；读者看不懂又不影响理解的术语、机构名、型号，省掉。
+- 中文和英文、数字之间空一格。
+
+最近已经写过下面这些。如果这篇讲的是其中某一篇的同一件事，只输出 {"dup":true}：
+${recent.map((p) => `- ${p.title}（${p.src}）`).join('\n') || '- 无'}
 
 输出一个 JSON 对象，不要别的文字：
-{"title":"中文标题，8-24 字，说出最有意思的那一点，不是直译","lead":"导读，80-150 字，说清谁、讲了什么、结论","body":"正文，800-1600 字，用“## 小标题”分 3-5 节，段落之间空一行；要列点时每行以“- ”开头","chart":null,"list":null,"tries":[]}
+{"title":"中文标题，8-24 字，说出最有意思的那一点，不是直译","lead":"导读，80-150 字，说清谁、讲了什么、结论","body":"正文，700-1200 字，用“## 小标题”分 3-5 节，段落之间空一行；要列点时每行以“- ”开头","chart":null,"list":null,"tries":[]}
 
 下面三项只在原文真有合适内容时才填，没有就保持 null 或 []，不要硬凑：
 - chart：原文有一组百分比、画成横条更好懂时填。{"t":"图的标题","bars":[["这一条的名字",[[数字,"几个字的说明"],[数字,"说明"]]]],"n":"一句话说明数据怎么来的"}。1-5 条，每条 1-3 段，数字照抄原文，同一条加起来不超过 100，相同含义的段用同样的说明
@@ -100,8 +101,9 @@ export function linksOf(html, host) {
 }
 
 // 模型写的东西要上页面：不合格整篇不要；图和清单不合格只丢掉那一块。图里的数字必须在原文里找得到
+const sp = (v) => v.replace(/([\u4e00-\u9fff])(?=[A-Za-z0-9])/g, '$1 ').replace(/([A-Za-z0-9%])(?=[\u4e00-\u9fff])/g, '$1 '); // 中英文之间空一格
 export function cleanPost(r, text, links = []) {
-  const s = (v, a, b) => (typeof v === 'string' && v.trim().length >= a && v.trim().length <= b ? v.trim().replace(/\*\*/g, '') : null);
+  const s = (v, a, b) => (typeof v === 'string' && v.trim().length >= a && v.trim().length <= b ? sp(v.trim().replace(/\*\*/g, '')) : null);
   const zh = (v) => v && (v.match(/[\u4e00-\u9fff]/g) || []).length / v.length > 0.4;
   const title = s(r?.title, 4, 40), lead = s(r?.lead, 40, 320), body = s(r?.body, 500, 4000);
   if (![title, lead, body].every(zh) || !/^## /m.test(body) || /https?:\/\/|<\/?[a-z]/i.test(title + lead + body)) return null;
@@ -109,10 +111,10 @@ export function cleanPost(r, text, links = []) {
   let chart = null, list = null;
   const c = r.chart, bars = Array.isArray(c?.bars) ? c.bars : [];
   if (s(c?.t, 2, 40) && bars.length && bars.length <= 5 && bars.every((b) => s(b?.[0], 1, 16) && Array.isArray(b[1]) && b[1].length && b[1].length <= 3 && b[1].every(([n, x]) => typeof n === 'number' && n > 0 && has(n) && s(x, 1, 14)) && b[1].reduce((a, [n]) => a + n, 0) <= 100.5))
-    chart = { t: c.t.trim(), bars: bars.map(([x, p]) => [x.trim(), p.map(([n, y]) => [n, y.trim()])]), n: s(c.n, 4, 200) || '' };
+    chart = { t: sp(c.t.trim()), bars: bars.map(([x, p]) => [sp(x.trim()), p.map(([n, y]) => [n, sp(y.trim())])]), n: s(c.n, 4, 200) || '' };
   const l = r.list, rows = Array.isArray(l?.rows) ? l.rows : [];
   if (s(l?.t, 2, 40) && [0, 1].every((i) => s(l.k?.[i], 1, 6)) && rows.length >= 3 && rows.length <= 6 && rows.every((x) => s(x?.[0], 1, 24) && s(x[2], 2, 120) && s(x[3], 2, 160)))
-    list = { t: l.t.trim(), k: l.k.slice(0, 2), rows: rows.map((x) => [x[0].trim(), s(x[1], 1, 24) || '', x[2].trim(), x[3].trim()]) };
+    list = { t: sp(l.t.trim()), k: l.k.slice(0, 2), rows: rows.map((x) => [x[0], x[1], x[2], x[3]].map((v) => (typeof v === 'string' ? sp(v.trim()) : ''))) };
   const tries = (Array.isArray(r.tries) ? r.tries : []).filter((x) => links[x?.[0] - 1] && s(x[1], 1, 24)).slice(0, 3).map(([n, a, b]) => [a.trim(), links[n - 1][1], s(b, 1, 30) || '']);
   return { title, lead, body, chart, list, tries };
 }
@@ -142,8 +144,9 @@ export function pick(cands, db, now) {
 export const POLITICS = /\b(war|wars|taiwan|xi jinping|xinjiang|tibet|hong kong|trump|biden|congress|senate|election|elections|military|pentagon|attorneys? general)\b/i;
 const LIMIT = 9 * 60e3; // 最多占 9 分钟，超时下轮接着做，不拖住新闻
 export async function runBlog({ dir, ask, fetchText, htmlToText, parseJson, cheap, now = Date.now() }) {
-  const F = `${dir}/blog.json`, db = existsSync(F) ? JSON.parse(readFileSync(F, 'utf8')) : {};
-  db.seen ??= {}; db.posts ??= [];
+  const F = `${dir}/blog.json`, old = existsSync(F) ? JSON.parse(readFileSync(F, 'utf8')) : {};
+  // 打分规则大改时把 RULES 加一：旧分数作废重打，人工定稿的首发文章保留
+  const first = JSON.parse(readFileSync(new URL('./blog-first.json', import.meta.url), 'utf8')), db = old.rules === RULES ? old : { rules: RULES, seen: { [first.id]: { s: first.score, t: first.published_at } }, posts: [first] };
   const t0 = Date.now(), late = () => Date.now() - t0 > LIMIT;
   const span = db.posts.length < 5 ? FIRST : FRESH, cands = [];
   await Promise.all(AUTHORS.map(async (a) => {
@@ -172,12 +175,15 @@ export async function runBlog({ dir, ask, fetchText, htmlToText, parseJson, chea
     db.seen[c.id] = { s: Number.isFinite(s) ? s : 0, t: c.time };
   } }));
   // 2. 挑、写、核
-  for (const c of pick(cands.filter((x) => db.seen[x.id]).map((x) => Object.assign(x, { score: db.seen[x.id].s })), db, now)) {
-    if (late()) break;
+  const pool = cands.filter((x) => db.seen[x.id]).map((x) => Object.assign(x, { score: db.seen[x.id].s })), tried = new Set();
+  for (let c; !late() && (c = pick(pool.filter((x) => !tried.has(x.id)), db, now)[0]); ) {
+    tried.add(c.id);
     const text = await textOf(c), links = linksOf(c.html, new URL(c.url).hostname);
-    const out = await ask(WRITE(c.a[1], c.title, text, links), BLOG_MODEL, 16000, 'medium');
+    const out = await ask(WRITE(c.a[1], c.title, text, links, db.posts.slice(0, 15)), BLOG_MODEL, 16000, 'medium');
     if (out === null) break;
-    let post = cleanPost(parseJson(out), text, links), n = 0;
+    const draft = parseJson(out);
+    if (draft?.dup) { db.seen[c.id].f = 9; console.log(`精读跳过，和写过的是同一件事：${c.title}`); continue; }
+    let post = cleanPost(draft, text, links), n = 0;
     if (post) {
       const chk = await ask(CHECK(text, JSON.stringify({ title: post.title, lead: post.lead, body: post.body, chart: post.chart, list: post.list })), BLOG_MODEL, 8000, 'medium');
       const fix = chk ? parseJson(chk)?.fix : null;

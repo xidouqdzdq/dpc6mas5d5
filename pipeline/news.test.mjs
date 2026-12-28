@@ -126,6 +126,7 @@ test('精读：合格的留下，图里的数字原文没有就不要图，链�
   const src = 'About 52% were usable and 33% needed fixes across 5,327 tasks.', links = [['game', 'https://a.com/g']];
   const p = cleanPost(POST, src, links);
   assert.equal(p.chart.bars[0][1][0][0], 52);
+  assert.equal(cleanPost({ ...POST, lead: POST.lead + '共861次AI' }, src).lead.slice(-10), '共 861 次 AI');
   assert.deepEqual(p.tries, [['小游戏', 'https://a.com/g', '能玩']]);
   assert.equal(cleanPost(POST, 'About 152% and 33.5%', links).chart, null);
   assert.equal(cleanPost({ ...POST, title: 'All In English Title' }, src), null);
