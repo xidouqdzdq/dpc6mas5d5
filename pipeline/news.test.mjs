@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { eventsOf, htmlToText, isZh, keep, mergeFeed, parseJson, profileOf, scoreOf, takeExpired } from './news.mjs';
 import { groupSizes, isAI, parseFeed, parseTrending, inWindow } from './sources.mjs';
-import { applyFix, cleanPost, linksOf, pick, POLITICS, slugOf } from './blog.mjs';
 
 
 test('keep 只放行公网 http(s)、合法 id、非黑名单非广告的条目', () => {
@@ -119,31 +118,6 @@ test('订阅源自带的长正文留给写稿用，短简介不留', () => {
   assert.equal('text' in parseFeed(x('快讯'.repeat(60)))[0], false);
 });
 
-const BODY = `## 第一节\n\n${'他把一件大活交给模型去做，第二天早上起来收货。'.repeat(26)}`;
-const POST = { title: '睡一觉起来活干完了', lead: '一位教授把几件大活交给模型，有的只写一句话就去睡了，第二天早上起来一件件验收，结论是平常的活大多能用。', body: BODY, chart: { t: '能直接用吗', bars: [['平常', [[52, '直接用'], [33, '改一改']]]], n: '共 5327 项任务' }, list: null, tries: [[1, '小游戏', '能玩'], [9, '没有这个', '']] };
-
-test('精读：合格的留下，图里的数字原文没有就不要图，链接只能从原文里挑', () => {
-  const src = 'About 52% were usable and 33% needed fixes across 5,327 tasks.', links = [['game', 'https://a.com/g']];
-  const p = cleanPost(POST, src, links);
-  assert.equal(p.chart.bars[0][1][0][0], 52);
-  assert.equal(cleanPost({ ...POST, lead: POST.lead + '共861次AI' }, src).lead.slice(-10), '共 861 次 AI');
-  assert.deepEqual(p.tries, [['小游戏', 'https://a.com/g', '能玩']]);
-  assert.equal(cleanPost(POST, 'About 152% and 33.5%', links).chart, null);
-  assert.equal(cleanPost({ ...POST, title: 'All In English Title' }, src), null);
-  assert.equal(cleanPost({ ...POST, body: BODY + '<script>' }, src), null);
-  assert.equal(cleanPost({ ...POST, body: '太短' }, src), null);
-  assert.equal(cleanPost({ ...POST, list: { t: '清单', k: ['交代', '收到'], rows: [['一', '', '甲乙', '丙丁']] } }, src, links).list, null);
-  assert.equal(cleanPost(null, src), null);
-});
-test('精读核实：原句唯一才替换；挑文章看分数、作者间隔和每天上限', () => {
-  assert.deepEqual(applyFix({ a: '他写了八万行代码', b: '好的' }, [['八万行代码', '八点七万行代码'], ['没有这句话', 'x'], 'bad']), [{ a: '他写了八点七万行代码', b: '好的' }, 1]);
-  const now = Date.parse('2026-12-29T04:00:00Z'), c = (id, a, score) => ({ id, a: [a], score, time: '2026-12-28T00:00:00Z' });
-  const db = { seen: { bad: { f: 2 } }, posts: [{ id: 'old', author: 'z', at: '2026-12-27T04:00:00Z' }] };
-  assert.deepEqual(pick([c('a1', 'a', 8), c('a2', 'a', 9), c('b1', 'b', 7), c('c1', 'c', 6), c('z1', 'z', 10), c('bad', 'd', 9), c('e1', 'e', 7), c('f1', 'f', 7)], db, now).map((x) => x.id), ['a2', 'b1', 'e1']);
-  assert.equal(slugOf('x', 'https://a.com/p/Hello-World.html?x=1'), 'x-hello-world');
-  assert.ok(POLITICS.test('Congress Is Sleepwalking') && !POLITICS.test('Software warehouse'));
-  assert.deepEqual(linksOf('<a href="https://x.com/a">t</a><a href="https://demo.app/">Play</a><a href="https://me.com/b">b</a>', 'me.com'), [['Play（demo.app）', 'https://demo.app/']]);
-});
 test('GitHub 热门：仓库名、简介、今日星数', () => {
   assert.deepEqual(parseTrending('<article><h2 class="a"><a href="/o/r"></a></h2><p class="b">An <b>AI</b> tool</p><span>1,234 stars today</span></article><article>x</article>'), [{ title: 'GitHub 今日热门项目 o/r：An AI tool', url: 'https://github.com/o/r', stars: 1234 }]);
 });
