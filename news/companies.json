@@ -1,19 +1,8 @@
 {
- "updated_at": "2026-12-28T14:00:33.782Z",
+ "updated_at": "2026-12-28T18:00:38.472Z",
  "min_mentions": 3,
- "count": 78,
+ "count": 79,
  "items": [
-  {
-   "name": "OpenAI",
-   "zh": "OpenAI",
-   "aliases": [
-    "OpenAI"
-   ],
-   "domain": "openai.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 279
-  },
   {
    "name": "Anthropic",
    "zh": "Anthropic",
@@ -23,7 +12,18 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 268
+   "mentions_7d": 277
+  },
+  {
+   "name": "OpenAI",
+   "zh": "OpenAI",
+   "aliases": [
+    "OpenAI"
+   ],
+   "domain": "openai.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 265
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 135
+   "mentions_7d": 132
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 77
+   "mentions_7d": 78
   },
   {
    "name": "Microsoft",
@@ -79,18 +79,6 @@
    "mentions_7d": 48
   },
   {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 30
-  },
-  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -101,36 +89,19 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
+   "mentions_7d": 29
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 28
-  },
-  {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 27
-  },
-  {
-   "name": "Amazon",
-   "zh": "亚马逊",
-   "aliases": [
-    "亚马逊",
-    "Amazon",
-    "AWS",
-    "Amazon Web Services",
-    "Amazon.com"
-   ],
-   "domain": "amazon.com",
-   "cc": "US",
-   "ticker": "AMZN",
-   "mentions_7d": 27
   },
   {
    "name": "SpaceX",
@@ -144,6 +115,20 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 27
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 26
   },
   {
    "name": "Ant Group",
@@ -171,7 +156,22 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 23
+   "mentions_7d": 22
+  },
+  {
+   "name": "Amazon",
+   "zh": "亚马逊",
+   "aliases": [
+    "亚马逊",
+    "Amazon",
+    "AWS",
+    "Amazon Web Services",
+    "Amazon.com"
+   ],
+   "domain": "amazon.com",
+   "cc": "US",
+   "ticker": "AMZN",
+   "mentions_7d": 22
   },
   {
    "name": "Samsung",
@@ -188,20 +188,6 @@
    "mentions_7d": 20
   },
   {
-   "name": "xAI",
-   "zh": "xAI",
-   "aliases": [
-    "xAI",
-    "x.AI",
-    "X.AI",
-    "xAI公司"
-   ],
-   "domain": "x.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 16
-  },
-  {
    "name": "Moonshot AI",
    "zh": "月之暗面",
    "aliases": [
@@ -212,6 +198,20 @@
    ],
    "domain": "moonshot.cn",
    "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 17
+  },
+  {
+   "name": "xAI",
+   "zh": "xAI",
+   "aliases": [
+    "xAI",
+    "x.AI",
+    "X.AI",
+    "xAI公司"
+   ],
+   "domain": "x.ai",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 16
   },
@@ -229,20 +229,6 @@
    "mentions_7d": 14
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 14
-  },
-  {
    "name": "Intel",
    "zh": "英特尔",
    "aliases": [
@@ -254,6 +240,20 @@
    "cc": "US",
    "ticker": "INTC",
    "mentions_7d": 14
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 12
   },
   {
    "name": "Goldman Sachs",
@@ -284,17 +284,18 @@
    "mentions_7d": 11
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
+   "name": "SK Hynix",
+   "zh": "SK海力士",
    "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
+    "SK Hynix",
+    "SK hynix",
+    "Hynix",
+    "SK海力士",
+    "海力士"
    ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
+   "domain": "skhynix.com",
+   "cc": "KR",
+   "ticker": "000660.KS",
    "mentions_7d": 10
   },
   {
@@ -312,18 +313,17 @@
    "mentions_7d": 10
   },
   {
-   "name": "SK Hynix",
-   "zh": "SK海力士",
+   "name": "AMD",
+   "zh": "AMD",
    "aliases": [
-    "SK Hynix",
-    "SK hynix",
-    "Hynix",
-    "SK海力士",
-    "海力士"
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
    ],
-   "domain": "skhynix.com",
-   "cc": "KR",
-   "ticker": "000660.KS",
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
    "mentions_7d": 9
   },
   {
@@ -368,6 +368,19 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 8
+  },
+  {
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 7
   },
   {
    "name": "Megaspeed",
@@ -477,19 +490,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 5
-  },
-  {
    "name": "Google DeepMind",
    "zh": "谷歌DeepMind",
    "aliases": [
@@ -502,21 +502,6 @@
    "domain": "deepmind.google",
    "cc": "GB",
    "ticker": null,
-   "mentions_7d": 5
-  },
-  {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
    "mentions_7d": 5
   },
   {
@@ -589,6 +574,21 @@
    "domain": "epicgames.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Oracle",
+   "zh": "甲骨文",
+   "aliases": [
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
+   ],
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
    "mentions_7d": 4
   },
   {
@@ -904,6 +904,18 @@
    "domain": "rabbit.tech",
    "cc": null,
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Netflix",
+   "zh": "奈飞",
+   "aliases": [
+    "Netflix",
+    "奈飞"
+   ],
+   "domain": "netflix.com",
+   "cc": "US",
+   "ticker": "NFLX",
    "mentions_7d": 3
   },
   {
