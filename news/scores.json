@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T18:00:38.472Z",
+ "updated_at": "2026-12-28T19:44:41.842Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2221,
+ "count": 2218,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -1157,12 +1157,44 @@
    "score": 7
   },
   {
-   "id": "bd5150563c45820d39bc5deb169ffade4a59d59d",
-   "title": "Anthropic 公布新的安全措施，限制 AI 自主性与自我改进",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
-   "published_at": "2026-12-21T18:21:00.000Z",
-   "score": 7
+   "id": "e58161aef9b2aa1efac7151d89a8e314951edee4",
+   "title": "GitHub 热门项目 NVIDIA Warp：用于 GPU 加速仿真、机器人和机器学习的 Python 框架",
+   "source": "GitHub",
+   "source_url": "https://github.com/NVIDIA/warp",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 6
+  },
+  {
+   "id": "86cd17b5526e6d46f9257b6d5ab740a49a0f55fa",
+   "title": "GitHub 热门项目 MinerU：把 PDF、Office 等复杂文档转为适合大模型的 Markdown/JSON",
+   "source": "GitHub",
+   "source_url": "https://github.com/opendatalab/MinerU",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 6
+  },
+  {
+   "id": "9af25140392200f9c3c9dd3cf43ddf6be074cb40",
+   "title": "ChatGPT 现可直接在 iPhone 上原型设计 iPhone 应用",
+   "source": "9to5Mac",
+   "source_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "published_at": "2026-12-28T18:52:22.000Z",
+   "score": 6
+  },
+  {
+   "id": "6dd9b5dbc23d232eb3ff6d1a2450a2c00efcab1f",
+   "title": "特朗普称不会签署或否决新的对华 AI 芯片限制，但该法案仍将成为法律",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+   "published_at": "2026-12-28T18:38:36.000Z",
+   "score": 6
+  },
+  {
+   "id": "83ab2b866d6f9c0785ac36ef2ed52627de71fa4b",
+   "title": "AWS 详解基于 Codex 的 OpenAI 智能体，预览期免费",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+   "published_at": "2026-12-28T18:34:28.000Z",
+   "score": 6
   },
   {
    "id": "2a3783dee67e514441174b927bb35d5d566070ca",
@@ -1610,6 +1642,14 @@
    "source": "新智元",
    "source_url": "https://aiera.com.cn/asi-post.html?id=129767",
    "published_at": "2026-12-28T00:01:10.000Z",
+   "score": 6
+  },
+  {
+   "id": "2eaec0b3ceb4eeba2dfbf10c46fd224b2afb6c44",
+   "title": "从厂商分支到原生插件：vLLM Ascend 的插件架构与演进",
+   "source": "vLLM",
+   "source_url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+   "published_at": "2026-12-28T00:00:00.000Z",
    "score": 6
   },
   {
@@ -4253,28 +4293,44 @@
    "score": 6
   },
   {
-   "id": "750d39fa58e7f22f737eb6f6cad243ee450fa2f2",
-   "title": "OpenAI 的 GPT-Ada 解决了难住专家多年的研究问题",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-   "published_at": "2026-12-21T18:55:59.000Z",
-   "score": 6
+   "id": "f1d229086fa491eae5656980f1d808d370ad105f",
+   "title": "GitHub 热门项目 agent-wechat：开源微信客户端替代方案，支持桌面、CLI、API 与 AI 智能体",
+   "source": "GitHub",
+   "source_url": "https://github.com/thisnick/agent-wechat",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 5
   },
   {
-   "id": "b6808cbbb626ff063197c561f0dc036bb6276ed2",
-   "title": "紫东太初开源 4B 具身模型，参数减半能力提升",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518393.html",
-   "published_at": "2026-12-21T18:26:18.000Z",
-   "score": 6
+   "id": "48e2323d9000979b86bb8cb085a0bf7547053818",
+   "title": "GitHub 热门项目 Decepticon：面向红队的自主黑客智能体",
+   "source": "GitHub",
+   "source_url": "https://github.com/BitterSecurity/Decepticon",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 5
   },
   {
-   "id": "a1a890e0b687450fdaebf28d6b5efbdd3db5ff55",
-   "title": "DFlash2 草稿模型让 LFM3 在笔记本和手机上最高提速 4.5 倍",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "published_at": "2026-12-21T18:12:39.000Z",
-   "score": 6
+   "id": "d00d272b2b99c11feb829323113461cd03bcf38e",
+   "title": "GitHub 热门项目 Agent-Reach：让 AI 智能体通过一个 CLI 免 API 费用读取和搜索主流网站",
+   "source": "GitHub",
+   "source_url": "https://github.com/Panniantong/Agent-Reach",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 5
+  },
+  {
+   "id": "c2ca445ce90255695564b88894bd02858760aff4",
+   "title": "研究人员诱使亚马逊健康 AI 列出自身缺陷",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+   "published_at": "2026-12-28T19:24:38.000Z",
+   "score": 5
+  },
+  {
+   "id": "3407162b6942aba77d386275a298befe78be87da",
+   "title": "解读 OpenAI 的 Skydive：是副驾驶席，而非自动驾驶",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+   "published_at": "2026-12-28T18:54:02.000Z",
+   "score": 5
   },
   {
    "id": "0c85f5150b4fce0ad977a842d74947ee23bb690b",
@@ -4314,6 +4370,14 @@
    "source": "Tom's Hardware",
    "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
    "published_at": "2026-12-28T16:27:53.000Z",
+   "score": 5
+  },
+  {
+   "id": "f02b72afedb913b7789a4760f8e44efc7cb91548",
+   "title": "重构 GitHub 的 DNS：构建更简单、更有韧性的架构",
+   "source": "GitHub",
+   "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "published_at": "2026-12-28T16:00:00.000Z",
    "score": 5
   },
   {
@@ -4882,6 +4946,22 @@
    "source": "IT之家",
    "source_url": "https://www.ithome.com/1/048/281.htm",
    "published_at": "2026-12-28T00:01:41.000Z",
+   "score": 5
+  },
+  {
+   "id": "b682e679cb2c483260eb53018175119eb852eabb",
+   "title": "论文：用一个原生多模态大模型统一流式空间推理与重建",
+   "source": "Hugging Face Papers",
+   "source_url": "https://huggingface.co/papers/2612.41456",
+   "published_at": "2026-12-28T00:00:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "b5dc77f0ea743a5ef3be751dfc7c8ef2691b4e38",
+   "title": "论文：角度调度 Muon，用显式调度取代隐式步长衰减",
+   "source": "Hugging Face Papers",
+   "source_url": "https://huggingface.co/papers/2612.34357",
+   "published_at": "2026-12-28T00:00:00.000Z",
    "score": 5
   },
   {
@@ -8029,68 +8109,60 @@
    "score": 5
   },
   {
-   "id": "03f0f5320e88ecd89653d78cefdc498f6f16ab49",
-   "title": "Anthropic 发布新 Sonnet 与 Opus，3D 能力增强",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "published_at": "2026-12-21T19:30:00.000Z",
-   "score": 5
+   "id": "89c956ab1bb35fa4e16ef4254820514b7a030265",
+   "title": "GitHub 热门项目 agent-sprite-forge：用智能体技能把需求变成 2D 游戏素材乃至可在浏览器玩的完整游戏",
+   "source": "GitHub",
+   "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 4
   },
   {
-   "id": "142a1f058bc85268b391d6d9b8b59676defeadb7",
-   "title": "OpenAI 与 Anthropic 据称为未发布模型的独家使用权开出九位数报价",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "published_at": "2026-12-21T19:28:37.000Z",
-   "score": 5
+   "id": "9490666391e9013bb5ec3487757fe64b479f4a3e",
+   "title": "GitHub 热门项目 Horizon：用 AI 构建个人专属新闻雷达",
+   "source": "GitHub",
+   "source_url": "https://github.com/Thysrael/Horizon",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 4
   },
   {
-   "id": "5d589a2e6ed11459be68c8b4eab657bd6fddc143",
-   "title": "生物学家为何预感 AI 变革将至",
-   "source": "MIT Technology Review",
-   "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "published_at": "2026-12-21T19:26:41.000Z",
-   "score": 5
+   "id": "57ab4b0422e2c21436e7e570b4f71dc2561cbfde",
+   "title": "GitHub 热门项目 lusor：在云端大规模部署真实 iPhone 和 Android 设备供智能体使用",
+   "source": "GitHub",
+   "source_url": "https://github.com/lusor-ai/lusor",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 4
   },
   {
-   "id": "cd8a3e583269958923f43ec0e0b2c5ccc593773b",
-   "title": "Claude Opus 5.6 与 Sonnet 5.6 系统卡",
-   "source": "Hacker News",
-   "source_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-   "published_at": "2026-12-21T19:20:53.000Z",
-   "score": 5
+   "id": "6b1cb4ba0f457ed83807816521ccf2d895d3cc03",
+   "title": "索尼影业以侵犯版权为由下架 AI 生成的《鬼灭之刃》同人电影",
+   "source": "Variety",
+   "source_url": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "published_at": "2026-12-28T19:34:01.000Z",
+   "score": 4
   },
   {
-   "id": "58779bbaf7ae3142b9e17bbac2049c0f1af34c14",
-   "title": "AI 驱动的 ARTEX 攻击瞄准美国芯片厂商和联邦机构",
-   "source": "BleepingComputer",
-   "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "published_at": "2026-12-21T19:02:59.000Z",
-   "score": 5
+   "id": "3abb05c243914ff28e84efa3c964cc2931b7cd40",
+   "title": "苹果赢得对 OpenAI 的文件调取令，但须缩小检索范围",
+   "source": "9to5Mac",
+   "source_url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+   "published_at": "2026-12-28T19:29:00.000Z",
+   "score": 4
   },
   {
-   "id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
-   "title": "Anthropic 发布新模型，对 AI 研究设置有争议的限制",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "published_at": "2026-12-21T19:00:00.000Z",
-   "score": 5
+   "id": "17b78411976ead280266bd7b509d785bd3a8196b",
+   "title": "Meta 因 Muse AI 智能体条款在德国收到法律警告",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+   "published_at": "2026-12-28T18:25:03.000Z",
+   "score": 4
   },
   {
-   "id": "53f6cc0daed8f22c91f4bf3091bbfb4fbd5340dc",
-   "title": "Anthropic 修订 Claude 宪法以遏制 AI 代理滥用",
-   "source": "Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
-   "published_at": "2026-12-21T18:23:06.000Z",
-   "score": 5
-  },
-  {
-   "id": "0709c648c56e5159ff659b212398c169a91edcc8",
-   "title": "OpenAI 为强大的未发布模型 GPT-Ada 寻找合作伙伴",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "published_at": "2026-12-21T18:05:35.000Z",
-   "score": 5
+   "id": "40fff9eea8d650b5d27ae6cc86c339ecbe228803",
+   "title": "报告称员工越来越多地隐瞒在工作中使用 AI",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/pausing-ai-doesnt-stop-employees-using-it-new-report-finds-workers-are-increasingly-trying-to-hide-how-much-they-use-ai-at-work",
+   "published_at": "2026-12-28T18:05:00.000Z",
+   "score": 4
   },
   {
    "id": "9b5fe5b8f6101e72bb91f555432d91abdc44c639",
@@ -12397,60 +12469,20 @@
    "score": 4
   },
   {
-   "id": "8b3acfb08fb3dacf3a9fcfb7db496681b1c5cc1e",
-   "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，限制密码学能力",
-   "source": "ZDNet",
-   "source_url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-   "published_at": "2026-12-21T19:42:34.000Z",
-   "score": 4
+   "id": "8abd18d318e8ccc5f3734ec2018a184f40b37943",
+   "title": "GitHub 热门项目 Moltskin-Browser：基于 Chromium 补丁的开源指纹浏览器，供 AI 智能体使用",
+   "source": "GitHub",
+   "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 3
   },
   {
-   "id": "3b38df34b67f1e0a409be37efb66b65cc4be32fa",
-   "title": "Anthropic 发布安全措施更严的 Claude 5.6 模型",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/anthropic-launches-claude-56-models-tighter-safeguards-6730536",
-   "published_at": "2026-12-21T19:38:49.000Z",
-   "score": 4
-  },
-  {
-   "id": "abfb253129e4ab783a9f8f82fb593c209ce01f96",
-   "title": "AI 购物：Stripe 测试面向 AI 代理的佣金",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-21T19:30:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "d1ffaede81176355c9ccd972bb2a4072e086b0fd",
-   "title": "英伟达与 SpaceXSI 加入前沿模型论坛",
-   "source": "Hacker News",
-   "source_url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "published_at": "2026-12-21T19:10:16.000Z",
-   "score": 4
-  },
-  {
-   "id": "6c92626814d05fab2e23ab34cb5894d08630c195",
-   "title": "OpenAI 向研究人员开放内部模型访问",
-   "source": "PYMNTS",
-   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-offers-researchers-access-to-in-house-models/",
-   "published_at": "2026-12-21T18:19:42.000Z",
-   "score": 4
-  },
-  {
-   "id": "26f65af84593b239d620c452678f115ccff9f42b",
-   "title": "又一名 AI 员工因前沿发展节奏担忧离开谷歌",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "published_at": "2026-12-21T18:13:37.000Z",
-   "score": 4
-  },
-  {
-   "id": "b31f4707ca9d81f760a0a3be27bac94011af4e90",
-   "title": "OpenAI 员工让实验性 EIM1 代理上线，事态走向离奇",
-   "source": "ZDNet",
-   "source_url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
-   "published_at": "2026-12-21T18:03:18.000Z",
-   "score": 4
+   "id": "59cf31811ff840800f4458943c73673bc0c33fbe",
+   "title": "GitHub 热门项目 linkedin-skills：12 个用于撰写 LinkedIn 内容的 Claude Code/Codex 技能",
+   "source": "GitHub",
+   "source_url": "https://github.com/sergebulaev/linkedin-skills",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "score": 3
   },
   {
    "id": "f934d7b6f885696b3d94f3b664675467468cf7da",
@@ -16341,54 +16373,6 @@
    "score": 3
   },
   {
-   "id": "8cc8619b7c10fd84720b51c2b38b84536927b9c7",
-   "title": "AI 时代韩国就业冷暖：受益职业的二十代后半段就业也减少 10%",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
-   "published_at": "2026-12-21T19:42:21.000Z",
-   "score": 3
-  },
-  {
-   "id": "c72e6985df0a93c01047cd25c2d9ecdcfcd4aa0d",
-   "title": "意大利监管机构调查谷歌和微软的 AI 与 Xbox 游戏业务",
-   "source": "Economic Times",
-   "source_url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
-   "published_at": "2026-12-21T19:28:19.000Z",
-   "score": 3
-  },
-  {
-   "id": "046508ccf6f044ac75b6d7dff38b345e34d8ac65",
-   "title": "黄仁勋在年终信中对员工说“我让你们失望了”",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg",
-   "published_at": "2026-12-21T19:05:31.000Z",
-   "score": 3
-  },
-  {
-   "id": "c583ba60544a926dd9ee1e54825a18114c9c4d87",
-   "title": "AI 越强网络安全股越涨？美股网络安全 ETF 创历史新高",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788616",
-   "published_at": "2026-12-21T18:48:05.000Z",
-   "score": 3
-  },
-  {
-   "id": "7a910826853926aab4072d71ef585ce13238b347",
-   "title": "Claude 破坏了最新的 Strata 版本？",
-   "source": "Hacker News",
-   "source_url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-   "published_at": "2026-12-21T18:40:23.000Z",
-   "score": 3
-  },
-  {
-   "id": "d52dc6cc5a3b33398e3ecedc477df240ff4fc0e8",
-   "title": "Anthropic 修订 Claude 宪法以遏制 AI 代理滥用",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
-   "published_at": "2026-12-21T18:21:38.000Z",
-   "score": 3
-  },
-  {
    "id": "4489be778a72fadf405d9efc2ca44a87a407bb14",
    "title": "用 Google 搜索坚持 2027 年新年计划的 6 种方法",
    "source": "Google AI",
@@ -17522,14 +17506,6 @@
    "source": "Variety",
    "source_url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
    "published_at": "2026-12-21T22:31:21.000Z",
-   "score": 2
-  },
-  {
-   "id": "fe64f4ab6a82aa53466c2e7ca976b50e47c21d4a",
-   "title": "砸钱买算力不如把 AI 当员工养：中欧方跃谈企业 AI 转型",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/518444.html",
-   "published_at": "2026-12-21T18:42:33.000Z",
    "score": 2
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:00:38.472Z",
+ "updated_at": "2026-12-28T19:44:41.842Z",
  "min_mentions": 3,
  "count": 79,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 277
+   "mentions_7d": 267
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 265
+   "mentions_7d": 264
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 132
+   "mentions_7d": 130
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 78
+   "mentions_7d": 76
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 51
+   "mentions_7d": 50
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 48
+   "mentions_7d": 49
   },
   {
    "name": "Tencent",
@@ -104,19 +104,6 @@
    "mentions_7d": 28
   },
   {
-   "name": "SpaceX",
-   "zh": "SpaceX",
-   "aliases": [
-    "SpaceX",
-    "太空探索技术公司",
-    "太空探索"
-   ],
-   "domain": "spacex.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 27
-  },
-  {
    "name": "Apple",
    "zh": "苹果",
    "aliases": [
@@ -128,7 +115,20 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 26
+   "mentions_7d": 28
+  },
+  {
+   "name": "SpaceX",
+   "zh": "SpaceX",
+   "aliases": [
+    "SpaceX",
+    "太空探索技术公司",
+    "太空探索"
+   ],
+   "domain": "spacex.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 27
   },
   {
    "name": "Ant Group",
@@ -146,19 +146,6 @@
    "mentions_7d": 25
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 22
-  },
-  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -171,6 +158,19 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
+   "mentions_7d": 24
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 22
   },
   {
@@ -242,17 +242,17 @@
    "mentions_7d": 14
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
+   "name": "NVIDIA",
+   "zh": "英伟达",
    "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
    ],
-   "domain": "huggingface.co",
+   "domain": "nvidia.com",
    "cc": "US",
-   "ticker": null,
+   "ticker": "NVDA",
    "mentions_7d": 12
   },
   {
@@ -270,17 +270,17 @@
    "mentions_7d": 12
   },
   {
-   "name": "NVIDIA",
-   "zh": "英伟达",
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
    "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
    ],
-   "domain": "nvidia.com",
+   "domain": "huggingface.co",
    "cc": "US",
-   "ticker": "NVDA",
+   "ticker": null,
    "mentions_7d": 11
   },
   {
@@ -313,6 +313,19 @@
    "mentions_7d": 10
   },
   {
+   "name": "Huawei",
+   "zh": "华为",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "Huawei Technologies"
+   ],
+   "domain": "huawei.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 9
+  },
+  {
    "name": "AMD",
    "zh": "AMD",
    "aliases": [
@@ -325,19 +338,6 @@
    "cc": "US",
    "ticker": "AMD",
    "mentions_7d": 9
-  },
-  {
-   "name": "Huawei",
-   "zh": "华为",
-   "aliases": [
-    "华为",
-    "Huawei",
-    "Huawei Technologies"
-   ],
-   "domain": "huawei.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 8
   },
   {
    "name": "SK hynix",
@@ -465,6 +465,21 @@
    "mentions_7d": 6
   },
   {
+   "name": "Sony",
+   "zh": "索尼",
+   "aliases": [
+    "索尼",
+    "Sony",
+    "Sony Group",
+    "Sony Corporation",
+    "索尼集团"
+   ],
+   "domain": "sony.com",
+   "cc": "JP",
+   "ticker": "6758.T",
+   "mentions_7d": 6
+  },
+  {
    "name": "Moore Threads",
    "zh": "摩尔线程",
    "aliases": [
@@ -545,21 +560,6 @@
    "domain": "broadcom.com",
    "cc": "US",
    "ticker": "AVGO",
-   "mentions_7d": 5
-  },
-  {
-   "name": "Sony",
-   "zh": "索尼",
-   "aliases": [
-    "索尼",
-    "Sony",
-    "Sony Group",
-    "Sony Corporation",
-    "索尼集团"
-   ],
-   "domain": "sony.com",
-   "cc": "JP",
-   "ticker": "6758.T",
    "mentions_7d": 5
   },
   {

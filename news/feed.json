@@ -1,12 +1,203 @@
 {
- "generated_at": "2026-12-28T18:00:38.472Z",
+ "generated_at": "2026-12-28T19:44:41.842Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403",
-  "Nature：HTTP 503"
+  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT",
+  "Nature：HTTP 503",
+  "MarTech：HTTP 429"
  ],
  "items": [
+  {
+   "id": "89c956ab1bb35fa4e16ef4254820514b7a030265",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 agent-sprite-forge：用智能体技能把需求变成 2D 游戏素材乃至可在浏览器玩的完整游戏"
+  },
+  {
+   "id": "9490666391e9013bb5ec3487757fe64b479f4a3e",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "url": "https://github.com/Thysrael/Horizon",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 Horizon：用 AI 构建个人专属新闻雷达"
+  },
+  {
+   "id": "f1d229086fa491eae5656980f1d808d370ad105f",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 agent-wechat：开源微信客户端替代方案，支持桌面、CLI、API 与 AI 智能体"
+  },
+  {
+   "id": "48e2323d9000979b86bb8cb085a0bf7547053818",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 Decepticon：面向红队的自主黑客智能体"
+  },
+  {
+   "id": "e58161aef9b2aa1efac7151d89a8e314951edee4",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "url": "https://github.com/NVIDIA/warp",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 NVIDIA Warp：用于 GPU 加速仿真、机器人和机器学习的 Python 框架"
+  },
+  {
+   "id": "57ab4b0422e2c21436e7e570b4f71dc2561cbfde",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 lusor-ai/lusor：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "url": "https://github.com/lusor-ai/lusor",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 lusor：在云端大规模部署真实 iPhone 和 Android 设备供智能体使用"
+  },
+  {
+   "id": "8abd18d318e8ccc5f3734ec2018a184f40b37943",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravi",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 Moltskin-Browser：基于 Chromium 补丁的开源指纹浏览器，供 AI 智能体使用"
+  },
+  {
+   "id": "d00d272b2b99c11feb829323113461cd03bcf38e",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 Panniantong/Agent-Reach：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 Agent-Reach：让 AI 智能体通过一个 CLI 免 API 费用读取和搜索主流网站"
+  },
+  {
+   "id": "86cd17b5526e6d46f9257b6d5ab740a49a0f55fa",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 opendatalab/MinerU：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "url": "https://github.com/opendatalab/MinerU",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 MinerU：把 PDF、Office 等复杂文档转为适合大模型的 Markdown/JSON"
+  },
+  {
+   "id": "59cf31811ff840800f4458943c73673bc0c33fbe",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 sergebulaev/linkedin-skills：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and ",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "published_at": "2026-12-28T19:44:41.842Z",
+   "title_zh": "GitHub 热门项目 linkedin-skills：12 个用于撰写 LinkedIn 内容的 Claude Code/Codex 技能"
+  },
+  {
+   "id": "6b1cb4ba0f457ed83807816521ccf2d895d3cc03",
+   "site_id": "variety",
+   "site_name": "Variety",
+   "source": "Variety",
+   "title": "Sony Pictures Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+   "url": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "published_at": "2026-12-28T19:34:01.000Z",
+   "title_zh": "索尼影业以侵犯版权为由下架 AI 生成的《鬼灭之刃》同人电影"
+  },
+  {
+   "id": "3abb05c243914ff28e84efa3c964cc2931b7cd40",
+   "site_id": "9to5mac",
+   "site_name": "9to5Mac",
+   "source": "9to5Mac",
+   "title": "Apple wins document order against OpenAI, but must narrow its searches",
+   "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+   "published_at": "2026-12-28T19:29:00.000Z",
+   "title_zh": "苹果赢得对 OpenAI 的文件调取令，但须缩小检索范围"
+  },
+  {
+   "id": "c2ca445ce90255695564b88894bd02858760aff4",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Researchers tricked Amazon’s Health AI into listing its own flaws",
+   "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+   "published_at": "2026-12-28T19:24:38.000Z",
+   "title_zh": "研究人员诱使亚马逊健康 AI 列出自身缺陷"
+  },
+  {
+   "id": "3407162b6942aba77d386275a298befe78be87da",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+   "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+   "published_at": "2026-12-28T18:54:02.000Z",
+   "title_zh": "解读 OpenAI 的 Skydive：是副驾驶席，而非自动驾驶"
+  },
+  {
+   "id": "9af25140392200f9c3c9dd3cf43ddf6be074cb40",
+   "site_id": "9to5mac",
+   "site_name": "9to5Mac",
+   "source": "9to5Mac",
+   "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "published_at": "2026-12-28T18:52:22.000Z",
+   "title_zh": "ChatGPT 现可直接在 iPhone 上原型设计 iPhone 应用"
+  },
+  {
+   "id": "6dd9b5dbc23d232eb3ff6d1a2450a2c00efcab1f",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+   "published_at": "2026-12-28T18:38:36.000Z",
+   "title_zh": "特朗普称不会签署或否决新的对华 AI 芯片限制，但该法案仍将成为法律"
+  },
+  {
+   "id": "83ab2b866d6f9c0785ac36ef2ed52627de71fa4b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "AWS details its Codex-powered OpenAI agents, free during preview",
+   "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+   "published_at": "2026-12-28T18:34:28.000Z",
+   "title_zh": "AWS 详解基于 Codex 的 OpenAI 智能体，预览期免费"
+  },
+  {
+   "id": "17b78411976ead280266bd7b509d785bd3a8196b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms",
+   "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+   "published_at": "2026-12-28T18:25:03.000Z",
+   "title_zh": "Meta 因 Muse AI 智能体条款在德国收到法律警告"
+  },
+  {
+   "id": "40fff9eea8d650b5d27ae6cc86c339ecbe228803",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "‘Pausing AI doesn’t stop employees using it': New report finds workers are increasingly trying to hide how much they use AI at work",
+   "url": "https://www.techradar.com/pro/pausing-ai-doesnt-stop-employees-using-it-new-report-finds-workers-are-increasingly-trying-to-hide-how-much-they-use-ai-at-work",
+   "published_at": "2026-12-28T18:05:00.000Z",
+   "title_zh": "报告称员工越来越多地隐瞒在工作中使用 AI"
+  },
   {
    "id": "0c85f5150b4fce0ad977a842d74947ee23bb690b",
    "site_id": "tomshardware",
@@ -176,6 +367,16 @@
    "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
    "published_at": "2026-12-28T16:00:00.000Z",
    "title_zh": "《杀出重围》编剧称，若生在 AI 时代，游戏将不得不思考马克思主义，而它诞生于“历史的终结”"
+  },
+  {
+   "id": "f02b72afedb913b7789a4760f8e44efc7cb91548",
+   "site_id": "github-ai",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "published_at": "2026-12-28T16:00:00.000Z",
+   "title_zh": "重构 GitHub 的 DNS：构建更简单、更有韧性的架构"
   },
   {
    "id": "e3aa9839eb9366b64f93b96eed8e421365bedfa2",
@@ -3516,6 +3717,36 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
    "published_at": "2026-12-28T00:00:00.000Z",
    "title_zh": "[AI 领袖书架] 面向后端开发者的系统设计与 Claude Code"
+  },
+  {
+   "id": "2eaec0b3ceb4eeba2dfbf10c46fd224b2afb6c44",
+   "site_id": "vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+   "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+   "published_at": "2026-12-28T00:00:00.000Z",
+   "title_zh": "从厂商分支到原生插件：vLLM Ascend 的插件架构与演进"
+  },
+  {
+   "id": "b682e679cb2c483260eb53018175119eb852eabb",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://huggingface.co/papers/2612.41456",
+   "published_at": "2026-12-28T00:00:00.000Z",
+   "title_zh": "论文：用一个原生多模态大模型统一流式空间推理与重建"
+  },
+  {
+   "id": "b5dc77f0ea743a5ef3be751dfc7c8ef2691b4e38",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "url": "https://huggingface.co/papers/2612.34357",
+   "published_at": "2026-12-28T00:00:00.000Z",
+   "title_zh": "论文：角度调度 Muon，用显式调度取代隐式步长衰减"
   },
   {
    "id": "6ab91911fb1e89050ef317cfe070e3a24080a0db",
@@ -10738,6 +10969,60 @@
    "title_zh": "换帅仅16天，字节大模型原一号位被曝离职"
   },
   {
+   "id": "a606fa3835d02db50ea86f02d0ed3c1bed96a696",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "published_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "f7e09e7efffca1d4e3f2015885693b397b8fd1bf",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "published_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "1cf455f9815fe1ffc146473c1e4aed0cb17b1d5c",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "published_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "257287419ed0cdc9830d9a6864e7260cae5c8a77",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "published_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "65c6d5a1f624405db35d093bdd8d8b1b734a2ec0",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "url": "https://huggingface.co/papers/2612.32186",
+   "published_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "049b85d44394b08b95329ba342ddb6e6702394db",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "url": "https://huggingface.co/papers/2612.35524",
+   "published_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
    "id": "0e248b3d7d9abe50827e20edf64abc9d4b95cfdd",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -14417,6 +14702,60 @@
    "title_zh": "OpenAI 开始聘请占星师提供指导"
   },
   {
+   "id": "bafb9f67477b746053a633c65766c0fc0165045d",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "published_at": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "5653ce7758f9335527f48923dad79b735101782b",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+   "url": "https://huggingface.co/papers/2612.32044",
+   "published_at": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "2018b9ac7cd98319c74b38c5d44de7d2d45fceab",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Parallelizing Flows for One-Pass Action Generation",
+   "url": "https://huggingface.co/papers/2612.37079",
+   "published_at": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "354f1418ab76cf88741653ad6d7ccff2f2feede0",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "url": "https://huggingface.co/papers/2612.39625",
+   "published_at": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "6cb1e692bbda6800f75f5b05d2b179654a105653",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+   "url": "https://huggingface.co/papers/2612.36232",
+   "published_at": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "cfc614c15408451aedd637d95498d667c2bfc19c",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "url": "https://huggingface.co/papers/2612.37536",
+   "published_at": "2026-12-24T00:00:00.000Z"
+  },
+  {
    "id": "258f42b924f472bc2028ce5356014c433788ee8f",
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
@@ -14855,6 +15194,15 @@
    "url": "https://news.ycombinator.com/item?id=51028412",
    "published_at": "2026-12-23T20:23:53.000Z",
    "title_zh": "Tell HN：不能用 Claude 来改进你的 SaaS 安全性"
+  },
+  {
+   "id": "2f18cb91dbf4ec02694313381d8a95f0ad501be7",
+   "site_id": "cloudflare-ai",
+   "site_name": "Cloudflare",
+   "source": "Cloudflare",
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "published_at": "2026-12-23T20:11:04.000Z"
   },
   {
    "id": "6ad684f8692b05c8acd5f19b5ee13fd977f90a45",
@@ -17837,6 +18185,15 @@
    "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
   },
   {
+   "id": "e82a3119362564d8dc5908945088b1ca19109645",
+   "site_id": "vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+   "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+   "published_at": "2026-12-23T00:00:00.000Z"
+  },
+  {
    "id": "10168f7d707eceae72d3d03e03d6a9dfac93d65f",
    "site_id": "nature",
    "site_name": "Nature",
@@ -18367,6 +18724,15 @@
    "title_zh": "狮门影业用 AI 为《Michael》重新配音，第三幕改剪以删除虐待指控"
   },
   {
+   "id": "0fa2b8f12d2b435f1d61c6b52c036fe9d9dcd13b",
+   "site_id": "cloudflare-ai",
+   "site_name": "Cloudflare",
+   "source": "Cloudflare",
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "url": "https://blog.cloudflare.com/autonomous-waf/",
+   "published_at": "2026-12-22T20:50:57.000Z"
+  },
+  {
    "id": "a48bb2113488ffd28a982179bb04797bd008ec71",
    "site_id": "techcrunch",
    "site_name": "TechCrunch",
@@ -18787,6 +19153,15 @@
    "title_zh": "标普将英伟达评级下调至 AA-"
   },
   {
+   "id": "02832e912cd99ccbae3f8a46159bd5c669311bc0",
+   "site_id": "cloudflare-ai",
+   "site_name": "Cloudflare",
+   "source": "Cloudflare",
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "published_at": "2026-12-22T17:10:18.000Z"
+  },
+  {
    "id": "ce1caf3b02ad5f0c45e84d8ed2d66a1f672a5e88",
    "site_id": "cnbc",
    "site_name": "CNBC",
@@ -18905,6 +19280,15 @@
    "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
    "published_at": "2026-12-22T16:00:00.000Z",
    "title_zh": "Things 3.26 支持 ChatGPT 和 Claude 在 Mac 上管理待办"
+  },
+  {
+   "id": "1e960c35a7669839ae0b8119a56c26564c6a0e70",
+   "site_id": "github-ai",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "published_at": "2026-12-22T16:00:00.000Z"
   },
   {
    "id": "f3895e62a6bb87296bee712d91604f320b9222d6",
@@ -21441,6 +21825,24 @@
    "title_zh": "OpenAI 在加拿大开设办公室"
   },
   {
+   "id": "eebe4b20d4ca6706d5785e62d86a8e3df6c42a54",
+   "site_id": "vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "Exploiting Activation Sparsity in Amazon Ergo",
+   "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+   "published_at": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "id": "b7ba8f403d588ebec5d7fd91c9bf4ad0c5144640",
+   "site_id": "apple-ml",
+   "site_name": "Apple",
+   "source": "Apple",
+   "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+   "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+   "published_at": "2026-12-22T00:00:00.000Z"
+  },
+  {
    "id": "31a44a41805edafdcfebb7d35dca22d709aa5a8e",
    "site_id": "nature",
    "site_name": "Nature",
@@ -21901,6 +22303,15 @@
    "title_zh": "Epic Games 禁止将其游戏代码和内容用于 AI 训练"
   },
   {
+   "id": "e141afbb1ce566ddb12c67acfe1d9b44957ffc87",
+   "site_id": "bair",
+   "site_name": "Berkeley AI Research",
+   "source": "Berkeley AI Research",
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "published_at": "2026-12-21T21:30:00.000Z"
+  },
+  {
    "id": "c7d745aa6fdb28ef6bec691c6b277c76112329b5",
    "site_id": "siliconangle",
    "site_name": "SiliconANGLE",
@@ -21969,6 +22380,15 @@
    "url": "https://wallstreetcn.com/articles/3788622",
    "published_at": "2026-12-21T21:01:48.000Z",
    "title_zh": "刚转多头五天后清仓，Burry 卖出英伟达看涨期权"
+  },
+  {
+   "id": "92bc3eb3cdb215ad591a3ffe1d6e2086b565f1cd",
+   "site_id": "bair",
+   "site_name": "Berkeley AI Research",
+   "source": "Berkeley AI Research",
+   "title": "Learning Continually from Inference Compute",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "published_at": "2026-12-21T20:54:00.000Z"
   },
   {
    "id": "af539f280311ddf5939cae6c675b12fcd5db38f2",
@@ -22136,284 +22556,6 @@
    "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
    "published_at": "2026-12-21T19:47:31.000Z",
    "title_zh": "94% 使用 AI 的中小企业负责人称节省大量时间"
-  },
-  {
-   "id": "6e678efbe37c4c5c2fa7012160c5af502bc64577",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
-   "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
-   "published_at": "2026-12-21T19:43:59.000Z"
-  },
-  {
-   "id": "8b3acfb08fb3dacf3a9fcfb7db496681b1c5cc1e",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
-   "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-   "published_at": "2026-12-21T19:42:34.000Z",
-   "title_zh": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，限制密码学能力"
-  },
-  {
-   "id": "8cc8619b7c10fd84720b51c2b38b84536927b9c7",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
-   "published_at": "2026-12-21T19:42:21.000Z",
-   "title_zh": "AI 时代韩国就业冷暖：受益职业的二十代后半段就业也减少 10%"
-  },
-  {
-   "id": "3b38df34b67f1e0a409be37efb66b65cc4be32fa",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
-   "url": "https://www.channelnewsasia.com/business/anthropic-launches-claude-56-models-tighter-safeguards-6730536",
-   "published_at": "2026-12-21T19:38:49.000Z",
-   "title_zh": "Anthropic 发布安全措施更严的 Claude 5.6 模型"
-  },
-  {
-   "id": "abfb253129e4ab783a9f8f82fb593c209ce01f96",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
-   "url": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-21T19:30:00.000Z",
-   "title_zh": "AI 购物：Stripe 测试面向 AI 代理的佣金"
-  },
-  {
-   "id": "03f0f5320e88ecd89653d78cefdc498f6f16ab49",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "published_at": "2026-12-21T19:30:00.000Z",
-   "title_zh": "Anthropic 发布新 Sonnet 与 Opus，3D 能力增强"
-  },
-  {
-   "id": "142a1f058bc85268b391d6d9b8b59676defeadb7",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "published_at": "2026-12-21T19:28:37.000Z",
-   "title_zh": "OpenAI 与 Anthropic 据称为未发布模型的独家使用权开出九位数报价"
-  },
-  {
-   "id": "c72e6985df0a93c01047cd25c2d9ecdcfcd4aa0d",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
-   "published_at": "2026-12-21T19:28:19.000Z",
-   "title_zh": "意大利监管机构调查谷歌和微软的 AI 与 Xbox 游戏业务"
-  },
-  {
-   "id": "5d589a2e6ed11459be68c8b4eab657bd6fddc143",
-   "site_id": "mittr",
-   "site_name": "MIT Technology Review",
-   "source": "MIT Technology Review",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "published_at": "2026-12-21T19:26:41.000Z",
-   "title_zh": "生物学家为何预感 AI 变革将至"
-  },
-  {
-   "id": "cd8a3e583269958923f43ec0e0b2c5ccc593773b",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-   "published_at": "2026-12-21T19:20:53.000Z",
-   "title_zh": "Claude Opus 5.6 与 Sonnet 5.6 系统卡"
-  },
-  {
-   "id": "12e1ab72f825208fc78c66971d979a065febd373",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "In a first, Amazon opens site to external AI",
-   "url": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
-   "published_at": "2026-12-21T19:20:06.000Z"
-  },
-  {
-   "id": "d1ffaede81176355c9ccd972bb2a4072e086b0fd",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "published_at": "2026-12-21T19:10:16.000Z",
-   "title_zh": "英伟达与 SpaceXSI 加入前沿模型论坛"
-  },
-  {
-   "id": "046508ccf6f044ac75b6d7dff38b345e34d8ac65",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Jensen Huang tells Nvidia staff ‘I let you down’ in an end-of-year note",
-   "url": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg",
-   "published_at": "2026-12-21T19:05:31.000Z",
-   "title_zh": "黄仁勋在年终信中对员工说“我让你们失望了”"
-  },
-  {
-   "id": "58779bbaf7ae3142b9e17bbac2049c0f1af34c14",
-   "site_id": "bleeping",
-   "site_name": "BleepingComputer",
-   "source": "BleepingComputer",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "published_at": "2026-12-21T19:02:59.000Z",
-   "title_zh": "AI 驱动的 ARTEX 攻击瞄准美国芯片厂商和联邦机构"
-  },
-  {
-   "id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "published_at": "2026-12-21T19:00:00.000Z",
-   "title_zh": "Anthropic 发布新模型，对 AI 研究设置有争议的限制"
-  },
-  {
-   "id": "750d39fa58e7f22f737eb6f6cad243ee450fa2f2",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-   "published_at": "2026-12-21T18:55:59.000Z",
-   "title_zh": "OpenAI 的 GPT-Ada 解决了难住专家多年的研究问题"
-  },
-  {
-   "id": "c583ba60544a926dd9ee1e54825a18114c9c4d87",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
-   "url": "https://wallstreetcn.com/articles/3788616",
-   "published_at": "2026-12-21T18:48:05.000Z",
-   "title_zh": "AI 越强网络安全股越涨？美股网络安全 ETF 创历史新高"
-  },
-  {
-   "id": "fe64f4ab6a82aa53466c2e7ca976b50e47c21d4a",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
-   "url": "https://www.qbitai.com/2026/12/518444.html",
-   "published_at": "2026-12-21T18:42:33.000Z",
-   "title_zh": "砸钱买算力不如把 AI 当员工养：中欧方跃谈企业 AI 转型"
-  },
-  {
-   "id": "7a910826853926aab4072d71ef585ce13238b347",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude sabotaged latest Strata release?",
-   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-   "published_at": "2026-12-21T18:40:23.000Z",
-   "title_zh": "Claude 破坏了最新的 Strata 版本？"
-  },
-  {
-   "id": "b6808cbbb626ff063197c561f0dc036bb6276ed2",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-   "url": "https://www.qbitai.com/2026/12/518393.html",
-   "published_at": "2026-12-21T18:26:18.000Z",
-   "title_zh": "紫东太初开源 4B 具身模型，参数减半能力提升"
-  },
-  {
-   "id": "53f6cc0daed8f22c91f4bf3091bbfb4fbd5340dc",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
-   "published_at": "2026-12-21T18:23:06.000Z",
-   "title_zh": "Anthropic 修订 Claude 宪法以遏制 AI 代理滥用"
-  },
-  {
-   "id": "d52dc6cc5a3b33398e3ecedc477df240ff4fc0e8",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
-   "url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
-   "published_at": "2026-12-21T18:21:38.000Z",
-   "title_zh": "Anthropic 修订 Claude 宪法以遏制 AI 代理滥用"
-  },
-  {
-   "id": "bd5150563c45820d39bc5deb169ffade4a59d59d",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-   "url": "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481",
-   "published_at": "2026-12-21T18:21:00.000Z",
-   "title_zh": "Anthropic 公布新的安全措施，限制 AI 自主性与自我改进"
-  },
-  {
-   "id": "6c92626814d05fab2e23ab34cb5894d08630c195",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "OpenAI Offers Researchers Access to In-House Models",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-offers-researchers-access-to-in-house-models/",
-   "published_at": "2026-12-21T18:19:42.000Z",
-   "title_zh": "OpenAI 向研究人员开放内部模型访问"
-  },
-  {
-   "id": "26f65af84593b239d620c452678f115ccff9f42b",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "published_at": "2026-12-21T18:13:37.000Z",
-   "title_zh": "又一名 AI 员工因前沿发展节奏担忧离开谷歌"
-  },
-  {
-   "id": "a1a890e0b687450fdaebf28d6b5efbdd3db5ff55",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "published_at": "2026-12-21T18:12:39.000Z",
-   "title_zh": "DFlash2 草稿模型让 LFM3 在笔记本和手机上最高提速 4.5 倍"
-  },
-  {
-   "id": "0709c648c56e5159ff659b212398c169a91edcc8",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "published_at": "2026-12-21T18:05:35.000Z",
-   "title_zh": "OpenAI 为强大的未发布模型 GPT-Ada 寻找合作伙伴"
-  },
-  {
-   "id": "b31f4707ca9d81f760a0a3be27bac94011af4e90",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
-   "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
-   "published_at": "2026-12-21T18:03:18.000Z",
-   "title_zh": "OpenAI 员工让实验性 EIM1 代理上线，事态走向离奇"
   }
  ]
 }
