@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T22:00:55.897Z",
+ "updated_at": "2026-12-28T00:00:37.590Z",
  "min_mentions": 3,
  "count": 74,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 301
+   "mentions_7d": 299
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 266
+   "mentions_7d": 261
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 133
+   "mentions_7d": 134
   },
   {
    "name": "Google",
@@ -49,7 +49,20 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 69
+   "mentions_7d": 72
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
+   "mentions_7d": 50
   },
   {
    "name": "Meta",
@@ -63,20 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 49
-  },
-  {
-   "name": "Microsoft",
-   "zh": "微软",
-   "aliases": [
-    "微软",
-    "Microsoft",
-    "MSFT"
-   ],
-   "domain": "microsoft.com",
-   "cc": "US",
-   "ticker": "MSFT",
-   "mentions_7d": 48
+   "mentions_7d": 47
   },
   {
    "name": "Apple",
@@ -146,19 +146,6 @@
    "mentions_7d": 25
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 20
-  },
-  {
    "name": "Ant Group",
    "zh": "蚂蚁集团",
    "aliases": [
@@ -169,6 +156,19 @@
     "蚂蚁金服"
    ],
    "domain": "antgroup.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 21
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 20
@@ -253,21 +253,7 @@
    "domain": "intel.com",
    "cc": "US",
    "ticker": "INTC",
-   "mentions_7d": 12
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 10
+   "mentions_7d": 13
   },
   {
    "name": "Goldman Sachs",
@@ -281,6 +267,20 @@
    "domain": "goldmansachs.com",
    "cc": "US",
    "ticker": "GS",
+   "mentions_7d": 11
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
    "mentions_7d": 10
   },
   {
@@ -312,20 +312,6 @@
    "mentions_7d": 9
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 8
-  },
-  {
    "name": "MiniMax",
    "zh": "MiniMax",
    "aliases": [
@@ -338,6 +324,20 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 8
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 7
   },
   {
    "name": "Cloudflare",
@@ -482,6 +482,19 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 5
+  },
+  {
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 4
   },
   {
    "name": "Google DeepMind",
@@ -851,19 +864,6 @@
    "cc": "CN",
    "ticker": "BIDU",
    "mentions_7d": 3
-  },
-  {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 2
   },
   {
    "name": "Arm",

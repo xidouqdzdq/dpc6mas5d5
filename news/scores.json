@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T22:00:55.897Z",
+ "updated_at": "2026-12-28T00:00:37.590Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2101,
+ "count": 2099,
  "items": [
   {
    "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
@@ -26,14 +26,6 @@
    "source": "OpenAI",
    "source_url": "https://openai.com/index/voyager",
    "published_at": "2026-12-21T14:00:00.000Z",
-   "score": 9
-  },
-  {
-   "id": "945597f48594e545b17977815c79eb67afdb70aa",
-   "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6",
-   "source": "Anthropic",
-   "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "published_at": "2026-12-21T00:00:00.000Z",
    "score": 9
   },
   {
@@ -205,12 +197,12 @@
    "score": 8
   },
   {
-   "id": "02568edd5c6a3ae306cea14925a050820a3f0e71",
-   "title": "Anthropic 试行为 AI 自我改进设置“速度限制”",
-   "source": "Anthropic",
-   "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 8
+   "id": "cc44520e3c993704e338dee8117e30f5f963f95f",
+   "title": "OpenAI 宣称攻克完整强 BSD 猜想",
+   "source": "新智元",
+   "source_url": "https://aiera.com.cn/asi-post.html?id=129746",
+   "published_at": "2026-12-28T00:00:27.000Z",
+   "score": 7
   },
   {
    "id": "8e170930ce66db7455a19962fb10fdd6fe4fde1a",
@@ -1261,28 +1253,20 @@
    "score": 7
   },
   {
-   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
-   "title": "OpenAI 发布 GPT-6.2 Cyber 及 Daybreak 中的网络安全关键模型",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 7
+   "id": "a2c9d58323ee9d53d45333e64da002020c6c7527",
+   "title": "英特尔借英伟达新限制争取中国 AI 芯片大单，200 万块 Crescent Island D270 GPU 或价值 200 亿美元",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+   "published_at": "2026-12-27T23:05:00.000Z",
+   "score": 6
   },
   {
-   "id": "4b2b099dde5908b26e5b7830e34dbd11f6165695",
-   "title": "Anthropic 分享当前对齐 Claude 的方法",
-   "source": "Anthropic",
-   "source_url": "https://www.anthropic.com/research/aligning-claude",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 7
-  },
-  {
-   "id": "089c851ac376863735ce94c7b109738942758e35",
-   "title": "Meta 发布可本地运行的 AI 模型 Muse Glimmer 1.5，支持视频输入",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
-   "published_at": "2026-12-20T23:29:15.000Z",
-   "score": 7
+   "id": "53a179559e9c9d6a4d0b073e72b2a5ded2f1d4f9",
+   "title": "法国 AI 公司 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/271.htm",
+   "published_at": "2026-12-27T23:04:19.000Z",
+   "score": 6
   },
   {
    "id": "e74f2ebc74d15331e9a7656b312839ceb25c1c20",
@@ -4205,36 +4189,52 @@
    "score": 6
   },
   {
-   "id": "ab58cf1a1316869625cdee03807fd96b930165e7",
-   "title": "Anthropic 更新 Claude 的行为准则（宪法）",
-   "source": "Anthropic",
-   "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 6
+   "id": "6ab91911fb1e89050ef317cfe070e3a24080a0db",
+   "title": "纳德拉主张限制智能体的系统访问权限",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4131116851701248?f=rss",
+   "published_at": "2026-12-27T23:59:15.000Z",
+   "score": 5
   },
   {
-   "id": "bf713c402eccbc26e939671643d2644f55f02a7c",
-   "title": "微软 CEO 纳德拉：前沿 AI 模型应优先、按成本价提供给网络安全防御人员",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/851.htm",
-   "published_at": "2026-12-20T23:21:24.000Z",
-   "score": 6
+   "id": "729d61ff433217765d6a427df229be252496366a",
+   "title": "十亿参数级大语言模型能耗大幅降低",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4131089573914118?f=rss",
+   "published_at": "2026-12-27T23:31:32.000Z",
+   "score": 5
   },
   {
-   "id": "c5f42d757978ef91caaee7b139dc8f0522e2d078",
-   "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-   "source": "少数派",
-   "source_url": "https://sspai.com/post/121121",
-   "published_at": "2026-12-20T23:11:40.000Z",
-   "score": 6
+   "id": "8e688269eb12b9a06fa634829a6b70cf26b5cd24",
+   "title": "法国 Mistral AI 在 11 月遭遇网络攻击",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4131088542787074?f=rss",
+   "published_at": "2026-12-27T23:29:29.000Z",
+   "score": 5
   },
   {
-   "id": "a5d6438ed2366f39b3835faef3eb3e6038a22c8f",
-   "title": "美国参议院一致通过收紧 AI 出口管制的法案",
-   "source": "Semafor",
-   "source_url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
-   "published_at": "2026-12-20T22:28:53.000Z",
-   "score": 6
+   "id": "a34571bf91a6b6e1246520482d85436a3358f1d9",
+   "title": "谷歌限制 Gemini 协助破解加密",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4131072350906112?f=rss",
+   "published_at": "2026-12-27T23:13:53.000Z",
+   "score": 5
+  },
+  {
+   "id": "9c96e181c4914d1d088f42b68d5a21c02fd57699",
+   "title": "特朗普警告共和党人：芯片出口法案将使攻击台湾“不可避免”",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "published_at": "2026-12-27T22:15:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "d957620912fedc1a897d4423d7369939afb6dd6b",
+   "title": "数学家陶哲轩称过度依赖 AI 可能造成“认知肥胖”",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/terence-tao-ai-reliance-cognitive-obesity-2026-12",
+   "published_at": "2026-12-27T22:03:12.000Z",
+   "score": 5
   },
   {
    "id": "59c60df11ecd1b647cca5c5eb9e2f3b19831b9c5",
@@ -4242,6 +4242,14 @@
    "source": "Android Police",
    "source_url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
    "published_at": "2026-12-27T22:00:10.000Z",
+   "score": 5
+  },
+  {
+   "id": "3e4ca081ab22b78a24514e1c7652126aa0f4ee90",
+   "title": "回顾 2026 年 AI 三巨头发布的模型：Mythos 发布、Fable 停止提供、Gemini 反超",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+   "published_at": "2026-12-27T22:00:00.000Z",
    "score": 5
   },
   {
@@ -7733,44 +7741,60 @@
    "score": 5
   },
   {
-   "id": "82dc2eb4035e9fc10897aceb143dc3e6dd94b6be",
-   "title": "Anthropic 发起生物学“猜想”合作，受到审视",
-   "source": "Nature",
-   "source_url": "https://www.nature.com/articles/d41586-026-04177-7",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 5
+   "id": "fd5ebde505a6f6bd75977902d411f0afe3acad07",
+   "title": "钛晨报：北京印发“十五五”金融业规划；Anthropic 限制外部预训练研究，蚂蚁等中国公司反制；高盛称存储芯片价格已涨 300%",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8254620.html",
+   "published_at": "2026-12-27T23:20:00.000Z",
+   "score": 4
   },
   {
-   "id": "172f1be2a9146598fab59c424689c7a6e6a7d0d9",
-   "title": "OpenAI 的贷款方担忧其偿债能力",
-   "source": "PYMNTS",
-   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/",
-   "published_at": "2026-12-20T23:13:20.000Z",
-   "score": 5
-  },
-  {
-   "id": "0701b6365593a13f085357b08ac29f8cd2bcf5a4",
-   "title": "Mixture-of-Loops Transformer",
-   "source": "Hacker News",
-   "source_url": "https://arxiv.org/abs/2611.34923",
-   "published_at": "2026-12-20T22:37:03.000Z",
-   "score": 5
-  },
-  {
-   "id": "10cb3cbe3372aea4363e7f0288a7f79ad75d4536",
-   "title": "Meta 将把与 AI 智能体 Muse 的对话用于广告，关闭后已共享信息仍可能继续使用",
+   "id": "d1c38ee88502ed2b536bf76af6e507561b37b996",
+   "title": "“SIer 将衰退”“富士通 Copilot 使用率超九成”：AI 如何改变工程师与 IT 人员的工作和职业",
    "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-   "published_at": "2026-12-20T22:25:27.000Z",
-   "score": 5
+   "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+   "published_at": "2026-12-27T23:00:00.000Z",
+   "score": 4
   },
   {
-   "id": "2c07f9bd9ad3cb1dc75681a3d2a3dd847917dfd9",
-   "title": "OpenAI 推迟 IPO，Anthropic 在抛售中上市，贷款方开始犹豫",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-   "published_at": "2026-12-20T22:06:01.000Z",
-   "score": 5
+   "id": "d7670e9703d894b1329cde173c9b3ceabc7d301e",
+   "title": "日立为何与 Sakana AI 合作？应对物理 AI“停机风险”的安全策略",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+   "published_at": "2026-12-27T23:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "bb864d58f5e14ee2e6bf95eb10066983f71eac92",
+   "title": "谷歌限制 Gemini 用于密码破解，最新模型加入专门安全措施",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+   "published_at": "2026-12-27T22:58:56.000Z",
+   "score": 4
+  },
+  {
+   "id": "b910e78e676e2477b6348ad594eee18bba26c77b",
+   "title": "责任的重新中心化：AI 智能体时代的组织治理",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917470.html?f=rss",
+   "published_at": "2026-12-27T22:09:04.000Z",
+   "score": 4
+  },
+  {
+   "id": "74525e3a351085b7512e96a030657f15a054867d",
+   "title": "Claude Enterprise 模型设置 1 月 5 日自动变更：IT 部门需确认的 AI 更新汇总",
+   "source": "ITmedia",
+   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "score": 4
+  },
+  {
+   "id": "e013bd6d3f72e449fd05d555fc1d48d2da9199f3",
+   "title": "日本“需要 AI 英雄”：AMD 前高管创办的 AI 新公司负责人谈如何实现主权 AI",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "score": 4
   },
   {
    "id": "7328311011e15b9de8e2832dbed588fccc0aedfb",
@@ -11829,36 +11853,44 @@
    "score": 4
   },
   {
-   "id": "1c9692f31592071891a4b9fffa570728da91e533",
-   "title": "Hebbia 使用 GPT-6.3，得出正确答案所需步骤减少 40%",
-   "source": "OpenAI",
-   "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 4
+   "id": "b368805903790f95eb964824ccba020b44024b30",
+   "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：说不准",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/048/274.htm",
+   "published_at": "2026-12-27T23:25:07.000Z",
+   "score": 3
   },
   {
-   "id": "b9a4521b6ae9d2f6499c010611a95ea47359162e",
-   "title": "[AI 领袖书架] 从 LLMOps 到 AgentOps",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 4
+   "id": "1c6f5fd834fa295c13960ad8e35efaa4972fbedf",
+   "title": "AI 融入工作流，电子硬件创新提速",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4131085157869320?f=rss",
+   "published_at": "2026-12-27T23:24:02.000Z",
+   "score": 3
   },
   {
-   "id": "c7eef21e2726bb68b01124af86fb56ab90f6b98a",
-   "title": "如何摆脱“只是加个 AI 工具”：走出 PoC 阶段的企业有哪些共同点",
+   "id": "06a09fa90d43167b3841bc40294d5b2c8cacf0c6",
+   "title": "同岗位三月降薪一万，AI导演不再吃香",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4917420.html?f=rss",
+   "published_at": "2026-12-27T23:02:57.000Z",
+   "score": 3
+  },
+  {
+   "id": "900f5378047155fefc2ca3a83649b502eb17fc8d",
+   "title": "麒麟啤酒改造采购分析：洽谈中由 AI 即时作答，不再依赖 SQL",
    "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
-   "published_at": "2026-12-20T23:00:00.000Z",
-   "score": 4
+   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "score": 3
   },
   {
-   "id": "4447de07f652a08aba50bb93a770b9de390e6830",
-   "title": "日本 AI 会一直被中美左右吗？三位专家谈“主权 AI”的真正含义",
+   "id": "9286ca476da5abb4439711bf96ab486d76952ed7",
+   "title": "故乡纳税网站也要应对“离站”：电算推进 MCP 支持的原因",
    "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-   "published_at": "2026-12-20T23:00:00.000Z",
-   "score": 4
+   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "score": 3
   },
   {
    "id": "b99155b1af50502a1b6df051521382fba2097df5",
@@ -11930,14 +11962,6 @@
    "source": "TechRadar",
    "source_url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
    "published_at": "2026-12-27T11:30:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "06a09fa90d43167b3841bc40294d5b2c8cacf0c6",
-   "title": "同岗位三月降薪一万，AI导演不再吃香",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917420.html?f=rss",
-   "published_at": "2026-12-27T11:10:35.000Z",
    "score": 3
   },
   {
@@ -15501,36 +15525,12 @@
    "score": 3
   },
   {
-   "id": "a93e991505fd163086356f67a65087ea2317e976",
-   "title": "再见，Anthropic",
-   "source": "Hacker News",
-   "source_url": "https://verne.sh/goodbye-anthropic/",
-   "published_at": "2026-12-20T23:50:36.000Z",
-   "score": 3
-  },
-  {
-   "id": "d00ca6c28f8dbbe256aa3857bb4c7b1b95a5d691",
-   "title": "大力拥抱 AI 却禁止用自家游戏训练 AI，Epic 被玩家质疑双标",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/848.htm",
-   "published_at": "2026-12-20T23:11:05.000Z",
-   "score": 3
-  },
-  {
-   "id": "63590a2648eeddade2200760a9a57eafe7013965",
-   "title": "《沙丘 3》导演维伦纽瓦：电影零 AI 制作，但不反对同行使用",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/044/846.htm",
-   "published_at": "2026-12-20T23:00:14.000Z",
-   "score": 3
-  },
-  {
-   "id": "e6207fddf789ccd0930b64ceec95794cd84ee7e6",
-   "title": "民调显示多数美国人担心未来一年出现重大 AI 危机",
-   "source": "Semafor",
-   "source_url": "https://www.semafor.com/article/12/20/2026/most-americans-fear-major-ai-crisis-in-the-next-year-poll-shows",
-   "published_at": "2026-12-20T22:34:47.000Z",
-   "score": 3
+   "id": "73c494995f1b61669e7dd2b65adc8439cd75e05a",
+   "title": "年末年始学 AI：免费资料与教材汇总（2026 年版）",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+   "published_at": "2026-12-27T23:00:00.000Z",
+   "score": 2
   },
   {
    "id": "66fd4d6a08f3c399e78bb550bd3df7209913efb9",
@@ -16594,22 +16594,6 @@
    "source": "CNA",
    "source_url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621",
    "published_at": "2026-12-21T00:51:07.000Z",
-   "score": 2
-  },
-  {
-   "id": "afee944103753f7bb7ae4c0e9821b31e7cbc38de",
-   "title": "作者更正：迈向自主医疗人工智能体",
-   "source": "Nature",
-   "source_url": "https://www.nature.com/articles/s41586-026-11551-y",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "fe2cd17e8f29f028b24ee8f7ca7c4e609bdfed47",
-   "title": "图解：AI 时代有望吃香的 15 个大学专业",
-   "source": "Korea Herald",
-   "source_url": "https://www.koreaherald.com/article/10975276",
-   "published_at": "2026-12-20T23:00:00.000Z",
    "score": 2
   },
   {

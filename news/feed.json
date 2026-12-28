@@ -1,11 +1,194 @@
 {
- "generated_at": "2026-12-27T22:00:55.897Z",
+ "generated_at": "2026-12-28T00:00:37.590Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：fetch failed ENOTFOUND",
-  "Nature：HTTP 503"
+  "Tech.eu：HTTP 403",
+  "Nature：HTTP 503",
+  "华尔街见闻：The operation was aborted due to timeout",
+  "Hacker News：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "cc44520e3c993704e338dee8117e30f5f963f95f",
+   "site_id": "aiera",
+   "site_name": "新智元",
+   "source": "新智元",
+   "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+   "url": "https://aiera.com.cn/asi-post.html?id=129746",
+   "published_at": "2026-12-28T00:00:27.000Z",
+   "title_zh": "OpenAI 宣称攻克完整强 BSD 猜想"
+  },
+  {
+   "id": "6ab91911fb1e89050ef317cfe070e3a24080a0db",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "纳德拉主张限制智能体的系统访问权限",
+   "url": "https://36kr.com/newsflashes/4131116851701248?f=rss",
+   "published_at": "2026-12-27T23:59:15.000Z",
+   "title_zh": "纳德拉主张限制智能体的系统访问权限"
+  },
+  {
+   "id": "729d61ff433217765d6a427df229be252496366a",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "十亿参数级大语言模型能耗大幅降低",
+   "url": "https://36kr.com/newsflashes/4131089573914118?f=rss",
+   "published_at": "2026-12-27T23:31:32.000Z",
+   "title_zh": "十亿参数级大语言模型能耗大幅降低"
+  },
+  {
+   "id": "8e688269eb12b9a06fa634829a6b70cf26b5cd24",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "法国Mistral AI在11月遭遇网络攻击",
+   "url": "https://36kr.com/newsflashes/4131088542787074?f=rss",
+   "published_at": "2026-12-27T23:29:29.000Z",
+   "title_zh": "法国 Mistral AI 在 11 月遭遇网络攻击"
+  },
+  {
+   "id": "b368805903790f95eb964824ccba020b44024b30",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+   "url": "https://www.ithome.com/1/048/274.htm",
+   "published_at": "2026-12-27T23:25:07.000Z",
+   "title_zh": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：说不准"
+  },
+  {
+   "id": "1c6f5fd834fa295c13960ad8e35efaa4972fbedf",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "AI融入“工作流” 电子硬件创新再提速",
+   "url": "https://36kr.com/newsflashes/4131085157869320?f=rss",
+   "published_at": "2026-12-27T23:24:02.000Z",
+   "title_zh": "AI 融入工作流，电子硬件创新提速"
+  },
+  {
+   "id": "fd5ebde505a6f6bd75977902d411f0afe3acad07",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+   "url": "https://www.tmtpost.com/8254620.html",
+   "published_at": "2026-12-27T23:20:00.000Z",
+   "title_zh": "钛晨报：北京印发“十五五”金融业规划；Anthropic 限制外部预训练研究，蚂蚁等中国公司反制；高盛称存储芯片价格已涨 300%"
+  },
+  {
+   "id": "a34571bf91a6b6e1246520482d85436a3358f1d9",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "谷歌限制Gemini协助破解加密",
+   "url": "https://36kr.com/newsflashes/4131072350906112?f=rss",
+   "published_at": "2026-12-27T23:13:53.000Z",
+   "title_zh": "谷歌限制 Gemini 协助破解加密"
+  },
+  {
+   "id": "a2c9d58323ee9d53d45333e64da002020c6c7527",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+   "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+   "published_at": "2026-12-27T23:05:00.000Z",
+   "title_zh": "英特尔借英伟达新限制争取中国 AI 芯片大单，200 万块 Crescent Island D270 GPU 或价值 200 亿美元"
+  },
+  {
+   "id": "53a179559e9c9d6a4d0b073e72b2a5ded2f1d4f9",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+   "url": "https://www.ithome.com/1/048/271.htm",
+   "published_at": "2026-12-27T23:04:19.000Z",
+   "title_zh": "法国 AI 公司 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵"
+  },
+  {
+   "id": "06a09fa90d43167b3841bc40294d5b2c8cacf0c6",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
+   "url": "https://www.huxiu.com/article/4917420.html?f=rss",
+   "published_at": "2026-12-27T23:02:57.000Z",
+   "title_zh": "同岗位三月降薪一万，AI导演不再吃香"
+  },
+  {
+   "id": "d1c38ee88502ed2b536bf76af6e507561b37b996",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+   "published_at": "2026-12-27T23:00:00.000Z",
+   "title_zh": "“SIer 将衰退”“富士通 Copilot 使用率超九成”：AI 如何改变工程师与 IT 人员的工作和职业"
+  },
+  {
+   "id": "d7670e9703d894b1329cde173c9b3ceabc7d301e",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+   "published_at": "2026-12-27T23:00:00.000Z",
+   "title_zh": "日立为何与 Sakana AI 合作？应对物理 AI“停机风险”的安全策略"
+  },
+  {
+   "id": "73c494995f1b61669e7dd2b65adc8439cd75e05a",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+   "published_at": "2026-12-27T23:00:00.000Z",
+   "title_zh": "年末年始学 AI：免费资料与教材汇总（2026 年版）"
+  },
+  {
+   "id": "bb864d58f5e14ee2e6bf95eb10066983f71eac92",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+   "published_at": "2026-12-27T22:58:56.000Z",
+   "title_zh": "谷歌限制 Gemini 用于密码破解，最新模型加入专门安全措施"
+  },
+  {
+   "id": "9c96e181c4914d1d088f42b68d5a21c02fd57699",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "published_at": "2026-12-27T22:15:00.000Z",
+   "title_zh": "特朗普警告共和党人：芯片出口法案将使攻击台湾“不可避免”"
+  },
+  {
+   "id": "b910e78e676e2477b6348ad594eee18bba26c77b",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "责任的重新中心化：AI智能体时代的组织治理",
+   "url": "https://www.huxiu.com/article/4917470.html?f=rss",
+   "published_at": "2026-12-27T22:09:04.000Z",
+   "title_zh": "责任的重新中心化：AI 智能体时代的组织治理"
+  },
+  {
+   "id": "d957620912fedc1a897d4423d7369939afb6dd6b",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity'",
+   "url": "https://www.businessinsider.com/terence-tao-ai-reliance-cognitive-obesity-2026-12",
+   "published_at": "2026-12-27T22:03:12.000Z",
+   "title_zh": "数学家陶哲轩称过度依赖 AI 可能造成“认知肥胖”"
+  },
   {
    "id": "59c60df11ecd1b647cca5c5eb9e2f3b19831b9c5",
    "site_id": "androidpolice",
@@ -15,6 +198,56 @@
    "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
    "published_at": "2026-12-27T22:00:10.000Z",
    "title_zh": "如何在 Claude、ChatGPT 和 Gemini 之间切换而不丢失上下文"
+  },
+  {
+   "id": "74525e3a351085b7512e96a030657f15a054867d",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "title_zh": "Claude Enterprise 模型设置 1 月 5 日自动变更：IT 部门需确认的 AI 更新汇总"
+  },
+  {
+   "id": "900f5378047155fefc2ca3a83649b502eb17fc8d",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "title_zh": "麒麟啤酒改造采购分析：洽谈中由 AI 即时作答，不再依赖 SQL"
+  },
+  {
+   "id": "9286ca476da5abb4439711bf96ab486d76952ed7",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "title_zh": "故乡纳税网站也要应对“离站”：电算推进 MCP 支持的原因"
+  },
+  {
+   "id": "e013bd6d3f72e449fd05d555fc1d48d2da9199f3",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "title_zh": "日本“需要 AI 英雄”：AMD 前高管创办的 AI 新公司负责人谈如何实现主权 AI"
+  },
+  {
+   "id": "3e4ca081ab22b78a24514e1c7652126aa0f4ee90",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+   "published_at": "2026-12-27T22:00:00.000Z",
+   "title_zh": "回顾 2026 年 AI 三巨头发布的模型：Mythos 发布、Fable 停止提供、Gemini 反超"
   },
   {
    "id": "c468bf4a485a86007e0902b10bb484b18e529cfc",
@@ -635,16 +868,6 @@
    "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
    "published_at": "2026-12-27T11:14:01.000Z",
    "title_zh": "Anthropic CEO Dario Amodei 如何用 Claude 做公司决策"
-  },
-  {
-   "id": "06a09fa90d43167b3841bc40294d5b2c8cacf0c6",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
-   "url": "https://www.huxiu.com/article/4917420.html?f=rss",
-   "published_at": "2026-12-27T11:10:35.000Z",
-   "title_zh": "同岗位三月降薪一万，AI导演不再吃香"
   },
   {
    "id": "9b28798437c4d4728aec5f42ad11d9bbd2312904",
@@ -21081,246 +21304,6 @@
    "url": "https://www.ithome.com/1/044/865.htm",
    "published_at": "2026-12-21T00:21:55.000Z",
    "title_zh": "马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例"
-  },
-  {
-   "id": "1c9692f31592071891a4b9fffa570728da91e533",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "Hebbia 使用 GPT-6.3，得出正确答案所需步骤减少 40%"
-  },
-  {
-   "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "OpenAI 发布 GPT-6.2 Cyber 及 Daybreak 中的网络安全关键模型"
-  },
-  {
-   "id": "4b2b099dde5908b26e5b7830e34dbd11f6165695",
-   "site_id": "anthropic",
-   "site_name": "Anthropic",
-   "source": "Anthropic",
-   "title": "Sharing our current approach to aligning Claude",
-   "url": "https://www.anthropic.com/research/aligning-claude",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "Anthropic 分享当前对齐 Claude 的方法"
-  },
-  {
-   "id": "02568edd5c6a3ae306cea14925a050820a3f0e71",
-   "site_id": "anthropic",
-   "site_name": "Anthropic",
-   "source": "Anthropic",
-   "title": "Piloting a speed limit on AI self-improvement",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "Anthropic 试行为 AI 自我改进设置“速度限制”"
-  },
-  {
-   "id": "ab58cf1a1316869625cdee03807fd96b930165e7",
-   "site_id": "anthropic",
-   "site_name": "Anthropic",
-   "source": "Anthropic",
-   "title": "Updating Claude’s constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "Anthropic 更新 Claude 的行为准则（宪法）"
-  },
-  {
-   "id": "945597f48594e545b17977815c79eb67afdb70aa",
-   "site_id": "anthropic",
-   "site_name": "Anthropic",
-   "source": "Anthropic",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6"
-  },
-  {
-   "id": "afee944103753f7bb7ae4c0e9821b31e7cbc38de",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
-   "url": "https://www.nature.com/articles/s41586-026-11551-y",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "作者更正：迈向自主医疗人工智能体"
-  },
-  {
-   "id": "82dc2eb4035e9fc10897aceb143dc3e6dd94b6be",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
-   "url": "https://www.nature.com/articles/d41586-026-04177-7",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "Anthropic 发起生物学“猜想”合作，受到审视"
-  },
-  {
-   "id": "b9a4521b6ae9d2f6499c010611a95ea47359162e",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
-   "published_at": "2026-12-21T00:00:00.000Z",
-   "title_zh": "[AI 领袖书架] 从 LLMOps 到 AgentOps"
-  },
-  {
-   "id": "a93e991505fd163086356f67a65087ea2317e976",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "published_at": "2026-12-20T23:50:36.000Z",
-   "title_zh": "再见，Anthropic"
-  },
-  {
-   "id": "089c851ac376863735ce94c7b109738942758e35",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
-   "published_at": "2026-12-20T23:29:15.000Z",
-   "title_zh": "Meta 发布可本地运行的 AI 模型 Muse Glimmer 1.5，支持视频输入"
-  },
-  {
-   "id": "bf713c402eccbc26e939671643d2644f55f02a7c",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供",
-   "url": "https://www.ithome.com/1/044/851.htm",
-   "published_at": "2026-12-20T23:21:24.000Z",
-   "title_zh": "微软 CEO 纳德拉：前沿 AI 模型应优先、按成本价提供给网络安全防御人员"
-  },
-  {
-   "id": "172f1be2a9146598fab59c424689c7a6e6a7d0d9",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "OpenAI Lenders Concerned About Startup’s Creditworthiness",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/",
-   "published_at": "2026-12-20T23:13:20.000Z",
-   "title_zh": "OpenAI 的贷款方担忧其偿债能力"
-  },
-  {
-   "id": "c5f42d757978ef91caaee7b139dc8f0522e2d078",
-   "site_id": "sspai",
-   "site_name": "少数派",
-   "source": "少数派",
-   "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-   "url": "https://sspai.com/post/121121",
-   "published_at": "2026-12-20T23:11:40.000Z",
-   "title_zh": "派早报：Anthropic 宣布扩大 Claude 安全限制"
-  },
-  {
-   "id": "d00ca6c28f8dbbe256aa3857bb4c7b1b95a5d691",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”",
-   "url": "https://www.ithome.com/1/044/848.htm",
-   "published_at": "2026-12-20T23:11:05.000Z",
-   "title_zh": "大力拥抱 AI 却禁止用自家游戏训练 AI，Epic 被玩家质疑双标"
-  },
-  {
-   "id": "63590a2648eeddade2200760a9a57eafe7013965",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
-   "url": "https://www.ithome.com/1/044/846.htm",
-   "published_at": "2026-12-20T23:00:14.000Z",
-   "title_zh": "《沙丘 3》导演维伦纽瓦：电影零 AI 制作，但不反对同行使用"
-  },
-  {
-   "id": "c7eef21e2726bb68b01124af86fb56ab90f6b98a",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
-   "published_at": "2026-12-20T23:00:00.000Z",
-   "title_zh": "如何摆脱“只是加个 AI 工具”：走出 PoC 阶段的企业有哪些共同点"
-  },
-  {
-   "id": "4447de07f652a08aba50bb93a770b9de390e6830",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
-   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-   "published_at": "2026-12-20T23:00:00.000Z",
-   "title_zh": "日本 AI 会一直被中美左右吗？三位专家谈“主权 AI”的真正含义"
-  },
-  {
-   "id": "fe2cd17e8f29f028b24ee8f7ca7c4e609bdfed47",
-   "site_id": "koreaherald",
-   "site_name": "Korea Herald",
-   "source": "Korea Herald",
-   "title": "[Graphic News] 15 college majors that could thrive in the AI era",
-   "url": "https://www.koreaherald.com/article/10975276",
-   "published_at": "2026-12-20T23:00:00.000Z",
-   "title_zh": "图解：AI 时代有望吃香的 15 个大学专业"
-  },
-  {
-   "id": "0701b6365593a13f085357b08ac29f8cd2bcf5a4",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Mixture-of-Loops Transformer",
-   "url": "https://arxiv.org/abs/2611.34923",
-   "published_at": "2026-12-20T22:37:03.000Z",
-   "title_zh": "Mixture-of-Loops Transformer"
-  },
-  {
-   "id": "e6207fddf789ccd0930b64ceec95794cd84ee7e6",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "Most Americans fear ‘major’ AI crisis in the next year, poll shows",
-   "url": "https://www.semafor.com/article/12/20/2026/most-americans-fear-major-ai-crisis-in-the-next-year-poll-shows",
-   "published_at": "2026-12-20T22:34:47.000Z",
-   "title_zh": "民调显示多数美国人担心未来一年出现重大 AI 危机"
-  },
-  {
-   "id": "a5d6438ed2366f39b3835faef3eb3e6038a22c8f",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "US Senate unanimously passes bill tightening AI export controls",
-   "url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
-   "published_at": "2026-12-20T22:28:53.000Z",
-   "title_zh": "美国参议院一致通过收紧 AI 出口管制的法案"
-  },
-  {
-   "id": "10cb3cbe3372aea4363e7f0288a7f79ad75d4536",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
-   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-   "published_at": "2026-12-20T22:25:27.000Z",
-   "title_zh": "Meta 将把与 AI 智能体 Muse 的对话用于广告，关闭后已共享信息仍可能继续使用"
-  },
-  {
-   "id": "2c07f9bd9ad3cb1dc75681a3d2a3dd847917dfd9",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
-   "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-   "published_at": "2026-12-20T22:06:01.000Z",
-   "title_zh": "OpenAI 推迟 IPO，Anthropic 在抛售中上市，贷款方开始犹豫"
   }
  ]
 }
