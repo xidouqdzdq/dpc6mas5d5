@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T08:00:40.881Z",
+ "updated_at": "2026-12-28T10:00:32.227Z",
  "min_mentions": 3,
- "count": 76,
+ "count": 77,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 290
+   "mentions_7d": 293
   },
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 267
+   "mentions_7d": 268
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 135
+   "mentions_7d": 133
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 76
+   "mentions_7d": 79
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 48
+   "mentions_7d": 47
   },
   {
    "name": "DeepSeek",
@@ -88,20 +88,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 28
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
-   "mentions_7d": 27
+   "mentions_7d": 29
   },
   {
    "name": "Apple",
@@ -115,7 +102,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 27
+   "mentions_7d": 28
   },
   {
    "name": "Amazon",
@@ -130,7 +117,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 27
+   "mentions_7d": 28
   },
   {
    "name": "SpaceX",
@@ -144,6 +131,19 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 27
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 26
   },
   {
    "name": "Ant Group",
@@ -171,7 +171,7 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 20
+   "mentions_7d": 21
   },
   {
    "name": "Samsung",
@@ -230,19 +230,6 @@
    "mentions_7d": 16
   },
   {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 15
-  },
-  {
    "name": "Intel",
    "zh": "英特尔",
    "aliases": [
@@ -256,6 +243,19 @@
    "mentions_7d": 15
   },
   {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 14
+  },
+  {
    "name": "Goldman Sachs",
    "zh": "高盛",
    "aliases": [
@@ -267,7 +267,21 @@
    "domain": "goldmansachs.com",
    "cc": "US",
    "ticker": "GS",
-   "mentions_7d": 12
+   "mentions_7d": 13
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 11
   },
   {
    "name": "AMD",
@@ -284,6 +298,20 @@
    "mentions_7d": 10
   },
   {
+   "name": "MiniMax",
+   "zh": "MiniMax",
+   "aliases": [
+    "MiniMax",
+    "稀宇科技",
+    "上海稀宇科技",
+    "Minimax"
+   ],
+   "domain": "minimax.io",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 10
+  },
+  {
    "name": "Huawei",
    "zh": "华为",
    "aliases": [
@@ -294,20 +322,6 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 9
-  },
-  {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
    "mentions_7d": 9
   },
   {
@@ -326,20 +340,6 @@
    "mentions_7d": 9
   },
   {
-   "name": "MiniMax",
-   "zh": "MiniMax",
-   "aliases": [
-    "MiniMax",
-    "稀宇科技",
-    "上海稀宇科技",
-    "Minimax"
-   ],
-   "domain": "minimax.io",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 8
-  },
-  {
    "name": "Cloudflare",
    "zh": "Cloudflare",
    "aliases": [
@@ -350,6 +350,22 @@
    "domain": "cloudflare.com",
    "cc": "US",
    "ticker": "NET",
+   "mentions_7d": 7
+  },
+  {
+   "name": "Zhipu AI",
+   "zh": "智谱",
+   "aliases": [
+    "Zhipu AI",
+    "Zhipu",
+    "智谱",
+    "智谱AI",
+    "智谱华章",
+    "Z.ai"
+   ],
+   "domain": "zhipuai.cn",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 7
   },
   {
@@ -366,20 +382,6 @@
    "cc": "CN",
    "ticker": "XPEV",
    "mentions_7d": 7
-  },
-  {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 6
   },
   {
    "name": "Morgan Stanley",
@@ -425,22 +427,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Zhipu AI",
-   "zh": "智谱",
-   "aliases": [
-    "Zhipu AI",
-    "Zhipu",
-    "智谱",
-    "智谱AI",
-    "智谱华章",
-    "Z.ai"
-   ],
-   "domain": "zhipuai.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
    "name": "JD.com",
    "zh": "京东",
    "aliases": [
@@ -455,6 +441,18 @@
    "mentions_7d": 6
   },
   {
+   "name": "Mistral",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral",
+    "Mistral AI"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -464,6 +462,20 @@
    ],
    "domain": "mistral.ai",
    "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 5
   },
@@ -549,18 +561,6 @@
    "domain": "sony.com",
    "cc": "JP",
    "ticker": "6758.T",
-   "mentions_7d": 5
-  },
-  {
-   "name": "Mistral",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral",
-    "Mistral AI"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
    "mentions_7d": 5
   },
   {
@@ -674,21 +674,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "HCLTech",
-   "zh": "HCL科技",
-   "aliases": [
-    "HCLTech",
-    "HCL Technologies",
-    "HCL Tech",
-    "HCL科技",
-    "印度HCL科技"
-   ],
-   "domain": "hcltech.com",
-   "cc": "IN",
-   "ticker": "HCLTECH.NS",
-   "mentions_7d": 3
-  },
-  {
    "name": "Unitree",
    "zh": "宇树科技",
    "aliases": [
@@ -726,20 +711,6 @@
    "domain": "nio.com",
    "cc": "CN",
    "ticker": "NIO",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Coforge",
-   "zh": "Coforge",
-   "aliases": [
-    "Coforge",
-    "Coforge Ltd",
-    "Coforge Limited",
-    "NIIT Technologies"
-   ],
-   "domain": "coforge.com",
-   "cc": "IN",
-   "ticker": "COFORGE.NS",
    "mentions_7d": 3
   },
   {
@@ -890,21 +861,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Baidu",
-   "zh": "百度",
-   "aliases": [
-    "百度",
-    "Baidu",
-    "Baidu Inc.",
-    "百度公司",
-    "Baidu, Inc."
-   ],
-   "domain": "baidu.com",
-   "cc": "CN",
-   "ticker": "BIDU",
-   "mentions_7d": 3
-  },
-  {
    "name": "Faraday Future",
    "zh": "法拉第未来",
    "aliases": [
@@ -916,6 +872,22 @@
    "domain": "ff.com",
    "cc": "US",
    "ticker": "FFIE",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Kawasaki Heavy Industries",
+   "zh": "川崎重工",
+   "aliases": [
+    "川崎重工",
+    "川崎重工业",
+    "Kawasaki Heavy Industries",
+    "Kawasaki Heavy",
+    "Kawasaki",
+    "KHI"
+   ],
+   "domain": "khi.co.jp",
+   "cc": "JP",
+   "ticker": "7012.T",
    "mentions_7d": 3
   },
   {
@@ -961,6 +933,21 @@
    "mentions_7d": 2
   },
   {
+   "name": "HCLTech",
+   "zh": "HCL科技",
+   "aliases": [
+    "HCLTech",
+    "HCL Technologies",
+    "HCL Tech",
+    "HCL科技",
+    "印度HCL科技"
+   ],
+   "domain": "hcltech.com",
+   "cc": "IN",
+   "ticker": "HCLTECH.NS",
+   "mentions_7d": 2
+  },
+  {
    "name": "Bilibili",
    "zh": "B站",
    "aliases": [
@@ -991,6 +978,20 @@
    "mentions_7d": 2
   },
   {
+   "name": "Coforge",
+   "zh": "Coforge",
+   "aliases": [
+    "Coforge",
+    "Coforge Ltd",
+    "Coforge Limited",
+    "NIIT Technologies"
+   ],
+   "domain": "coforge.com",
+   "cc": "IN",
+   "ticker": "COFORGE.NS",
+   "mentions_7d": 2
+  },
+  {
    "name": "Lenovo",
    "zh": "联想",
    "aliases": [
@@ -1016,6 +1017,21 @@
    "domain": "ubtrobot.com",
    "cc": "CN",
    "ticker": "9880.HK",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Baidu",
+   "zh": "百度",
+   "aliases": [
+    "百度",
+    "Baidu",
+    "Baidu Inc.",
+    "百度公司",
+    "Baidu, Inc."
+   ],
+   "domain": "baidu.com",
+   "cc": "CN",
+   "ticker": "BIDU",
    "mentions_7d": 2
   },
   {
