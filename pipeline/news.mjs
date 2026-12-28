@@ -5,6 +5,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runBlog } from './blog.mjs';
 import { collectNews } from './sources.mjs';
 
 const DIR = 'news';
@@ -84,6 +85,8 @@ export function scoreOf(v) {
 
 // 新抓的在前；旧条目没过期、没重复的补进来，按时间倒序
 export function mergeFeed(fresh, old = [], windowMs, now = Date.now()) {
+  const was = new Map(old.map((it) => [it.id, it.published_at]));
+  fresh = fresh.map((it) => (it.site_id === 'gh-hot' && was.has(it.id) ? { ...it, published_at: was.get(it.id) } : it)); // 热门项目按第一次上榜算时间，不然每轮都排最前
   const ids = new Set(fresh.map((it) => it.id));
   return [...fresh, ...old.filter((it) => !ids.has(it.id) && now - Date.parse(it.published_at) < windowMs)].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
 }
@@ -204,7 +207,7 @@ ${text}`;
 let client;
 let llmDown = !process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN;
 // 返回模型文本；拒答返回 ''；出错返回 null 并停掉本次后续调用（SDK 已自带重试，再错多半是凭证或额度问题）
-async function ask(prompt, model = MODEL, max = 16000) {
+async function ask(prompt, model = MODEL, max = 16000, effort = 'low') {
   if (llmDown) return null;
   const req = { model, max_tokens: max, messages: [{ role: 'user', content: prompt }] };
   try {
@@ -215,7 +218,7 @@ async function ask(prompt, model = MODEL, max = 16000) {
       : model.startsWith('claude-')
       ? await client.beta.messages.create({
           ...req,
-          output_config: { effort: 'low' },
+          output_config: { effort },
           betas: ['server-side-fallback-2026-07-01'],
           fallbacks: 'default',
         })
@@ -345,6 +348,7 @@ async function main() {
     `${DIR}/METHOD.md`,
     `# AI 新闻价值评分方法\n\n每 2 小时，从厂商官网 RSS 和新闻页、DeepSeek 官方公告、各家 Hugging Face 账号、GitHub Release、科技媒体 AI 栏目（量子位、IT之家、TechCrunch、The Verge 等）、国际媒体（BBC、CNBC、heise、ITmedia、AI Times 等）、游戏 / 金融 / 教育 / 医疗 / 法律 / 营销等行业媒体、Hacker News 抓近 7 天的 AI 新闻（源清单见 [pipeline/sources.mjs](../pipeline/sources.mjs)），把标题分批交给大模型，按下面的标准打 0～10 分，顺带译成中文标题。每条都会抓原文，写一句话导读和完整的中文正文（用自己的话重写，不照抄原文）。\n\n颜色参考：4 分及以下红色，往上渐变到 8 分黄色、10 分绿色；8 分标“有价值”，9 分“推荐”，10 分“强烈推荐”。\n\n## 文件\n\n- \`feed.json\`：近 7 天抓到的全部新闻（标题、中文标题、来源、链接、时间）\n- \`scores.json\`：已打分的新闻，按分数排\n- \`archive/<日期>.json\`：满 7 天的文章，按北京日期一天一个文件，长期保留\n- \`cache.json\`：流水线状态（分数、中文标题、摘要），下次运行接着用\n\n## 评分提示词原文\n\n\`\`\`\n${SCORE_PROMPT.trim()}\n\`\`\`\n`,
   );
+  if (!llmDown) await runBlog({ dir: DIR, ask, fetchText, htmlToText, parseJson, cheap: WRITE_MODEL }).catch((e) => console.warn(`博客精读失败：${e.message}`)); // 新闻都存好了再做，失败不影响
   console.log(`新闻 ${feed.items.length} 条，已打分 ${scored.length} 条，摘要累计 ${Object.keys(cache.items).length} 条${llmDown ? '（模型不可用，本次没打分）' : ''}`);
 }
 

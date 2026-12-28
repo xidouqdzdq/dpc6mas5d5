@@ -93,6 +93,15 @@ export const SOURCES = [
   ['techxplore', 'Tech Xplore', 'https://phys.org/rss-feed/technology-news/machine-learning-ai/', 'rss-ai'],
   ['9to5mac', '9to5Mac', 'https://9to5mac.com/feed/', 'rss-ai'],
   ['androidpolice', 'Android Police', 'https://www.androidpolice.com/feed/', 'rss-ai'],
+  // 12-29 工程博客和研究机构
+  ['vllm', 'vLLM', 'https://vllm.ai/blog/rss.xml', 'rss'],
+  ['cloudflare-ai', 'Cloudflare', 'https://blog.cloudflare.com/tag/ai/rss/', 'rss'],
+  ['github-ai', 'GitHub', 'https://github.blog/ai-and-ml/feed/', 'rss'],
+  ['nvidia-dev', 'NVIDIA Developer', 'https://developer.nvidia.com/blog/feed/', 'rss-ai'],
+  ['apple-ml', 'Apple', 'https://machinelearning.apple.com/rss.xml', 'rss'],
+  ['bair', 'Berkeley AI Research', 'https://bair.berkeley.edu/blog/feed.xml', 'rss'],
+  ['hf-papers', 'Hugging Face Papers', 'https://huggingface.co/api/daily_papers?limit=100', 'papers'],
+  ['gh-hot', 'GitHub', 'https://github.com/trending?since=daily', 'trending'],
   // 国内厂商官网大多没 RSS、列表页是前端渲染；发新模型都会传 Hugging Face，用官方 Hub API 看各家账号的新仓库
   ...[
     ['deepseek-ai', 'DeepSeek'], ['Qwen', '通义千问'], ['zai-org', '智谱'], ['moonshotai', 'Kimi'], ['MiniMaxAI', 'MiniMax'],
@@ -166,6 +175,13 @@ export function parseFeed(xml, tz, min) {
 const FULL_MIN = 80, FULL_TEXT = new Set(['36kr']);
 const feedText = (xs, min = 600) => { const t = decode(xs.reduce((a, b) => (b.length > a.length ? b : a))).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); return t.length >= min ? { text: t.slice(0, 20000) } : {}; };
 
+// GitHub 每日热门：仓库名、简介、今天涨了多少星
+const PAPER_UP = 40, TREND_UP = 200;
+export const parseTrending = (html) => [...html.matchAll(/<article\b[\s\S]*?<\/article>/g)].map(([x]) => {
+  const repo = /<h2[\s\S]*?href="\/([\w.-]+\/[\w.-]+)"/.exec(x)?.[1], desc = decode((/<p\b[^>]*>([\s\S]*?)<\/p>/.exec(x)?.[1] || '').replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim();
+  return repo && { title: `GitHub 今日热门项目 ${repo}：${desc}`.slice(0, 200), url: `https://github.com/${repo}`, stars: Number((/([\d,]+)\s+stars today/.exec(x)?.[1] || '0').replace(/,/g, '')) };
+}).filter(Boolean);
+
 const idOf = (url) => createHash('sha1').update(url).digest('hex');
 
 async function get(url) {
@@ -210,6 +226,11 @@ export async function fetchSource([siteId, name, url, kind, tz], now = Date.now(
       url: new URL(decode(href), url).href,
       time: iso(d),
     }));
+  } else if (kind === 'papers') {
+    // 每日论文：只要点赞多的
+    rows = JSON.parse(await get(url)).filter((p) => p.paper?.upvotes >= PAPER_UP).map((p) => ({ title: p.title || p.paper.title, url: `https://huggingface.co/papers/${p.paper.id}`, time: iso(p.paper.submittedOnDailyAt || p.publishedAt), text: p.paper.summary?.length >= FULL_MIN ? p.paper.summary : undefined }));
+  } else if (kind === 'trending') {
+    rows = parseTrending(await get(url)).filter((r) => r.stars >= TREND_UP && isAI(r.title)).map((r) => ({ ...r, time: new Date(now).toISOString() }));
   } else if (kind === 'wp') {
     // WordPress 公开接口：标题、时间、正文都在里面
     rows = JSON.parse(await get(url)).map((p) => ({ title: decode(p.title.rendered), url: p.link, time: iso(p.date_gmt), ...feedText([p.content.rendered], FULL_MIN) })).filter((r) => isAI(r.title));
