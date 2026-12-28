@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T00:00:37.590Z",
+ "updated_at": "2026-12-28T02:00:36.632Z",
  "min_mentions": 3,
- "count": 74,
+ "count": 77,
  "items": [
   {
    "name": "OpenAI",
@@ -12,7 +12,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 299
+   "mentions_7d": 297
   },
   {
    "name": "Anthropic",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 134
+   "mentions_7d": 132
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 72
+   "mentions_7d": 73
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 50
+   "mentions_7d": 49
   },
   {
    "name": "Meta",
@@ -76,21 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 47
-  },
-  {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 26
+   "mentions_7d": 48
   },
   {
    "name": "Amazon",
@@ -105,6 +91,20 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
+   "mentions_7d": 27
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
    "mentions_7d": 26
   },
   {
@@ -185,7 +185,7 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 17
+   "mentions_7d": 18
   },
   {
    "name": "Moonshot AI",
@@ -253,7 +253,7 @@
    "domain": "intel.com",
    "cc": "US",
    "ticker": "INTC",
-   "mentions_7d": 13
+   "mentions_7d": 14
   },
   {
    "name": "Goldman Sachs",
@@ -267,7 +267,7 @@
    "domain": "goldmansachs.com",
    "cc": "US",
    "ticker": "GS",
-   "mentions_7d": 11
+   "mentions_7d": 12
   },
   {
    "name": "AMD",
@@ -383,6 +383,21 @@
    "mentions_7d": 6
   },
   {
+   "name": "XPeng",
+   "zh": "小鹏",
+   "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
+   ],
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
+   "mentions_7d": 6
+  },
+  {
    "name": "NVIDIA",
    "zh": "英伟达",
    "aliases": [
@@ -436,21 +451,6 @@
    "domain": "modelbest.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 5
-  },
-  {
-   "name": "XPeng",
-   "zh": "小鹏",
-   "aliases": [
-    "小鹏",
-    "小鹏汽车",
-    "XPeng",
-    "XPeng Motors",
-    "XPeng Inc."
-   ],
-   "domain": "xiaopeng.com",
-   "cc": "CN",
-   "ticker": "XPEV",
    "mentions_7d": 5
   },
   {
@@ -583,6 +583,19 @@
    "domain": "jpmorganchase.com",
    "cc": "US",
    "ticker": "JPM",
+   "mentions_7d": 4
+  },
+  {
+   "name": "Moore Threads",
+   "zh": "摩尔线程",
+   "aliases": [
+    "摩尔线程",
+    "Moore Threads",
+    "MTT"
+   ],
+   "domain": "mthreads.com",
+   "cc": "CN",
+   "ticker": "688795.SS",
    "mentions_7d": 4
   },
   {
@@ -838,19 +851,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Moore Threads",
-   "zh": "摩尔线程",
-   "aliases": [
-    "摩尔线程",
-    "Moore Threads",
-    "MTT"
-   ],
-   "domain": "mthreads.com",
-   "cc": "CN",
-   "ticker": "688795.SS",
-   "mentions_7d": 3
-  },
-  {
    "name": "Baidu",
    "zh": "百度",
    "aliases": [
@@ -863,6 +863,46 @@
    "domain": "baidu.com",
    "cc": "CN",
    "ticker": "BIDU",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Faraday Future",
+   "zh": "法拉第未来",
+   "aliases": [
+    "Faraday Future",
+    "FF",
+    "法拉第未来",
+    "FFAI"
+   ],
+   "domain": "ff.com",
+   "cc": "US",
+   "ticker": "FFIE",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Xiaomi",
+   "zh": "小米",
+   "aliases": [
+    "Xiaomi",
+    "小米",
+    "小米集团",
+    "Xiaomi Corp"
+   ],
+   "domain": "mi.com",
+   "cc": "CN",
+   "ticker": "1810.HK",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Mistral",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral",
+    "Mistral AI"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
    "mentions_7d": 3
   },
   {
@@ -903,20 +943,6 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
-   "mentions_7d": 2
-  },
-  {
-   "name": "NIO",
-   "zh": "蔚来",
-   "aliases": [
-    "蔚来",
-    "蔚来汽车",
-    "NIO",
-    "NIO Inc."
-   ],
-   "domain": "nio.com",
-   "cc": "CN",
-   "ticker": "NIO",
    "mentions_7d": 2
   },
   {
@@ -1004,6 +1030,20 @@
    "domain": "rockstargames.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 1
+  },
+  {
+   "name": "NIO",
+   "zh": "蔚来",
+   "aliases": [
+    "蔚来",
+    "蔚来汽车",
+    "NIO",
+    "NIO Inc."
+   ],
+   "domain": "nio.com",
+   "cc": "CN",
+   "ticker": "NIO",
    "mentions_7d": 1
   },
   {
