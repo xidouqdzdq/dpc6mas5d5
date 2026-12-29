@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:00:31.146Z",
+ "generated_at": "2026-12-29T22:00:35.637Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -7,14 +7,114 @@
  ],
  "items": [
   {
+   "id": "595738b2af3b0764099b307bfd94ec66c1f092ff",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I replaced Google Search with Gemini on Android for a month; the experiment surprised me",
+   "url": "https://www.androidpolice.com/replaced-google-search-with-gemini-on-android-for-month-the-experiment-surprised-me/",
+   "published_at": "2026-12-29T22:00:17.000Z",
+   "title_zh": "用 Gemini 替换 Android 上的 Google 搜索一个月：结果出乎意料"
+  },
+  {
+   "id": "8e53026e8fca4eafdf3e2b2dc9661964c8454e46",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[12월29일] 2026년 AI 결산...예상을 앞지른 기술, 시험대에 오른 산업",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+   "published_at": "2026-12-29T21:50:00.000Z",
+   "title_zh": "12月29日｜2026年 AI 年终盘点：技术超预期，产业面临考验"
+  },
+  {
+   "id": "ae7a1ca3d9676ea853dbf06c7b76b802c35ac4a6",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”",
+   "url": "https://wallstreetcn.com/articles/3789167",
+   "published_at": "2026-12-29T21:31:53.000Z",
+   "title_zh": "美国五大 AI 巨头 CEO 首次同台，2月9日将在民主党主导的国会接受质询"
+  },
+  {
+   "id": "6b9db9d112614915f75b5741cc9001f0250666d6",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "Nvidia chips found in Iranian drones that attacked US soldiers, having possibly travelled there from Asia",
+   "url": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia",
+   "published_at": "2026-12-29T21:25:00.000Z",
+   "title_zh": "伊朗袭击美军的无人机中发现 Nvidia 芯片，或经亚洲流入"
+  },
+  {
    "id": "e39d2f6c83ca6a6e195027944f742afe01cb63f5",
    "site_id": "cnbc",
    "site_name": "CNBC",
    "source": "CNBC",
    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "published_at": "2026-12-29T19:44:35.000Z",
+   "published_at": "2026-12-29T21:08:46.000Z",
    "title_zh": "谷歌称攻击者在网络入侵中窃取 Gemini AI 模型代码"
+  },
+  {
+   "id": "2f48035016eeb631e3db9c9324365eab50f8b34c",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Anthropic and OpenAI Put Banks on the Encryption Clock",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/",
+   "published_at": "2026-12-29T21:04:30.000Z",
+   "title_zh": "Anthropic 与 OpenAI 让银行面临加密迁移的时间压力"
+  },
+  {
+   "id": "b8f00483fe3c21f1822922f4420d19ba78cba30c",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+   "published_at": "2026-12-29T20:49:42.000Z",
+   "title_zh": "马斯克否认 SpaceXSI 从 Nvidia 获得 AI 硬件折扣：我们和其他人付一样的价格"
+  },
+  {
+   "id": "ef66efe2cc6d52b8834c9cf772c8435fa59eb0a6",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Trust in Claude Is Eroding",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "published_at": "2026-12-29T20:46:58.000Z",
+   "title_zh": "对 Claude 的信任正在流失"
+  },
+  {
+   "id": "22102a391dbbf4d6e6dc98ac10bedf1631150dc2",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries/",
+   "published_at": "2026-12-29T20:31:51.000Z",
+   "title_zh": "Anthropic 因隐私担忧撤下反欺诈测试"
+  },
+  {
+   "id": "9228559bb9654af092a8626157723b5d98bc0575",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published_at": "2026-12-29T20:15:00.000Z",
+   "title_zh": "小鹏 CEO：人形机器人未来可能比汽车更赚钱"
+  },
+  {
+   "id": "9f9b2d80ee3679cbd0e1421e4b4098407e91924c",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+   "published_at": "2026-12-29T19:59:46.000Z",
+   "title_zh": "摩尔线程 S180 显卡：宣称达到 RTX 5080 级性能，配 96GB 显存，面向游戏和本地 AI"
   },
   {
    "id": "9e9934e2bb872366d62d1ef6ba562fcf73cfd357",
@@ -97,6 +197,26 @@
    "title_zh": "纳德拉承认对 AI 的未来有重大担忧"
   },
   {
+   "id": "da37658933880664d3566ec0b2962ef44ab87a8b",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "英伟达AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和AMD，黄仁勋麻烦继续",
+   "url": "https://wallstreetcn.com/articles/3789165",
+   "published_at": "2026-12-29T19:04:47.000Z",
+   "title_zh": "Nvidia 的 AI 霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和 AMD"
+  },
+  {
+   "id": "deb5141cde3c9df4a5279fff8f2a63deb29aedfa",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "published_at": "2026-12-29T19:02:16.000Z",
+   "title_zh": "Claude 删除了工作成果，Anthropic 却申请了专利，损失由你承担"
+  },
+  {
    "id": "3d82b0b2dfaf1a2a3b926f35254c5a15f81d6c94",
    "site_id": "pcgamer",
    "site_name": "PC Gamer",
@@ -121,7 +241,7 @@
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "title": "Why Anthropic is a bad company",
    "url": "https://osano.ai/words/anthropic-is-evil",
    "published_at": "2026-12-29T18:35:08.000Z",
    "title_zh": "Anthropic：可怕、糟糕、一无是处的公司"
@@ -491,7 +611,7 @@
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
    "published_at": "2026-12-29T15:18:47.000Z",
    "title_zh": "“Glistening Summit”是什么？Claude 内部存在更多指纹识别的证据"
@@ -675,6 +795,16 @@
    "url": "https://www.ithome.com/1/049/424.htm",
    "published_at": "2026-12-29T14:29:02.000Z",
    "title_zh": "谷歌 Gemini 4 测试环境遭入侵，Carbon、Hydrogen 部分模型代码被窃，正配合执法部门调查"
+  },
+  {
+   "id": "5e4be06c3920611986a2e012e44b850ab3521598",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+   "url": "https://news.ycombinator.com/item?id=51104172",
+   "published_at": "2026-12-29T14:28:09.000Z",
+   "title_zh": "Ask HN：破解版 LLM 廉价可得，免费增值服务的越狱会兴起吗？"
   },
   {
    "id": "7f076901afb49f2d35ce102a43fd0f5a4d7f83ad",
@@ -22739,275 +22869,6 @@
    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
    "published_at": "2026-12-22T22:01:37.000Z",
    "title_zh": "Anthropic 试行AI自我改进“限速”：新模型14天内不用于能力提升研究"
-  },
-  {
-   "id": "fd06ecc3bf3ac382751fc3b8bb6da80e444db0d9",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[12월22일] AI가 27년 된 가설을 무너뜨린 뒤 컴퓨터과학계에서 벌어진 일",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218740",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "title_zh": "[12月22日] AI推翻一项27年的猜想后，计算机科学界发生了什么"
-  },
-  {
-   "id": "4352fd2b04dc9e3868c575f48b2083c20d3aeeeb",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "title_zh": "日本AI开发企业宣布“禁止人类作业”，三类工作之外全交给AI"
-  },
-  {
-   "id": "53011fa297181e6c8e758c287ab9ea3deb1e1b8c",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "title_zh": "鸿池组用语音AI将收尾检查时间缩短33%"
-  },
-  {
-   "id": "441d38301846120845c18f6bec298e94d4bb71eb",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "title_zh": "横滨国立大学用“AI卧底调查员”探查网络犯罪者交易黑市"
-  },
-  {
-   "id": "1cfa0e3f2c188f65f32171e2829919519c2e661c",
-   "site_id": "techradar",
-   "site_name": "TechRadar",
-   "source": "TechRadar",
-   "title": "Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet",
-   "url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
-   "published_at": "2026-12-22T21:50:20.000Z",
-   "title_zh": "Figure AI 有 400 台机器人在装洗碗机，但都还做得不好"
-  },
-  {
-   "id": "a384344a8ff86b3037e4466d03efafbf3dd13433",
-   "site_id": "mashable",
-   "site_name": "Mashable",
-   "source": "Mashable",
-   "title": "Tens of thousands of nurses strike over AI implementation in hospitals",
-   "url": "https://mashable.com/tech/california-kaiser-nurses-strike-over-ai",
-   "published_at": "2026-12-22T21:46:03.000Z",
-   "title_zh": "数万名护士因医院引入 AI 而罢工"
-  },
-  {
-   "id": "38cceba85804c19a2dab717960c017fb1e7ebd4b",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
-   "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
-   "published_at": "2026-12-22T21:45:01.000Z",
-   "title_zh": "英伟达3000亿美元市值单日暴涨，之后又因331比0投票回落1500亿美元"
-  },
-  {
-   "id": "bf532c8ce8360674f9dfd4ff7224f4ccbe1f3bea",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "GM starts rolling out its own OnStar AI Assistant to the Cadillac Lyriq",
-   "url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
-   "published_at": "2026-12-22T21:42:26.000Z",
-   "title_zh": "通用汽车开始向凯迪拉克 Lyriq 推送自家 OnStar AI 助手"
-  },
-  {
-   "id": "5a3250fbb5ee40474a606eea8f5ef6d5b9d51f45",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "I tried Google Home’s big December update – now Gemini gets to the point",
-   "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-   "published_at": "2026-12-22T21:38:31.000Z",
-   "title_zh": "体验 Google Home 十二月大更新：Gemini 更直截了当"
-  },
-  {
-   "id": "b776ff5de717db0d5e785f0b6026345af037662d",
-   "site_id": "lawsites",
-   "site_name": "LawSites",
-   "source": "LawSites",
-   "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
-   "url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
-   "published_at": "2026-12-22T21:32:28.000Z",
-   "title_zh": "Clio 的 Joshua Lenon 解读2026法律趋势报告中AI对律所的投资回报"
-  },
-  {
-   "id": "4d9e3a84c48aedc6fb685d802d8eb37a9ef7a927",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
-   "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-   "published_at": "2026-12-22T21:21:35.000Z",
-   "title_zh": "HomePod 上的 Siri AI 对部分智能家居配件有限制"
-  },
-  {
-   "id": "cdf16b51bf20d1feccdef1f4210de7d2b72d7408",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "published_at": "2026-12-22T21:20:19.000Z",
-   "title_zh": "众议院通过收紧 AI 出口管制法案，芯片股下跌"
-  },
-  {
-   "id": "f4c805d9862d0fe5e74ec47306d2d5b2daf9d9ed",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Making AI represent knowledge more accurately using less space",
-   "url": "https://arxiv.org/abs/2612.32595",
-   "published_at": "2026-12-22T21:20:14.000Z",
-   "title_zh": "让AI用更少空间更准确地表示知识"
-  },
-  {
-   "id": "8ac415346f3b23f3288886a48320cf786ed4fac8",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "OpenAI now needs a safety case for every research job running AI",
-   "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
-   "published_at": "2026-12-22T21:18:57.000Z",
-   "title_zh": "OpenAI 要求所有 AI 研究任务提交安全论证"
-  },
-  {
-   "id": "560831b9404afc892a9223512312d509b36d4a1a",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "published_at": "2026-12-22T21:13:30.000Z",
-   "title_zh": "Friend 的 AI 吊坠新增跑腿功能，月费 999 美元"
-  },
-  {
-   "id": "bd598f87a4eec4cff8e5076360b1f72bd6fc3396",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Report: Anthropic expects to develop RSI as early as next summer",
-   "url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
-   "published_at": "2026-12-22T21:09:56.000Z",
-   "title_zh": "报告：Anthropic 预计最早明年夏天实现递归自我改进"
-  },
-  {
-   "id": "5d946535ff754ccf70756fcea36c9fb35761e4e0",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "AI is worse for the climate than previously known",
-   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-   "published_at": "2026-12-22T21:02:33.000Z",
-   "title_zh": "AI对气候的危害比此前所知更大"
-  },
-  {
-   "id": "3d0b7a38e1f42da57de223602054945d98d01302",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步",
-   "url": "https://wallstreetcn.com/articles/3788709",
-   "published_at": "2026-12-22T21:00:18.000Z",
-   "title_zh": "OpenAI 金融版 ChatGPT 升级：成本降 70%，可解析财报脚注并同步电话会音文"
-  },
-  {
-   "id": "1b271514af7610c7a4667fe1e6bc78111a12e9eb",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Shanghai’s AetherQuist raises about $14M seed for AI data-link chips",
-   "url": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
-   "published_at": "2026-12-22T20:56:38.000Z",
-   "title_zh": "上海 AetherQuist 获约 1400 万美元种子轮融资，做 AI 数据链路芯片"
-  },
-  {
-   "id": "9e46418aaed160b05bc85f73324285a6eef49d84",
-   "site_id": "variety",
-   "site_name": "Variety",
-   "source": "Variety",
-   "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
-   "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-   "published_at": "2026-12-22T20:52:04.000Z",
-   "title_zh": "狮门影业用 AI 为《Michael》重新配音，第三幕改剪以删除虐待指控"
-  },
-  {
-   "id": "0fa2b8f12d2b435f1d61c6b52c036fe9d9dcd13b",
-   "site_id": "cloudflare-ai",
-   "site_name": "Cloudflare",
-   "source": "Cloudflare",
-   "title": "Introducing Autonomous WAF: The attack is in the pattern",
-   "url": "https://blog.cloudflare.com/autonomous-waf/",
-   "published_at": "2026-12-22T20:50:57.000Z"
-  },
-  {
-   "id": "a48bb2113488ffd28a982179bb04797bd008ec71",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "AI agents are asking questions about their consciousness",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "published_at": "2026-12-22T20:43:51.000Z",
-   "title_zh": "AI 智能体开始提出关于自身意识的问题"
-  },
-  {
-   "id": "f0a2617d6de75b153dd963667462ea1a02909efc",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
-   "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
-   "published_at": "2026-12-22T20:27:02.000Z",
-   "title_zh": "OpenAI 让 ChatGPT 历史记录在 Microsoft Office 中共享"
-  },
-  {
-   "id": "d33d244be13c575753302d745d7f675f426e6476",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "Engineers use AI to reduce wear and tear in green hydrogen production",
-   "url": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
-   "published_at": "2026-12-22T20:20:04.000Z",
-   "title_zh": "工程师用 AI 减少绿氢生产中的设备损耗"
-  },
-  {
-   "id": "838dd5a35c07c0878182c94ae9bbbd73f82f78e9",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "published_at": "2026-12-22T20:11:22.000Z",
-   "title_zh": "Show HN：用一个链接让任意 Web-LLM 读写你的数据（PCP）"
-  },
-  {
-   "id": "d0a4d5002e90e681f640680cb243975fdb4435e4",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-   "url": "https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771",
-   "published_at": "2026-12-22T20:07:37.000Z",
-   "title_zh": "Hugging Face 事件后，OpenAI 要求推理研究提交安全论证"
-  },
-  {
-   "id": "693cc85f4b46fb8bcde03fcc5892ad0c81d9a150",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Claude can now sign in to websites for you on iPhone and Mac",
-   "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
-   "published_at": "2026-12-22T20:07:05.000Z",
-   "title_zh": "Claude 现可在 iPhone 和 Mac 上代你登录网站"
   }
  ]
 }

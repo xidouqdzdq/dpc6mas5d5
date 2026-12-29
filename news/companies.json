@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:00:31.146Z",
+ "updated_at": "2026-12-29T22:00:35.637Z",
  "min_mentions": 3,
  "count": 83,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 264
+   "mentions_7d": 266
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 262
+   "mentions_7d": 259
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 115
+   "mentions_7d": 117
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 83
+   "mentions_7d": 84
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 49
+   "mentions_7d": 48
   },
   {
    "name": "Meta",
@@ -103,7 +103,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 33
+   "mentions_7d": 32
   },
   {
    "name": "SpaceX",
@@ -116,7 +116,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 28
+   "mentions_7d": 29
   },
   {
    "name": "DeepSeek",
@@ -173,6 +173,19 @@
    "mentions_7d": 22
   },
   {
+   "name": "Moore Threads",
+   "zh": "摩尔线程",
+   "aliases": [
+    "摩尔线程",
+    "Moore Threads",
+    "MTT"
+   ],
+   "domain": "mthreads.com",
+   "cc": "CN",
+   "ticker": "688795.SS",
+   "mentions_7d": 22
+  },
+  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -185,19 +198,6 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 21
-  },
-  {
-   "name": "Moore Threads",
-   "zh": "摩尔线程",
-   "aliases": [
-    "摩尔线程",
-    "Moore Threads",
-    "MTT"
-   ],
-   "domain": "mthreads.com",
-   "cc": "CN",
-   "ticker": "688795.SS",
    "mentions_7d": 21
   },
   {
@@ -342,6 +342,20 @@
    "mentions_7d": 10
   },
   {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 9
+  },
+  {
    "name": "JD.com",
    "zh": "京东",
    "aliases": [
@@ -354,20 +368,6 @@
    "cc": "CN",
    "ticker": "JD",
    "mentions_7d": 9
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 8
   },
   {
    "name": "Moonshot AI",
@@ -398,6 +398,21 @@
    "mentions_7d": 8
   },
   {
+   "name": "XPeng",
+   "zh": "小鹏",
+   "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
+   ],
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
+   "mentions_7d": 8
+  },
+  {
    "name": "Mistral",
    "zh": "Mistral AI",
    "aliases": [
@@ -408,20 +423,6 @@
    "cc": "FR",
    "ticker": null,
    "mentions_7d": 8
-  },
-  {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 7
   },
   {
    "name": "Mistral AI",
@@ -450,19 +451,18 @@
    "mentions_7d": 7
   },
   {
-   "name": "XPeng",
-   "zh": "小鹏",
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
    "aliases": [
-    "小鹏",
-    "小鹏汽车",
-    "XPeng",
-    "XPeng Motors",
-    "XPeng Inc."
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
    ],
-   "domain": "xiaopeng.com",
-   "cc": "CN",
-   "ticker": "XPEV",
-   "mentions_7d": 7
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
   },
   {
    "name": "Megaspeed",
@@ -619,20 +619,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Friend",
-   "zh": "Friend",
-   "aliases": [
-    "Friend",
-    "Friend.com",
-    "Friend AI",
-    "Friend 吊坠"
-   ],
-   "domain": "friend.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 4
-  },
-  {
    "name": "NIO",
    "zh": "蔚来",
    "aliases": [
@@ -716,6 +702,20 @@
    "domain": "spglobal.com",
    "cc": "US",
    "ticker": "SPGI",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Friend",
+   "zh": "Friend",
+   "aliases": [
+    "Friend",
+    "Friend.com",
+    "Friend AI",
+    "Friend 吊坠"
+   ],
+   "domain": "friend.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 3
   },
   {

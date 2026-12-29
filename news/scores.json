@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-29T20:00:31.146Z",
+ "updated_at": "2026-12-29T22:00:35.637Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2285,
+ "count": 2272,
  "items": [
   {
    "id": "e39d2f6c83ca6a6e195027944f742afe01cb63f5",
    "title": "谷歌称攻击者在网络入侵中窃取 Gemini AI 模型代码",
    "source": "CNBC",
    "source_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "published_at": "2026-12-29T19:44:35.000Z",
+   "published_at": "2026-12-29T21:08:46.000Z",
    "score": 8
   },
   {
@@ -1045,12 +1045,28 @@
    "score": 7
   },
   {
-   "id": "bd598f87a4eec4cff8e5076360b1f72bd6fc3396",
-   "title": "报告：Anthropic 预计最早明年夏天实现递归自我改进",
-   "source": "SiliconANGLE",
-   "source_url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
-   "published_at": "2026-12-22T21:09:56.000Z",
-   "score": 7
+   "id": "ae7a1ca3d9676ea853dbf06c7b76b802c35ac4a6",
+   "title": "美国五大 AI 巨头 CEO 首次同台，2月9日将在民主党主导的国会接受质询",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3789167",
+   "published_at": "2026-12-29T21:31:53.000Z",
+   "score": 6
+  },
+  {
+   "id": "9228559bb9654af092a8626157723b5d98bc0575",
+   "title": "小鹏 CEO：人形机器人未来可能比汽车更赚钱",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published_at": "2026-12-29T20:15:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "9f9b2d80ee3679cbd0e1421e4b4098407e91924c",
+   "title": "摩尔线程 S180 显卡：宣称达到 RTX 5080 级性能，配 96GB 显存，面向游戏和本地 AI",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+   "published_at": "2026-12-29T19:59:46.000Z",
+   "score": 6
   },
   {
    "id": "d975b968157fb2cf1026d09b2891e8d457e5d363",
@@ -1058,6 +1074,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1593176.htm",
    "published_at": "2026-12-29T19:33:12.000Z",
+   "score": 6
+  },
+  {
+   "id": "da37658933880664d3566ec0b2962ef44ab87a8b",
+   "title": "Nvidia 的 AI 霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和 AMD",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3789165",
+   "published_at": "2026-12-29T19:04:47.000Z",
    "score": 6
   },
   {
@@ -4197,28 +4221,28 @@
    "score": 6
   },
   {
-   "id": "cdf16b51bf20d1feccdef1f4210de7d2b72d7408",
-   "title": "众议院通过收紧 AI 出口管制法案，芯片股下跌",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "published_at": "2026-12-22T21:20:19.000Z",
-   "score": 6
+   "id": "595738b2af3b0764099b307bfd94ec66c1f092ff",
+   "title": "用 Gemini 替换 Android 上的 Google 搜索一个月：结果出乎意料",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/replaced-google-search-with-gemini-on-android-for-month-the-experiment-surprised-me/",
+   "published_at": "2026-12-29T22:00:17.000Z",
+   "score": 5
   },
   {
-   "id": "8ac415346f3b23f3288886a48320cf786ed4fac8",
-   "title": "OpenAI 要求所有 AI 研究任务提交安全论证",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
-   "published_at": "2026-12-22T21:18:57.000Z",
-   "score": 6
+   "id": "6b9db9d112614915f75b5741cc9001f0250666d6",
+   "title": "伊朗袭击美军的无人机中发现 Nvidia 芯片，或经亚洲流入",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia",
+   "published_at": "2026-12-29T21:25:00.000Z",
+   "score": 5
   },
   {
-   "id": "d0a4d5002e90e681f640680cb243975fdb4435e4",
-   "title": "Hugging Face 事件后，OpenAI 要求推理研究提交安全论证",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771",
-   "published_at": "2026-12-22T20:07:37.000Z",
-   "score": 6
+   "id": "2f48035016eeb631e3db9c9324365eab50f8b34c",
+   "title": "Anthropic 与 OpenAI 让银行面临加密迁移的时间压力",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/",
+   "published_at": "2026-12-29T21:04:30.000Z",
+   "score": 5
   },
   {
    "id": "9e9934e2bb872366d62d1ef6ba562fcf73cfd357",
@@ -8181,60 +8205,36 @@
    "score": 5
   },
   {
-   "id": "fd06ecc3bf3ac382751fc3b8bb6da80e444db0d9",
-   "title": "[12月22日] AI推翻一项27年的猜想后，计算机科学界发生了什么",
+   "id": "8e53026e8fca4eafdf3e2b2dc9661964c8454e46",
+   "title": "12月29日｜2026年 AI 年终盘点：技术超预期，产业面临考验",
    "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218740",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "score": 5
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+   "published_at": "2026-12-29T21:50:00.000Z",
+   "score": 4
   },
   {
-   "id": "a384344a8ff86b3037e4466d03efafbf3dd13433",
-   "title": "数万名护士因医院引入 AI 而罢工",
-   "source": "Mashable",
-   "source_url": "https://mashable.com/tech/california-kaiser-nurses-strike-over-ai",
-   "published_at": "2026-12-22T21:46:03.000Z",
-   "score": 5
+   "id": "b8f00483fe3c21f1822922f4420d19ba78cba30c",
+   "title": "马斯克否认 SpaceXSI 从 Nvidia 获得 AI 硬件折扣：我们和其他人付一样的价格",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+   "published_at": "2026-12-29T20:49:42.000Z",
+   "score": 4
   },
   {
-   "id": "f4c805d9862d0fe5e74ec47306d2d5b2daf9d9ed",
-   "title": "让AI用更少空间更准确地表示知识",
+   "id": "ef66efe2cc6d52b8834c9cf772c8435fa59eb0a6",
+   "title": "对 Claude 的信任正在流失",
    "source": "Hacker News",
-   "source_url": "https://arxiv.org/abs/2612.32595",
-   "published_at": "2026-12-22T21:20:14.000Z",
-   "score": 5
+   "source_url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "published_at": "2026-12-29T20:46:58.000Z",
+   "score": 4
   },
   {
-   "id": "5d946535ff754ccf70756fcea36c9fb35761e4e0",
-   "title": "AI对气候的危害比此前所知更大",
-   "source": "Hacker News",
-   "source_url": "https://skepticalscience.com/ai-worse-for-climate.html",
-   "published_at": "2026-12-22T21:02:33.000Z",
-   "score": 5
-  },
-  {
-   "id": "3d0b7a38e1f42da57de223602054945d98d01302",
-   "title": "OpenAI 金融版 ChatGPT 升级：成本降 70%，可解析财报脚注并同步电话会音文",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788709",
-   "published_at": "2026-12-22T21:00:18.000Z",
-   "score": 5
-  },
-  {
-   "id": "f0a2617d6de75b153dd963667462ea1a02909efc",
-   "title": "OpenAI 让 ChatGPT 历史记录在 Microsoft Office 中共享",
-   "source": "9to5Mac",
-   "source_url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
-   "published_at": "2026-12-22T20:27:02.000Z",
-   "score": 5
-  },
-  {
-   "id": "693cc85f4b46fb8bcde03fcc5892ad0c81d9a150",
-   "title": "Claude 现可在 iPhone 和 Mac 上代你登录网站",
-   "source": "9to5Mac",
-   "source_url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
-   "published_at": "2026-12-22T20:07:05.000Z",
-   "score": 5
+   "id": "22102a391dbbf4d6e6dc98ac10bedf1631150dc2",
+   "title": "Anthropic 因隐私担忧撤下反欺诈测试",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries/",
+   "published_at": "2026-12-29T20:31:51.000Z",
+   "score": 4
   },
   {
    "id": "3e3bba77cf7e0d3ded31b1749765bd880c2aba36",
@@ -12813,60 +12813,12 @@
    "score": 4
   },
   {
-   "id": "441d38301846120845c18f6bec298e94d4bb71eb",
-   "title": "横滨国立大学用“AI卧底调查员”探查网络犯罪者交易黑市",
-   "source": "ITmedia",
-   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "1cfa0e3f2c188f65f32171e2829919519c2e661c",
-   "title": "Figure AI 有 400 台机器人在装洗碗机，但都还做得不好",
-   "source": "TechRadar",
-   "source_url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
-   "published_at": "2026-12-22T21:50:20.000Z",
-   "score": 4
-  },
-  {
-   "id": "38cceba85804c19a2dab717960c017fb1e7ebd4b",
-   "title": "英伟达3000亿美元市值单日暴涨，之后又因331比0投票回落1500亿美元",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
-   "published_at": "2026-12-22T21:45:01.000Z",
-   "score": 4
-  },
-  {
-   "id": "b776ff5de717db0d5e785f0b6026345af037662d",
-   "title": "Clio 的 Joshua Lenon 解读2026法律趋势报告中AI对律所的投资回报",
-   "source": "LawSites",
-   "source_url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
-   "published_at": "2026-12-22T21:32:28.000Z",
-   "score": 4
-  },
-  {
-   "id": "1b271514af7610c7a4667fe1e6bc78111a12e9eb",
-   "title": "上海 AetherQuist 获约 1400 万美元种子轮融资，做 AI 数据链路芯片",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
-   "published_at": "2026-12-22T20:56:38.000Z",
-   "score": 4
-  },
-  {
-   "id": "9e46418aaed160b05bc85f73324285a6eef49d84",
-   "title": "狮门影业用 AI 为《Michael》重新配音，第三幕改剪以删除虐待指控",
-   "source": "Variety",
-   "source_url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-   "published_at": "2026-12-22T20:52:04.000Z",
-   "score": 4
-  },
-  {
-   "id": "d33d244be13c575753302d745d7f675f426e6476",
-   "title": "工程师用 AI 减少绿氢生产中的设备损耗",
-   "source": "Tech Xplore",
-   "source_url": "https://techxplore.com/news/2026-12-ai-green-hydrogen-production.html",
-   "published_at": "2026-12-22T20:20:04.000Z",
-   "score": 4
+   "id": "deb5141cde3c9df4a5279fff8f2a63deb29aedfa",
+   "title": "Claude 删除了工作成果，Anthropic 却申请了专利，损失由你承担",
+   "source": "Hacker News",
+   "source_url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "published_at": "2026-12-29T19:02:16.000Z",
+   "score": 3
   },
   {
    "id": "c182fabaafbc0c36e98a613b7d727a9dc4a424df",
@@ -16741,70 +16693,6 @@
    "score": 3
   },
   {
-   "id": "4352fd2b04dc9e3868c575f48b2083c20d3aeeeb",
-   "title": "日本AI开发企业宣布“禁止人类作业”，三类工作之外全交给AI",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "53011fa297181e6c8e758c287ab9ea3deb1e1b8c",
-   "title": "鸿池组用语音AI将收尾检查时间缩短33%",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
-   "published_at": "2026-12-22T22:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "bf532c8ce8360674f9dfd4ff7224f4ccbe1f3bea",
-   "title": "通用汽车开始向凯迪拉克 Lyriq 推送自家 OnStar AI 助手",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
-   "published_at": "2026-12-22T21:42:26.000Z",
-   "score": 3
-  },
-  {
-   "id": "5a3250fbb5ee40474a606eea8f5ef6d5b9d51f45",
-   "title": "体验 Google Home 十二月大更新：Gemini 更直截了当",
-   "source": "ZDNet",
-   "source_url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-   "published_at": "2026-12-22T21:38:31.000Z",
-   "score": 3
-  },
-  {
-   "id": "4d9e3a84c48aedc6fb685d802d8eb37a9ef7a927",
-   "title": "HomePod 上的 Siri AI 对部分智能家居配件有限制",
-   "source": "9to5Mac",
-   "source_url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-   "published_at": "2026-12-22T21:21:35.000Z",
-   "score": 3
-  },
-  {
-   "id": "560831b9404afc892a9223512312d509b36d4a1a",
-   "title": "Friend 的 AI 吊坠新增跑腿功能，月费 999 美元",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "published_at": "2026-12-22T21:13:30.000Z",
-   "score": 3
-  },
-  {
-   "id": "a48bb2113488ffd28a982179bb04797bd008ec71",
-   "title": "AI 智能体开始提出关于自身意识的问题",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "published_at": "2026-12-22T20:43:51.000Z",
-   "score": 3
-  },
-  {
-   "id": "838dd5a35c07c0878182c94ae9bbbd73f82f78e9",
-   "title": "Show HN：用一个链接让任意 Web-LLM 读写你的数据（PCP）",
-   "source": "Hacker News",
-   "source_url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "published_at": "2026-12-22T20:11:22.000Z",
-   "score": 3
-  },
-  {
    "id": "4040dd962319e83770a2a15d84583f5abc440394",
    "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，新增 AI 快捷栏等功能",
    "source": "IT之家",
@@ -16818,6 +16706,14 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4918207.html?f=rss",
    "published_at": "2026-12-29T14:43:12.000Z",
+   "score": 2
+  },
+  {
+   "id": "5e4be06c3920611986a2e012e44b850ab3521598",
+   "title": "Ask HN：破解版 LLM 廉价可得，免费增值服务的越狱会兴起吗？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51104172",
+   "published_at": "2026-12-29T14:28:09.000Z",
    "score": 2
   },
   {
