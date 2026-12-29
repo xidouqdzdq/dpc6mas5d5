@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T22:00:35.142Z",
+ "updated_at": "2026-12-29T00:00:33.342Z",
  "min_mentions": 3,
- "count": 79,
+ "count": 80,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 267
+   "mentions_7d": 263
   },
   {
    "name": "OpenAI",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 49
+   "mentions_7d": 47
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 47
+   "mentions_7d": 45
   },
   {
    "name": "DeepSeek",
@@ -88,7 +88,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 29
+   "mentions_7d": 30
   },
   {
    "name": "Tencent",
@@ -101,7 +101,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 29
+   "mentions_7d": 30
   },
   {
    "name": "Apple",
@@ -115,7 +115,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 28
+   "mentions_7d": 29
   },
   {
    "name": "SpaceX",
@@ -146,19 +146,6 @@
    "mentions_7d": 25
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 22
-  },
-  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -171,6 +158,19 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
+   "mentions_7d": 23
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 22
   },
   {
@@ -199,7 +199,7 @@
    "domain": "moonshot.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 17
+   "mentions_7d": 18
   },
   {
    "name": "xAI",
@@ -394,6 +394,19 @@
    "mentions_7d": 7
   },
   {
+   "name": "Morgan Stanley",
+   "zh": "摩根士丹利",
+   "aliases": [
+    "摩根士丹利",
+    "Morgan Stanley",
+    "MS"
+   ],
+   "domain": "morganstanley.com",
+   "cc": "US",
+   "ticker": "MS",
+   "mentions_7d": 7
+  },
+  {
    "name": "Cloudflare",
    "zh": "Cloudflare",
    "aliases": [
@@ -437,17 +450,17 @@
    "mentions_7d": 7
   },
   {
-   "name": "Morgan Stanley",
-   "zh": "摩根士丹利",
+   "name": "Moore Threads",
+   "zh": "摩尔线程",
    "aliases": [
-    "摩根士丹利",
-    "Morgan Stanley",
-    "MS"
+    "摩尔线程",
+    "Moore Threads",
+    "MTT"
    ],
-   "domain": "morganstanley.com",
-   "cc": "US",
-   "ticker": "MS",
-   "mentions_7d": 6
+   "domain": "mthreads.com",
+   "cc": "CN",
+   "ticker": "688795.SS",
+   "mentions_7d": 7
   },
   {
    "name": "S&P Global",
@@ -480,19 +493,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Moore Threads",
-   "zh": "摩尔线程",
-   "aliases": [
-    "摩尔线程",
-    "Moore Threads",
-    "MTT"
-   ],
-   "domain": "mthreads.com",
-   "cc": "CN",
-   "ticker": "688795.SS",
-   "mentions_7d": 6
-  },
-  {
    "name": "Mistral",
    "zh": "Mistral AI",
    "aliases": [
@@ -517,6 +517,21 @@
    "domain": "deepmind.google",
    "cc": "GB",
    "ticker": null,
+   "mentions_7d": 5
+  },
+  {
+   "name": "Oracle",
+   "zh": "甲骨文",
+   "aliases": [
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
+   ],
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
    "mentions_7d": 5
   },
   {
@@ -561,21 +576,6 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 5
-  },
-  {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
-   "mentions_7d": 4
   },
   {
    "name": "Friend",
@@ -916,6 +916,19 @@
    "domain": "netflix.com",
    "cc": "US",
    "ticker": "NFLX",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Alipay",
+   "zh": "支付宝",
+   "aliases": [
+    "支付宝",
+    "Alipay",
+    "支付宝（中国）"
+   ],
+   "domain": "alipay.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 3
   },
   {

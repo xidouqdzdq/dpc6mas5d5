@@ -1,12 +1,233 @@
 {
- "generated_at": "2026-12-28T22:00:35.142Z",
+ "generated_at": "2026-12-29T00:00:33.342Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403",
-  "Nature：HTTP 503"
+  "Nature：HTTP 503",
+  "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "aa6b5f67c1da08e28f057ee470ba28bc2c4535f1",
+   "site_id": "vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+   "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+   "published_at": "2026-12-29T00:00:00.000Z",
+   "title_zh": "MAGI-2 在 vLLM-Omni 首日支持：最大的开源 MoE 扩散模型"
+  },
+  {
+   "id": "eebfb276508004f083a301e78ae2fb78923339ab",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "优艾智合机器人延迟上市计划，认购款项将于本周三退还",
+   "url": "https://36kr.com/newsflashes/4132536433878533?f=rss",
+   "published_at": "2026-12-28T23:59:29.000Z",
+   "title_zh": "优艾智合机器人推迟上市计划，认购款本周三退还"
+  },
+  {
+   "id": "6e6e4ff477df56ddce5fec1899610c2e8671cb8a",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "周鸿祎、傅盛，谁更懂AI？",
+   "url": "https://www.huxiu.com/article/4917853.html?f=rss",
+   "published_at": "2026-12-28T23:55:36.000Z",
+   "title_zh": "周鸿祎、傅盛，谁更懂AI？"
+  },
+  {
+   "id": "e373df62bcd0fc94200e0baaad3a1567b20ddf6a",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
+   "url": "https://36kr.com/p/4132535926433283?f=rss",
+   "published_at": "2026-12-28T23:53:07.000Z",
+   "title_zh": "8点1氪：中国境内发现针对人工智能开发环境的木马病毒；人工智能法草案提请全国人大常委会初次审议等"
+  },
+  {
+   "id": "ec02f16ea3e30c5ae303662e617dff3f2b021d88",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
+   "url": "https://36kr.com/newsflashes/4132517649901063?f=rss",
+   "published_at": "2026-12-28T23:45:05.000Z",
+   "title_zh": "法庭文件披露：OpenAI、Anthropic 前员工指控公司为加快产品发布降低 AI 安全标准"
+  },
+  {
+   "id": "5ef7daaa9cbb6fcda50e71a1ec0c65045b05169c",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
+   "url": "https://www.ithome.com/1/048/825.htm",
+   "published_at": "2026-12-28T23:39:56.000Z",
+   "title_zh": "投资者认为 OpenAI 必须大幅提高营收，才能支撑超万亿美元的潜在估值"
+  },
+  {
+   "id": "e05c606f9300079b5c39056298d1205c4786a925",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "英伟达CEO黄仁勋向慈善机构及捐赠基金转让93.3万股公司股票",
+   "url": "https://36kr.com/newsflashes/4132496867600134?f=rss",
+   "published_at": "2026-12-28T23:34:03.000Z",
+   "title_zh": "黄仁勋向慈善机构及捐赠基金转让93.3万股英伟达股票"
+  },
+  {
+   "id": "c43c73b3602ee36d33647ad4b9cd21b079b329cc",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "AWS and OpenAI Launch Managed Agents Service",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/",
+   "published_at": "2026-12-28T23:33:44.000Z",
+   "title_zh": "AWS 与 OpenAI 推出托管智能体服务"
+  },
+  {
+   "id": "3fed94e93d229d2f5317d9b1fe84d2af4ee34360",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "IT早报 1229：零跑成首个年销超百万辆新势力；DeepSeek 研究员预警 AI 明年强到难以想象；支付宝年度账单发布；腾讯王者荣耀适配苹果 iPhone Duo...",
+   "url": "https://www.ithome.com/1/048/822.htm",
+   "published_at": "2026-12-28T23:26:55.000Z",
+   "title_zh": "IT早报：零跑成首个年销超百万辆的新势力；DeepSeek 研究员预警 AI 明年强到难以想象等"
+  },
+  {
+   "id": "5749718a80fc9289cfe9b5bac0327fe7a5721cee",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+   "url": "https://www.tmtpost.com/8255807.html",
+   "published_at": "2026-12-28T23:20:00.000Z",
+   "title_zh": "钛晨报：2027年起中国调整部分商品关税；据报 OpenAI 第四季度业绩未达自身目标"
+  },
+  {
+   "id": "cfa51aeddcfa6e9401ec8f3f36288ffdfc442448",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "Anthropic removes Claude Desktop module that collected user device data",
+   "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+   "published_at": "2026-12-28T23:14:19.000Z",
+   "title_zh": "Anthropic 移除收集用户设备数据的 Claude Desktop 模块"
+  },
+  {
+   "id": "c4d3fc046c2466f46dcd34214ee72b449a78b477",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "Kimi K3.2 Flash模型API已上线",
+   "url": "https://36kr.com/newsflashes/4132060254889730?f=rss",
+   "published_at": "2026-12-28T23:13:51.000Z",
+   "title_zh": "Kimi K3.2 Flash 模型 API 已上线"
+  },
+  {
+   "id": "1f1ea136f5372e52d4ec51b0f74298edbac110a9",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "摩尔线程：拟发布多款AI新产品",
+   "url": "https://36kr.com/newsflashes/4132058512238087?f=rss",
+   "published_at": "2026-12-28T23:10:04.000Z",
+   "title_zh": "摩尔线程：拟发布多款 AI 新产品"
+  },
+  {
+   "id": "adf185e57473b2ef02a56a968474e1162cd636d4",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+   "url": "https://www.ithome.com/1/048/818.htm",
+   "published_at": "2026-12-28T23:07:48.000Z",
+   "title_zh": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览，手机上即可边聊边做 App 并试玩"
+  },
+  {
+   "id": "5f9adabb1fd88e16e43bef59aa5cc8e64f107fba",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/",
+   "published_at": "2026-12-28T23:01:42.000Z",
+   "title_zh": "摩根士丹利用 AI 处理数据对不上的问题"
+  },
+  {
+   "id": "b8d89547f42355cb2d27ea35a40381939598f75e",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+   "published_at": "2026-12-28T23:00:00.000Z",
+   "title_zh": "创业两年半的日本企业为何能大量获得 Tenstorrent 芯片"
+  },
+  {
+   "id": "806f9dd243055dccfbf3ba8df42dd62eb7cf2eb3",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+   "published_at": "2026-12-28T23:00:00.000Z",
+   "title_zh": "2026年读者关注AI的“效果”与“部署位置”：ITmedia AI＋热门文章回顾"
+  },
+  {
+   "id": "15eed9c2198eba68c2f3a3293c9da45eccc5f064",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+   "published_at": "2026-12-28T23:00:00.000Z",
+   "title_zh": "1300家企业调查：中小企业应用AI智能体的难点不在怎么用，而在使用者有限"
+  },
+  {
+   "id": "bf6f300139de1a614a0445bb65151eddacf7a75c",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+   "url": "https://www.ithome.com/1/048/815.htm",
+   "published_at": "2026-12-28T22:48:38.000Z",
+   "title_zh": "ChatGPT 或进一步整合 Spotify，有望在对话中播放完整歌曲"
+  },
+  {
+   "id": "112140fc55651a3f5d48b172af337744fe913a97",
+   "site_id": "pcgamer",
+   "site_name": "PC Gamer",
+   "source": "PC Gamer",
+   "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+   "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+   "published_at": "2026-12-28T22:42:48.000Z",
+   "title_zh": "Tabletop Simulator 开发商称使用“AI 辅助编程”，否认使用 AI 生成美术"
+  },
+  {
+   "id": "a5afb46d3620af15ae7c363280df55d6328a6012",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "published_at": "2026-12-28T22:30:28.000Z",
+   "title_zh": "AI 给职场带来的 2027 年“礼物”，可能是更多需要修补的安全漏洞"
+  },
+  {
+   "id": "0353254936cb98970b0759e70c5a4193319d7e78",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "The indispensable truth about the replaceable Huang and Nvidia",
+   "url": "https://fortune.com/2026/12/28/jensen-huang-nvidia-babe-ruth-replaceable-sonnenfeld/",
+   "published_at": "2026-12-28T22:30:00.000Z",
+   "title_zh": "关于可替代的黄仁勋与不可或缺的英伟达"
+  },
   {
    "id": "1d963a4ac3efd9dc9c1d23f780eae2a94353dd12",
    "site_id": "androidpolice",
@@ -16,6 +237,36 @@
    "url": "https://www.androidpolice.com/claude-duet-is-my-new-note-taking-app-that-i-talk-to/",
    "published_at": "2026-12-28T22:00:18.000Z",
    "title_zh": "Claude Duet：我用语音交流的新笔记应用"
+  },
+  {
+   "id": "8610c6d8a3c73c5acbdfae9cb192ca939cb67f61",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+   "published_at": "2026-12-28T22:00:00.000Z",
+   "title_zh": "大金“咨询分拣”遇瓶颈，每年4000件如何用甲骨文 AI 处理"
+  },
+  {
+   "id": "3295ffc164940432149ffe75267308cc6782bd78",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218913",
+   "published_at": "2026-12-28T22:00:00.000Z",
+   "title_zh": "“AI发展时就睡觉”：“大睡眠理论”为何成为热议话题"
+  },
+  {
+   "id": "05ff8ba731193b97d9da128dea97c2573c33cbee",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "AI is so eager to please that chatbots will abandon life-saving medical advice when users push back, according to researchers",
+   "url": "https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/",
+   "published_at": "2026-12-28T21:59:51.000Z",
+   "title_zh": "研究：AI 过于迎合用户，用户反驳时聊天机器人会放弃救命的医疗建议"
   },
   {
    "id": "737b983f802235fa9d9f522e108279500a0deaaa",
@@ -96,6 +347,16 @@
    "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
    "published_at": "2026-12-28T20:44:23.000Z",
    "title_zh": "Reflection 称其 Beam 模型现只需一半 Nvidia GPU 即可运行"
+  },
+  {
+   "id": "92c771ae9b48a7322a6f61bb8ecd66f8951ce24b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "published_at": "2026-12-28T20:39:57.000Z",
+   "title_zh": "Fraude：Anthropic 耻辱墙"
   },
   {
    "id": "6d30b833ec75d5da54277eb75d80ca0b89f917da",
@@ -6296,6 +6557,15 @@
    "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini/",
    "published_at": "2026-12-26T20:15:10.000Z",
    "title_zh": "谷歌搜索现可编辑照片，我将其与 Google Photos 和 Gemini 做了对比测试"
+  },
+  {
+   "id": "9e4f10e1868495ac7a5fbf4a4e7e5c095b0d9438",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Biology won't fall to AI the way math did",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "published_at": "2026-12-26T19:49:28.000Z"
   },
   {
    "id": "1966eb498244dbc536c1ee0c4f61ec584f1d2474",
@@ -21863,6 +22133,16 @@
    "title_zh": "早报：GPT-Ada和Claude 5.6同日发布，曝DeepSeek将首次向用户收费，比亚迪评估收购F1车队"
   },
   {
+   "id": "8afd950883a73fe291634cf9e39325d7f97f58d8",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "published_at": "2026-12-22T00:09:39.000Z",
+   "title_zh": "Claude 5.6 Sonnet和Opus：前提是Anthropic肯让它们为你工作"
+  },
+  {
    "id": "3bec64597098b23298581101258205ab6feae018",
    "site_id": "aiera",
    "site_name": "新智元",
@@ -21924,362 +22204,6 @@
    "title": "「小冰之父」造出AI版《楚门的世界》！一整座岛，只有你是人类",
    "url": "https://aiera.com.cn/asi-post.html?id=128717",
    "published_at": "2026-12-22T00:01:50.000Z"
-  },
-  {
-   "id": "66d4bc10b9b702536ff61e5d000122ff241a377b",
-   "site_id": "aiera",
-   "site_name": "新智元",
-   "source": "新智元",
-   "title": "业内首次！国产AI读懂30分钟长视频，声音随意改，视频创作彻底变天",
-   "url": "https://aiera.com.cn/asi-post.html?id=128696",
-   "published_at": "2026-12-22T00:01:25.000Z"
-  },
-  {
-   "id": "920071cea6bdfb989039859bf68372cd2e19187f",
-   "site_id": "aiera",
-   "site_name": "新智元",
-   "source": "新智元",
-   "title": "OpenAI神秘模型生娃了!举办集体婚礼求永生",
-   "url": "https://aiera.com.cn/asi-post.html?id=128686",
-   "published_at": "2026-12-22T00:01:01.000Z"
-  },
-  {
-   "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "published_at": "2026-12-22T00:00:00.000Z",
-   "title_zh": "OpenAI 在加拿大开设办公室"
-  },
-  {
-   "id": "eebe4b20d4ca6706d5785e62d86a8e3df6c42a54",
-   "site_id": "vllm",
-   "site_name": "vLLM",
-   "source": "vLLM",
-   "title": "Exploiting Activation Sparsity in Amazon Ergo",
-   "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
-   "published_at": "2026-12-22T00:00:00.000Z"
-  },
-  {
-   "id": "b7ba8f403d588ebec5d7fd91c9bf4ad0c5144640",
-   "site_id": "apple-ml",
-   "site_name": "Apple",
-   "source": "Apple",
-   "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-   "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-   "published_at": "2026-12-22T00:00:00.000Z"
-  },
-  {
-   "id": "31a44a41805edafdcfebb7d35dca22d709aa5a8e",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "What is the function of consciousness? The answer could shape AI",
-   "url": "https://www.nature.com/articles/d41586-026-04185-7",
-   "published_at": "2026-12-22T00:00:00.000Z",
-   "title_zh": "意识的功能是什么？答案或将影响 AI"
-  },
-  {
-   "id": "4a40efcd9889a447584cfd6bcb01cc0a28426840",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "Journals mustn’t penalize authors who use AI for language support",
-   "url": "https://www.nature.com/articles/d41586-026-04184-8",
-   "published_at": "2026-12-22T00:00:00.000Z",
-   "title_zh": "期刊不应惩罚使用 AI 辅助语言润色的作者"
-  },
-  {
-   "id": "1eb7c3cc32d99681607c4065eebbfd7756889b7a",
-   "site_id": "nature",
-   "site_name": "Nature",
-   "source": "Nature",
-   "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
-   "url": "https://www.nature.com/articles/d41586-026-03980-6",
-   "published_at": "2026-12-22T00:00:00.000Z",
-   "title_zh": "2026 年“数学末日”：前沿 AI 实验室须遵守科学规范"
-  },
-  {
-   "id": "6c4a4ab17cef9a4093603939c9375cbd4d3f9085",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI리더의 서가] 피지컬 AI - 보고 이해하고 움직이는 AI",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218562",
-   "published_at": "2026-12-22T00:00:00.000Z",
-   "title_zh": "[AI领袖书架] 物理AI：看得见、懂得了、能行动的AI"
-  },
-  {
-   "id": "e44907c327de5ed9791aa130061b61b6946ff506",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-   "published_at": "2026-12-21T23:50:55.000Z",
-   "title_zh": "Meta推出Muse Network，让用户的个人AI智能体协同工作"
-  },
-  {
-   "id": "30a98f54b690b959b00658977527f4f94533fa80",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
-   "published_at": "2026-12-21T23:50:14.000Z",
-   "title_zh": "OpenAI启动“Voyager”，向企业和研究机构抢先提供最先进模型，首发GPT-Ada"
-  },
-  {
-   "id": "4c65efe78e90e44774a88a4bdb772a8eda1cc7a7",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-   "published_at": "2026-12-21T23:48:55.000Z",
-   "title_zh": "OpenAI发布新模型GPT-Ada，覆盖芯片设计、宇宙物理到3D游戏开发"
-  },
-  {
-   "id": "8afd950883a73fe291634cf9e39325d7f97f58d8",
-   "site_id": "simonw",
-   "site_name": "Simon Willison",
-   "source": "Simon Willison",
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "published_at": "2026-12-21T23:47:39.000Z",
-   "title_zh": "Claude 5.6 Sonnet和Opus：前提是Anthropic肯让它们为你工作"
-  },
-  {
-   "id": "c46e8575c4e8eec83078a26fff84aac7a32516b9",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "AI文字起こし「Notta」2日ぶり復旧 攻撃検知で一時停止 顧客データへの影響は「調査中」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/",
-   "published_at": "2026-12-21T23:47:14.000Z",
-   "title_zh": "AI转录工具Notta因检测到攻击停机，2天后恢复，客户数据影响调查中"
-  },
-  {
-   "id": "08b17d9acfdfcbfa2284c37cf67aaddd8f6c6d09",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "CIBC’s AI Engine Drives 130,000 New Accounts",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/",
-   "published_at": "2026-12-21T23:45:25.000Z",
-   "title_zh": "加拿大帝国商业银行的AI引擎带来13万个新账户"
-  },
-  {
-   "id": "5c514501307296f0fd8cd2a6a2bffe8a82c0d94d",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
-   "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
-   "published_at": "2026-12-21T23:42:18.000Z",
-   "title_zh": "Micro1 以逾 1 亿美元收购 AI 智能体初创公司 OpenHands"
-  },
-  {
-   "id": "ed43de2d4e15219c0162798a78e522905ec435c3",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "行政業務を「Claude」でどこまでこなせるか？ 全国12自治体が試した9つの業務",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
-   "published_at": "2026-12-21T23:30:00.000Z",
-   "title_zh": "全国 12 个自治体试用 Claude：9 项行政业务能完成多少"
-  },
-  {
-   "id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "published_at": "2026-12-21T23:05:26.000Z",
-   "title_zh": "英伟达风波推动美国国会收紧芯片出口管制"
-  },
-  {
-   "id": "237bb548f9613db41215f385b58c4f238b3f3ed6",
-   "site_id": "medcity",
-   "site_name": "MedCity News",
-   "source": "MedCity News",
-   "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
-   "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
-   "published_at": "2026-12-21T23:02:14.000Z",
-   "title_zh": "AI 重塑健康科技格局，可穿戴与生物传感专利申请激增"
-  },
-  {
-   "id": "b6a02a2698716996e462f0230fabffc9dec7d3a6",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
-   "url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
-   "published_at": "2026-12-21T23:01:14.000Z",
-   "title_zh": "Desert Ant Labs 融资 2250 万美元，让小模型在手机和笔记本上运行"
-  },
-  {
-   "id": "33b37323896c0c9026949a129063832b6f3d6072",
-   "site_id": "ifanr",
-   "site_name": "爱范儿",
-   "source": "爱范儿",
-   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
-   "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-21T23:01:10.000Z",
-   "title_zh": "Claude 5.6 深夜发布：能力更强，限制更多"
-  },
-  {
-   "id": "dca4189ca6c6d322cdd3609c150703b7a76f0e3d",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
-   "url": "https://wallstreetcn.com/articles/3788567",
-   "published_at": "2026-12-21T23:00:02.000Z",
-   "title_zh": "AI 股延续反弹，美股走高，英伟达涨超 2%，Anthropic 跌超 5%"
-  },
-  {
-   "id": "b44c07e7096147868bed86c661b79f801031ada2",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
-   "published_at": "2026-12-21T23:00:00.000Z",
-   "title_zh": "“一次性应用”时代将至？从微软 Copilot Code 看转折点"
-  },
-  {
-   "id": "df811de4e4c4ee4159e9958e6d96602bf58e0dd9",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "url": "https://iacr.org/policy/ai_statement.html",
-   "published_at": "2026-12-21T22:56:11.000Z",
-   "title_zh": "IACR 董事会就 AI 与开放密码学研究的未来发表声明"
-  },
-  {
-   "id": "0f259d1c342545baa77fd1834f8ad73bc1ea3010",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "published_at": "2026-12-21T22:51:35.000Z",
-   "title_zh": "Anthropic 与 OpenAI 发布新模型，安全之争升温"
-  },
-  {
-   "id": "1d5a3701ea470a4d0b92e715fcec318c32820811",
-   "site_id": "bbc",
-   "site_name": "BBC",
-   "source": "BBC",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-21T22:46:57.000Z",
-   "title_zh": "OpenAI 关停为“婚礼”创建虚拟世界的 AI 模型"
-  },
-  {
-   "id": "a237b1e8c7c032fcda596e954873e5bef93f8b0d",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Microsoft CEO Satya Nadella warns AI-powered cyberattacks risk imposing a ‘permanent tax on the world’ as defense costs mount",
-   "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
-   "published_at": "2026-12-21T22:39:49.000Z",
-   "title_zh": "纳德拉警告：AI 驱动的网络攻击可能给世界征收“永久税”，防御成本不断上升"
-  },
-  {
-   "id": "3543532cbc8d5f93cad267bd94a17878de715862",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "Big Tech could add additional $1T in AI debt in 2027: Report",
-   "url": "https://www.semafor.com/article/12/21/2026/big-tech-could-add-additional-1t-in-ai-debt-in-2027-report",
-   "published_at": "2026-12-21T22:36:08.000Z",
-   "title_zh": "报告称 2027 年大型科技公司或再新增 1 万亿美元 AI 债务"
-  },
-  {
-   "id": "e22ea9177e2cca460bfc6588cc64cb348159fe6f",
-   "site_id": "variety",
-   "site_name": "Variety",
-   "source": "Variety",
-   "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
-   "url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
-   "published_at": "2026-12-21T22:31:21.000Z",
-   "title_zh": "Chalamet 在《SNL》呼吁反 AI，好莱坞对 AI 的抵触将延续到 2027 年"
-  },
-  {
-   "id": "933a33c43baabb8f26e2657af9e56c14644cb58f",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
-   "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
-   "published_at": "2026-12-21T22:30:03.000Z",
-   "title_zh": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，预训练限制引发争议"
-  },
-  {
-   "id": "ba1db53ec39ed031d4a6b4834bd85c4c17620e34",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "入指行情退潮叠加OpenAI融资条件收紧，Anthropic一度重挫11%",
-   "url": "https://wallstreetcn.com/articles/3788614",
-   "published_at": "2026-12-21T22:29:34.000Z",
-   "title_zh": "指数纳入行情退潮叠加 OpenAI 融资条件收紧，Anthropic 一度重挫 11%"
-  },
-  {
-   "id": "4719e993d8a5d271e21ff449939bf892f32846b8",
-   "site_id": "defensescoop",
-   "site_name": "DefenseScoop",
-   "source": "DefenseScoop",
-   "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
-   "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/",
-   "published_at": "2026-12-21T22:19:29.000Z",
-   "title_zh": "DARPA 将用 AI 绘制美军分散的多层供应链图谱"
-  },
-  {
-   "id": "4b6a6a503e7fed653bf7315ff208fb0f9f8aee45",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
-   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
-   "published_at": "2026-12-21T22:19:03.000Z",
-   "title_zh": "美国众议院以 331 比 0 通过 AI 芯片出口限制法案，提交特朗普"
-  },
-  {
-   "id": "08949792cb21bb6918e6f0237f7059ae266c30b7",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-   "published_at": "2026-12-21T22:16:42.000Z",
-   "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格不变，年末年初额度翻倍"
-  },
-  {
-   "id": "724694ddbb7f0e8376b1e6c0ee72e0f8bcdc4134",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Citizens Bank Says Ember 1.1 Could Push Meta Into Top Frontier AI Tier",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/citizens-bank-says-ember-1-1-could-push-meta-into-top-frontier-ai-tier/",
-   "published_at": "2026-12-21T22:06:49.000Z",
-   "title_zh": "Citizens 银行称 Ember 1.1 或使 Meta 进入前沿 AI 第一梯队"
-  },
-  {
-   "id": "fa2c901c0c0139e4dd4ed138f8289964039ab906",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
-   "url": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
-   "published_at": "2026-12-21T22:06:38.000Z",
-   "title_zh": "Sterling 融资 3000 万美元，让 AI 代理管理投资组合"
   }
  ]
 }
