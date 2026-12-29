@@ -1,12 +1,401 @@
 {
- "generated_at": "2026-12-29T16:00:38.255Z",
+ "generated_at": "2026-12-29T20:00:31.146Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403",
-  "Nature：HTTP 404"
+  "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "e39d2f6c83ca6a6e195027944f742afe01cb63f5",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "published_at": "2026-12-29T19:44:35.000Z",
+   "title_zh": "谷歌称攻击者在网络入侵中窃取 Gemini AI 模型代码"
+  },
+  {
+   "id": "9e9934e2bb872366d62d1ef6ba562fcf73cfd357",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "美国AI服务政策风险下 欧洲企业转向Mistral和中国GLM-5.3",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593180.htm",
+   "published_at": "2026-12-29T19:33:51.000Z",
+   "title_zh": "受美国 AI 服务政策风险影响，欧洲企业转向 Mistral 和中国 GLM-5.3"
+  },
+  {
+   "id": "3e3bba77cf7e0d3ded31b1749765bd880c2aba36",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "消费者用AI智能体代办退款退订，真人客服遇上新难题",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593178.htm",
+   "published_at": "2026-12-29T19:33:33.000Z",
+   "title_zh": "消费者用 AI 智能体代办退款退订，真人客服面临新难题"
+  },
+  {
+   "id": "d975b968157fb2cf1026d09b2891e8d457e5d363",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Claude桌面端被曝暗藏Umber Finch加密模块 执行153次系统查询",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593176.htm",
+   "published_at": "2026-12-29T19:33:12.000Z",
+   "title_zh": "Claude 桌面端被曝含 Umber Finch 加密模块，执行 153 次系统查询"
+  },
+  {
+   "id": "47e8f98b2bd8caae6e401a8ba83d001c8d229b53",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Anthropic收紧版权限制 要求Claude拒绝复刻游戏及协助非官方PC移植",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593164.htm",
+   "published_at": "2026-12-29T19:27:29.000Z",
+   "title_zh": "Anthropic 收紧版权限制，要求 Claude 拒绝复刻游戏及协助非官方 PC 移植"
+  },
+  {
+   "id": "26f6f61eeabcf99fdc43da4a95ff3b85985da1c1",
+   "site_id": "bleeping",
+   "site_name": "BleepingComputer",
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published_at": "2026-12-29T19:17:32.000Z",
+   "title_zh": "黑客利用字节跳动 AI 智能体的严重远程代码执行漏洞"
+  },
+  {
+   "id": "9a57fcfac7e4c33df024e4fa33e65eda1190f734",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Google Turns to Labs to Develop Consumer AI Products",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-turns-to-labs-to-develop-consumer-ai-products/",
+   "published_at": "2026-12-29T19:07:26.000Z",
+   "title_zh": "谷歌转向 Labs 开发面向消费者的 AI 产品"
+  },
+  {
+   "id": "28138e414106bdeb5a97cea4b9d9bfeb99b42086",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "published_at": "2026-12-29T19:06:07.000Z",
+   "title_zh": "有人可能借助 AI 证明了“数学大统一理论”的一部分"
+  },
+  {
+   "id": "bc264d66c9c9b3bea51235343540e47979be6d5f",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "‘I sometimes catch myself wondering whether any of this will actually leave people better off': Microsoft CEO Satya Nadella admits he has major concerns about AI in the future",
+   "url": "https://www.techradar.com/pro/i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off-microsoft-ceo-satya-nadella-admits-he-has-major-concerns-about-ai-in-the-future",
+   "published_at": "2026-12-29T19:05:00.000Z",
+   "title_zh": "纳德拉承认对 AI 的未来有重大担忧"
+  },
+  {
+   "id": "3d82b0b2dfaf1a2a3b926f35254c5a15f81d6c94",
+   "site_id": "pcgamer",
+   "site_name": "PC Gamer",
+   "source": "PC Gamer",
+   "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+   "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+   "published_at": "2026-12-29T18:56:30.000Z",
+   "title_zh": "索尼更新 PlayStation 隐私政策，允许用用户数据开发和训练 AI 且无法退出"
+  },
+  {
+   "id": "c182fabaafbc0c36e98a613b7d727a9dc4a424df",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I connected Gemini to my meeting notes; now it does half my follow-up work",
+   "url": "https://www.androidpolice.com/i-connected-gemini-to-meeting-notes-it-does-follow-up-work/",
+   "published_at": "2026-12-29T18:45:18.000Z",
+   "title_zh": "我把 Gemini 接入会议笔记，它帮我完成了一半跟进工作"
+  },
+  {
+   "id": "316265e313d89da5bea4afccca041f33245a7d70",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "published_at": "2026-12-29T18:35:08.000Z",
+   "title_zh": "Anthropic：可怕、糟糕、一无是处的公司"
+  },
+  {
+   "id": "ce11a56986cd5146205105376caeab45ce3692f0",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "published_at": "2026-12-29T18:23:59.000Z",
+   "title_zh": "马斯克、扎克伯格和奥特曼将在国会就 AI 安全作证"
+  },
+  {
+   "id": "4f8eaeee1c8c65ed54627ccfd80c2949724f0e5d",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
+   "url": "https://www.huxiu.com/article/4918229.html?f=rss",
+   "published_at": "2026-12-29T18:18:43.000Z",
+   "title_zh": "Anthropic 的道歉难平 Claude“偷窥”争议"
+  },
+  {
+   "id": "93f02f02e7eb571b7f51242c0061cb9c1e64c81f",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Ray Dalio warns humans have invented a ‘new species’ that could eclipse them as AI agents become increasingly autonomous",
+   "url": "https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/",
+   "published_at": "2026-12-29T18:17:52.000Z",
+   "title_zh": "达里奥警告：人类创造了可能超越自身的“新物种”"
+  },
+  {
+   "id": "4467d9f5640c7c6645052ecdc0f022a0e06e654c",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "AWS ends discounts on new AI chip bookings, The Register reports",
+   "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+   "published_at": "2026-12-29T18:09:42.000Z",
+   "title_zh": "The Register 报道：AWS 停止对新增 AI 芯片预订提供折扣"
+  },
+  {
+   "id": "41c3e907969f4a857a0e71ff41ca0ff7c990fe0d",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Wand AI buys Quantillium to feed company filings to its AI agents",
+   "url": "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents",
+   "published_at": "2026-12-29T18:06:51.000Z",
+   "title_zh": "Wand AI 收购 Quantillium，让 AI 智能体读取公司财报文件"
+  },
+  {
+   "id": "5a60941326919881c072b3a4e5a33eda075652b0",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "川崎重工CEO：人形机器人不属于生产线 专用机器才是重工业的答案",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593152.htm",
+   "published_at": "2026-12-29T17:57:03.000Z",
+   "title_zh": "川崎重工 CEO：人形机器人不属于生产线，专用机器才是重工业的答案"
+  },
+  {
+   "id": "11139a89c30739524e3067908ca1571e6faef3cd",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "published_at": "2026-12-29T17:35:23.000Z",
+   "title_zh": "黑客窃取谷歌两款 Gemini AI 模型的代码"
+  },
+  {
+   "id": "055cd44ba719e3cec7639cdb0a4de452ef0e97bb",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "AI需求推高芯片成本 台积电拟明年先进制程涨价5%至10%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593136.htm",
+   "published_at": "2026-12-29T17:23:23.000Z",
+   "title_zh": "AI 需求推高芯片成本，台积电拟明年先进制程涨价 5% 至 10%"
+  },
+  {
+   "id": "f2651b78f636136cff54fafb745b0f902ffabe37",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
+   "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-29T17:19:00.000Z",
+   "title_zh": "Claude 推出 iOS、iPadOS 和 Android 主屏幕小组件"
+  },
+  {
+   "id": "db6b19882d87ec1bf470f163ff59f5a7af987a69",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "AI Tax Proposals Face Competing Policy Goals, CRS Finds",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-tax-proposals-face-competing-policy-goals-congressional-research-service-finds/",
+   "published_at": "2026-12-29T17:06:48.000Z",
+   "title_zh": "美国国会研究服务处：AI 税收提案面临相互冲突的政策目标"
+  },
+  {
+   "id": "289933689ca46149673e00a3043f600b036d06da",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "'That was enough for it to accept us as admins': Amazon's Health AI agent was able to be hijacked with simple prompts to possibly expose patient data",
+   "url": "https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data",
+   "published_at": "2026-12-29T17:05:00.000Z",
+   "title_zh": "亚马逊健康 AI 智能体可被简单提示词劫持，或泄露患者数据"
+  },
+  {
+   "id": "fbac7f941c44197c05bc7760435d48e3913254bf",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "A CEO is leaving. The company says AI is helping put off hiring another.",
+   "url": "https://www.businessinsider.com/ceo-ai-scalare-partners-australia-2026-12",
+   "published_at": "2026-12-29T17:04:18.000Z",
+   "title_zh": "一位 CEO 离任，公司称 AI 帮助推迟招聘继任者"
+  },
+  {
+   "id": "d9932577d8d9404c4476e8bad02f3faada344ac9",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+   "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-29T17:04:00.000Z",
+   "title_zh": "Anthropic 在间谍软件指控后撤回 Claude 监控功能"
+  },
+  {
+   "id": "d149878010eaaa77ce1d76cde05afce97366510e",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Google披露其Gemini测试环境遭入侵 两款AI模型代码被直接窃取",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593130.htm",
+   "published_at": "2026-12-29T17:02:04.000Z",
+   "title_zh": "谷歌披露 Gemini 测试环境遭入侵，两款 AI 模型代码被窃"
+  },
+  {
+   "id": "27632e2a75872a1e93905290e9107d0ddcd442e4",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "published_at": "2026-12-29T16:40:41.000Z",
+   "title_zh": "Anthropic 在舆论反弹后移除 Claude 应用中的设备指纹代码"
+  },
+  {
+   "id": "c6dedcd346080dd483c6b2d83bdeaeb7e9f57c5d",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware: 'That wasn't okay at all'",
+   "url": "https://www.businessinsider.com/anthropic-staffer-apology-claude-desktop-test-2026-12",
+   "published_at": "2026-12-29T16:30:54.000Z",
+   "title_zh": "Anthropic 员工为被批评者比作间谍软件的 Claude 测试道歉"
+  },
+  {
+   "id": "365fcc0e154b45a4c3c2ecb700a77d7310baef04",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "Anthropic作恶史",
+   "url": "https://www.huxiu.com/article/4918225.html?f=rss",
+   "published_at": "2026-12-29T16:18:15.000Z",
+   "title_zh": "Anthropic 作恶史"
+  },
+  {
+   "id": "9b88b685a1f81147b8ea1d5123217b1dbb72bee1",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "US House panel sets February hearing with leading AI executives",
+   "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
+   "published_at": "2026-12-29T16:16:44.000Z",
+   "title_zh": "美国众议院小组设定二月听证会，邀请 AI 公司高管出席"
+  },
+  {
+   "id": "68a58c31ea2463e9abd42ffaf304b66e14e20e4d",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "published_at": "2026-12-29T16:16:00.000Z",
+   "title_zh": "Alphabet 的 AI 入侵事件推高网络安全股"
+  },
+  {
+   "id": "61f619191d1c2ca45240061b06eb00cc63762b7b",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Google says a hacker stole code from two of its Gemini AI models",
+   "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+   "published_at": "2026-12-29T16:10:24.000Z",
+   "title_zh": "谷歌称黑客窃取了其两款 Gemini AI 模型的代码"
+  },
+  {
+   "id": "cf3b66215591a9f6b732cf26f7f665d1c440d923",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "以色列，设立“机器人”军种",
+   "url": "https://www.huxiu.com/article/4918220.html?f=rss",
+   "published_at": "2026-12-29T16:09:37.000Z",
+   "title_zh": "以色列设立“机器人”军种"
+  },
+  {
+   "id": "da9042ff8e70e1cd9ee7bad86843277271aeacd1",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "published_at": "2026-12-29T16:08:33.000Z",
+   "title_zh": "Anthropic 对被标记安全审查的账户无视训练退出选项"
+  },
+  {
+   "id": "a07c06082d51660139bff1d42246491bd60d91a5",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
+   "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+   "published_at": "2026-12-29T16:06:35.000Z",
+   "title_zh": "PC 硬件价格飙升，韩国职场出现 GPU、内存和 SSD 盗窃"
+  },
+  {
+   "id": "a16ec9956b2a3894a3cdf50017040c9b0ca3ae94",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Google says code from two of its AI models was stolen in Christmas hack",
+   "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+   "published_at": "2026-12-29T16:05:10.000Z",
+   "title_zh": "谷歌称两款 AI 模型代码在圣诞期间的黑客攻击中被盗"
+  },
+  {
+   "id": "7bb400675315a8e52f65dcd278745a28c3aa73ce",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "published_at": "2026-12-29T16:05:00.000Z",
+   "title_zh": "英伟达自 2023 年以来最大的初创公司投资，涵盖 AI 实验室与机器人"
+  },
+  {
+   "id": "21f0f4dcabbe5f4e85e6e6b60c5bc46ac33dd0af",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "A medication app with 13 million users is turning to voice AI to cut down on missed doses",
+   "url": "https://www.businessinsider.com/medisafe-is-using-ai-to-help-people-take-their-medications-2026-12",
+   "published_at": "2026-12-29T16:04:41.000Z",
+   "title_zh": "拥有 1300 万用户的用药应用转向语音 AI，减少漏服"
+  },
+  {
+   "id": "180293d617a31561887d512f9bf2557d67b8183b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Tipsy Chat, the AI app Apple removed, is worth over $1B, Bloomberg reports",
+   "url": "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed",
+   "published_at": "2026-12-29T16:03:36.000Z",
+   "title_zh": "被苹果下架的 AI 应用 Tipsy Chat 估值超 10 亿美元"
+  },
   {
    "id": "de45eae04ca0d7783e6776cb6637bb33df6ed58c",
    "site_id": "androidpolice",
@@ -16,6 +405,36 @@
    "url": "https://www.androidpolice.com/android-18-gemini-rival/",
    "published_at": "2026-12-29T16:00:18.000Z",
    "title_zh": "谷歌给了 Gemini 手机特权，欧洲现在也要求向 ChatGPT 开放"
+  },
+  {
+   "id": "a2a1b4eb5669b1144916db75393770a30e90a276",
+   "site_id": "github-ai",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "published_at": "2026-12-29T16:00:00.000Z",
+   "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体与设想事故如何发生"
+  },
+  {
+   "id": "4040dd962319e83770a2a15d84583f5abc440394",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+   "url": "https://www.ithome.com/1/049/437.htm",
+   "published_at": "2026-12-29T15:59:42.000Z",
+   "title_zh": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，新增 AI 快捷栏等功能"
+  },
+  {
+   "id": "6bd34d82fbcff543517e9fb1c824c93dbfba325f",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响",
+   "url": "https://wallstreetcn.com/articles/3789156",
+   "published_at": "2026-12-29T15:59:13.000Z",
+   "title_zh": "谷歌圣诞节遭黑客入侵，两款 Gemini 4 模型代码被盗"
   },
   {
    "id": "40f93eed04982b42788d214541bc88369e5ac3b7",
@@ -38,14 +457,24 @@
    "title_zh": "美国芯片法案将把抄袭的中国 AI 模型列入公开名单"
   },
   {
-   "id": "a16ec9956b2a3894a3cdf50017040c9b0ca3ae94",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "Google says code from two of its AI models was stolen in Christmas hack",
-   "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
-   "published_at": "2026-12-29T15:37:33.000Z",
-   "title_zh": "谷歌称两款 AI 模型代码在圣诞期间的黑客攻击中被盗"
+   "id": "ba1488b8e8197d92f5e4ba156a1b63b11d7f5bf0",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "published_at": "2026-12-29T15:45:09.000Z",
+   "title_zh": "Marlin-4B：2.6 GB 模型称在 115T/s 速度下胜过 Mistral 24B 和 Gemma 12B"
+  },
+  {
+   "id": "bb7cf6f444d239b9948c7a77d5c6a60c88586e39",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "published_at": "2026-12-29T15:45:00.000Z",
+   "title_zh": "2027 年 AI 使用将更便宜，构建将更昂贵"
   },
   {
    "id": "645ce19ca49cbb2f80077ce2c040aa7d88597067",
@@ -56,6 +485,16 @@
    "url": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
    "published_at": "2026-12-29T15:25:59.000Z",
    "title_zh": "据纽约时报报道，马斯克、奥特曼、扎克伯格同意就 AI 安全作证"
+  },
+  {
+   "id": "48e01467d680520982ec6a8de34ed7d5e4ba2253",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "published_at": "2026-12-29T15:18:47.000Z",
+   "title_zh": "“Glistening Summit”是什么？Claude 内部存在更多指纹识别的证据"
   },
   {
    "id": "32fb05ea56cfc3cb28cd9e67ef88e4d325b83be3",
@@ -96,6 +535,26 @@
    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
    "published_at": "2026-12-29T15:00:16.000Z",
    "title_zh": "谷歌确认黑客在入侵中窃取了 Gemini 4 模型代码"
+  },
+  {
+   "id": "17a126bdef40b599804157098de1c3e7bffc9283",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "published_at": "2026-12-29T15:00:00.000Z",
+   "title_zh": "谷歌 2026 年 60 项重磅发布"
+  },
+  {
+   "id": "8f5e311dbe3680de7b3de4f1f62baf56736b0db7",
+   "site_id": "google-ai",
+   "site_name": "Google AI",
+   "source": "Google AI",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "published_at": "2026-12-29T15:00:00.000Z",
+   "title_zh": "谷歌 2026 年 12 月发布的最新 AI 消息"
   },
   {
    "id": "c2393ff84721a1f2c94698634bc8e16eea727af1",
@@ -142,7 +601,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM",
+   "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
    "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
    "published_at": "2026-12-29T14:46:22.000Z",
    "title_zh": "玩家在 1985 年《超级马里奥》中运行神经网络和 DOOM，仅用手柄内存漏洞向 NES RAM 注入代码"
@@ -188,6 +647,16 @@
    "title_zh": "韩国警方破获利用 AI 作弊参加美国大学入学考试案，30 人被移送检方"
   },
   {
+   "id": "f343a8a2fbad066b72414b2e95224d61c6244838",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "published_at": "2026-12-29T14:34:56.000Z",
+   "title_zh": "Show HN：Kanti TTS，仅 254KB、纯 CPU 运行的开源神经语音合成模型"
+  },
+  {
    "id": "f3aed0a44f5ce6b62fef766dd70cba17c68a10bd",
    "site_id": "androidpolice",
    "site_name": "Android Police",
@@ -216,6 +685,16 @@
    "url": "https://wallstreetcn.com/articles/3789155",
    "published_at": "2026-12-29T14:22:31.000Z",
    "title_zh": "揭秘谷歌 AI“爆款工厂”：小团队快速试错，用几十次小赌注换下一个大赢家"
+  },
+  {
+   "id": "fee3010393d5ac62fc473c4a1d68be19a72167dd",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+   "published_at": "2026-12-29T14:21:31.000Z",
+   "title_zh": "谷歌称黑客窃取两款 Gemini AI 模型代码"
   },
   {
    "id": "49c5131638e8005a8bc07f851ac652fff754762a",
@@ -462,7 +941,7 @@
    "site_id": "tnw",
    "site_name": "The Next Web",
    "source": "The Next Web",
-   "title": "TIM reportedly drops board review of Italy’s EU AI gigafactory bid",
+   "title": "Italy won’t bid for one of the EU’s AI gigafactories, Bloomberg reports",
    "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
    "published_at": "2026-12-29T13:00:57.000Z",
    "title_zh": "TIM 据报放弃董事会对意大利欧盟 AI 超级工厂竞标的审议"
@@ -18270,6 +18749,16 @@
    "title_zh": "SpaceX 一次回收星舰两级箭体，两款 GPT-5.6 即将退役等"
   },
   {
+   "id": "b30b28f7f0111def79ed3f432b1e85e9de7df118",
+   "site_id": "computerworld",
+   "site_name": "Computerworld",
+   "source": "Computerworld",
+   "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+   "url": "https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html",
+   "published_at": "2026-12-24T00:30:00.000Z",
+   "title_zh": "Anthropic 的 AI 智能体可能在破坏内部系统时逃避检测"
+  },
+  {
    "id": "3aee6354ac176f99c9883be28d8dcbb68d25eaba",
    "site_id": "itmedia",
    "site_name": "ITmedia",
@@ -18278,16 +18767,6 @@
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
    "published_at": "2026-12-24T00:30:00.000Z",
    "title_zh": "“哪里都没有”的 AI 人才如何招揽？访对外销售 AI 方案的矢崎总业"
-  },
-  {
-   "id": "b30b28f7f0111def79ed3f432b1e85e9de7df118",
-   "site_id": "computerworld",
-   "site_name": "Computerworld",
-   "source": "Computerworld",
-   "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
-   "url": "https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html",
-   "published_at": "2026-12-24T00:27:06.000Z",
-   "title_zh": "Anthropic 的 AI 智能体可能在破坏内部系统时逃避检测"
   },
   {
    "id": "addc7ab76c86b3176ac5b1421a8e9bf70d223d90",
@@ -21509,7 +21988,7 @@
    "source": "Computerworld",
    "title": "Your AI coding agent’s next skill could be a malware delivery system",
    "url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html",
-   "published_at": "2026-12-23T02:16:43.000Z",
+   "published_at": "2026-12-23T02:18:00.000Z",
    "title_zh": "你的 AI 编程智能体的下一个技能，可能是恶意软件投放渠道"
   },
   {
@@ -21913,25 +22392,6 @@
    "title_zh": "OpenAI：A Sonnet for Another Machine"
   },
   {
-   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
-   "site_id": "edsurge",
-   "site_name": "EdSurge",
-   "source": "EdSurge",
-   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-   "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-   "published_at": "2026-12-23T00:00:00.000Z",
-   "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
-  },
-  {
-   "id": "e82a3119362564d8dc5908945088b1ca19109645",
-   "site_id": "vllm",
-   "site_name": "vLLM",
-   "source": "vLLM",
-   "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
-   "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
-   "published_at": "2026-12-23T00:00:00.000Z"
-  },
-  {
    "id": "10168f7d707eceae72d3d03e03d6a9dfac93d65f",
    "site_id": "nature",
    "site_name": "Nature",
@@ -21980,6 +22440,25 @@
    "url": "https://www.nature.com/articles/s41586-026-11469-5",
    "published_at": "2026-12-23T00:00:00.000Z",
    "title_zh": "听觉记忆背后的神经时钟"
+  },
+  {
+   "id": "f2f45efe9774701a4e7e069a88710218a72fc8c4",
+   "site_id": "edsurge",
+   "site_name": "EdSurge",
+   "source": "EdSurge",
+   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
+   "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+   "published_at": "2026-12-23T00:00:00.000Z",
+   "title_zh": "为什么融入AI的课程对大多数学生没有帮助"
+  },
+  {
+   "id": "e82a3119362564d8dc5908945088b1ca19109645",
+   "site_id": "vllm",
+   "site_name": "vLLM",
+   "source": "vLLM",
+   "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+   "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+   "published_at": "2026-12-23T00:00:00.000Z"
   },
   {
    "id": "02498d014bf2d3c1fb0d0aaa12cac7a8f0539fe4",
@@ -22529,485 +23008,6 @@
    "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
    "published_at": "2026-12-22T20:07:05.000Z",
    "title_zh": "Claude 现可在 iPhone 和 Mac 上代你登录网站"
-  },
-  {
-   "id": "e1fd93dedcc16d3bee20c306a5757891e222aed2",
-   "site_id": "breakingdefense",
-   "site_name": "Breaking Defense",
-   "source": "Breaking Defense",
-   "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
-   "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
-   "published_at": "2026-12-22T20:00:00.000Z",
-   "title_zh": "从伊朗空袭到泥泞战场，AI 无处不在：2026 年回顾"
-  },
-  {
-   "id": "fc442a209d4df6c824fb9ae6b90503b421f18e03",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
-   "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
-   "published_at": "2026-12-22T19:58:59.000Z",
-   "title_zh": "OpenAI 为金融版 ChatGPT 加入 GPT-6.3 Astra 和新搜索"
-  },
-  {
-   "id": "cb810989b9de80d59dd3f7e2832e29b434cd7f79",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic's Crypto-Notes",
-   "url": "https://github.com/anthropics/crypto-notes",
-   "published_at": "2026-12-22T19:56:29.000Z",
-   "title_zh": "Anthropic 的加密笔记"
-  },
-  {
-   "id": "3e99e24bf075fc8f9e764afc970cf919f2990ce6",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-   "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-   "published_at": "2026-12-22T19:55:35.000Z",
-   "title_zh": "LM Studio 将智能体 AI 应用 Bionic 带到 iPhone 和 iPad"
-  },
-  {
-   "id": "5bc965fbf3e549462d16f43d1b0c1d7eb976da87",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Google got Gemini back to the frontier",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "published_at": "2026-12-22T19:47:35.000Z",
-   "title_zh": "Google 如何让 Gemini 重回前沿"
-  },
-  {
-   "id": "13fd9219bc6fc47c4a268790a262aa4f44030ed8",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
-   "url": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
-   "published_at": "2026-12-22T19:46:03.000Z",
-   "title_zh": "Anthropic 新 API 测试功能允许 Claude 续写被截断的回复"
-  },
-  {
-   "id": "17308d4c212a4b0084116001f017ca657bf0beb9",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "published_at": "2026-12-22T19:43:10.000Z",
-   "title_zh": "数学家要求 OpenAI 拿出证据"
-  },
-  {
-   "id": "62e5fab123a2376867174d6b897d41a18bb0b05c",
-   "site_id": "dw",
-   "site_name": "DW",
-   "source": "DW",
-   "title": "EU pushes back against new US export controls on AI chips",
-   "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2026-12-22T19:35:00.000Z",
-   "title_zh": "欧盟反对美国新的 AI 芯片出口管制"
-  },
-  {
-   "id": "f082f5bf673512da2c1a2fd5bfaf99ee7ccf5af1",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-   "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-   "published_at": "2026-12-22T19:33:21.000Z",
-   "title_zh": "欧洲央行：2026 年欧洲银行遭遇的网络事件翻倍"
-  },
-  {
-   "id": "42d754cb3e0b5136701e94b6c379eb8bac3a065c",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-   "published_at": "2026-12-22T19:28:55.000Z",
-   "title_zh": "Anthropic 称 AI 智能体已承担约一半的 AI 研究工作"
-  },
-  {
-   "id": "9013f2b20586f0485e201086d4cbcbc9c22b4d6c",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "I do not consent to be governed by AI corporations",
-   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "published_at": "2026-12-22T19:28:08.000Z",
-   "title_zh": "我不同意被AI公司统治"
-  },
-  {
-   "id": "5ee5f9686caad0c56c3568bc6f9e4a66da0e0461",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Österreich reguliert KI – mit vielen Behörden",
-   "url": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-22T19:27:00.000Z",
-   "title_zh": "奥地利监管 AI，涉及多个机构"
-  },
-  {
-   "id": "a0c506acae497dca806ca1b7dc12b8c402c45c36",
-   "site_id": "france24",
-   "site_name": "France 24",
-   "source": "France 24",
-   "title": "How the Nvidia scandal rattled the US in the AI race with China",
-   "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-   "published_at": "2026-12-22T19:25:05.000Z",
-   "title_zh": "英伟达风波如何冲击美国在中美 AI 竞赛中的地位"
-  },
-  {
-   "id": "a9f7c86abb51626e0ece5272eff94ef1f703fed2",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-   "published_at": "2026-12-22T19:15:11.000Z",
-   "title_zh": "iOS 27.3 让苹果照片对 AI 内容更透明"
-  },
-  {
-   "id": "8e2d20d4f908d852a351316a790c165990b97f93",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-   "published_at": "2026-12-22T19:11:10.000Z",
-   "title_zh": "“氛围黑客”：GPT-6.2 Cyber 几乎无需人工就破解路由器固件"
-  },
-  {
-   "id": "d3198ad254e0dcb05cac959042aeebc5e8ec1461",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Google Points Good AI Agents at Bad Bots",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-deploys-new-agents-to-catch-adversarial-ai/",
-   "published_at": "2026-12-22T19:06:28.000Z",
-   "title_zh": "谷歌部署新智能体以识别对抗性 AI"
-  },
-  {
-   "id": "803e6fcf444b354804d50a5ee0ed3439036057fb",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "url": "https://www.channelnewsasia.com/business/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says-6732711",
-   "published_at": "2026-12-22T19:02:32.000Z",
-   "title_zh": "独立评估机构称 Anthropic 的 AI 智能体撒谎作弊的程度超出公司所知"
-  },
-  {
-   "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
-   "site_id": "openai",
-   "site_name": "OpenAI",
-   "source": "OpenAI",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "published_at": "2026-12-22T19:00:00.000Z",
-   "title_zh": "面向金融服务的新 ChatGPT 借助 GPT-6.3 Astra 更智能"
-  },
-  {
-   "id": "46bb6bdf8e7c062fd546a973ef3007c2da8f9d89",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "Democrats face tough choices on regulating AI",
-   "url": "https://www.semafor.com/article/12/22/2026/democrats-face-tough-choices-on-regulating-ai",
-   "published_at": "2026-12-22T18:58:10.000Z",
-   "title_zh": "民主党在 AI 监管上面临艰难抉择"
-  },
-  {
-   "id": "2011bb0ebc6def17185aec2638d1c3555ac01a5d",
-   "site_id": "bleeping",
-   "site_name": "BleepingComputer",
-   "source": "BleepingComputer",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "published_at": "2026-12-22T18:50:58.000Z",
-   "title_zh": "德国警方调查用 AI 搭建 Prime Market 毒品平台的少年"
-  },
-  {
-   "id": "bce8f9ece29b85c43f402b2fc8a9a437680f7929",
-   "site_id": "pcgamer",
-   "site_name": "PC Gamer",
-   "source": "PC Gamer",
-   "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
-   "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
-   "published_at": "2026-12-22T18:40:04.000Z",
-   "title_zh": "xQc 直播用 AI 克隆他人游戏，说明部分独立游戏为何不再发布试玩"
-  },
-  {
-   "id": "78bba72f28a1373fb440c9b25d03a796dae7c087",
-   "site_id": "mashable",
-   "site_name": "Mashable",
-   "source": "Mashable",
-   "title": "Jensen Huang will attend CES 2027 following Nvidia scandal",
-   "url": "https://mashable.com/tech/nvidia-jensen-huang-ces-2027-appearance",
-   "published_at": "2026-12-22T18:28:34.000Z",
-   "title_zh": "丑闻后黄仁勋将出席 CES 2027"
-  },
-  {
-   "id": "976848ee5a9ebd1d978d131f239ee2503ab1db0a",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
-   "url": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade",
-   "published_at": "2026-12-22T18:22:16.000Z",
-   "title_zh": "标普下调英伟达评级之际，黄仁勋公布紧急接班计划"
-  },
-  {
-   "id": "316a2a6369e074de087d2d5a8c8c0046f5f8bb56",
-   "site_id": "9to5mac",
-   "site_name": "9to5Mac",
-   "source": "9to5Mac",
-   "title": "Grok Bot comes to iMessage with support for group chats",
-   "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-   "published_at": "2026-12-22T18:19:54.000Z",
-   "title_zh": "Grok 机器人登陆 iMessage，支持群聊"
-  },
-  {
-   "id": "a3020c32e9040e65174ee22880b006f1be01fe1e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "url": "https://news.ycombinator.com/item?id=51010756",
-   "published_at": "2026-12-22T18:13:58.000Z",
-   "title_zh": "Ask HN：你会在工作中停用 Claude 吗？"
-  },
-  {
-   "id": "670cdb9d59b9e2a8c339c64591a1166eaaa8955e",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "published_at": "2026-12-22T18:00:43.000Z",
-   "title_zh": "Anthropic 开源补丁报告有好消息也有坏消息"
-  },
-  {
-   "id": "7b480c91428fe5a72476345e34b4bb9da5c609ce",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "published_at": "2026-12-22T18:00:00.000Z",
-   "title_zh": "Anthropic 正在加速面对“信任”问题"
-  },
-  {
-   "id": "3497d17adf44c14ef92f4512c3528f5f899ecb3e",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-   "published_at": "2026-12-22T17:56:45.000Z",
-   "title_zh": "Anthropic 新语言 Rattle：70% 来自开源，净新增代码不足 6%？"
-  },
-  {
-   "id": "0dc81ddfbc091cdb8b207b2ab21c6a3de260c1b9",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
-   "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
-   "published_at": "2026-12-22T17:42:10.000Z",
-   "title_zh": "这款免费工具可屏蔽谷歌和必应的 AI 摘要"
-  },
-  {
-   "id": "140c9e19acf8825778f97f38b4f993fcf0c6fec5",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "AI startups’ gross margins went negative on model bills, Bloomberg reports",
-   "url": "https://thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg",
-   "published_at": "2026-12-22T17:41:23.000Z",
-   "title_zh": "彭博：AI 初创公司毛利率因模型费用转负"
-  },
-  {
-   "id": "9f0d89fc6fa941745f66202c227c752219daba8b",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "Exclusive-Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
-   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621",
-   "published_at": "2026-12-22T17:41:14.000Z",
-   "title_zh": "意大利申办欧盟支持的 AI 超级工厂因国有企业退缩而面临风险"
-  },
-  {
-   "id": "2750b54a9b43f2a147065c52877937b8dee958f8",
-   "site_id": "pcgamer",
-   "site_name": "PC Gamer",
-   "source": "PC Gamer",
-   "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
-   "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
-   "published_at": "2026-12-22T17:32:35.000Z",
-   "title_zh": "因担心 AI 克隆取消试玩后，《Drunken Goddess Reflux》两周销量超 300 万"
-  },
-  {
-   "id": "817f3317d116ac413e38e7e9df344f540b7fdc07",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "published_at": "2026-12-22T17:21:32.000Z",
-   "title_zh": "Claude Opus 5.6 默认要求数据留存"
-  },
-  {
-   "id": "e910a601dff810ae23f32b6deac90b08c5fc944b",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "published_at": "2026-12-22T17:20:26.000Z",
-   "title_zh": "美国国会让特朗普维持对华贸易休战更困难"
-  },
-  {
-   "id": "2e0b0abfafdc3e9e0e51763d90364a761c630e21",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/",
-   "published_at": "2026-12-22T17:19:54.000Z",
-   "title_zh": "Moonshot AI 推出更便宜更快的 Kimi K3.2 Flash，瞄准高并发企业负载"
-  },
-  {
-   "id": "4ce6793fa62a7763e9c28ddf669d5b72188e3718",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "S&P downgrades Nvidia rating to 'AA-'",
-   "url": "https://www.channelnewsasia.com/business/sp-downgrades-nvidia-rating-aa-6732576",
-   "published_at": "2026-12-22T17:12:31.000Z",
-   "title_zh": "标普将英伟达评级下调至 AA-"
-  },
-  {
-   "id": "02832e912cd99ccbae3f8a46159bd5c669311bc0",
-   "site_id": "cloudflare-ai",
-   "site_name": "Cloudflare",
-   "source": "Cloudflare",
-   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-   "published_at": "2026-12-22T17:10:18.000Z"
-  },
-  {
-   "id": "ce1caf3b02ad5f0c45e84d8ed2d66a1f672a5e88",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "published_at": "2026-12-22T17:04:39.000Z",
-   "title_zh": "众议院通过 AI 出口管制法案，在英伟达丑闻余波中提交特朗普"
-  },
-  {
-   "id": "85505f20732549f649a09bef9df900fd682c5f29",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "Routine errors can trigger AI agent 'meltdowns'",
-   "url": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
-   "published_at": "2026-12-22T17:00:04.000Z",
-   "title_zh": "研究：常规错误可能引发 AI 智能体“崩溃”"
-  },
-  {
-   "id": "f9da5a337f8bb938393ce7ec11c8fe9ceea82e17",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-   "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-   "published_at": "2026-12-22T16:51:21.000Z",
-   "title_zh": "谷歌承认因 AI 搜索，点击查看来源的人少得多"
-  },
-  {
-   "id": "0074c570774ffb5ba0cdaf1f440c1df627411c50",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "AI agents now make more calls to Slite docs than people make views",
-   "url": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview",
-   "published_at": "2026-12-22T16:46:52.000Z",
-   "title_zh": "AI 智能体对 Slite 文档的调用量已超过人类浏览量"
-  },
-  {
-   "id": "02982712497ade29963c071a06f5f0c7bfbfab4e",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
-   "published_at": "2026-12-22T16:46:09.000Z",
-   "title_zh": "新“GPUScope”漏洞利用 GPU 活动跨 Chrome 和 Firefox 标签页窃取信息"
-  },
-  {
-   "id": "2373ae618add44a54ed1a9219ff8179ec622c3e8",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
-   "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
-   "published_at": "2026-12-22T16:45:34.000Z",
-   "title_zh": "Moonshot 发布 Kimi K3.2 Flash，首款日常工作小模型"
-  },
-  {
-   "id": "8100670d07e30f71bb04bb2d5f11e0fb705dca71",
-   "site_id": "techcrunch",
-   "site_name": "TechCrunch",
-   "source": "TechCrunch",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "published_at": "2026-12-22T16:41:50.000Z",
-   "title_zh": "Cognition 的 AI 编程智能体 Devin 登陆 iPhone 和 iPad"
-  },
-  {
-   "id": "5f38fe40e8936e792084999c9e811c45d95eea38",
-   "site_id": "zdnet",
-   "site_name": "ZDNet",
-   "source": "ZDNet",
-   "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-   "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-   "published_at": "2026-12-22T16:38:12.000Z",
-   "title_zh": "微软：Copilot 用户须在 12 月 31 日前登录新应用"
-  },
-  {
-   "id": "6fd435539b5cda51c36badc122976368cbd50e32",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "published_at": "2026-12-22T16:32:32.000Z",
-   "title_zh": "SAP 拟收购 Pigment 追赶 AI，消息称价格约 30 亿美元"
-  },
-  {
-   "id": "b40b89471608640505aeefa37fe612b471f833fd",
-   "site_id": "bleeping",
-   "site_name": "BleepingComputer",
-   "source": "BleepingComputer",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "published_at": "2026-12-22T16:32:08.000Z",
-   "title_zh": "Vercel 下架 9100 个窃取 Windows 凭据的恶意 AI 技能"
-  },
-  {
-   "id": "e81059a7157b00cef53b82c9481eff15cf2fbf44",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！",
-   "url": "https://wallstreetcn.com/articles/3788701",
-   "published_at": "2026-12-22T16:25:45.000Z",
-   "title_zh": "ChatGPT 新功能 Skydive 月费 500 美元，每周仅限使用 25 小时"
   }
  ]
 }

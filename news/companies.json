@@ -1,19 +1,8 @@
 {
- "updated_at": "2026-12-29T16:00:38.255Z",
+ "updated_at": "2026-12-29T20:00:31.146Z",
  "min_mentions": 3,
- "count": 82,
+ "count": 83,
  "items": [
-  {
-   "name": "OpenAI",
-   "zh": "OpenAI",
-   "aliases": [
-    "OpenAI"
-   ],
-   "domain": "openai.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 267
-  },
   {
    "name": "Anthropic",
    "zh": "Anthropic",
@@ -21,6 +10,17 @@
     "Anthropic"
    ],
    "domain": "anthropic.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 264
+  },
+  {
+   "name": "OpenAI",
+   "zh": "OpenAI",
+   "aliases": [
+    "OpenAI"
+   ],
+   "domain": "openai.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 262
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 119
+   "mentions_7d": 115
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 77
+   "mentions_7d": 83
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 50
+   "mentions_7d": 49
   },
   {
    "name": "Meta",
@@ -156,7 +156,7 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 25
+   "mentions_7d": 26
   },
   {
    "name": "Samsung",
@@ -171,6 +171,21 @@
    "cc": "KR",
    "ticker": "005930.KS",
    "mentions_7d": 22
+  },
+  {
+   "name": "Amazon",
+   "zh": "亚马逊",
+   "aliases": [
+    "亚马逊",
+    "Amazon",
+    "AWS",
+    "Amazon Web Services",
+    "Amazon.com"
+   ],
+   "domain": "amazon.com",
+   "cc": "US",
+   "ticker": "AMZN",
+   "mentions_7d": 21
   },
   {
    "name": "Moore Threads",
@@ -197,22 +212,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 19
-  },
-  {
-   "name": "Amazon",
-   "zh": "亚马逊",
-   "aliases": [
-    "亚马逊",
-    "Amazon",
-    "AWS",
-    "Amazon Web Services",
-    "Amazon.com"
-   ],
-   "domain": "amazon.com",
-   "cc": "US",
-   "ticker": "AMZN",
-   "mentions_7d": 19
+   "mentions_7d": 18
   },
   {
    "name": "Alibaba",
@@ -252,7 +252,7 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 14
+   "mentions_7d": 15
   },
   {
    "name": "Intel",
@@ -265,6 +265,21 @@
    "domain": "intel.com",
    "cc": "US",
    "ticker": "INTC",
+   "mentions_7d": 13
+  },
+  {
+   "name": "Sony",
+   "zh": "索尼",
+   "aliases": [
+    "索尼",
+    "Sony",
+    "Sony Group",
+    "Sony Corporation",
+    "索尼集团"
+   ],
+   "domain": "sony.com",
+   "cc": "JP",
+   "ticker": "6758.T",
    "mentions_7d": 13
   },
   {
@@ -296,30 +311,17 @@
    "mentions_7d": 12
   },
   {
-   "name": "Sony",
-   "zh": "索尼",
+   "name": "Zhipu AI",
+   "zh": "智谱",
    "aliases": [
-    "索尼",
-    "Sony",
-    "Sony Group",
-    "Sony Corporation",
-    "索尼集团"
+    "Zhipu AI",
+    "Zhipu",
+    "智谱",
+    "智谱AI",
+    "智谱华章",
+    "Z.ai"
    ],
-   "domain": "sony.com",
-   "cc": "JP",
-   "ticker": "6758.T",
-   "mentions_7d": 12
-  },
-  {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
-   "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
-   ],
-   "domain": "moonshot.cn",
+   "domain": "zhipuai.cn",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 10
@@ -338,22 +340,6 @@
    "cc": "KR",
    "ticker": "000660.KS",
    "mentions_7d": 10
-  },
-  {
-   "name": "Zhipu AI",
-   "zh": "智谱",
-   "aliases": [
-    "Zhipu AI",
-    "Zhipu",
-    "智谱",
-    "智谱AI",
-    "智谱华章",
-    "Z.ai"
-   ],
-   "domain": "zhipuai.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 9
   },
   {
    "name": "JD.com",
@@ -381,6 +367,20 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
+   "mentions_7d": 8
+  },
+  {
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
+   "aliases": [
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
+   ],
+   "domain": "moonshot.cn",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 8
   },
   {
@@ -424,6 +424,19 @@
    "mentions_7d": 7
   },
   {
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
+   "aliases": [
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
+   ],
+   "domain": "mistral.ai",
+   "cc": "FR",
+   "ticker": null,
+   "mentions_7d": 7
+  },
+  {
    "name": "Cloudflare",
    "zh": "Cloudflare",
    "aliases": [
@@ -452,19 +465,6 @@
    "mentions_7d": 7
   },
   {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
-   "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
-   ],
-   "domain": "mistral.ai",
-   "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
    "name": "Megaspeed",
    "zh": "Megaspeed",
    "aliases": [
@@ -473,6 +473,22 @@
    "domain": null,
    "cc": "SG",
    "ticker": null,
+   "mentions_7d": 6
+  },
+  {
+   "name": "TSMC",
+   "zh": "台积电",
+   "aliases": [
+    "台积电",
+    "台積電",
+    "TSMC",
+    "Taiwan Semiconductor",
+    "台积",
+    "TSM"
+   ],
+   "domain": "tsmc.com",
+   "cc": "TW",
+   "ticker": "2330.TW",
    "mentions_7d": 6
   },
   {
@@ -486,22 +502,6 @@
    "domain": "morganstanley.com",
    "cc": "US",
    "ticker": "MS",
-   "mentions_7d": 5
-  },
-  {
-   "name": "S&P Global",
-   "zh": "标普全球",
-   "aliases": [
-    "S&P Global",
-    "S&P",
-    "标普全球",
-    "标普",
-    "标普全球评级",
-    "S&P Global Ratings"
-   ],
-   "domain": "spglobal.com",
-   "cc": "US",
-   "ticker": "SPGI",
    "mentions_7d": 5
   },
   {
@@ -545,22 +545,6 @@
    "domain": "broadcom.com",
    "cc": "US",
    "ticker": "AVGO",
-   "mentions_7d": 5
-  },
-  {
-   "name": "TSMC",
-   "zh": "台积电",
-   "aliases": [
-    "台积电",
-    "台積電",
-    "TSMC",
-    "Taiwan Semiconductor",
-    "台积",
-    "TSM"
-   ],
-   "domain": "tsmc.com",
-   "cc": "TW",
-   "ticker": "2330.TW",
    "mentions_7d": 5
   },
   {
@@ -677,6 +661,22 @@
    "mentions_7d": 4
   },
   {
+   "name": "Kawasaki Heavy Industries",
+   "zh": "川崎重工",
+   "aliases": [
+    "川崎重工",
+    "川崎重工业",
+    "Kawasaki Heavy Industries",
+    "Kawasaki Heavy",
+    "Kawasaki",
+    "KHI"
+   ],
+   "domain": "khi.co.jp",
+   "cc": "JP",
+   "ticker": "7012.T",
+   "mentions_7d": 4
+  },
+  {
    "name": "AgiBot",
    "zh": "智元机器人",
    "aliases": [
@@ -700,6 +700,22 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "S&P Global",
+   "zh": "标普全球",
+   "aliases": [
+    "S&P Global",
+    "S&P",
+    "标普全球",
+    "标普",
+    "标普全球评级",
+    "S&P Global Ratings"
+   ],
+   "domain": "spglobal.com",
+   "cc": "US",
+   "ticker": "SPGI",
    "mentions_7d": 3
   },
   {
@@ -737,17 +753,6 @@
     "Grammarly"
    ],
    "domain": "grammarly.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Vercel",
-   "zh": "Vercel",
-   "aliases": [
-    "Vercel"
-   ],
-   "domain": "vercel.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 3
@@ -892,22 +897,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Kawasaki Heavy Industries",
-   "zh": "川崎重工",
-   "aliases": [
-    "川崎重工",
-    "川崎重工业",
-    "Kawasaki Heavy Industries",
-    "Kawasaki Heavy",
-    "Kawasaki",
-    "KHI"
-   ],
-   "domain": "khi.co.jp",
-   "cc": "JP",
-   "ticker": "7012.T",
-   "mentions_7d": 3
-  },
-  {
    "name": "Rabbit",
    "zh": "Rabbit",
    "aliases": [
@@ -972,6 +961,19 @@
    "mentions_7d": 3
   },
   {
+   "name": "GitHub",
+   "zh": "GitHub",
+   "aliases": [
+    "GitHub",
+    "Github",
+    "github"
+   ],
+   "domain": "github.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
    "name": "Arm",
    "zh": "Arm",
    "aliases": [
@@ -1023,6 +1025,17 @@
    ],
    "domain": "upgrad.com",
    "cc": "IN",
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
+   "name": "Vercel",
+   "zh": "Vercel",
+   "aliases": [
+    "Vercel"
+   ],
+   "domain": "vercel.com",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 2
   },
