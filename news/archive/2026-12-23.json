@@ -1,0 +1,14 @@
+{
+ "40378aacb525472a368bfa096508e803ff5fb215": {
+  "title": "Things 3.26 支持 ChatGPT 和 Claude 管理待办",
+  "summary": "Cultured Code 发布 Things 3.26 公测版，允许用户将 ChatGPT 和 Claude 连接到待办应用，在 Mac 上由 AI 整理收件箱，并提供本地与云端两种连接方式。",
+  "body": "Cultured Code 发布了待办管理应用 Things 3.26，并同时推出公测版。通过这一版本，用户可以把 ChatGPT 和 Claude 连接到 Things。在 Mac 上，用户可以让这两款 AI 应用整理 Things 收件箱；在 iPhone 和 iPad 上，用户可以把一段对话直接变成新项目，而无需让 AI 应用访问已有的任务列表。\n\n## 两款 AI 能在 Things 中做什么\n\nCultured Code 开发了两个基于 Model Context Protocol（MCP）的服务器，用于连接 Things 与 AI 应用。其中一个在 Mac 版 Things 中本地运行，另一个运行在 Things Cloud 上。两者默认均处于关闭状态，用户可以单独启用，也可以同时启用。\n\n举例来说，如果用户在 iPhone 上用 ChatGPT 规划旅行，可以让它在 Things 中创建一个项目，并为每个需要预订的行程添加一条待办。如果之后改变主意不租车了，也可以在同一段对话中让 ChatGPT 把这条待办换成订火车票。\n\n通过 Things Cloud 无法做到的是：让 ChatGPT 查看用户是否已经设置了续办护照的提醒。这类操作需要使用 Mac 上的本地连接。\n\nMac 版的连接功能可以读取列表、在不同项目之间移动待办、重新安排日期并标记完成，还可以打开和排列 Things 的窗口。\n\n## 数据隐私提示\n\n虽然服务器在本地运行，但数据仍可能离开用户的 Mac。Cultured Code 表示，启用该连接后，AI 应用及其服务提供商将能够完全访问用户的 Things 数据。聊天过程中被检索的任何内容，都会成为提供商服务器上聊天记录的一部分。\n\n## 如何连接\n\n公测version向所有 Things 用户开放。Cultured Code 提供了在 Mac 上为 ChatGPT 和 Claude 设置连接的说明。云端选项除支持 ChatGPT 和 Claude 外，还支持 Grok。用户只需设置一次，即可在各设备上使用，包括网页版。\n\n连接云服务前，用户需要将所有设备上的 Things 更新到 3.26。连接之后，旧版本的 Things 将无法继续同步。\n\n## 此前版本\n\n本次更新延续了 Things 3.25 的改动，后者为触控屏 MacBook Pro 加入了新的滑动手势。今年早些时候，Things 还加入了 Siri AI 和 Spotlight 集成，并简化了重复待办的重新安排操作。\n\nMac 版 Things 可以从 Mac App Store 下载，也可以直接从 Cultured Code 官网免费试用。",
+  "source": "9to5Mac",
+  "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
+  "time": "2026-12-22T16:00:00.000Z",
+  "score": 4,
+  "ind": [
+   "work"
+  ]
+ }
+}
