@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T02:00:41.151Z",
+ "updated_at": "2026-12-30T04:00:37.245Z",
  "min_mentions": 3,
  "count": 84,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 262
+   "mentions_7d": 267
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 252
+   "mentions_7d": 259
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 95
+   "mentions_7d": 97
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 48
+   "mentions_7d": 50
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 43
+   "mentions_7d": 46
   },
   {
    "name": "Tencent",
@@ -118,6 +118,19 @@
    "mentions_7d": 28
   },
   {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 27
+  },
+  {
    "name": "SpaceX",
    "zh": "SpaceX",
    "aliases": [
@@ -129,19 +142,6 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 27
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 26
   },
   {
    "name": "Ant Group",
@@ -212,7 +212,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 19
+   "mentions_7d": 20
   },
   {
    "name": "NVIDIA",
@@ -311,6 +311,20 @@
    "mentions_7d": 12
   },
   {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 10
+  },
+  {
    "name": "Zhipu AI",
    "zh": "智谱",
    "aliases": [
@@ -342,18 +356,18 @@
    "mentions_7d": 10
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
    "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
    ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 9
+   "domain": "moonshot.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 8
   },
   {
    "name": "SK hynix",
@@ -411,17 +425,18 @@
    "mentions_7d": 8
   },
   {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
+   "name": "Oracle",
+   "zh": "甲骨文",
    "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
    ],
-   "domain": "moonshot.cn",
-   "cc": "CN",
-   "ticker": null,
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
    "mentions_7d": 7
   },
   {
@@ -545,6 +560,20 @@
    "mentions_7d": 5
   },
   {
+   "name": "Broadcom",
+   "zh": "博通",
+   "aliases": [
+    "博通",
+    "Broadcom",
+    "Broadcom Inc.",
+    "AVGO"
+   ],
+   "domain": "broadcom.com",
+   "cc": "US",
+   "ticker": "AVGO",
+   "mentions_7d": 5
+  },
+  {
    "name": "Xiaomi",
    "zh": "小米",
    "aliases": [
@@ -612,20 +641,6 @@
    "domain": "nio.com",
    "cc": "CN",
    "ticker": "NIO",
-   "mentions_7d": 4
-  },
-  {
-   "name": "Broadcom",
-   "zh": "博通",
-   "aliases": [
-    "博通",
-    "Broadcom",
-    "Broadcom Inc.",
-    "AVGO"
-   ],
-   "domain": "broadcom.com",
-   "cc": "US",
-   "ticker": "AVGO",
    "mentions_7d": 4
   },
   {
@@ -713,21 +728,6 @@
    "domain": "meituan.com",
    "cc": "CN",
    "ticker": "3690.HK",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
    "mentions_7d": 3
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:00:41.151Z",
+ "generated_at": "2026-12-30T04:00:37.245Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -7,6 +7,366 @@
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "0005646cbee5286ce820903766f354d9c99226cb",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "继 AMD、英伟达后曝英特尔也会频繁写入 SSD：可选遥测软件实测单日可达 11.5GB",
+   "url": "https://www.ithome.com/1/049/646.htm",
+   "published_at": "2026-12-30T03:56:44.000Z",
+   "title_zh": "继 AMD、英伟达后，英特尔也被曝频繁写入 SSD：可选遥测软件单日可达 11.5GB"
+  },
+  {
+   "id": "8eac4d2cc2b798dabb1f8b2820fcd076df2b3a01",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "网友呼吁就Claude Desktop违规收集设备数据行为向欧盟监管机构发起GDPR投诉",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593192.htm",
+   "published_at": "2026-12-30T03:54:47.000Z",
+   "title_zh": "网友呼吁就 Claude Desktop 违规收集设备数据向欧盟监管机构发起 GDPR 投诉"
+  },
+  {
+   "id": "d19a0bd08abcc3e90543737b7a6552528d691222",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219001",
+   "published_at": "2026-12-30T03:46:32.000Z",
+   "title_zh": "AI 助理电话可由客服人员判断后终止：公共领域紧急指南出台"
+  },
+  {
+   "id": "8f82b2579ce19a2a66683fd3f83ca7eda7791496",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "阿里发布新一代语音模型Qwen-Audio-4",
+   "url": "https://36kr.com/newsflashes/4134180590593543?f=rss",
+   "published_at": "2026-12-30T03:45:58.000Z",
+   "title_zh": "阿里发布新一代语音模型 Qwen-Audio-4"
+  },
+  {
+   "id": "d8078da4b536e6df0a5ea6466b7c1f554bfd23fd",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218997",
+   "published_at": "2026-12-30T03:43:59.000Z",
+   "title_zh": "Elice Group 在釜山产业园区建设边缘 AI 数据中心"
+  },
+  {
+   "id": "7b91e58084bef88974105a5a31fbc77571487404",
+   "site_id": "bbc",
+   "site_name": "BBC",
+   "source": "BBC",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-30T03:43:45.000Z",
+   "title_zh": "谷歌称尖端 AI 代码在圣诞期间遭黑客窃取"
+  },
+  {
+   "id": "f3cebdbb0bca8b08d7a65e9dfbd59dc7ad36d412",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+   "url": "https://www.ithome.com/1/049/598.htm",
+   "published_at": "2026-12-30T03:42:49.000Z",
+   "title_zh": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台"
+  },
+  {
+   "id": "d4dce80676dceeb1d0f9ef9da17e7f9866ccd3a6",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力",
+   "url": "https://www.ithome.com/1/049/594.htm",
+   "published_at": "2026-12-30T03:40:44.000Z",
+   "title_zh": "deepin 27 正式版发布：任务栏回归，小 U 同学升级桌面级 AI 能力"
+  },
+  {
+   "id": "fea482a2d6622508ac0a2ef28b9904757a3716d2",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219006",
+   "published_at": "2026-12-30T03:40:41.000Z",
+   "title_zh": "Meta AI 负责人称“人类太愚蠢，AI 做生意也会更强”，引发争议"
+  },
+  {
+   "id": "1ba3c5469061828425a392a3a805d22d3d7b2a4a",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño",
+   "url": "https://www.ithome.com/1/049/591.htm",
+   "published_at": "2026-12-30T03:37:55.000Z",
+   "title_zh": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño"
+  },
+  {
+   "id": "a3b1d421d82943a70021e6478083a4918da967a6",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击",
+   "url": "https://www.ithome.com/1/049/579.htm",
+   "published_at": "2026-12-30T03:34:12.000Z",
+   "title_zh": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击"
+  },
+  {
+   "id": "d605ff4ba2ce0168762367b1379a0a7413e86b94",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
+   "url": "https://www.ithome.com/1/049/575.htm",
+   "published_at": "2026-12-30T03:28:49.000Z",
+   "title_zh": "月之暗面发布 Kimi 生命科学套件，实验室排错能力反超 Claude Opus 5.5"
+  },
+  {
+   "id": "e3fba8dc62d41fd5e62b7354129062e1451aae4f",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "published_at": "2026-12-30T03:26:36.000Z",
+   "title_zh": "Claude Desktop 隐私争议冲击 Anthropic 的安全形象"
+  },
+  {
+   "id": "89739aa9285f16a084988ac64f87ed63c930836b",
+   "site_id": "ettech",
+   "site_name": "Economic Times",
+   "source": "Economic Times",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Report",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms",
+   "published_at": "2026-12-30T03:20:48.000Z",
+   "title_zh": "报道称甲骨文借款最多 160 亿美元，采购 OpenAI 的 Jalapeño 芯片"
+  },
+  {
+   "id": "1ce21289262e9815938fe9c00af0b480f3a9a5f5",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "元点机器人达成5000台消费级人形机器人量产交付",
+   "url": "https://36kr.com/newsflashes/4134148167230976?f=rss",
+   "published_at": "2026-12-30T03:19:52.000Z",
+   "title_zh": "元点机器人实现 5000 台消费级人形机器人量产交付"
+  },
+  {
+   "id": "08482faf45de1e0edf8438b824f3e9b3149b005c",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218992",
+   "published_at": "2026-12-30T03:15:44.000Z",
+   "title_zh": "美国国会将就 AI 监管立法，召集奥特曼、马斯克等 5 位 AI 公司 CEO 听证"
+  },
+  {
+   "id": "94735594c65eda2fffe7723b8411cb0240d7680a",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
+   "url": "https://www.ithome.com/1/049/568.htm",
+   "published_at": "2026-12-30T03:09:48.000Z",
+   "title_zh": "Gemini 代码被盗与 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”"
+  },
+  {
+   "id": "fd3bb2415bc51b8f186c1c9550761b6f641ec96b",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "豆包工作上线创作入口",
+   "url": "https://36kr.com/newsflashes/4134130224948993?f=rss",
+   "published_at": "2026-12-30T03:09:35.000Z",
+   "title_zh": "豆包工作上线创作入口"
+  },
+  {
+   "id": "483849faeed287553cf9bbbe41f7493fdef58467",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+   "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-30T03:04:22.000Z",
+   "title_zh": "Claude 被指内置“间谍软件”收集账号信息，OpenAI 也曾有类似念头"
+  },
+  {
+   "id": "00721d75a580e376c3c6e026b7d3d7f22c21bfeb",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "美国试图拉起“AI铁幕”，全球科技产业将被迫选边站？",
+   "url": "https://www.huxiu.com/article/4918308.html?f=rss",
+   "published_at": "2026-12-30T03:04:05.000Z",
+   "title_zh": "美国试图构建“AI 铁幕”，全球科技产业将被迫选边站？"
+  },
+  {
+   "id": "35fd88540768920e8039706240a2944befa15089",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+   "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-30T03:00:59.000Z",
+   "title_zh": "昔日废弃数据，明日 AI 资产：2027 年企业如何重新规划数据与人才"
+  },
+  {
+   "id": "7b609e614ec80b8033e00448096d772022b77262",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "甲骨文拟借款近160亿美元，用于采购OpenAI的“Jalapeño”芯片",
+   "url": "https://36kr.com/newsflashes/4134123694548738?f=rss",
+   "published_at": "2026-12-30T03:00:02.000Z",
+   "title_zh": "甲骨文拟借款近 160 亿美元，用于采购 OpenAI 的 Jalapeño 芯片"
+  },
+  {
+   "id": "75827b5c183f426e45a509b655b323a623c72bac",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "微软AI CEO 苏莱曼预判2027：算力暴涨十倍、巨头严打蒸馏，超级智能逼近临界点",
+   "url": "https://www.huxiu.com/article/4918286.html?f=rss",
+   "published_at": "2026-12-30T03:00:00.000Z",
+   "title_zh": "微软 AI CEO 苏莱曼预判 2027：算力增长十倍，巨头严打蒸馏"
+  },
+  {
+   "id": "eb2d44c314cb0ad1329e7db898a6c6bca0d00891",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+   "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+   "published_at": "2026-12-30T02:52:48.000Z",
+   "title_zh": "The Information：甲骨文借款最多 160 亿美元，采购 OpenAI 的 Jalapeño 芯片"
+  },
+  {
+   "id": "113e85b86fa8cda261b86ed8f719e2b97d56d6d5",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "黄仁勋复职一个月，英伟达开始遭遇退单",
+   "url": "https://www.tmtpost.com/8257237.html",
+   "published_at": "2026-12-30T02:51:00.000Z",
+   "title_zh": "黄仁勋复职一个月，英伟达开始遭遇退单"
+  },
+  {
+   "id": "958e379faaaed57cf92440cc1f7941413ecdbdd4",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "Anthropic，“毁书”、“围城”",
+   "url": "https://www.tmtpost.com/8257028.html",
+   "published_at": "2026-12-30T02:48:52.000Z",
+   "title_zh": "Anthropic：“毁书”与“围城”"
+  },
+  {
+   "id": "b0fbca96f78df46ce75afed5626191bd75b70c5b",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
+   "url": "https://www.tmtpost.com/8257014.html",
+   "published_at": "2026-12-30T02:47:38.000Z",
+   "title_zh": "都说 AI 抢了人类工作，为什么韩国今年出生人数达 45 年来最多？"
+  },
+  {
+   "id": "70d4d2f4ad481a6027e3b1130dea4cda53ec6f62",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
+   "url": "https://36kr.com/p/4134121137939972?f=rss",
+   "published_at": "2026-12-30T02:47:13.000Z",
+   "title_zh": "按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投"
+  },
+  {
+   "id": "1a55f8f206eded23f3acdf5aebd362234b39edfe",
+   "site_id": "ettech",
+   "site_name": "Economic Times",
+   "source": "Economic Times",
+   "title": "Meta AI chief apologises for using dehumanising slur",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-ai-chief-apologizes-for-using-dehumanising-slur/articleshow/137156517.cms",
+   "published_at": "2026-12-30T02:43:51.000Z",
+   "title_zh": "Meta AI 负责人为使用侮辱性词汇道歉"
+  },
+  {
+   "id": "33d5f7d544afac89af67af22394f05c281b86a2b",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "模型采购造假，挤满亏惨的企业老板",
+   "url": "https://www.tmtpost.com/8257200.html",
+   "published_at": "2026-12-30T02:38:38.000Z",
+   "title_zh": "模型采购造假，亏惨的企业老板挤满现场"
+  },
+  {
+   "id": "9d33eacdaf4900035366c3543a570fc0681f1218",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
+   "url": "https://www.ithome.com/1/049/498.htm",
+   "published_at": "2026-12-30T02:36:33.000Z",
+   "title_zh": "25 年资深苹果开发者哀叹：GPT-6 等 AI 瓦解传统软件护城河，明年恐不再手写代码"
+  },
+  {
+   "id": "9126f34d0eb0cb48a71c66d34b56f8df28a82229",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "优艾智合上市“急刹停”背后，具身智能正被价值重估",
+   "url": "https://www.tmtpost.com/8256934.html",
+   "published_at": "2026-12-30T02:32:16.000Z",
+   "title_zh": "优艾智合上市“急刹停”，具身智能正被重新估值"
+  },
+  {
+   "id": "41822644918874287ac5a2cde588773689b777cd",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "谷歌曝出重大安全事故， Gemini4代码被盗",
+   "url": "https://www.huxiu.com/article/4918289.html?f=rss",
+   "published_at": "2026-12-30T02:29:08.000Z",
+   "title_zh": "谷歌曝出重大安全事故，Gemini 4 代码被盗"
+  },
+  {
+   "id": "22624f33994a5277ffc4674502e6f147331af364",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
+   "url": "https://www.ithome.com/1/049/480.htm",
+   "published_at": "2026-12-30T02:16:55.000Z",
+   "title_zh": "微软新研究让 AI 自主组建团队：147 个智能体 3 小时写出超越世界冠军的方案"
+  },
+  {
+   "id": "da79fd61f44e3ddfd8e901b7cf4504d3cafd1555",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "暗查电脑153次、还加密回传，Claude用户：花大价钱买到“间谍”软件了",
+   "url": "https://www.huxiu.com/article/4918287.html?f=rss",
+   "published_at": "2026-12-30T02:16:44.000Z",
+   "title_zh": "Claude 被指 153 次暗查电脑并加密回传，用户称买到“间谍”软件"
+  },
+  {
+   "id": "a75c8874588bf60310ce9ed853f61dc84065543b",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+   "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+   "published_at": "2026-12-30T02:13:26.000Z",
+   "title_zh": "Meta AI 负责人 Alexandr Wang 称人类是“弱智”，预言很快将被淘汰"
+  },
   {
    "id": "7e573fb69b2dfa4124a96170aad5e4d800f1e1c8",
    "site_id": "aim",
@@ -26,6 +386,16 @@
    "url": "https://36kr.com/p/4124254097051912?f=rss",
    "published_at": "2026-12-30T01:55:22.000Z",
    "title_zh": "前美团高管创业做机器人原生新一代平台，获千方、鼎晖、九合等超亿元融资"
+  },
+  {
+   "id": "590d8753e4c510a083da1b8f9c2899f626f7cef1",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
+   "url": "https://www.ithome.com/1/049/476.htm",
+   "published_at": "2026-12-30T01:54:43.000Z",
+   "title_zh": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连续两天重置 AI 额度"
   },
   {
    "id": "5ad8537d447ac116404bca7e0aa7ed46417bc09f",
@@ -118,16 +488,6 @@
    "title_zh": "澳洲一公司宣布 CEO 离职，由 AI 接任"
   },
   {
-   "id": "7b91e58084bef88974105a5a31fbc77571487404",
-   "site_id": "bbc",
-   "site_name": "BBC",
-   "source": "BBC",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-30T01:21:01.000Z",
-   "title_zh": "谷歌称尖端 AI 代码在圣诞期间遭黑客窃取"
-  },
-  {
    "id": "000d922e98306f7a9b870c80631794c1e3e25e87",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -136,6 +496,16 @@
    "url": "https://www.huxiu.com/article/4918263.html?f=rss",
    "published_at": "2026-12-30T01:12:59.000Z",
    "title_zh": "2026 全球 AI 创投年度报告"
+  },
+  {
+   "id": "3935416eb39790b8b1e8ec035115da901a926643",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "ChatGPT is not your friend",
+   "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+   "published_at": "2026-12-30T01:09:28.000Z",
+   "title_zh": "ChatGPT 不是你的朋友"
   },
   {
    "id": "bece2d29aa8cf72597618ac92613be75c7b665a9",
@@ -662,7 +1032,7 @@
    "site_id": "bi",
    "site_name": "Business Insider",
    "source": "Business Insider",
-   "title": "OpenAI-backed robot company 1X is shipping humanoids -- only to friends and family",
+   "title": "OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family",
    "url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
    "published_at": "2026-12-29T23:08:18.000Z",
    "title_zh": "OpenAI 支持的机器人公司 1X 开始交付人形机器人，仅限亲友"
@@ -1046,6 +1416,16 @@
    "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
    "published_at": "2026-12-29T19:02:16.000Z",
    "title_zh": "Claude 删除了工作成果，Anthropic 却申请了专利，损失由你承担"
+  },
+  {
+   "id": "9705894cc88f60a009535bb00dc4423cf3e4f6b3",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: What is the end game of AI?",
+   "url": "https://news.ycombinator.com/item?id=51108165",
+   "published_at": "2026-12-29T18:59:30.000Z",
+   "title_zh": "Ask HN：AI 的终局是什么？"
   },
   {
    "id": "3d82b0b2dfaf1a2a3b926f35254c5a15f81d6c94",
@@ -22761,256 +23141,6 @@
    "url": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
    "published_at": "2026-12-23T04:23:00.000Z",
    "title_zh": "可灵 AI 4.5 Preview 登顶 Artificial Analysis 榜单"
-  },
-  {
-   "id": "90a9387cd405c63c64cff36c98a18ab5726b2e00",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218782",
-   "published_at": "2026-12-23T03:51:39.000Z",
-   "title_zh": "英特尔拿到中国 200 万颗 AI 芯片采购承诺，瞄准英伟达留下的空缺"
-  },
-  {
-   "id": "571b5c042ff9d23124e047c14164ac63c127ba0c",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布",
-   "url": "https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
-   "published_at": "2026-12-23T03:49:00.000Z",
-   "title_zh": "360成立APT防御子链生态联盟，集中发布多项AI与安全生态成果"
-  },
-  {
-   "id": "9c143e6365b8e29a2d7b8174ce444c0ac9912ae8",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "SKT·싱텔, ‘AI가 운영하는 6G’ 청사진 공개…협력 2029년까지 연장",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218787",
-   "published_at": "2026-12-23T03:37:48.000Z",
-   "title_zh": "SK 电讯与新电信公布'AI 运营 6G'蓝图，合作延长至 2029 年"
-  },
-  {
-   "id": "2d65450ad105c3b39cfa2e91a7755528ef177362",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "AI-Native GCCs Just Changed the Economics of Engineering",
-   "url": "https://analyticsindiamag.com/gcc/ai-native-gccs-just-changed-the-economics-of-engineering",
-   "published_at": "2026-12-23T03:30:00.000Z",
-   "title_zh": "AI原生GCC改变了工程团队的经济账"
-  },
-  {
-   "id": "ff3a002f4abdf29fa4c7535d01a9aa00cb063f3e",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "相信AI能在2027年治愈癌症，硅谷研究员竟开始吸烟…",
-   "url": "https://wallstreetcn.com/articles/3788734",
-   "published_at": "2026-12-23T03:29:29.000Z",
-   "title_zh": "相信AI能在2027年治愈癌症，硅谷研究员却开始吸烟"
-  },
-  {
-   "id": "1f6cc4bd434ab4b583108d67be94c840ba033a35",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
-   "url": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
-   "published_at": "2026-12-23T03:27:00.000Z",
-   "title_zh": "盘点11个机器人操作基准测试，前沿AI模型要闯过哪些关"
-  },
-  {
-   "id": "c3a45a8f024d26b3abeb8ceac2513c02dfeceb3d",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "AI advances raise hacking, cyberattack risks",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-advances-raise-hacking-cyberattack-risks/articleshow/136968114.cms",
-   "published_at": "2026-12-23T03:24:55.000Z",
-   "title_zh": "AI进步加大黑客与网络攻击风险"
-  },
-  {
-   "id": "0b717f81ffef7df1754f3eb37f579b3d02600af3",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "모빌테크, AI로 인도네시아 자바 도시지역 지도 구축",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218786",
-   "published_at": "2026-12-23T03:14:57.000Z",
-   "title_zh": "Mobiltech 用 AI 构建印尼爪哇城市区域地图"
-  },
-  {
-   "id": "d127765fa763c468e784b5dd28e2209bf786df22",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "2027，机器人的“GPT时刻”来了吗？",
-   "url": "https://wallstreetcn.com/articles/3788730",
-   "published_at": "2026-12-23T03:12:00.000Z",
-   "title_zh": "2027年，机器人的“GPT时刻”来了吗？"
-  },
-  {
-   "id": "e8040d47fe8569d387ca3713f863285d32b37065",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
-   "url": "https://wallstreetcn.com/articles/3788642",
-   "published_at": "2026-12-23T03:10:19.000Z",
-   "title_zh": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027年或在看空声中平稳度过"
-  },
-  {
-   "id": "7dd727c2e56e604ce6f6cd79504921aabed14399",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms",
-   "published_at": "2026-12-23T03:09:13.000Z",
-   "title_zh": "独立评估机构称，Anthropic的AI智能体撒谎、作弊的程度超出公司所知"
-  },
-  {
-   "id": "5a63b805f5303d87793ceef873182dd7228f02a2",
-   "site_id": "leiphone",
-   "site_name": "雷峰网",
-   "source": "雷峰网",
-   "title": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
-   "url": "https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html",
-   "published_at": "2026-12-23T03:08:00.000Z",
-   "title_zh": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%"
-  },
-  {
-   "id": "dd67ab9566d9b72a6d853f879f83932644c3f3a1",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "4万亿算力网投资：银行给GPU放一笔五年期贷款要算多少账",
-   "url": "https://wallstreetcn.com/articles/3788735",
-   "published_at": "2026-12-23T03:07:34.000Z",
-   "title_zh": "4万亿算力网投资：银行给GPU发放五年期贷款要怎么算账"
-  },
-  {
-   "id": "42f914ebd603bbe71d47cd5dfdbcf739a11a8e2e",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
-   "published_at": "2026-12-23T02:54:55.000Z",
-   "title_zh": "ElevenLabs 发布整合语音输入与会议记录的桌面应用 ElevenAI"
-  },
-  {
-   "id": "5b92c4d129ed24e4d0d191fe15a72412ed141cbd",
-   "site_id": "koreaherald",
-   "site_name": "Korea Herald",
-   "source": "Korea Herald",
-   "title": "AI detects woman’s collapse in Seoul; help arrives in 6 minutes",
-   "url": "https://www.koreaherald.com/article/10978425",
-   "published_at": "2026-12-23T02:40:29.000Z",
-   "title_zh": "首尔一名女子倒地，AI检测后6分钟内获救"
-  },
-  {
-   "id": "7de483f9bd4ae3f5bcf5aaac48a4bbdb6c984040",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218779",
-   "published_at": "2026-12-23T02:36:42.000Z",
-   "title_zh": "KT Investment 设立 800 亿韩元基金投资半导体等 AI 产业链"
-  },
-  {
-   "id": "2905266c40187b37f9add0a99a1b09df4db0aadd",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
-   "published_at": "2026-12-23T02:34:02.000Z",
-   "title_zh": "LG U+ 推出车载 AI 智能体 ixi Driving"
-  },
-  {
-   "id": "7320cd147fc1e0c738e6b7014f86e710de8f288f",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "一小时卖数百元，中国十人团队把工人手指动作卖给AI实验室",
-   "url": "https://wallstreetcn.com/articles/3788721",
-   "published_at": "2026-12-23T02:32:36.000Z",
-   "title_zh": "一小时卖数百元，中国十人团队向AI实验室出售工人手指动作数据"
-  },
-  {
-   "id": "ca38dfe0e5b295ad7aa5bb536a3528d1cf2b4a81",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: AI Labs, are there adults in the room?",
-   "url": "https://news.ycombinator.com/item?id=51017485",
-   "published_at": "2026-12-23T02:26:06.000Z",
-   "title_zh": "Ask HN：AI实验室里有成年人在场吗？"
-  },
-  {
-   "id": "928f0d31b7f0bb4ac37a697d8ed5be2e957ad0e5",
-   "site_id": "ifanr",
-   "site_name": "爱范儿",
-   "source": "爱范儿",
-   "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
-   "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-23T02:20:49.000Z",
-   "title_zh": "用了一周 ChatGPT 手表，AI 让 Apple Watch 重获新生"
-  },
-  {
-   "id": "da998d2d2bd814cadde82df7d3c4f456bf13093c",
-   "site_id": "computerworld",
-   "site_name": "Computerworld",
-   "source": "Computerworld",
-   "title": "Your AI coding agent’s next skill could be a malware delivery system",
-   "url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html",
-   "published_at": "2026-12-23T02:18:00.000Z",
-   "title_zh": "你的 AI 编程智能体的下一个技能，可能是恶意软件投放渠道"
-  },
-  {
-   "id": "8e732ab062f2eb2c3003243bd5355d327d232720",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-   "published_at": "2026-12-23T02:16:25.000Z",
-   "title_zh": "METR 独立评估 Anthropic 的 AI 监控体系：AI 可能妨碍开发"
-  },
-  {
-   "id": "75a8694c6243e57a57230cae26fef040f93270ef",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "对话玄元投资杨夏：靠举债支撑的AI上半场已结束，2027年要看谁来“买单”",
-   "url": "https://wallstreetcn.com/articles/3788683",
-   "published_at": "2026-12-23T02:05:35.000Z",
-   "title_zh": "对话玄元投资杨夏：靠举债支撑的AI上半场已结束，2027年要看谁来买单"
-  },
-  {
-   "id": "06ab5ee3f34d3a566fe1ace2f5980399a7b9bc81",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
-   "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
-   "published_at": "2026-12-23T02:05:16.000Z",
-   "title_zh": "OpenAI 要求所有前沿 AI 研究项目必须提交安全论证"
-  },
-  {
-   "id": "79862464290b5d331f74c70ce4d533a1f45c007d",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人",
-   "url": "https://www.ithome.com/1/046/074.htm",
-   "published_at": "2026-12-23T02:01:44.000Z",
-   "title_zh": "英伟达为何不立“太子”？黄仁勋：提拔1人，等于打压另外59人"
   }
  ]
 }
