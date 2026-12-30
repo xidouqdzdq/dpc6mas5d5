@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T08:00:50.019Z",
+ "updated_at": "2026-12-30T10:00:45.664Z",
  "min_mentions": 3,
- "count": 85,
+ "count": 86,
  "items": [
   {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 258
+   "mentions_7d": 261
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 118
+   "mentions_7d": 116
   },
   {
    "name": "Google",
@@ -49,7 +49,20 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 102
+   "mentions_7d": 104
+  },
+  {
+   "name": "Microsoft",
+   "zh": "微软",
+   "aliases": [
+    "微软",
+    "Microsoft",
+    "MSFT"
+   ],
+   "domain": "microsoft.com",
+   "cc": "US",
+   "ticker": "MSFT",
+   "mentions_7d": 52
   },
   {
    "name": "Meta",
@@ -66,19 +79,6 @@
    "mentions_7d": 51
   },
   {
-   "name": "Microsoft",
-   "zh": "微软",
-   "aliases": [
-    "微软",
-    "Microsoft",
-    "MSFT"
-   ],
-   "domain": "microsoft.com",
-   "cc": "US",
-   "ticker": "MSFT",
-   "mentions_7d": 48
-  },
-  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -90,6 +90,20 @@
    "cc": "CN",
    "ticker": "0700.HK",
    "mentions_7d": 34
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 29
   },
   {
    "name": "DeepSeek",
@@ -117,20 +131,6 @@
    "mentions_7d": 28
   },
   {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 28
-  },
-  {
    "name": "SpaceX",
    "zh": "SpaceX",
    "aliases": [
@@ -141,7 +141,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 27
+   "mentions_7d": 26
   },
   {
    "name": "Moore Threads",
@@ -154,7 +154,7 @@
    "domain": "mthreads.com",
    "cc": "CN",
    "ticker": "688795.SS",
-   "mentions_7d": 24
+   "mentions_7d": 25
   },
   {
    "name": "Ant Group",
@@ -169,7 +169,7 @@
    "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 23
+   "mentions_7d": 24
   },
   {
    "name": "Samsung",
@@ -183,6 +183,19 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
+   "mentions_7d": 22
+  },
+  {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
    "mentions_7d": 21
   },
   {
@@ -213,19 +226,6 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 20
-  },
-  {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 19
   },
   {
    "name": "NVIDIA",
@@ -282,20 +282,6 @@
    "mentions_7d": 14
   },
   {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 13
-  },
-  {
    "name": "Sony",
    "zh": "索尼",
    "aliases": [
@@ -308,6 +294,20 @@
    "domain": "sony.com",
    "cc": "JP",
    "ticker": "6758.T",
+   "mentions_7d": 14
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
    "mentions_7d": 13
   },
   {
@@ -327,17 +327,18 @@
    "mentions_7d": 11
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
+   "name": "Oracle",
+   "zh": "甲骨文",
    "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
    ],
-   "domain": "amd.com",
+   "domain": "oracle.com",
    "cc": "US",
-   "ticker": "AMD",
+   "ticker": "ORCL",
    "mentions_7d": 10
   },
   {
@@ -356,18 +357,17 @@
    "mentions_7d": 10
   },
   {
-   "name": "Oracle",
-   "zh": "甲骨文",
+   "name": "AMD",
+   "zh": "AMD",
    "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
    ],
-   "domain": "oracle.com",
+   "domain": "amd.com",
    "cc": "US",
-   "ticker": "ORCL",
+   "ticker": "AMD",
    "mentions_7d": 9
   },
   {
@@ -428,6 +428,20 @@
    "mentions_7d": 8
   },
   {
+   "name": "Xiaomi",
+   "zh": "小米",
+   "aliases": [
+    "Xiaomi",
+    "小米",
+    "小米集团",
+    "Xiaomi Corp"
+   ],
+   "domain": "mi.com",
+   "cc": "CN",
+   "ticker": "1810.HK",
+   "mentions_7d": 8
+  },
+  {
    "name": "Mistral",
    "zh": "Mistral AI",
    "aliases": [
@@ -440,17 +454,28 @@
    "mentions_7d": 8
   },
   {
-   "name": "Xiaomi",
-   "zh": "小米",
+   "name": "Megaspeed",
+   "zh": "Megaspeed",
    "aliases": [
-    "Xiaomi",
-    "小米",
-    "小米集团",
-    "Xiaomi Corp"
+    "Megaspeed"
    ],
-   "domain": "mi.com",
-   "cc": "CN",
-   "ticker": "1810.HK",
+   "domain": null,
+   "cc": "SG",
+   "ticker": null,
+   "mentions_7d": 7
+  },
+  {
+   "name": "Broadcom",
+   "zh": "博通",
+   "aliases": [
+    "博通",
+    "Broadcom",
+    "Broadcom Inc.",
+    "AVGO"
+   ],
+   "domain": "broadcom.com",
+   "cc": "US",
+   "ticker": "AVGO",
    "mentions_7d": 7
   },
   {
@@ -463,17 +488,6 @@
    ],
    "domain": "mistral.ai",
    "cc": "FR",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
-   "name": "Megaspeed",
-   "zh": "Megaspeed",
-   "aliases": [
-    "Megaspeed"
-   ],
-   "domain": null,
-   "cc": "SG",
    "ticker": null,
    "mentions_7d": 6
   },
@@ -491,17 +505,16 @@
    "mentions_7d": 6
   },
   {
-   "name": "Broadcom",
-   "zh": "博通",
+   "name": "ModelBest",
+   "zh": "面壁智能",
    "aliases": [
-    "博通",
-    "Broadcom",
-    "Broadcom Inc.",
-    "AVGO"
+    "面壁智能",
+    "ModelBest",
+    "面壁智能科技"
    ],
-   "domain": "broadcom.com",
-   "cc": "US",
-   "ticker": "AVGO",
+   "domain": "modelbest.cn",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 6
   },
   {
@@ -572,14 +585,15 @@
    "mentions_7d": 5
   },
   {
-   "name": "ModelBest",
-   "zh": "面壁智能",
+   "name": "Unitree",
+   "zh": "宇树科技",
    "aliases": [
-    "面壁智能",
-    "ModelBest",
-    "面壁智能科技"
+    "Unitree",
+    "Unitree Robotics",
+    "宇树科技",
+    "宇树"
    ],
-   "domain": "modelbest.cn",
+   "domain": "unitree.com",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 5
@@ -629,20 +643,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Unitree",
-   "zh": "宇树科技",
-   "aliases": [
-    "Unitree",
-    "Unitree Robotics",
-    "宇树科技",
-    "宇树"
-   ],
-   "domain": "unitree.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 4
-  },
-  {
    "name": "NIO",
    "zh": "蔚来",
    "aliases": [
@@ -654,6 +654,20 @@
    "domain": "nio.com",
    "cc": "CN",
    "ticker": "NIO",
+   "mentions_7d": 4
+  },
+  {
+   "name": "Bilibili",
+   "zh": "B站",
+   "aliases": [
+    "哔哩哔哩",
+    "B站",
+    "Bilibili",
+    "bilibili"
+   ],
+   "domain": "bilibili.com",
+   "cc": "CN",
+   "ticker": "BILI",
    "mentions_7d": 4
   },
   {
@@ -754,20 +768,6 @@
    "domain": "friend.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Bilibili",
-   "zh": "B站",
-   "aliases": [
-    "哔哩哔哩",
-    "B站",
-    "Bilibili",
-    "bilibili"
-   ],
-   "domain": "bilibili.com",
-   "cc": "CN",
-   "ticker": "BILI",
    "mentions_7d": 3
   },
   {
@@ -968,6 +968,19 @@
    ],
    "domain": "sand.ai",
    "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Boston Dynamics",
+   "zh": "波士顿动力",
+   "aliases": [
+    "波士顿动力",
+    "Boston Dynamics",
+    "BD"
+   ],
+   "domain": "bostondynamics.com",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 3
   },
