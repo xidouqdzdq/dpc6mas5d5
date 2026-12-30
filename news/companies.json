@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T04:00:37.245Z",
+ "updated_at": "2026-12-30T06:00:35.014Z",
  "min_mentions": 3,
  "count": 84,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 267
+   "mentions_7d": 266
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 259
+   "mentions_7d": 258
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 118
+   "mentions_7d": 115
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 97
+   "mentions_7d": 98
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 46
+   "mentions_7d": 48
   },
   {
    "name": "Tencent",
@@ -239,7 +239,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 16
+   "mentions_7d": 17
   },
   {
    "name": "Huawei",
@@ -268,6 +268,34 @@
    "mentions_7d": 14
   },
   {
+   "name": "MiniMax",
+   "zh": "MiniMax",
+   "aliases": [
+    "MiniMax",
+    "稀宇科技",
+    "上海稀宇科技",
+    "Minimax"
+   ],
+   "domain": "minimax.io",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 14
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 13
+  },
+  {
    "name": "Sony",
    "zh": "索尼",
    "aliases": [
@@ -283,48 +311,6 @@
    "mentions_7d": 13
   },
   {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 12
-  },
-  {
-   "name": "MiniMax",
-   "zh": "MiniMax",
-   "aliases": [
-    "MiniMax",
-    "稀宇科技",
-    "上海稀宇科技",
-    "Minimax"
-   ],
-   "domain": "minimax.io",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 12
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 10
-  },
-  {
    "name": "Zhipu AI",
    "zh": "智谱",
    "aliases": [
@@ -338,6 +324,20 @@
    "domain": "zhipuai.cn",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 11
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
    "mentions_7d": 10
   },
   {
@@ -367,6 +367,21 @@
    "domain": "moonshot.cn",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 8
+  },
+  {
+   "name": "Oracle",
+   "zh": "甲骨文",
+   "aliases": [
+    "甲骨文",
+    "Oracle",
+    "Oracle Corporation",
+    "Oracle Cloud",
+    "OCI"
+   ],
+   "domain": "oracle.com",
+   "cc": "US",
+   "ticker": "ORCL",
    "mentions_7d": 8
   },
   {
@@ -425,21 +440,6 @@
    "mentions_7d": 8
   },
   {
-   "name": "Oracle",
-   "zh": "甲骨文",
-   "aliases": [
-    "甲骨文",
-    "Oracle",
-    "Oracle Corporation",
-    "Oracle Cloud",
-    "OCI"
-   ],
-   "domain": "oracle.com",
-   "cc": "US",
-   "ticker": "ORCL",
-   "mentions_7d": 7
-  },
-  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -490,6 +490,20 @@
    "domain": "tsmc.com",
    "cc": "TW",
    "ticker": "2330.TW",
+   "mentions_7d": 6
+  },
+  {
+   "name": "Xiaomi",
+   "zh": "小米",
+   "aliases": [
+    "Xiaomi",
+    "小米",
+    "小米集团",
+    "Xiaomi Corp"
+   ],
+   "domain": "mi.com",
+   "cc": "CN",
+   "ticker": "1810.HK",
    "mentions_7d": 6
   },
   {
@@ -574,20 +588,6 @@
    "mentions_7d": 5
   },
   {
-   "name": "Xiaomi",
-   "zh": "小米",
-   "aliases": [
-    "Xiaomi",
-    "小米",
-    "小米集团",
-    "Xiaomi Corp"
-   ],
-   "domain": "mi.com",
-   "cc": "CN",
-   "ticker": "1810.HK",
-   "mentions_7d": 5
-  },
-  {
    "name": "Meizu",
    "zh": "魅族",
    "aliases": [
@@ -644,20 +644,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "Kuaishou",
-   "zh": "快手",
-   "aliases": [
-    "快手",
-    "Kuaishou",
-    "Kuaishou Technology",
-    "快手科技"
-   ],
-   "domain": "kuaishou.com",
-   "cc": "CN",
-   "ticker": "1024.HK",
-   "mentions_7d": 4
-  },
-  {
    "name": "Tesla",
    "zh": "特斯拉",
    "aliases": [
@@ -699,6 +685,32 @@
    ],
    "domain": "agibot.com",
    "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Spotify",
+   "zh": "声田",
+   "aliases": [
+    "Spotify",
+    "声田",
+    "Spotify Technology"
+   ],
+   "domain": "spotify.com",
+   "cc": "SE",
+   "ticker": "SPOT",
+   "mentions_7d": 4
+  },
+  {
+   "name": "GitHub",
+   "zh": "GitHub",
+   "aliases": [
+    "GitHub",
+    "Github",
+    "github"
+   ],
+   "domain": "github.com",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 4
   },
@@ -816,6 +828,20 @@
    "mentions_7d": 3
   },
   {
+   "name": "Kuaishou",
+   "zh": "快手",
+   "aliases": [
+    "快手",
+    "Kuaishou",
+    "Kuaishou Technology",
+    "快手科技"
+   ],
+   "domain": "kuaishou.com",
+   "cc": "CN",
+   "ticker": "1024.HK",
+   "mentions_7d": 3
+  },
+  {
    "name": "Gigabyte",
    "zh": "技嘉",
    "aliases": [
@@ -908,19 +934,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Spotify",
-   "zh": "声田",
-   "aliases": [
-    "Spotify",
-    "声田",
-    "Spotify Technology"
-   ],
-   "domain": "spotify.com",
-   "cc": "SE",
-   "ticker": "SPOT",
-   "mentions_7d": 3
-  },
-  {
    "name": "Cerebras",
    "zh": "Cerebras",
    "aliases": [
@@ -941,19 +954,6 @@
     "Pangram Labs"
    ],
    "domain": "pangramlabs.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "GitHub",
-   "zh": "GitHub",
-   "aliases": [
-    "GitHub",
-    "Github",
-    "github"
-   ],
-   "domain": "github.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 3
@@ -985,22 +985,6 @@
    "domain": "epicgames.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 2
-  },
-  {
-   "name": "S&P Global",
-   "zh": "标普全球",
-   "aliases": [
-    "S&P Global",
-    "S&P",
-    "标普全球",
-    "标普",
-    "标普全球评级",
-    "S&P Global Ratings"
-   ],
-   "domain": "spglobal.com",
-   "cc": "US",
-   "ticker": "SPGI",
    "mentions_7d": 2
   },
   {
@@ -1121,6 +1105,22 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
+   "mentions_7d": 1
+  },
+  {
+   "name": "S&P Global",
+   "zh": "标普全球",
+   "aliases": [
+    "S&P Global",
+    "S&P",
+    "标普全球",
+    "标普",
+    "标普全球评级",
+    "S&P Global Ratings"
+   ],
+   "domain": "spglobal.com",
+   "cc": "US",
+   "ticker": "SPGI",
    "mentions_7d": 1
   },
   {
