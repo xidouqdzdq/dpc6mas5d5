@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T22:00:35.637Z",
+ "updated_at": "2026-12-30T00:00:45.955Z",
  "min_mentions": 3,
- "count": 83,
+ "count": 84,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 266
+   "mentions_7d": 264
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 259
+   "mentions_7d": 256
   },
   {
    "name": "Nvidia",
@@ -36,7 +36,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 117
+   "mentions_7d": 115
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 84
+   "mentions_7d": 89
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 35
+   "mentions_7d": 39
   },
   {
    "name": "Tencent",
@@ -103,7 +103,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 32
+   "mentions_7d": 30
   },
   {
    "name": "SpaceX",
@@ -116,7 +116,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 29
+   "mentions_7d": 28
   },
   {
    "name": "DeepSeek",
@@ -126,6 +126,19 @@
     "DeepSeek"
    ],
    "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 27
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 27
@@ -146,17 +159,17 @@
    "mentions_7d": 27
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
+   "name": "Moore Threads",
+   "zh": "摩尔线程",
    "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
+    "摩尔线程",
+    "Moore Threads",
+    "MTT"
    ],
-   "domain": "bytedance.com",
+   "domain": "mthreads.com",
    "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 26
+   "ticker": "688795.SS",
+   "mentions_7d": 23
   },
   {
    "name": "Samsung",
@@ -170,20 +183,7 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 22
-  },
-  {
-   "name": "Moore Threads",
-   "zh": "摩尔线程",
-   "aliases": [
-    "摩尔线程",
-    "Moore Threads",
-    "MTT"
-   ],
-   "domain": "mthreads.com",
-   "cc": "CN",
-   "ticker": "688795.SS",
-   "mentions_7d": 22
+   "mentions_7d": 21
   },
   {
    "name": "Amazon",
@@ -212,7 +212,21 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 18
+   "mentions_7d": 20
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
+   "mentions_7d": 19
   },
   {
    "name": "Alibaba",
@@ -228,20 +242,6 @@
    "mentions_7d": 16
   },
   {
-   "name": "NVIDIA",
-   "zh": "英伟达",
-   "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
-   ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 16
-  },
-  {
    "name": "Huawei",
    "zh": "华为",
    "aliases": [
@@ -252,7 +252,7 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 15
+   "mentions_7d": 16
   },
   {
    "name": "Intel",
@@ -356,34 +356,6 @@
    "mentions_7d": 9
   },
   {
-   "name": "JD.com",
-   "zh": "京东",
-   "aliases": [
-    "京东",
-    "JD.com",
-    "JD",
-    "京东集团"
-   ],
-   "domain": "jd.com",
-   "cc": "CN",
-   "ticker": "JD",
-   "mentions_7d": 9
-  },
-  {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
-   "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
-   ],
-   "domain": "moonshot.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 8
-  },
-  {
    "name": "SK hynix",
    "zh": "SK海力士",
    "aliases": [
@@ -395,6 +367,20 @@
    "domain": "skhynix.com",
    "cc": "KR",
    "ticker": "000660.KS",
+   "mentions_7d": 8
+  },
+  {
+   "name": "JD.com",
+   "zh": "京东",
+   "aliases": [
+    "京东",
+    "JD.com",
+    "JD",
+    "京东集团"
+   ],
+   "domain": "jd.com",
+   "cc": "CN",
+   "ticker": "JD",
    "mentions_7d": 8
   },
   {
@@ -425,15 +411,16 @@
    "mentions_7d": 8
   },
   {
-   "name": "Mistral AI",
-   "zh": "Mistral AI",
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
    "aliases": [
-    "Mistral AI",
-    "Mistral",
-    "米斯特拉尔"
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
    ],
-   "domain": "mistral.ai",
-   "cc": "FR",
+   "domain": "moonshot.cn",
+   "cc": "CN",
    "ticker": null,
    "mentions_7d": 7
   },
@@ -451,16 +438,15 @@
    "mentions_7d": 7
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
+   "name": "Mistral AI",
+   "zh": "Mistral AI",
    "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
+    "Mistral AI",
+    "Mistral",
+    "米斯特拉尔"
    ],
-   "domain": "huggingface.co",
-   "cc": "US",
+   "domain": "mistral.ai",
+   "cc": "FR",
    "ticker": null,
    "mentions_7d": 6
   },
@@ -473,6 +459,22 @@
    "domain": null,
    "cc": "SG",
    "ticker": null,
+   "mentions_7d": 6
+  },
+  {
+   "name": "SoftBank",
+   "zh": "软银",
+   "aliases": [
+    "软银",
+    "SoftBank",
+    "SoftBank Group",
+    "软银集团",
+    "SBG",
+    "Softbank Corp"
+   ],
+   "domain": "softbank.jp",
+   "cc": "JP",
+   "ticker": "9984.T",
    "mentions_7d": 6
   },
   {
@@ -490,6 +492,20 @@
    "cc": "TW",
    "ticker": "2330.TW",
    "mentions_7d": 6
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 5
   },
   {
    "name": "Morgan Stanley",
@@ -515,22 +531,6 @@
    "domain": "modelbest.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 5
-  },
-  {
-   "name": "SoftBank",
-   "zh": "软银",
-   "aliases": [
-    "软银",
-    "SoftBank",
-    "SoftBank Group",
-    "软银集团",
-    "SBG",
-    "Softbank Corp"
-   ],
-   "domain": "softbank.jp",
-   "cc": "JP",
-   "ticker": "9984.T",
    "mentions_7d": 5
   },
   {
@@ -678,6 +678,20 @@
    "mentions_7d": 4
   },
   {
+   "name": "Fujitsu",
+   "zh": "富士通",
+   "aliases": [
+    "富士通",
+    "Fujitsu",
+    "富士通株式会社",
+    "Fujitsu Limited"
+   ],
+   "domain": "fujitsu.com",
+   "cc": "JP",
+   "ticker": "6702.T",
+   "mentions_7d": 4
+  },
+  {
    "name": "Ollama",
    "zh": "Ollama",
    "aliases": [
@@ -686,22 +700,6 @@
    "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "S&P Global",
-   "zh": "标普全球",
-   "aliases": [
-    "S&P Global",
-    "S&P",
-    "标普全球",
-    "标普",
-    "标普全球评级",
-    "S&P Global Ratings"
-   ],
-   "domain": "spglobal.com",
-   "cc": "US",
-   "ticker": "SPGI",
    "mentions_7d": 3
   },
   {
@@ -747,17 +745,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Grammarly",
-   "zh": "Grammarly",
-   "aliases": [
-    "Grammarly"
-   ],
-   "domain": "grammarly.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "SenseTime",
    "zh": "商汤",
    "aliases": [
@@ -798,22 +785,6 @@
    "domain": "dreame.tech",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Mizuho",
-   "zh": "瑞穗金融集团",
-   "aliases": [
-    "Mizuho",
-    "Mizuho Financial Group",
-    "瑞穗",
-    "瑞穗金融",
-    "瑞穗金融集团",
-    "瑞穗银行"
-   ],
-   "domain": "mizuhogroup.com",
-   "cc": "JP",
-   "ticker": "8411.T",
    "mentions_7d": 3
   },
   {
@@ -1017,6 +988,22 @@
    "mentions_7d": 2
   },
   {
+   "name": "S&P Global",
+   "zh": "标普全球",
+   "aliases": [
+    "S&P Global",
+    "S&P",
+    "标普全球",
+    "标普",
+    "标普全球评级",
+    "S&P Global Ratings"
+   ],
+   "domain": "spglobal.com",
+   "cc": "US",
+   "ticker": "SPGI",
+   "mentions_7d": 2
+  },
+  {
    "name": "upGrad",
    "zh": "upGrad",
    "aliases": [
@@ -1029,6 +1016,17 @@
    "mentions_7d": 2
   },
   {
+   "name": "Grammarly",
+   "zh": "Grammarly",
+   "aliases": [
+    "Grammarly"
+   ],
+   "domain": "grammarly.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
    "name": "Vercel",
    "zh": "Vercel",
    "aliases": [
@@ -1037,6 +1035,22 @@
    "domain": "vercel.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 2
+  },
+  {
+   "name": "Mizuho",
+   "zh": "瑞穗金融集团",
+   "aliases": [
+    "Mizuho",
+    "Mizuho Financial Group",
+    "瑞穗",
+    "瑞穗金融",
+    "瑞穗金融集团",
+    "瑞穗银行"
+   ],
+   "domain": "mizuhogroup.com",
+   "cc": "JP",
+   "ticker": "8411.T",
    "mentions_7d": 2
   },
   {
