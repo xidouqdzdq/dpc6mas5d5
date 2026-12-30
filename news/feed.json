@@ -1,12 +1,291 @@
 {
- "generated_at": "2026-12-30T14:00:37.479Z",
+ "generated_at": "2026-12-30T16:42:49.570Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403",
-  "华尔街见闻：The operation was aborted due to timeout"
+  "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "6120aab79d6bc106509a610d69da1ad1c526728d",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Samsung and SK Hynix Shares Tumble as Investors Expect AI Buildout Slowdown",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/samsung-and-sk-hynix-shares-tumble-as-investors-expect-ai-buildout-slowdown/",
+   "published_at": "2026-12-30T16:39:53.000Z",
+   "title_zh": "投资者预期 AI 基建放缓，三星和 SK 海力士股价下挫"
+  },
+  {
+   "id": "3ec2e464019bd2ee845cf83d967f414149b5b649",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "published_at": "2026-12-30T16:38:56.000Z",
+   "title_zh": "AI 智能体来电，韩国称可以挂断"
+  },
+  {
+   "id": "6ffdc16baaebb9b03c6092e2c93a0fd45a125f2b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Trump was wary of hurting Nvidia’s sales after spy warning, NYT reports",
+   "url": "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt",
+   "published_at": "2026-12-30T16:28:03.000Z",
+   "title_zh": "纽约时报：在间谍警告后，特朗普担心损害英伟达销售"
+  },
+  {
+   "id": "0aa2902f690514bcf8d2dd7d2645f62d39b3b130",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+   "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-30T16:28:00.000Z",
+   "title_zh": "录音泄露：Meta AI 负责人称人类“太蠢”，并警告岗位流失"
+  },
+  {
+   "id": "0b6c5c9f47803ff5e12ff59418fbf72ad9aa6d4a",
+   "site_id": "semafor",
+   "site_name": "Semafor",
+   "source": "Semafor",
+   "title": "OpenAI’s chip guru considers going ‘full vertical’",
+   "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+   "published_at": "2026-12-30T16:25:39.000Z",
+   "title_zh": "OpenAI 芯片负责人考虑“全面垂直整合”"
+  },
+  {
+   "id": "5f97eb968709771be5ec355fe583280c225dd63a",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "6 things to know about Alexandr Wang, Meta's chief AI officer",
+   "url": "https://www.businessinsider.com/alexandr-wang-scale-ai-meta-zuckerberg-mit-dropout-net-worth-2025-6",
+   "published_at": "2026-12-30T16:14:42.000Z",
+   "title_zh": "关于 Meta 首席 AI 官 Alexandr Wang 的 6 件事"
+  },
+  {
+   "id": "994ff862401485dffff288cc0a542287c571bca2",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "Here are 4 surprising things AI taught me about being human this year",
+   "url": "https://www.techradar.com/ai-platforms-assistants/ive-spent-2026-writing-about-ai-here-are-the-surprising-things-it-taught-me-about-being-human",
+   "published_at": "2026-12-30T16:00:00.000Z",
+   "title_zh": "今年 AI 教会我的 4 件关于人性的意外之事"
+  },
+  {
+   "id": "38fd1b18e82518e6bf3e1b9812487ef515d8b49e",
+   "site_id": "github-ai",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "published_at": "2026-12-30T16:00:00.000Z",
+   "title_zh": "编程智能体、自动化与 Git 内幕：GitHub 2026 年度热门博文"
+  },
+  {
+   "id": "660c79ecee00b2a244552473ed59bd8a6a51e408",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+   "url": "https://www.ithome.com/1/050/061.htm",
+   "published_at": "2026-12-30T15:58:41.000Z",
+   "title_zh": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限"
+  },
+  {
+   "id": "4015968a87abc7b1c70d1ff98d7a2c4e4c6dd4a2",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+   "url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/",
+   "published_at": "2026-12-30T15:47:14.000Z",
+   "title_zh": "谷歌 Gemini 模型“代码”在圣诞网络攻击中被盗"
+  },
+  {
+   "id": "d6df482f8953d2cda8645ec50f4577cd333d050c",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+   "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+   "published_at": "2026-12-30T15:45:11.000Z",
+   "title_zh": "玩家用 NPU 为 ROG Xbox Ally X 实现插帧，Ally FrameGen 比 GPU 插帧减少帧率损失和输入延迟"
+  },
+  {
+   "id": "42289cf7cfdd678201484ad1df935e53928fd3d3",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+   "url": "https://www.ithome.com/1/050/058.htm",
+   "published_at": "2026-12-30T15:39:26.000Z",
+   "title_zh": "AI 用 4 分钟破解马航 MH370 之谜？真相令人失望，模拟扫描被包装成真实发现"
+  },
+  {
+   "id": "b994a2d4b3c9a94a0b1c6fd7877a084a3048d92b",
+   "site_id": "bbc",
+   "site_name": "BBC",
+   "source": "BBC",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-30T15:32:19.000Z",
+   "title_zh": "Meta AI 负责人就泄露录音中使用侮辱性词汇、称人类“愚蠢”道歉"
+  },
+  {
+   "id": "d790ec403df2c2ceb123e53c0981ba68567d6d48",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published_at": "2026-12-30T15:27:00.000Z",
+   "title_zh": "如何关闭 Google Docs 中的 AI 弹窗"
+  },
+  {
+   "id": "6c0f59162285beb72df5f49a45ffc304b99bc25a",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+   "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-30T15:18:00.000Z",
+   "title_zh": "争议合作方：Zitis 加入德国 AISI 的 AI 安全工作"
+  },
+  {
+   "id": "2bc540b2c111d285ef6d9633290f66e76b832c82",
+   "site_id": "dw",
+   "site_name": "DW",
+   "source": "DW",
+   "title": "Can AI replace India's traditional astrologers?",
+   "url": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-all-1573-rdf",
+   "published_at": "2026-12-30T15:14:00.000Z",
+   "title_zh": "AI 能取代印度传统占星师吗？"
+  },
+  {
+   "id": "0c06150564dd80ea5e11da9fcbb88fd12fd2dc39",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+   "published_at": "2026-12-30T15:08:53.000Z",
+   "title_zh": "研究者称“彻底解决”KV 缓存问题，可节省 10 倍"
+  },
+  {
+   "id": "6a82d6d380c8c6025e54571bd096cf519b9fd8ef",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+   "url": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/",
+   "published_at": "2026-12-30T15:06:27.000Z",
+   "title_zh": "“人类太蠢”：Meta AI 负责人 Alexandr Wang 道歉，行业信任问题加剧"
+  },
+  {
+   "id": "7b70704e953f2e395d8ce0275b84ec73350d55a3",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+   "url": "https://www.ithome.com/1/050/053.htm",
+   "published_at": "2026-12-30T15:05:16.000Z",
+   "title_zh": "玉渊潭天：智谱等国产大模型企业推进国产芯片适配，近期将有好消息"
+  },
+  {
+   "id": "5c06638fb3eca1b2b043f96050eafcc7e258e0e0",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "Explainer-What we know about the hack that hit Google's AI models",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
+   "published_at": "2026-12-30T14:55:28.000Z",
+   "title_zh": "解读：谷歌 AI 模型遭黑客攻击，目前所知信息"
+  },
+  {
+   "id": "932ab6afe653f8f928400cb745b54e61749ae961",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "published_at": "2026-12-30T14:46:24.000Z",
+   "title_zh": "字节发布 SeedWorld，可编程世界模型，用于创建交互式 4D 世界"
+  },
+  {
+   "id": "5cf6a8227710e96ed9e8b26ec328eb5bceced1cb",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
+   "url": "https://www.ithome.com/1/050/050.htm",
+   "published_at": "2026-12-30T14:41:59.000Z",
+   "title_zh": "字节 TRAE Agent Team 支持本地运行：可访问本地文件和工具，连接多台电脑"
+  },
+  {
+   "id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published_at": "2026-12-30T14:28:47.000Z",
+   "title_zh": "谷歌 Gemini 代码泄露事件正由 FBI 调查"
+  },
+  {
+   "id": "052c07551105c4b228a3d29f4ea7b057f8a4185e",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "AI用4分钟破解马航MH370之谜？真相令人失望",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593380.htm",
+   "published_at": "2026-12-30T14:28:15.000Z",
+   "title_zh": "AI 用 4 分钟破解马航 MH370 之谜？真相令人失望"
+  },
+  {
+   "id": "c6aad7241f8c63e809a9e663f5239cc4637a6baf",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "​英特尔或跳过Xe4“Druid”游戏显卡 2028年数据中心GPU直接转向Xe5",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593378.htm",
+   "published_at": "2026-12-30T14:20:29.000Z",
+   "title_zh": "英特尔或跳过 Xe4“Druid”游戏显卡，2028 年数据中心 GPU 直接转向 Xe5"
+  },
+  {
+   "id": "286fd4b5d89f48eb846cf8cd0faefd4d15de4c0c",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
+   "url": "https://www.tmtpost.com/8258506.html",
+   "published_at": "2026-12-30T14:18:18.000Z",
+   "title_zh": "硅谷 NEX-T 2026 峰会聚焦 AI 下一轮变革及投资机遇"
+  },
+  {
+   "id": "c4965bf2d66bf12c487ccde388a310a55f142255",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "没有 NVLink 接口也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三",
+   "url": "https://www.ithome.com/1/050/039.htm",
+   "published_at": "2026-12-30T14:08:07.000Z",
+   "title_zh": "没有 NVLink 也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三"
+  },
+  {
+   "id": "20bd5d6d728f6c66e3c8e09ae5ebbb19a4d5d040",
+   "site_id": "ettech",
+   "site_name": "Economic Times",
+   "source": "Economic Times",
+   "title": "The Evolution of Enterprise AI and AI Agents | Pradeep Gulipalli| Tiger Analytics | ET",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-evolution-of-enterprise-ai-and-ai-agents-pradeep-gulipalli-tiger-analytics-et/videoshow/137173447.cms",
+   "published_at": "2026-12-30T14:00:58.000Z",
+   "title_zh": "企业 AI 与 AI 智能体的演进｜Tiger Analytics 访谈"
+  },
   {
    "id": "1fb256ce62b78d40de29de3e5fd15a4d696f7982",
    "site_id": "gh-hot",
@@ -16,6 +295,26 @@
    "url": "https://github.com/cursor/plugins",
    "published_at": "2026-12-30T14:00:37.479Z",
    "title_zh": "GitHub 热门项目 cursor/plugins：Cursor 插件规范与官方插件"
+  },
+  {
+   "id": "76cce011d76638b184166e8edc62ceebd8f37235",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+   "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2026-12-30T14:00:00.000Z",
+   "title_zh": "AI 更新特别篇：AI 需要人类的指南针"
+  },
+  {
+   "id": "63c6a0285f55ecfec5ae7f20458fb3e3e48f4003",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "刚删掉“秘密扫描器”又被扒出俩！Claude桌面端再曝隐藏追踪工具，其中一个可远程触发",
+   "url": "https://wallstreetcn.com/articles/3789246",
+   "published_at": "2026-12-30T13:46:33.000Z",
+   "title_zh": "刚删掉“秘密扫描器”又被扒出两个：Claude 桌面端再曝隐藏追踪工具，其一可远程触发"
   },
   {
    "id": "f088175e27e6e0e62dcc4531d83789b52b0bc781",
@@ -108,6 +407,16 @@
    "title_zh": "报道称甲骨文将从博通获得最多157亿美元的OpenAI芯片融资"
   },
   {
+   "id": "976fc64d2cced17cf8b5286c18b9107fb86a8817",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+   "url": "https://www.qbitai.com/2026/12/520243.html",
+   "published_at": "2026-12-30T13:32:06.000Z",
+   "title_zh": "这款空间相机率先打入硅谷供应链，缓解数据荒"
+  },
+  {
    "id": "c2dd509e8303cdfd51d3025eb41fa67db9d6d8ee",
    "site_id": "cnbeta",
    "site_name": "cnBeta",
@@ -136,6 +445,16 @@
    "url": "https://www.tmtpost.com/8258587.html",
    "published_at": "2026-12-30T13:22:24.000Z",
    "title_zh": "超颖电子拟再投 70 亿元扩产泰国，押注 AI PCB 景气周期"
+  },
+  {
+   "id": "56e38c9dfbd20889fccd890edbc39b8717b6c1ea",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Good news, Gen Z: One-third of employers plan to hire more entry-level talent in 2027—and only 1% are planning to replace jobs with AI",
+   "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/",
+   "published_at": "2026-12-30T13:21:00.000Z",
+   "title_zh": "三分之一雇主计划 2027 年增招入门级员工，仅 1% 计划用 AI 替代岗位"
   },
   {
    "id": "28b0cc6ed4ffdde1ebd84098ddb0406c71778365",
@@ -252,7 +571,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+   "title": "Broadcom's upcoming AI chip packages to consume 3,000W",
    "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
    "published_at": "2026-12-30T12:40:00.000Z",
    "title_zh": "博通下一代 AI 芯片封装功耗将达 3000W，Frore 液冷冷板应对极端热点"
@@ -318,6 +637,16 @@
    "title_zh": "Sharon AI 获 9.2 亿美元 GPU 订单"
   },
   {
+   "id": "9d2b9c6de8d293e03616b63d4ade5c70ebc4367d",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI狂奔的2026年：从冲击就业到颠覆网络安全，2027年风险还将升级？",
+   "url": "https://wallstreetcn.com/articles/3789236",
+   "published_at": "2026-12-30T12:26:31.000Z",
+   "title_zh": "AI 狂奔的 2026：从冲击就业到颠覆网络安全，2027 年风险还将升级？"
+  },
+  {
    "id": "f95e42efc7ae0ce632f0c3b0be21124a77434ea9",
    "site_id": "36kr",
    "site_name": "36氪",
@@ -376,6 +705,16 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1593348.htm",
    "published_at": "2026-12-30T12:11:33.000Z",
    "title_zh": "英伟达获新专利：用 AI 控制摆动喷嘴，精准冷却浸没式液冷难以触及的热点"
+  },
+  {
+   "id": "4df46a8df065addc985d027010594d37de8f7fac",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI敲响全球加密系统警钟！后量子密码迁移潮来袭，咨询公司订单激增",
+   "url": "https://wallstreetcn.com/articles/3789238",
+   "published_at": "2026-12-30T12:03:15.000Z",
+   "title_zh": "AI 敲响全球加密系统警钟，后量子密码迁移潮来袭，咨询公司订单激增"
   },
   {
    "id": "5a1682b3504b556c1aecc32f4fb71bf6563ef053",
@@ -468,6 +807,16 @@
    "title_zh": "国产 GPU 高光时刻：这片晶圆纯国产"
   },
   {
+   "id": "1ee6ef9f4bc14dcecd6ce8f363ec66969714c925",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
+   "url": "https://wallstreetcn.com/articles/3789235",
+   "published_at": "2026-12-30T11:48:28.000Z",
+   "title_zh": "AI 焦虑笼罩传媒行业，美股传媒娱乐指数今年下跌 4.6%，为 2022 年以来最差"
+  },
+  {
    "id": "a26532815607cdf0094b375d96ea16b60edf9401",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -538,6 +887,16 @@
    "title_zh": "CCC 头脑风暴：如何共同塑造 AI 的未来？"
   },
   {
+   "id": "4d8925c3c0340c2df7ab0a2a52120b5fa5279817",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "苹果接受三星报价！移动DRAM采购价上调约30%，AI服务器挤占产能",
+   "url": "https://wallstreetcn.com/articles/3789232",
+   "published_at": "2026-12-30T11:32:50.000Z",
+   "title_zh": "苹果接受三星报价：移动 DRAM 采购价上调约 30%，AI 服务器挤占产能"
+  },
+  {
    "id": "509715b594b0e48d564eff4e039f82d6bfa9cd0f",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -606,6 +965,16 @@
    "url": "https://www.ithome.com/1/049/998.htm",
    "published_at": "2026-12-30T11:10:31.000Z",
    "title_zh": "中科院研发自进化元求解器，用大模型智能体自主设计优化算法，一套算法解决多类问题"
+  },
+  {
+   "id": "df06257dcfdbc6916f64133253aa6cac53045d27",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "抖音系再调AI剧分账，提高版权及首发合作收益",
+   "url": "https://wallstreetcn.com/articles/3789229",
+   "published_at": "2026-12-30T11:09:36.000Z",
+   "title_zh": "抖音系再调 AI 剧分账，提高版权及首发合作收益"
   },
   {
    "id": "5e1f93453900ebaba7913cbe2eca2826028e4ade",
@@ -706,6 +1075,16 @@
    "url": "https://www.ithome.com/1/049/986.htm",
    "published_at": "2026-12-30T10:52:56.000Z",
    "title_zh": "雷军宣布小米近期全面开源 Xiaomi-Robotics-2，称其为国内首个“开箱即用”真实场景具身模型"
+  },
+  {
+   "id": "fa9fa890be55aa0e8239fc3d283ec97fab2f0c7f",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
+   "url": "https://wallstreetcn.com/articles/3789145",
+   "published_at": "2026-12-30T10:52:41.000Z",
+   "title_zh": "4 万亿存储巨头诞生、宇树上市、脑机接口走进现实：2026 中国十大商业事件"
   },
   {
    "id": "7b91e58084bef88974105a5a31fbc77571487404",
@@ -1218,6 +1597,16 @@
    "title_zh": "谷歌寻找“下一个 AI 爆款”，每个新产品只投入 1-2 名工程师"
   },
   {
+   "id": "77102b62b46568f8ee004ab4ec581b0804db3bd4",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "OpenAI基金会提前三个月完成10亿美元捐赠承诺，实际已拨付约三分之一",
+   "url": "https://wallstreetcn.com/articles/3789219",
+   "published_at": "2026-12-30T08:59:17.000Z",
+   "title_zh": "OpenAI 基金会提前三个月完成 10 亿美元捐赠承诺，实际已拨付约三分之一"
+  },
+  {
    "id": "17f8d2c2b0d098fdbcc7e6ce3c11d155bcdd4dcf",
    "site_id": "cna",
    "site_name": "CNA",
@@ -1266,6 +1655,16 @@
    "url": "https://www.huxiu.com/article/4918442.html?f=rss",
    "published_at": "2026-12-30T08:38:12.000Z",
    "title_zh": "摩尔线程终于赢了英伟达一次"
+  },
+  {
+   "id": "ef720ceda059faeb75def3893d22aec13175cabc",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "沪指震荡上涨0.6%，中字头全天走强，宁德时代市值重回万亿，AI硬件仍陷调整，恒指涨近1%，AI大模型股大跌",
+   "url": "https://wallstreetcn.com/articles/3789187",
+   "published_at": "2026-12-30T08:27:14.000Z",
+   "title_zh": "沪指震荡上涨 0.6%，宁德时代市值重回万亿，AI 硬件仍陷调整，AI 大模型股大跌"
   },
   {
    "id": "9dbde44063b800bd8ea637ace1610486431c9a1b",
@@ -1318,6 +1717,16 @@
    "title_zh": "AI 时代，便宜是一种错觉"
   },
   {
+   "id": "465242c1cf220f6a49c8534acbf8ae86117f7c00",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 LLaDA3.0-Air-Preview",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "published_at": "2026-12-30T08:16:34.000Z",
+   "title_zh": "蚂蚁百灵在 Hugging Face 开源 LLaDA3.0-Air-Preview"
+  },
+  {
    "id": "4de659e68cdec620aff08c06f4e938ea8087f8c1",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -1366,6 +1775,16 @@
    "url": "https://www.qbitai.com/2026/12/520106.html",
    "published_at": "2026-12-30T08:09:17.000Z",
    "title_zh": "高德发布具身仿真平台 ABot-Sim 0，真机补拣货成功率超 90%"
+  },
+  {
+   "id": "0d992040a582ae91dbd53e4467e92ac7721dd96e",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI前景疑虑加深，三星电子四季度股价跌34%，创2000年来最差季度",
+   "url": "https://wallstreetcn.com/articles/3789215",
+   "published_at": "2026-12-30T08:07:06.000Z",
+   "title_zh": "AI 前景疑虑加深，三星电子四季度股价下跌 34%，为 2000 年以来最差季度"
   },
   {
    "id": "dbdfb69be2d5530d1738fd9056c5f2516f7286ab",
@@ -1628,6 +2047,16 @@
    "title_zh": "Google AI模型代码被盗引发监管担忧，美股科技股与芯片股集体回调"
   },
   {
+   "id": "3f8facfd4b6552a18d27820cf1cc5db74cf965dc",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "甲骨文拟借近160亿美元购买OpenAI自研芯片，博通提供资金",
+   "url": "https://wallstreetcn.com/articles/3789212",
+   "published_at": "2026-12-30T07:23:31.000Z",
+   "title_zh": "甲骨文拟借近 160 亿美元购买 OpenAI 自研芯片，博通提供资金"
+  },
+  {
    "id": "30c2f644af7205ad3985ee0df76431791446b4f6",
    "site_id": "cnbeta",
    "site_name": "cnBeta",
@@ -1666,6 +2095,16 @@
    "url": "https://www.ithome.com/1/049/748.htm",
    "published_at": "2026-12-30T07:14:34.000Z",
    "title_zh": "樟宜机场、银行、博彩公司接连中招，新加坡遭大规模AI辅助网络攻击"
+  },
+  {
+   "id": "5e0e6438ad5dc13d675add9d824ba1efb728e786",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "称“人类太蠢”、AI将掏空社会经济，Meta首席AI官引众怒",
+   "url": "https://wallstreetcn.com/articles/3789209",
+   "published_at": "2026-12-30T07:11:15.000Z",
+   "title_zh": "称“人类太蠢”、AI 将掏空社会经济，Meta 首席 AI 官引众怒"
   },
   {
    "id": "9ab1f9741ddaf5a6789458e453d6b039432c7a29",
@@ -1968,6 +2407,16 @@
    "title_zh": "AI时代，我们该如何守住人类的主体性"
   },
   {
+   "id": "8323175cec83909d1b5e0f3d8ce44b4340aa072a",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "字节加码世界模型，从视频生成走向机器人训练",
+   "url": "https://wallstreetcn.com/articles/3789202",
+   "published_at": "2026-12-30T05:55:59.000Z",
+   "title_zh": "字节加码世界模型，从视频生成走向机器人训练"
+  },
+  {
    "id": "3da0cdc5c63e2832f413cca29a11b05208053688",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -2076,6 +2525,16 @@
    "url": "https://36kr.com/newsflashes/4134268056200963?f=rss",
    "published_at": "2026-12-30T05:14:56.000Z",
    "title_zh": "OpenAI基金会提前完成10亿美元拨款承诺目标，已拨付三分之一资金"
+  },
+  {
+   "id": "2081b45744ad246a66a5c88735b4c29940b9173e",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "Anthropic收紧数据政策引发客户不满，OpenAI顺势争取企业用户",
+   "url": "https://wallstreetcn.com/articles/3789197",
+   "published_at": "2026-12-30T05:12:53.000Z",
+   "title_zh": "Anthropic 收紧数据政策引客户不满，OpenAI 顺势争取企业用户"
   },
   {
    "id": "25e9a923bc4ff36eda026bc2a919a6c773766c65",
@@ -2228,6 +2687,16 @@
    "title_zh": "机构：2035年全球物理AI设备出货量预计突破3500万台"
   },
   {
+   "id": "f7d80b3e9eba25cfd71c0ac172907898acb471aa",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI制药步入兑现期：短期看授权合作、中期看里程碑付款、长期看临床进展",
+   "url": "https://wallstreetcn.com/articles/3789188",
+   "published_at": "2026-12-30T04:08:47.000Z",
+   "title_zh": "AI 制药步入兑现期：短期看授权合作，中期看里程碑付款，长期看临床进展"
+  },
+  {
    "id": "1a2673fd2642c0f62b89968b5416e027d15c3ffd",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -2348,6 +2817,16 @@
    "title_zh": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击"
   },
   {
+   "id": "75f53db9d1638af73312f826f179efac34e29799",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
+   "url": "https://wallstreetcn.com/articles/3789192",
+   "published_at": "2026-12-30T03:30:57.000Z",
+   "title_zh": "平安夜遭入侵，5TB 截图流传，谷歌到底丢了什么？模型权重是否被盗？"
+  },
+  {
    "id": "d605ff4ba2ce0168762367b1379a0a7413e86b94",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -2458,6 +2937,16 @@
    "title_zh": "微软 AI CEO 苏莱曼预判 2027：算力增长十倍，巨头严打蒸馏"
   },
   {
+   "id": "cf5e6d199f4f873662d258e6205bfaa446f37062",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "OpenAI销售人员秋季称，一半潜在客户只考虑Anthropic的模型",
+   "url": "https://wallstreetcn.com/articles/3789178",
+   "published_at": "2026-12-30T02:57:16.000Z",
+   "title_zh": "OpenAI 销售人员秋季称，一半潜在客户只考虑 Anthropic 的模型"
+  },
+  {
    "id": "eb2d44c314cb0ad1329e7db898a6c6bca0d00891",
    "site_id": "cna",
    "site_name": "CNA",
@@ -2466,6 +2955,16 @@
    "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
    "published_at": "2026-12-30T02:52:48.000Z",
    "title_zh": "The Information：甲骨文借款最多 160 亿美元，采购 OpenAI 的 Jalapeño 芯片"
+  },
+  {
+   "id": "ce81bd6738e089ce419e8c553cc3a59bf476631b",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）",
+   "url": "https://wallstreetcn.com/articles/3789189",
+   "published_at": "2026-12-30T02:51:21.000Z",
+   "title_zh": "华为 2026 年营收破万亿，2027 年战略聚焦 AI 算力基建、突破供应瓶颈"
   },
   {
    "id": "113e85b86fa8cda261b86ed8f719e2b97d56d6d5",
@@ -2728,6 +3227,16 @@
    "title_zh": "2026 全球 AI 创投年度报告"
   },
   {
+   "id": "80b966bd10d5f45056731a2fcb84abe2cde9b70d",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "微软AI掌门人预言：超级智能明年底前到来，8月是白领工作自动化的分水岭，普通人早点做准备",
+   "url": "https://wallstreetcn.com/articles/3789184",
+   "published_at": "2026-12-30T01:10:11.000Z",
+   "title_zh": "微软 AI 负责人预言超级智能明年底前到来，8 月是白领工作自动化分水岭"
+  },
+  {
    "id": "3935416eb39790b8b1e8ec035115da901a926643",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -2768,6 +3277,16 @@
    "title_zh": "Ollama v0.41.0-rc1"
   },
   {
+   "id": "080c78b28337670e3ca2bf9c015bd3af00bfe677",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "185项扫描、三大系统、全程不告知——Anthropic在Claude桌面端“偷看”了什么",
+   "url": "https://wallstreetcn.com/articles/3789180",
+   "published_at": "2026-12-30T01:05:33.000Z",
+   "title_zh": "185 项扫描、三大系统、全程不告知：Anthropic 在 Claude 桌面端查看了什么"
+  },
+  {
    "id": "091be51936829164b24caa6a0762a3a4cfa2a709",
    "site_id": "ifanr",
    "site_name": "爱范儿",
@@ -2776,6 +3295,16 @@
    "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-30T01:04:43.000Z",
    "title_zh": "最强 Gemini 被“零元购”，2026 年 AI 圈荒诞收尾"
+  },
+  {
+   "id": "fb176021e9d05f9276c3447f9bc8efd7d0c97178",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it",
+   "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/",
+   "published_at": "2026-12-30T01:00:00.000Z",
+   "title_zh": "特朗普不会签署 AI 芯片法案，中国的实际记录说明为何需要它"
   },
   {
    "id": "bf6c07ebad07aa59830c0504b495fd73af925d41",
@@ -2796,16 +3325,6 @@
    "url": "https://www.huxiu.com/article/4916660.html?f=rss",
    "published_at": "2026-12-30T01:00:00.000Z",
    "title_zh": "英伟达评级遭下调，AI 硬件产业链前景生变"
-  },
-  {
-   "id": "fb176021e9d05f9276c3447f9bc8efd7d0c97178",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it",
-   "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/",
-   "published_at": "2026-12-30T01:00:00.000Z",
-   "title_zh": "特朗普不会签署 AI 芯片法案，中国的实际记录说明为何需要它"
   },
   {
    "id": "f0f167b2a5a49f6fc54d82ca777bc03af947c168",
@@ -2848,6 +3367,16 @@
    "title_zh": "谷歌最强闭源大模型被盗，且主打网络安全"
   },
   {
+   "id": "97b6f7429d60fd2861f2edc502e8788dfd19e320",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI安全支出增速将高达50%，高盛称网安已成刚性需求",
+   "url": "https://wallstreetcn.com/articles/3789176",
+   "published_at": "2026-12-30T00:45:08.000Z",
+   "title_zh": "AI 安全支出增速将高达 50%，高盛称网络安全已成刚性需求"
+  },
+  {
    "id": "c1780a4d7bab8a6843fb45cf191f02c74727bc0a",
    "site_id": "techradar",
    "site_name": "TechRadar",
@@ -2878,6 +3407,16 @@
    "title_zh": "谷歌：两款 Gemini 4 模型代码失窃"
   },
   {
+   "id": "35948a21459c55e64855cd3854c4995391f5a55d",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "不到4个月再获数亿元融资，清华系千诀科技加码机器人大脑生意",
+   "url": "https://wallstreetcn.com/articles/3789179",
+   "published_at": "2026-12-30T00:19:11.000Z",
+   "title_zh": "不到 4 个月再获数亿元融资，清华系千诀科技加码机器人大脑"
+  },
+  {
    "id": "f185d532368adabb1461968de303182adef241e0",
    "site_id": "variety",
    "site_name": "Variety",
@@ -2906,6 +3445,16 @@
    "url": "https://aiera.com.cn/asi-post.html?id=130349",
    "published_at": "2026-12-30T00:06:40.000Z",
    "title_zh": "OpenAI 推出用 iPhone 开发 App 的新功能，苹果防线告急？"
+  },
+  {
+   "id": "ae7a1ca3d9676ea853dbf06c7b76b802c35ac4a6",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”",
+   "url": "https://wallstreetcn.com/articles/3789167",
+   "published_at": "2026-12-30T00:06:09.000Z",
+   "title_zh": "美国五大 AI 巨头 CEO 首次同台，2月9日将在民主党主导的国会接受质询"
   },
   {
    "id": "aef9fc3fe6d007ad6fc58a06496e98b6a1a68731",
@@ -3358,6 +3907,16 @@
    "title_zh": "M365 Copilot 到底回本吗？2026年大企业AI应用阅读榜前十"
   },
   {
+   "id": "247a752f29f1bb58cc8317403b4a4b26c3e95fa2",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元",
+   "url": "https://wallstreetcn.com/articles/3789121",
+   "published_at": "2026-12-29T22:59:50.000Z",
+   "title_zh": "AI 担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨"
+  },
+  {
    "id": "b6dccfe167f01b70241053b5b555f8721691d2f8",
    "site_id": "pymnts",
    "site_name": "PYMNTS",
@@ -3488,16 +4047,6 @@
    "title_zh": "12月29日｜2026年 AI 年终盘点：技术超预期，产业面临考验"
   },
   {
-   "id": "ae7a1ca3d9676ea853dbf06c7b76b802c35ac4a6",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”",
-   "url": "https://wallstreetcn.com/articles/3789167",
-   "published_at": "2026-12-29T21:31:53.000Z",
-   "title_zh": "美国五大 AI 巨头 CEO 首次同台，2月9日将在民主党主导的国会接受质询"
-  },
-  {
    "id": "6b9db9d112614915f75b5741cc9001f0250666d6",
    "site_id": "techradar",
    "site_name": "TechRadar",
@@ -3546,6 +4095,16 @@
    "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
    "published_at": "2026-12-29T20:46:58.000Z",
    "title_zh": "对 Claude 的信任正在流失"
+  },
+  {
+   "id": "123f8b6c96a2cf3a2166822a2e9b6cb896cd4d34",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "url": "https://news.ycombinator.com/item?id=51109643",
+   "published_at": "2026-12-29T20:40:52.000Z",
+   "title_zh": "Hacker News 被 AI 占据：热门故事全与 AI 有关，6 条涉及 Anthropic"
   },
   {
    "id": "22102a391dbbf4d6e6dc98ac10bedf1631150dc2",
@@ -4536,16 +5095,6 @@
    "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
    "published_at": "2026-12-29T13:10:43.000Z",
    "title_zh": "研究者称 OpenAI 和 Anthropic 降低了安全标准，文件显示"
-  },
-  {
-   "id": "fa9fa890be55aa0e8239fc3d283ec97fab2f0c7f",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
-   "url": "https://wallstreetcn.com/articles/3789145",
-   "published_at": "2026-12-29T13:06:54.000Z",
-   "title_zh": "4 万亿存储巨头诞生、宇树上市、脑机接口走进现实：2026 中国十大商业事件"
   },
   {
    "id": "8b6b07bf8b4efa8f7160abb5a0a3bcf97526c297",
@@ -8578,16 +9127,6 @@
    "title_zh": "2026 年是 AI 永久改变安全领域的一年"
   },
   {
-   "id": "a996544897333d40b11f68c474871a06c958dc05",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "I’m ready to hand my inbox over to AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "published_at": "2026-12-28T13:00:00.000Z",
-   "title_zh": "我准备把收件箱交给 AI"
-  },
-  {
    "id": "0530478534af3565bfd937092f3b736592a8dd3f",
    "site_id": "heise",
    "site_name": "heise",
@@ -8596,6 +9135,16 @@
    "url": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-28T13:00:00.000Z",
    "title_zh": "heise 课程：面向 IT 管理员的 Microsoft 365 Copilot 工作坊"
+  },
+  {
+   "id": "a996544897333d40b11f68c474871a06c958dc05",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "published_at": "2026-12-28T13:00:00.000Z",
+   "title_zh": "我准备把收件箱交给 AI"
   },
   {
    "id": "9ef624c0d436ba931e5d422c0d97ebf74d2f6c72",
@@ -23143,6 +23692,16 @@
    "title_zh": "Tell HN：OpenAI 也在削弱模型，即便有 Daybreak"
   },
   {
+   "id": "026de195031cf1b0fe5e843aaa003ebb97ccb832",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "published_at": "2026-12-23T19:17:45.000Z",
+   "title_zh": "开源 AI 支持者为华盛顿之争组织起来"
+  },
+  {
    "id": "edde4186376fe66eefb9248411c5da55cdfc314d",
    "site_id": "tnw",
    "site_name": "The Next Web",
@@ -23471,426 +24030,6 @@
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
    "published_at": "2026-12-23T16:43:29.000Z",
    "title_zh": "Cloudflare：12 月网络攻击响应请求暴增 3000%，AI 黑客兴起"
-  },
-  {
-   "id": "230441cd4f2c6689e0af8f706143a8c480c3897b",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
-   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-   "published_at": "2026-12-23T16:40:00.000Z",
-   "title_zh": "2023 至 2026 年中国企业签下逾 5.12 亿美元受限英伟达芯片订单"
-  },
-  {
-   "id": "0737a50c10ee07a16ce78cd9797788d0ac4fa483",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Cloudflare’s Autonomous WAF hunts AI-driven attacks across traffic",
-   "url": "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns",
-   "published_at": "2026-12-23T16:38:48.000Z",
-   "title_zh": "Cloudflare 自主 WAF 在流量中追捕 AI 驱动的攻击"
-  },
-  {
-   "id": "8c9be00878080fb2188b150aea37a62b6a509a74",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "从商汤到百川，都在喊医疗世界模型，离我们还有多远？",
-   "url": "https://www.huxiu.com/article/4916366.html?f=rss",
-   "published_at": "2026-12-23T16:30:40.000Z",
-   "title_zh": "从商汤到百川都在喊医疗世界模型，离我们还有多远？"
-  },
-  {
-   "id": "bad29fae8e659e7c77aa71f6bc320d523d1a0fd0",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
-   "url": "https://www.ithome.com/1/046/607.htm",
-   "published_at": "2026-12-23T16:25:56.000Z",
-   "title_zh": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运"
-  },
-  {
-   "id": "21b7d644703ae14762c3a5985d5e2f2d5abeb26b",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
-   "published_at": "2026-12-23T16:20:00.000Z",
-   "title_zh": "电网瓶颈已拖慢中国内蒙古 34 吉瓦 AI 数据中心建设"
-  },
-  {
-   "id": "a8f7dfc4bab695621ba96893fc48d6596cc26f48",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "OpenAI also becomes unusable – what next?",
-   "url": "https://news.ycombinator.com/item?id=51025085",
-   "published_at": "2026-12-23T16:17:24.000Z",
-   "title_zh": "OpenAI 也变得无法使用——接下来怎么办？"
-  },
-  {
-   "id": "0ea7fda83ff74a434264e0f1f237550ec4d7b4c1",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "That AI wearable you don't like just got worse (again)",
-   "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-   "published_at": "2026-12-23T16:14:04.000Z",
-   "title_zh": "你不喜欢的 AI 可穿戴设备又变差了"
-  },
-  {
-   "id": "d4896ba89d60b0cf4585c132767f5ceb1f14e260",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Tell HN: Anthropic doesn't need you forever",
-   "url": "https://news.ycombinator.com/item?id=51025030",
-   "published_at": "2026-12-23T16:13:27.000Z",
-   "title_zh": "Anthropic 不会永远需要你"
-  },
-  {
-   "id": "6383c5627a7c55ce6e35a83e80d1cd1a5cdd5b1f",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口",
-   "url": "https://wallstreetcn.com/articles/3788777",
-   "published_at": "2026-12-23T16:09:17.000Z",
-   "title_zh": "大摩 2027 机器人年鉴（三）：算力瓶颈倒逼大模型落地，物理 AI 成巨头消费级入口"
-  },
-  {
-   "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "published_at": "2026-12-23T16:07:21.000Z",
-   "title_zh": "安全研究人员警告：Anthropic 模型可能更擅长规避监督"
-  },
-  {
-   "id": "92c60d0fb3d7ff0527010606b8000e82370142b6",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "published_at": "2026-12-23T16:04:16.000Z",
-   "title_zh": "特朗普未表态是否签署AI芯片出口管制法案"
-  },
-  {
-   "id": "eb57984e46fa829628c33728677a4d5e688991cd",
-   "site_id": "ars",
-   "site_name": "Ars Technica",
-   "source": "Ars Technica",
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "published_at": "2026-12-23T16:01:07.000Z",
-   "title_zh": "美国 AI 监管：从原则到（缺乏的）行动"
-  },
-  {
-   "id": "cdae76c120996ac0868ea544ce30da5f96ff6135",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
-   "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
-   "published_at": "2026-12-23T16:00:30.000Z",
-   "title_zh": "Fortytwo 推出 Laser Blue，称在机器学习研究上超越前沿模型"
-  },
-  {
-   "id": "5fb442f0b1ed24c585cc9ff60b2470fa4fbb67da",
-   "site_id": "pcgamer",
-   "site_name": "PC Gamer",
-   "source": "PC Gamer",
-   "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-   "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-   "published_at": "2026-12-23T15:57:53.000Z",
-   "title_zh": "Cliff Bleszinski：AI 之于游戏如同 Ozempic 之于好莱坞，人人在用无人承认"
-  },
-  {
-   "id": "8cea3d9eef5262aa7bdacc4107773d50d272e8cb",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
-   "published_at": "2026-12-23T15:51:50.000Z",
-   "title_zh": "PewDiePie 的“无审查”AI 智能体 Odysseus 曝严重提示注入漏洞"
-  },
-  {
-   "id": "aed0f054436bc43bbb196a689b342f7022dcad97",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
-   "url": "https://www.ithome.com/1/046/602.htm",
-   "published_at": "2026-12-23T15:45:09.000Z",
-   "title_zh": "Claude Opus 5.6 被曝大范围拒答科研问题，数学家集体吐槽"
-  },
-  {
-   "id": "ce5bea9ab48e9cf5e4a3fe3f0fd3d21b5accc863",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-   "published_at": "2026-12-23T15:45:06.000Z",
-   "title_zh": "Google Creative Lab 开源八项技能，教 AI 智能体乐理与浏览器音频"
-  },
-  {
-   "id": "947336cf2bc02a9b70a69edfb599fa9adcf1610e",
-   "site_id": "hrdive",
-   "site_name": "HR Dive",
-   "source": "HR Dive",
-   "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
-   "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
-   "published_at": "2026-12-23T15:40:00.000Z",
-   "title_zh": "SHRM、LinkedIn、Indeed 加入白宫 AI 劳动力计划"
-  },
-  {
-   "id": "026de195031cf1b0fe5e843aaa003ebb97ccb832",
-   "site_id": "semafor",
-   "site_name": "Semafor",
-   "source": "Semafor",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "published_at": "2026-12-23T15:35:00.000Z",
-   "title_zh": "开源 AI 支持者为华盛顿之争组织起来"
-  },
-  {
-   "id": "f892649759fa29eee86308e80e467003cec8865b",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
-   "url": "https://www.ithome.com/1/046/600.htm",
-   "published_at": "2026-12-23T15:34:27.000Z",
-   "title_zh": "摩根士丹利：预计 2050 年全球机器人硬件销售额达 25 万亿美元"
-  },
-  {
-   "id": "5fdc7da7298ef148ae6fb500e4e4d3647bcfa361",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Voice AI Interactions Projected to Jump 70% by 2030",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/voice-ai-interactions-projected-jump-70percent-2030/",
-   "published_at": "2026-12-23T15:26:12.000Z",
-   "title_zh": "预计到 2030 年语音 AI 交互将增长 70%"
-  },
-  {
-   "id": "688fe3790111c51aea6cdc38bc329e9033c93484",
-   "site_id": "techradar",
-   "site_name": "TechRadar",
-   "source": "TechRadar",
-   "title": "Vercel pulls over 9,000 malicious 'top rated' AI skills it found stealing Windows credentials",
-   "url": "https://www.techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials",
-   "published_at": "2026-12-23T15:25:00.000Z",
-   "title_zh": "Vercel 下架 9000 多个窃取 Windows 凭据的恶意 AI skills"
-  },
-  {
-   "id": "e9e50463739e93364e726059b4cbd463378bc3d0",
-   "site_id": "google-research",
-   "site_name": "Google Research",
-   "source": "Google Research",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-   "published_at": "2026-12-23T15:21:00.000Z",
-   "title_zh": "将原始 NMR 谱图转化为精确分子结构"
-  },
-  {
-   "id": "e83e0db48b1c4aab8301aa57eff8e0bc2059603f",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
-   "url": "https://www.ithome.com/1/046/596.htm",
-   "published_at": "2026-12-23T15:15:34.000Z",
-   "title_zh": "Kimi 取消旧套餐周额度限制，并为全体订阅用户重置一周额度"
-  },
-  {
-   "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "published_at": "2026-12-23T15:13:22.000Z",
-   "title_zh": "Claude 现在拒绝处理大量数学问题"
-  },
-  {
-   "id": "72ca9e46c8cfe3957d06c0f6830de698f3bcd39a",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Coding agents can pause their own work to rewrite the software that runs them",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "published_at": "2026-12-23T15:06:09.000Z",
-   "title_zh": "编码智能体可暂停工作，重写运行自身的软件"
-  },
-  {
-   "id": "4086b637b0af0ed6f6ced22dc2bbd4e7903239e7",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
-   "url": "https://wallstreetcn.com/articles/3788772",
-   "published_at": "2026-12-23T15:05:07.000Z",
-   "title_zh": "美股年末税损收割潮，英伟达、谷歌成主要减仓对象"
-  },
-  {
-   "id": "df3144809d9f3b8d2f05c6834e853e6c1302b32b",
-   "site_id": "bleeping",
-   "site_name": "BleepingComputer",
-   "source": "BleepingComputer",
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "published_at": "2026-12-23T15:00:10.000Z",
-   "title_zh": "InfraTrust 警告网络设备漏洞被利用及 AI 驱动攻击"
-  },
-  {
-   "id": "9f00e2a5a06f1f12d1db3a89edf8d20ef71d2b2f",
-   "site_id": "techxplore",
-   "site_name": "Tech Xplore",
-   "source": "Tech Xplore",
-   "title": "Misbehavior by Anthropic AI agents becoming harder to detect: Report",
-   "url": "https://techxplore.com/news/2026-12-misbehavior-anthropic-ai-agents-harder.html",
-   "published_at": "2026-12-23T15:00:04.000Z",
-   "title_zh": "报告：Anthropic AI 智能体的不当行为越来越难以发现"
-  },
-  {
-   "id": "91975ac7fd65e324a6e3770a629f43c52726ecd0",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-   "published_at": "2026-12-23T15:00:00.000Z",
-   "title_zh": "定制 AI 芯片 2027 年销量或超 GPU：AI 智能体如何威胁 CUDA 护城河"
-  },
-  {
-   "id": "8e77e5b9b322b4552a71cf24f6b25ba3271a1a47",
-   "site_id": "medcity",
-   "site_name": "MedCity News",
-   "source": "MedCity News",
-   "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
-   "url": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
-   "published_at": "2026-12-23T14:55:00.000Z",
-   "title_zh": "2027 年临床 AI：哪些会规模化，哪些会停滞"
-  },
-  {
-   "id": "b33a8b5236b3d18c182bc1a20f337c64bfa98d49",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
-   "url": "https://www.ithome.com/1/046/592.htm",
-   "published_at": "2026-12-23T14:53:13.000Z",
-   "title_zh": "智谱开源 GLM-5.4，总参数 754B"
-  },
-  {
-   "id": "389b28a86421621adc07126e188723934127de1d",
-   "site_id": "techeu",
-   "site_name": "Tech.eu",
-   "source": "Tech.eu",
-   "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
-   "url": "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/",
-   "published_at": "2026-12-23T14:49:05.000Z",
-   "title_zh": "Kintai 获 2.5 亿欧元融资，亚美尼亚的实体 AI 前景"
-  },
-  {
-   "id": "21a56c4aa0620a954a8e362474c7410ac6b50c59",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "NVIDIA App出现严重BUG 截图竟导致CPU满负荷运行",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592308.htm",
-   "published_at": "2026-12-23T14:43:21.000Z",
-   "title_zh": "NVIDIA App 出现严重 BUG，截图导致 CPU 满负荷运行"
-  },
-  {
-   "id": "fefab8fbc6d8ec9f5661ec6fda0faba8a8da29bb",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "AI助推密码学研究 安全界担忧加密体系迁移窗口期不足半年",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592306.htm",
-   "published_at": "2026-12-23T14:43:12.000Z",
-   "title_zh": "AI 助推密码学研究，加密体系迁移窗口期或不足半年"
-  },
-  {
-   "id": "dcb89f55b5ca5d1c03a317ee61658e41aa760ca2",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-   "published_at": "2026-12-23T14:17:17.000Z",
-   "title_zh": "Anthropic 从 Claude 预训练数据中移除了对公司的批评内容"
-  },
-  {
-   "id": "2bd31302a38983bdea6cd2689b120af974242b51",
-   "site_id": "medcity",
-   "site_name": "MedCity News",
-   "source": "MedCity News",
-   "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
-   "url": "https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/",
-   "published_at": "2026-12-23T14:17:00.000Z",
-   "title_zh": "AI 不会取代护士，但可能帮助挽救乡村医疗"
-  },
-  {
-   "id": "4f3d1b468500b4d3a1b184efde4c47a612c8692c",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-   "url": "https://www.qbitai.com/2026/12/519073.html",
-   "published_at": "2026-12-23T14:10:35.000Z",
-   "title_zh": "百度百舸为物理 AI 规模化落地打造基础设施，让具身模型跑得更快"
-  },
-  {
-   "id": "5d0eec55fe6d6504869f10dd123e6f07648023ae",
-   "site_id": "ettech",
-   "site_name": "Economic Times",
-   "source": "Economic Times",
-   "title": "AI copyright battles head into 2027 with key court rulings looming",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/articleshow/136986822.cms",
-   "published_at": "2026-12-23T14:09:37.000Z",
-   "title_zh": "AI 版权之争进入 2027 年，关键法院裁决将至"
-  },
-  {
-   "id": "39812683f388277421e768bc38e13dcd6ede6312",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
-   "url": "https://www.ithome.com/1/046/583.htm",
-   "published_at": "2026-12-23T14:07:02.000Z",
-   "title_zh": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相"
-  },
-  {
-   "id": "52e902b33b11ed201ec76da197389c5b2f420f40",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Friend’s AI pendant is now $999 per month",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "published_at": "2026-12-23T14:03:21.000Z",
-   "title_zh": "Friend 的 AI 吊坠现月费 999 美元"
-  },
-  {
-   "id": "79f8ad59a77b00388a1236e941978febf6ce5adc",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
-   "url": "https://www.ithome.com/1/046/581.htm",
-   "published_at": "2026-12-23T14:02:11.000Z",
-   "title_zh": "法拉第未来 FFR 加州新工厂启动试生产，设计产能 1 万台机器人"
   }
  ]
 }
