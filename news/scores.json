@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:00:48.588Z",
+ "updated_at": "2026-12-30T22:00:33.511Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
  "count": 2392,
@@ -107,6 +107,14 @@
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
    "published_at": "2026-12-24T05:52:01.000Z",
    "score": 8
+  },
+  {
+   "id": "55727998378cf28ab14cf4b8529518c88d9c9847",
+   "title": "SpaceX被曝用Claude输出训练Grok并一度遭断供，马斯克反驳并称特斯拉上周与Anthropic签长期合约",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3789254",
+   "published_at": "2026-12-30T21:04:25.000Z",
+   "score": 7
   },
   {
    "id": "f241cd7b5d1a557fd98373caaddd6998e24e93f7",
@@ -4373,12 +4381,20 @@
    "score": 6
   },
   {
-   "id": "2a3361669623997523dd0a7d36b5798ba7457903",
-   "title": "恶意网页可借 GPU 窥探用户在其他标签页浏览的网站和观看的视频",
-   "source": "cnBeta",
-   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592336.htm",
-   "published_at": "2026-12-23T20:01:52.000Z",
-   "score": 6
+   "id": "0f8abd62c1a7e70f3a209fd71900429e013db264",
+   "title": "马斯克、奥特曼、扎克伯格将就AI监管赴国会",
+   "source": "Mashable",
+   "source_url": "https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing",
+   "published_at": "2026-12-30T20:09:10.000Z",
+   "score": 5
+  },
+  {
+   "id": "54af51adcaa7487af69c0c90946bd7a5cd9e117c",
+   "title": "AI驱动的网络攻击激增，网络安全公司产能告急，开始拒收新客户",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+   "published_at": "2026-12-30T20:05:00.000Z",
+   "score": 5
   },
   {
    "id": "2445e80da6e724f687fe954092bb0f178b717ccc",
@@ -4421,11 +4437,27 @@
    "score": 5
   },
   {
+   "id": "198378b60eb05742e6b8a691cf6c5faf79d25cf0",
+   "title": "医学期刊 NEJM AI 将AI检查纳入同行评审标准流程",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "published_at": "2026-12-30T18:17:47.000Z",
+   "score": 5
+  },
+  {
    "id": "c537fbd432c8a4a513a47c7c27e2b41d0d72213b",
    "title": "中国芯片走私商出售价值4亿美元被禁英伟达芯片，同时搭建合法数据中心业务",
    "source": "Tom's Hardware",
    "source_url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
    "published_at": "2026-12-30T17:45:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "5461d7f055526d3c2a4b50aff6d15a014bd3b541",
+   "title": "报道称马斯克旗下 SpaceXSI 用 Claude 的回答训练 Grok",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "published_at": "2026-12-30T17:35:15.000Z",
    "score": 5
   },
   {
@@ -8789,20 +8821,20 @@
    "score": 5
   },
   {
-   "id": "887eb3050ac993b8da8f67edf14d8c3fc5fcd61f",
-   "title": "Anthropic 的 AI 智能体“影子公司”展示未来工作的怪异形态",
-   "source": "Hacker News",
-   "source_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "published_at": "2026-12-23T20:58:30.000Z",
-   "score": 5
+   "id": "80b87f82706fa6d399a116a20593b315296d92bb",
+   "title": "漫威影业总裁费奇称AI进入电影制作不可避免，漫威尚未使用",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/movie/1593416.htm",
+   "published_at": "2026-12-30T21:26:22.000Z",
+   "score": 4
   },
   {
-   "id": "cba8da7cafae6eca041600b334844db2570c6e3a",
-   "title": "Tell HN：不能用 Claude 来改进你的 SaaS 安全性",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/item?id=51028412",
-   "published_at": "2026-12-23T20:23:53.000Z",
-   "score": 5
+   "id": "9242adb09a6751adc59bd2deb990d9c233706326",
+   "title": "Google 助力日本 JCB 布局智能体商务",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-helps-japans-jcb-embrace-agentic-commerce/",
+   "published_at": "2026-12-30T20:42:20.000Z",
+   "score": 4
   },
   {
    "id": "a08c2cb68c815ad439b935edca2a6ccb1190ff10",
@@ -8890,6 +8922,14 @@
    "source": "Tom's Hardware",
    "source_url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
    "published_at": "2026-12-30T15:45:11.000Z",
+   "score": 4
+  },
+  {
+   "id": "fad0c81ee410984efaaa370b343141aff67d47cb",
+   "title": "西班牙逮捕涉嫌用AI攻击交通管理部门的男子",
+   "source": "Hacker News",
+   "source_url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "published_at": "2026-12-30T15:42:51.000Z",
    "score": 4
   },
   {
@@ -13557,44 +13597,28 @@
    "score": 4
   },
   {
-   "id": "0a54ce83f5ebcd4e9e9f16e59d8b156170605051",
-   "title": "12月23日：AI 竞争从“做得好”转向“用得好”",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "score": 4
+   "id": "26db6db6351f1a1b6f1fdaeaeedbb322a7309ad0",
+   "title": "Domyn 牵头意大利申办欧盟 AI 超级工厂",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "published_at": "2026-12-30T20:32:45.000Z",
+   "score": 3
   },
   {
-   "id": "f7e931069fca9b4b816bb0d441d18057cb5404d2",
-   "title": "细田守谈“为什么 AI 企划不有趣”：问题不在创意质量",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "score": 4
+   "id": "8732c0572849e58eb00464b698c2e33c9331a423",
+   "title": "没人要求过这样的 AI 未来",
+   "source": "Hacker News",
+   "source_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "published_at": "2026-12-30T20:14:05.000Z",
+   "score": 3
   },
   {
-   "id": "7ad29b76180d6fe7f45b365d0724e36cbe3d46dc",
-   "title": "日经225企业中仅 18 家真正运行 AI 智能体，多数停留在 AI 聊天",
-   "source": "ITmedia",
-   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "bbd5add3573c0d57c74ec5841ef376d658762d95",
-   "title": "更便宜的 AI 智能体迫使高价模型证明价值",
-   "source": "PYMNTS",
-   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
-   "published_at": "2026-12-23T21:36:10.000Z",
-   "score": 4
-  },
-  {
-   "id": "8a437e28bab90503d818d680256afbd9f6fd55e3",
-   "title": "加州护士因 AI 问题罢工两天后结束，未达成协议",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
-   "published_at": "2026-12-23T20:25:01.000Z",
-   "score": 4
+   "id": "3f0182de02b4b3230dd556fe09eb082821fbc7d7",
+   "title": "让AI智能体受控（但愿如此）：2027年展望",
+   "source": "Breaking Defense",
+   "source_url": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
+   "published_at": "2026-12-30T20:00:00.000Z",
+   "score": 3
   },
   {
    "id": "0202f72958779ed83bc2bebc2053a5be84818aee",
@@ -17477,36 +17501,12 @@
    "score": 3
   },
   {
-   "id": "56087eb29db561436476f5727b820100188cd9ca",
-   "title": "Chat 与 Work 合并后该用哪个 ChatGPT 模型",
-   "source": "Android Police",
-   "source_url": "https://www.androidpolice.com/figured-out-which-chatgpt-model-to-use-after-chat-and-work-merger/",
-   "published_at": "2026-12-23T22:00:10.000Z",
-   "score": 3
-  },
-  {
-   "id": "537dc7f735ddada0c38e0c058c7ed6b5460ef495",
-   "title": "AI 能做“6000 页资料”的时代，为何领先企业反而回归面对面沟通",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "df208f251aef2f628045bfd3865480b8f898d63d",
-   "title": "Altimeter 的 Gerstner 在股价“便宜得无法忽视”后重新买入英伟达和 CoreWeave",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "published_at": "2026-12-23T21:37:12.000Z",
-   "score": 3
-  },
-  {
-   "id": "6ad684f8692b05c8acd5f19b5ee13fd977f90a45",
-   "title": "《商业内幕》：英伟达签证文件显示薪酬最高 661,250 美元",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
-   "published_at": "2026-12-23T20:03:11.000Z",
-   "score": 3
+   "id": "8b6a6b69bb7ef318c7b937cfc44f2dd8026f27f8",
+   "title": "[Anita Chabria] 要保护我们免受AI伤害，就该暂停AI",
+   "source": "Korea Herald",
+   "source_url": "https://www.koreaherald.com/article/10984549",
+   "published_at": "2026-12-30T20:30:00.000Z",
+   "score": 2
   },
   {
    "id": "6ede61eaa818c67b4a500d898a0be5d62546f100",

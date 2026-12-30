@@ -1,12 +1,101 @@
 {
- "generated_at": "2026-12-30T20:00:48.588Z",
+ "generated_at": "2026-12-30T22:00:33.511Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT",
-  "MarTech：HTTP 429"
+  "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "80b87f82706fa6d399a116a20593b315296d92bb",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "漫威影业总裁费奇称AI进入电影制作不可避免 漫威尚未使用",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1593416.htm",
+   "published_at": "2026-12-30T21:26:22.000Z",
+   "title_zh": "漫威影业总裁费奇称AI进入电影制作不可避免，漫威尚未使用"
+  },
+  {
+   "id": "55727998378cf28ab14cf4b8529518c88d9c9847",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "SpaceX被曝盗用Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约",
+   "url": "https://wallstreetcn.com/articles/3789254",
+   "published_at": "2026-12-30T21:04:25.000Z",
+   "title_zh": "SpaceX被曝用Claude输出训练Grok并一度遭断供，马斯克反驳并称特斯拉上周与Anthropic签长期合约"
+  },
+  {
+   "id": "9242adb09a6751adc59bd2deb990d9c233706326",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Google Helps Japan’s JCB Embrace Agentic Commerce",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-helps-japans-jcb-embrace-agentic-commerce/",
+   "published_at": "2026-12-30T20:42:20.000Z",
+   "title_zh": "Google 助力日本 JCB 布局智能体商务"
+  },
+  {
+   "id": "26db6db6351f1a1b6f1fdaeaeedbb322a7309ad0",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "published_at": "2026-12-30T20:32:45.000Z",
+   "title_zh": "Domyn 牵头意大利申办欧盟 AI 超级工厂"
+  },
+  {
+   "id": "8b6a6b69bb7ef318c7b937cfc44f2dd8026f27f8",
+   "site_id": "koreaherald",
+   "site_name": "Korea Herald",
+   "source": "Korea Herald",
+   "title": "[Anita Chabria] To protect us from AI, pause it",
+   "url": "https://www.koreaherald.com/article/10984549",
+   "published_at": "2026-12-30T20:30:00.000Z",
+   "title_zh": "[Anita Chabria] 要保护我们免受AI伤害，就该暂停AI"
+  },
+  {
+   "id": "8732c0572849e58eb00464b698c2e33c9331a423",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "published_at": "2026-12-30T20:14:05.000Z",
+   "title_zh": "没人要求过这样的 AI 未来"
+  },
+  {
+   "id": "0f8abd62c1a7e70f3a209fd71900429e013db264",
+   "site_id": "mashable",
+   "site_name": "Mashable",
+   "source": "Mashable",
+   "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
+   "url": "https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing",
+   "published_at": "2026-12-30T20:09:10.000Z",
+   "title_zh": "马斯克、奥特曼、扎克伯格将就AI监管赴国会"
+  },
+  {
+   "id": "54af51adcaa7487af69c0c90946bd7a5cd9e117c",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity",
+   "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+   "published_at": "2026-12-30T20:05:00.000Z",
+   "title_zh": "AI驱动的网络攻击激增，网络安全公司产能告急，开始拒收新客户"
+  },
+  {
+   "id": "3f0182de02b4b3230dd556fe09eb082821fbc7d7",
+   "site_id": "breakingdefense",
+   "site_name": "Breaking Defense",
+   "source": "Breaking Defense",
+   "title": "Getting AI agents under control (hopefully): 2027 preview",
+   "url": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
+   "published_at": "2026-12-30T20:00:00.000Z",
+   "title_zh": "让AI智能体受控（但愿如此）：2027年展望"
+  },
   {
    "id": "a08c2cb68c815ad439b935edca2a6ccb1190ff10",
    "site_id": "tnw",
@@ -178,11 +267,21 @@
    "title_zh": "Translated收购74亿词人工翻译数据用于训练AI"
   },
   {
+   "id": "198378b60eb05742e6b8a691cf6c5faf79d25cf0",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "published_at": "2026-12-30T18:17:47.000Z",
+   "title_zh": "医学期刊 NEJM AI 将AI检查纳入同行评审标准流程"
+  },
+  {
    "id": "e8489d1ec8dbeebba587c7c2c6aa3ceefc2e79e7",
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "title": "SpaceX used Anthropic AI to train Grok",
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "published_at": "2026-12-30T18:09:34.000Z",
    "title_zh": "SpaceX暗中使用Anthropic AI训练Grok"
@@ -246,6 +345,16 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1593388.htm",
    "published_at": "2026-12-30T17:41:14.000Z",
    "title_zh": "最朴实无华的黑客，偷走了Google最强模型的代码"
+  },
+  {
+   "id": "5461d7f055526d3c2a4b50aff6d15a014bd3b541",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "published_at": "2026-12-30T17:35:15.000Z",
+   "title_zh": "报道称马斯克旗下 SpaceXSI 用 Claude 的回答训练 Grok"
   },
   {
    "id": "13cce9fc85d346b9e7caabd89db0426fd1e73c0e",
@@ -486,6 +595,16 @@
    "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
    "published_at": "2026-12-30T15:45:11.000Z",
    "title_zh": "玩家用 NPU 为 ROG Xbox Ally X 实现插帧，Ally FrameGen 比 GPU 插帧减少帧率损失和输入延迟"
+  },
+  {
+   "id": "fad0c81ee410984efaaa370b343141aff67d47cb",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "published_at": "2026-12-30T15:42:51.000Z",
+   "title_zh": "西班牙逮捕涉嫌用AI攻击交通管理部门的男子"
   },
   {
    "id": "42289cf7cfdd678201484ad1df935e53928fd3d3",
@@ -1008,16 +1127,6 @@
    "title_zh": "摩尔线程发布旗舰 GPU S6000：DeepSeek 达 480 Token/s，万亿科学模型已开训"
   },
   {
-   "id": "ebe72ab5f024f878d9279f7c767a9117c409b049",
-   "site_id": "techeu",
-   "site_name": "Tech.eu",
-   "source": "Tech.eu",
-   "title": "AI predictions for 2027: experts weigh in",
-   "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
-   "published_at": "2026-12-30T12:30:00.000Z",
-   "title_zh": "专家预测2027年AI走向"
-  },
-  {
    "id": "ce94abfd9e411bc96b2913f4db8e5923cf4b32d9",
    "site_id": "techradar",
    "site_name": "TechRadar",
@@ -1026,6 +1135,16 @@
    "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
    "published_at": "2026-12-30T12:30:00.000Z",
    "title_zh": "Spotify 上的 AI 艺人六个月流失三分之二听众"
+  },
+  {
+   "id": "ebe72ab5f024f878d9279f7c767a9117c409b049",
+   "site_id": "techeu",
+   "site_name": "Tech.eu",
+   "source": "Tech.eu",
+   "title": "AI predictions for 2027: experts weigh in",
+   "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
+   "published_at": "2026-12-30T12:30:00.000Z",
+   "title_zh": "专家预测2027年AI走向"
   },
   {
    "id": "1094be194da7e7ba20f61a3a0471225694fd5462",
@@ -23932,135 +24051,6 @@
    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
    "published_at": "2026-12-23T22:12:49.000Z",
    "title_zh": "美中贸易休战延长六个月，特朗普考虑 AI 芯片出口法案"
-  },
-  {
-   "id": "56087eb29db561436476f5727b820100188cd9ca",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "I figured out which ChatGPT model to use after the Chat and Work merger",
-   "url": "https://www.androidpolice.com/figured-out-which-chatgpt-model-to-use-after-chat-and-work-merger/",
-   "published_at": "2026-12-23T22:00:10.000Z",
-   "title_zh": "Chat 与 Work 合并后该用哪个 ChatGPT 模型"
-  },
-  {
-   "id": "0a54ce83f5ebcd4e9e9f16e59d8b156170605051",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "title_zh": "12月23日：AI 竞争从“做得好”转向“用得好”"
-  },
-  {
-   "id": "f7e931069fca9b4b816bb0d441d18057cb5404d2",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "title_zh": "细田守谈“为什么 AI 企划不有趣”：问题不在创意质量"
-  },
-  {
-   "id": "537dc7f735ddada0c38e0c058c7ed6b5460ef495",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "title_zh": "AI 能做“6000 页资料”的时代，为何领先企业反而回归面对面沟通"
-  },
-  {
-   "id": "7ad29b76180d6fe7f45b365d0724e36cbe3d46dc",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-   "published_at": "2026-12-23T22:00:00.000Z",
-   "title_zh": "日经225企业中仅 18 家真正运行 AI 智能体，多数停留在 AI 聊天"
-  },
-  {
-   "id": "df208f251aef2f628045bfd3865480b8f898d63d",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "published_at": "2026-12-23T21:37:12.000Z",
-   "title_zh": "Altimeter 的 Gerstner 在股价“便宜得无法忽视”后重新买入英伟达和 CoreWeave"
-  },
-  {
-   "id": "bbd5add3573c0d57c74ec5841ef376d658762d95",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
-   "published_at": "2026-12-23T21:36:10.000Z",
-   "title_zh": "更便宜的 AI 智能体迫使高价模型证明价值"
-  },
-  {
-   "id": "887eb3050ac993b8da8f67edf14d8c3fc5fcd61f",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Anthropic's \"shadow company\" of AI agents",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "published_at": "2026-12-23T20:58:30.000Z",
-   "title_zh": "Anthropic 的 AI 智能体“影子公司”展示未来工作的怪异形态"
-  },
-  {
-   "id": "8a437e28bab90503d818d680256afbd9f6fd55e3",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "California nurses end a two-day strike over AI without a deal",
-   "url": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
-   "published_at": "2026-12-23T20:25:01.000Z",
-   "title_zh": "加州护士因 AI 问题罢工两天后结束，未达成协议"
-  },
-  {
-   "id": "cba8da7cafae6eca041600b334844db2570c6e3a",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Tell HN: You can't use Claude to improve your SaaS security",
-   "url": "https://news.ycombinator.com/item?id=51028412",
-   "published_at": "2026-12-23T20:23:53.000Z",
-   "title_zh": "Tell HN：不能用 Claude 来改进你的 SaaS 安全性"
-  },
-  {
-   "id": "2f18cb91dbf4ec02694313381d8a95f0ad501be7",
-   "site_id": "cloudflare-ai",
-   "site_name": "Cloudflare",
-   "source": "Cloudflare",
-   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-   "published_at": "2026-12-23T20:11:04.000Z"
-  },
-  {
-   "id": "6ad684f8692b05c8acd5f19b5ee13fd977f90a45",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds",
-   "url": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
-   "published_at": "2026-12-23T20:03:11.000Z",
-   "title_zh": "《商业内幕》：英伟达签证文件显示薪酬最高 661,250 美元"
-  },
-  {
-   "id": "2a3361669623997523dd0a7d36b5798ba7457903",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "恶意网页可借GPU窥探用户在其他标签页浏览的网站和观看的YouTube视频",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592336.htm",
-   "published_at": "2026-12-23T20:01:52.000Z",
-   "title_zh": "恶意网页可借 GPU 窥探用户在其他标签页浏览的网站和观看的视频"
   }
  ]
 }

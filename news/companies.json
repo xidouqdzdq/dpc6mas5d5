@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:00:48.588Z",
+ "updated_at": "2026-12-30T22:00:33.511Z",
  "min_mentions": 3,
  "count": 85,
  "items": [
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 120
+   "mentions_7d": 121
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 111
+   "mentions_7d": 109
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 54
+   "mentions_7d": 55
   },
   {
    "name": "ByteDance",
@@ -105,6 +105,19 @@
    "mentions_7d": 32
   },
   {
+   "name": "SpaceX",
+   "zh": "SpaceX",
+   "aliases": [
+    "SpaceX",
+    "太空探索技术公司",
+    "太空探索"
+   ],
+   "domain": "spacex.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 31
+  },
+  {
    "name": "DeepSeek",
    "zh": "深度求索",
    "aliases": [
@@ -131,19 +144,6 @@
    "mentions_7d": 29
   },
   {
-   "name": "SpaceX",
-   "zh": "SpaceX",
-   "aliases": [
-    "SpaceX",
-    "太空探索技术公司",
-    "太空探索"
-   ],
-   "domain": "spacex.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 29
-  },
-  {
    "name": "xAI",
    "zh": "xAI",
    "aliases": [
@@ -155,7 +155,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 27
+   "mentions_7d": 29
   },
   {
    "name": "Ant Group",
@@ -385,6 +385,20 @@
    "mentions_7d": 9
   },
   {
+   "name": "Tesla",
+   "zh": "特斯拉",
+   "aliases": [
+    "特斯拉",
+    "Tesla",
+    "Tesla Inc.",
+    "Tesla, Inc."
+   ],
+   "domain": "tesla.com",
+   "cc": "US",
+   "ticker": "TSLA",
+   "mentions_7d": 9
+  },
+  {
    "name": "Xiaomi",
    "zh": "小米",
    "aliases": [
@@ -490,20 +504,6 @@
    "domain": null,
    "cc": "SG",
    "ticker": null,
-   "mentions_7d": 7
-  },
-  {
-   "name": "Tesla",
-   "zh": "特斯拉",
-   "aliases": [
-    "特斯拉",
-    "Tesla",
-    "Tesla Inc.",
-    "Tesla, Inc."
-   ],
-   "domain": "tesla.com",
-   "cc": "US",
-   "ticker": "TSLA",
    "mentions_7d": 7
   },
   {
