@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:00:32.606Z",
+ "updated_at": "2026-12-31T22:00:26.032Z",
  "min_mentions": 3,
  "count": 86,
  "items": [
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 220
+   "mentions_7d": 217
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 133
+   "mentions_7d": 137
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 101
+   "mentions_7d": 100
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 66
+   "mentions_7d": 64
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 38
+   "mentions_7d": 41
   },
   {
    "name": "Tencent",
@@ -106,18 +106,6 @@
    "mentions_7d": 35
   },
   {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 33
-  },
-  {
    "name": "SpaceX",
    "zh": "SpaceX",
    "aliases": [
@@ -127,6 +115,18 @@
    ],
    "domain": "spacex.com",
    "cc": "US",
+   "ticker": null,
+   "mentions_7d": 34
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
    "ticker": null,
    "mentions_7d": 33
   },
@@ -155,7 +155,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 29
+   "mentions_7d": 30
   },
   {
    "name": "NVIDIA",
@@ -210,7 +210,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 22
+   "mentions_7d": 21
   },
   {
    "name": "Samsung",

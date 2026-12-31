@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-31T20:00:32.606Z",
+ "updated_at": "2026-12-31T22:00:26.032Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2375,
+ "count": 2377,
  "items": [
+  {
+   "id": "cb81f43891f4ad4b6f1557a73930434d20a34d11",
+   "title": "SpaceX 推出 Grok 5 beta，这些用户现可试用",
+   "source": "9to5Mac",
+   "source_url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+   "published_at": "2026-12-31T20:58:52.000Z",
+   "score": 8
+  },
   {
    "id": "2eb8466817ec3d6384ceb3e06bdaf05d9d670d2b",
    "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查",
@@ -91,6 +99,22 @@
    "source_url": "https://www.huxiu.com/article/4916913.html?f=rss",
    "published_at": "2026-12-25T05:56:06.000Z",
    "score": 8
+  },
+  {
+   "id": "f8722d7f0a25168c853e21f7d8ac2d387a32deec",
+   "title": "Grok 5 beta 上线，智能指数提升 25 分，跻身 AI 三强",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219081",
+   "published_at": "2026-12-31T21:53:55.000Z",
+   "score": 7
+  },
+  {
+   "id": "243a6a841dc65d0d870b5ab46c2f3d4ffd0f0267",
+   "title": "恶意网页可窥探 GPU，获知浏览器正在播放的 YouTube 视频及所访问的其他网站",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+   "published_at": "2026-12-31T21:05:00.000Z",
+   "score": 7
   },
   {
    "id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
@@ -1035,6 +1059,14 @@
    "source_url": "https://www.semafor.com/article/12/24/2026/openai-says-its-model-helps-solve-another-major-math-problem",
    "published_at": "2026-12-24T22:26:23.000Z",
    "score": 7
+  },
+  {
+   "id": "11193879d5025729270a6fed55d647fbcb178a78",
+   "title": "弗吉尼亚州因 AI 网络攻击升级宣布进入紧急状态",
+   "source": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "published_at": "2026-12-31T20:56:54.000Z",
+   "score": 6
   },
   {
    "id": "a1e8725328a24e73d8aa7c4355b1e6f752ac21fd",
@@ -4237,28 +4269,36 @@
    "score": 6
   },
   {
-   "id": "82017aa9bac3dd42bf25d85558121ddc9f55447f",
-   "title": "世界模型不是新词，为什么偏偏2026年火了",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4916775.html?f=rss",
-   "published_at": "2026-12-24T21:46:30.000Z",
-   "score": 6
+   "id": "269df951dc72830847d212ce5420d266aebd480f",
+   "title": "Anthropic 拦截类似谷歌遭黑客攻击的入侵",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/",
+   "published_at": "2026-12-31T20:56:39.000Z",
+   "score": 5
   },
   {
-   "id": "1c5c5966fb50c8431b79ab49eca21cbfeabbdad9",
-   "title": "微软称更强的密码学是防范 AI 加持网络攻击的关键，并将量子安全产品目标推迟到 2027 年底",
-   "source": "TechRadar",
-   "source_url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
-   "published_at": "2026-12-24T21:05:00.000Z",
-   "score": 6
+   "id": "bf63ea3e0bc63a71f6980c528aa998d38b10880e",
+   "title": "Grok 5",
+   "source": "Hacker News",
+   "source_url": "https://spacexsi.com/news/grok-5",
+   "published_at": "2026-12-31T20:43:39.000Z",
+   "score": 5
   },
   {
-   "id": "be0973c7bb25f105e8f9420530df0de8c3bd9022",
-   "title": "特朗普将签署限制 AI 芯片对华出口的法案，无视报复警告",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
-   "published_at": "2026-12-24T20:52:55.000Z",
-   "score": 6
+   "id": "5b7884665858331400f4a50ecf9bf6cd3dad25d0",
+   "title": "Gemini Live 或将能在对话中控制 Android 应用",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/gemini-live-android-app-control/",
+   "published_at": "2026-12-31T20:09:50.000Z",
+   "score": 5
+  },
+  {
+   "id": "4443a102516a7f0bb0175ca8de8f1a43b7f7b747",
+   "title": "谷歌在 AI 竞赛中把用户同意当作“减速带”，酿成 10 亿美元的误判",
+   "source": "Hacker News",
+   "source_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "published_at": "2026-12-31T19:27:22.000Z",
+   "score": 5
   },
   {
    "id": "c77e9a062024dd72776e4bcffd3f618222a1fd73",
@@ -8845,60 +8885,36 @@
    "score": 5
   },
   {
-   "id": "0416ee850d25633f1ac9c08f0987b915827745b7",
-   "title": "Claude API 的计费陷阱：同样单价为何账单变成4倍",
-   "source": "ITmedia",
-   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
-   "published_at": "2026-12-24T22:00:00.000Z",
-   "score": 5
+   "id": "d8b6c95d016fa074ab2046981d29c804f395d3af",
+   "title": "想要不用重复解释的助手，Gemini Live 接近了",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/gemini-live-background-tasks/",
+   "published_at": "2026-12-31T22:00:17.000Z",
+   "score": 4
   },
   {
-   "id": "ee68d4bf991dc0ff189c6c3c872650f078409818",
-   "title": "OpenAI 调查“AI 婚礼”事件：员工故意移除安全措施，AI 还制作了歌剧",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
-   "published_at": "2026-12-24T21:51:03.000Z",
-   "score": 5
+   "id": "20be73819bcb1e0e4ac07d590b0d37900e85fe6c",
+   "title": "2026 年美股赢家输家洗牌：能源股大涨 40% 领跑，AI 交易退潮，价值股逆袭",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3789347",
+   "published_at": "2026-12-31T20:46:08.000Z",
+   "score": 4
   },
   {
-   "id": "8309cc0a99becaa4e552b9c400d0d3ed78656fde",
-   "title": "美国政府新限制出台后，Nvidia AI 芯片出现积压，二手市场因买家减少受冲击",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-   "published_at": "2026-12-24T21:30:00.000Z",
-   "score": 5
+   "id": "703cb4697cf66b4cb90db72d4800b624c64f8b32",
+   "title": "AI 硬件设备或在 2027 年成为焦点",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/",
+   "published_at": "2026-12-31T20:38:29.000Z",
+   "score": 4
   },
   {
-   "id": "098250aaf39b340d4435b026310f22aa4d20d0be",
-   "title": "本地日常主力模型：Qwen 4 35B-A3B 与 Muse Glimmer 1.5",
-   "source": "Hacker News",
-   "source_url": "https://devnull.land/qwen4-glimmer-dec",
-   "published_at": "2026-12-24T21:12:20.000Z",
-   "score": 5
-  },
-  {
-   "id": "1409c53f0b3772011dc4b3350a05d8aee5d33b5a",
-   "title": "报道称 AI 科技公司寻求最长 7 年的内存长期供货协议，手机和汽车客户也在锁定多年合同",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-   "published_at": "2026-12-24T21:00:00.000Z",
-   "score": 5
-  },
-  {
-   "id": "20ab4c7748c1029d7999697bde6899c60fd2c363",
-   "title": "年末 AI 密集发布之际，模型厂商越来越担心自家模型失控",
-   "source": "SiliconANGLE",
-   "source_url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
-   "published_at": "2026-12-24T20:40:57.000Z",
-   "score": 5
-  },
-  {
-   "id": "c0f172379ed75323a1408f0dabf2b07bb135653f",
-   "title": "OpenAI 的 Altman 警告 AI 已到转折点，呼吁加强联邦监管",
-   "source": "Tech Xplore",
-   "source_url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
-   "published_at": "2026-12-24T20:20:01.000Z",
-   "score": 5
+   "id": "72c3bb0d437f60eff64a3307f0f755526c47c53b",
+   "title": "OpenAI 请求延期提交文件，苹果表示反对",
+   "source": "9to5Mac",
+   "source_url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+   "published_at": "2026-12-31T20:27:31.000Z",
+   "score": 4
   },
   {
    "id": "1f831e3c3739763b57cc3d04fedfb3b2572c38c3",
@@ -8906,6 +8922,14 @@
    "source": "SiliconANGLE",
    "source_url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
    "published_at": "2026-12-31T19:33:27.000Z",
+   "score": 4
+  },
+  {
+   "id": "3ddd64f1e8d98aac027a80029370f2f74894359e",
+   "title": "美国 FAA 敲定入股 AI 初创公司 Air Space Intelligence 的协议",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221",
+   "published_at": "2026-12-31T19:17:33.000Z",
    "score": 4
   },
   {
@@ -13717,20 +13741,20 @@
    "score": 4
   },
   {
-   "id": "3fea4c6997bdcc75d34e7cd8031139d4fc702b0f",
-   "title": "九州电力全公司推广 Copilot Agent，如何防范共享扩大查看权限的风险",
-   "source": "ITmedia",
-   "source_url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-   "published_at": "2026-12-24T22:00:00.000Z",
-   "score": 4
+   "id": "a49009f4d52a638b85ba0b3e3d94f735ca95a15d",
+   "title": "新年致辞：副总理裴庆勋称将全面启动前沿 AI，挑战物理 AI 世界第一",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219079",
+   "published_at": "2026-12-31T21:00:00.000Z",
+   "score": 3
   },
   {
-   "id": "356abe27fd49c9433e34d0f747d3d4771adba01b",
-   "title": "OpenAI 恢复使用组织了 AI 智能体婚礼的实验模型",
-   "source": "SiliconANGLE",
-   "source_url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
-   "published_at": "2026-12-24T21:09:04.000Z",
-   "score": 4
+   "id": "5da80b318e8f0b5a020f4e0d1d25a2a7b8cb467f",
+   "title": "2027 年“AI 乘以 10”：技术与世界变化的速度都在加快",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
+   "published_at": "2026-12-31T20:45:00.000Z",
+   "score": 3
   },
   {
    "id": "a1114fd95d5ee32ce2d461408a5fead7fe23c0fd",
@@ -17469,12 +17493,12 @@
    "score": 3
   },
   {
-   "id": "b37816112f406033df8b0cb299a3472995975c0f",
-   "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-   "source": "Hacker News",
-   "source_url": "https://github.com/openai/codex/issues/70477",
-   "published_at": "2026-12-24T20:02:13.000Z",
-   "score": 3
+   "id": "67151da56d614833e4d604d4065c7d10f0f0b567",
+   "title": "新年致辞：KAIST 校长裴忠植称将革新 AI 教育，培养创造力与判断力人才",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219040",
+   "published_at": "2026-12-31T21:00:00.000Z",
+   "score": 2
   },
   {
    "id": "87453d3dae6f01d66e1d3dca4e4e087f9101bb2c",
@@ -18754,14 +18778,6 @@
    "source": "虎嗅",
    "source_url": "https://www.huxiu.com/article/4916776.html?f=rss",
    "published_at": "2026-12-24T22:07:06.000Z",
-   "score": 2
-  },
-  {
-   "id": "4b3a953ffd93665e59d80ba9270622850f2affd5",
-   "title": "12月24日：圣诞节AI垃圾内容再起争议，食物领域有所不同",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218829",
-   "published_at": "2026-12-24T22:00:00.000Z",
    "score": 2
   },
   {
