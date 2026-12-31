@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:00:36.730Z",
+ "updated_at": "2026-12-31T02:00:37.728Z",
  "min_mentions": 3,
  "count": 85,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 271
+   "mentions_7d": 270
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 258
+   "mentions_7d": 254
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 122
+   "mentions_7d": 125
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 108
+   "mentions_7d": 107
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 58
+   "mentions_7d": 61
   },
   {
    "name": "Meta",
@@ -129,7 +129,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 31
+   "mentions_7d": 32
   },
   {
    "name": "DeepSeek",
@@ -141,7 +141,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 29
+   "mentions_7d": 30
   },
   {
    "name": "Apple",
@@ -186,6 +186,19 @@
    "mentions_7d": 26
   },
   {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 24
+  },
+  {
    "name": "Samsung",
    "zh": "三星",
    "aliases": [
@@ -198,19 +211,6 @@
    "cc": "KR",
    "ticker": "005930.KS",
    "mentions_7d": 24
-  },
-  {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 23
   },
   {
    "name": "Amazon",
@@ -238,7 +238,7 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 19
+   "mentions_7d": 20
   },
   {
    "name": "NVIDIA",
@@ -342,21 +342,6 @@
    "mentions_7d": 11
   },
   {
-   "name": "SK Hynix",
-   "zh": "SK海力士",
-   "aliases": [
-    "SK Hynix",
-    "SK hynix",
-    "Hynix",
-    "SK海力士",
-    "海力士"
-   ],
-   "domain": "skhynix.com",
-   "cc": "KR",
-   "ticker": "000660.KS",
-   "mentions_7d": 10
-  },
-  {
    "name": "Broadcom",
    "zh": "博通",
    "aliases": [
@@ -368,7 +353,7 @@
    "domain": "broadcom.com",
    "cc": "US",
    "ticker": "AVGO",
-   "mentions_7d": 10
+   "mentions_7d": 11
   },
   {
    "name": "AMD",
@@ -385,6 +370,21 @@
    "mentions_7d": 9
   },
   {
+   "name": "SK Hynix",
+   "zh": "SK海力士",
+   "aliases": [
+    "SK Hynix",
+    "SK hynix",
+    "Hynix",
+    "SK海力士",
+    "海力士"
+   ],
+   "domain": "skhynix.com",
+   "cc": "KR",
+   "ticker": "000660.KS",
+   "mentions_7d": 9
+  },
+  {
    "name": "Tesla",
    "zh": "特斯拉",
    "aliases": [
@@ -397,20 +397,6 @@
    "cc": "US",
    "ticker": "TSLA",
    "mentions_7d": 9
-  },
-  {
-   "name": "JD.com",
-   "zh": "京东",
-   "aliases": [
-    "京东",
-    "JD.com",
-    "JD",
-    "京东集团"
-   ],
-   "domain": "jd.com",
-   "cc": "CN",
-   "ticker": "JD",
-   "mentions_7d": 8
   },
   {
    "name": "XPeng",
@@ -506,6 +492,20 @@
    "mentions_7d": 6
   },
   {
+   "name": "JD.com",
+   "zh": "京东",
+   "aliases": [
+    "京东",
+    "JD.com",
+    "JD",
+    "京东集团"
+   ],
+   "domain": "jd.com",
+   "cc": "CN",
+   "ticker": "JD",
+   "mentions_7d": 6
+  },
+  {
    "name": "TSMC",
    "zh": "台积电",
    "aliases": [
@@ -561,31 +561,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Ollama",
-   "zh": "Ollama",
-   "aliases": [
-    "Ollama"
-   ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 5
-  },
-  {
-   "name": "SK hynix",
-   "zh": "SK海力士",
-   "aliases": [
-    "SK海力士",
-    "海力士",
-    "SK hynix",
-    "Hynix"
-   ],
-   "domain": "skhynix.com",
-   "cc": "KR",
-   "ticker": "000660.KS",
-   "mentions_7d": 5
-  },
-  {
    "name": "ModelBest",
    "zh": "面壁智能",
    "aliases": [
@@ -613,6 +588,17 @@
    "cc": "JP",
    "ticker": "9984.T",
    "mentions_7d": 5
+  },
+  {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 4
   },
   {
    "name": "Google DeepMind",
@@ -644,17 +630,17 @@
    "mentions_7d": 4
   },
   {
-   "name": "NIO",
-   "zh": "蔚来",
+   "name": "SK hynix",
+   "zh": "SK海力士",
    "aliases": [
-    "蔚来",
-    "蔚来汽车",
-    "NIO",
-    "NIO Inc."
+    "SK海力士",
+    "海力士",
+    "SK hynix",
+    "Hynix"
    ],
-   "domain": "nio.com",
-   "cc": "CN",
-   "ticker": "NIO",
+   "domain": "skhynix.com",
+   "cc": "KR",
+   "ticker": "000660.KS",
    "mentions_7d": 4
   },
   {
@@ -774,31 +760,17 @@
    "mentions_7d": 3
   },
   {
-   "name": "Bilibili",
-   "zh": "B站",
+   "name": "NIO",
+   "zh": "蔚来",
    "aliases": [
-    "哔哩哔哩",
-    "B站",
-    "Bilibili",
-    "bilibili"
+    "蔚来",
+    "蔚来汽车",
+    "NIO",
+    "NIO Inc."
    ],
-   "domain": "bilibili.com",
+   "domain": "nio.com",
    "cc": "CN",
-   "ticker": "BILI",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Dreame",
-   "zh": "追觅",
-   "aliases": [
-    "追觅",
-    "追觅科技",
-    "Dreame",
-    "Dreame Technology"
-   ],
-   "domain": "dreame.tech",
-   "cc": "CN",
-   "ticker": null,
+   "ticker": "NIO",
    "mentions_7d": 3
   },
   {
@@ -949,21 +921,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Arm",
-   "zh": "Arm",
-   "aliases": [
-    "Arm",
-    "ARM",
-    "Arm Holdings",
-    "安谋",
-    "安谋控股"
-   ],
-   "domain": "arm.com",
-   "cc": "GB",
-   "ticker": "ARM",
-   "mentions_7d": 2
-  },
-  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -992,16 +949,31 @@
    "mentions_7d": 2
   },
   {
-   "name": "Cloudflare",
-   "zh": "Cloudflare",
+   "name": "Bilibili",
+   "zh": "B站",
    "aliases": [
-    "Cloudflare",
-    "Cloudflare, Inc.",
-    "Cloudflare 公司"
+    "哔哩哔哩",
+    "B站",
+    "Bilibili",
+    "bilibili"
    ],
-   "domain": "cloudflare.com",
-   "cc": "US",
-   "ticker": "NET",
+   "domain": "bilibili.com",
+   "cc": "CN",
+   "ticker": "BILI",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Dreame",
+   "zh": "追觅",
+   "aliases": [
+    "追觅",
+    "追觅科技",
+    "Dreame",
+    "Dreame Technology"
+   ],
+   "domain": "dreame.tech",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 2
   },
   {
@@ -1086,6 +1058,21 @@
    "mentions_7d": 2
   },
   {
+   "name": "Arm",
+   "zh": "Arm",
+   "aliases": [
+    "Arm",
+    "ARM",
+    "Arm Holdings",
+    "安谋",
+    "安谋控股"
+   ],
+   "domain": "arm.com",
+   "cc": "GB",
+   "ticker": "ARM",
+   "mentions_7d": 1
+  },
+  {
    "name": "Perplexity",
    "zh": "Perplexity",
    "aliases": [
@@ -1138,6 +1125,19 @@
    "domain": "friend.com",
    "cc": "US",
    "ticker": null,
+   "mentions_7d": 1
+  },
+  {
+   "name": "Cloudflare",
+   "zh": "Cloudflare",
+   "aliases": [
+    "Cloudflare",
+    "Cloudflare, Inc.",
+    "Cloudflare 公司"
+   ],
+   "domain": "cloudflare.com",
+   "cc": "US",
+   "ticker": "NET",
    "mentions_7d": 1
   },
   {
