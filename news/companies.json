@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T10:00:49.259Z",
+ "updated_at": "2026-12-31T12:00:30.847Z",
  "min_mentions": 3,
- "count": 85,
+ "count": 86,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 281
+   "mentions_7d": 285
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 235
+   "mentions_7d": 233
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 132
+   "mentions_7d": 131
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 100
+   "mentions_7d": 97
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 61
+   "mentions_7d": 65
   },
   {
    "name": "Meta",
@@ -93,6 +93,19 @@
    "mentions_7d": 37
   },
   {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 35
+  },
+  {
    "name": "DeepSeek",
    "zh": "深度求索",
    "aliases": [
@@ -102,7 +115,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 34
+   "mentions_7d": 33
   },
   {
    "name": "SpaceX",
@@ -115,19 +128,6 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 34
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
    "mentions_7d": 33
   },
   {
@@ -141,7 +141,7 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 31
+   "mentions_7d": 30
   },
   {
    "name": "Apple",
@@ -169,7 +169,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 27
+   "mentions_7d": 29
   },
   {
    "name": "Ant Group",
@@ -210,7 +210,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 24
+   "mentions_7d": 23
   },
   {
    "name": "Samsung",
@@ -224,7 +224,7 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 24
+   "mentions_7d": 23
   },
   {
    "name": "Huawei",
@@ -237,7 +237,7 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 22
+   "mentions_7d": 21
   },
   {
    "name": "Amazon",
@@ -367,7 +367,7 @@
    "domain": "moonshot.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 10
+   "mentions_7d": 9
   },
   {
    "name": "Tesla",
@@ -452,20 +452,6 @@
    "mentions_7d": 7
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -547,15 +533,16 @@
    "mentions_7d": 6
   },
   {
-   "name": "ModelBest",
-   "zh": "面壁智能",
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
    "aliases": [
-    "面壁智能",
-    "ModelBest",
-    "面壁智能科技"
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
    ],
-   "domain": "modelbest.cn",
-   "cc": "CN",
+   "domain": "huggingface.co",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 5
   },
@@ -702,20 +689,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Meituan",
-   "zh": "美团",
-   "aliases": [
-    "美团",
-    "Meituan",
-    "Meituan Dianping",
-    "美团点评"
-   ],
-   "domain": "meituan.com",
-   "cc": "CN",
-   "ticker": "3690.HK",
-   "mentions_7d": 3
-  },
-  {
    "name": "Morgan Stanley",
    "zh": "摩根士丹利",
    "aliases": [
@@ -743,17 +716,16 @@
    "mentions_7d": 3
   },
   {
-   "name": "Coforge",
-   "zh": "Coforge",
+   "name": "ModelBest",
+   "zh": "面壁智能",
    "aliases": [
-    "Coforge",
-    "Coforge Ltd",
-    "Coforge Limited",
-    "NIIT Technologies"
+    "面壁智能",
+    "ModelBest",
+    "面壁智能科技"
    ],
-   "domain": "coforge.com",
-   "cc": "IN",
-   "ticker": "COFORGE.NS",
+   "domain": "modelbest.cn",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 3
   },
   {
@@ -921,6 +893,22 @@
    "mentions_7d": 3
   },
   {
+   "name": "Geely",
+   "zh": "吉利",
+   "aliases": [
+    "吉利",
+    "吉利汽车",
+    "吉利控股",
+    "Geely",
+    "Geely Auto",
+    "Geely Holding"
+   ],
+   "domain": "geely.com",
+   "cc": "CN",
+   "ticker": "0175.HK",
+   "mentions_7d": 3
+  },
+  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -949,6 +937,20 @@
    "mentions_7d": 2
   },
   {
+   "name": "Meituan",
+   "zh": "美团",
+   "aliases": [
+    "美团",
+    "Meituan",
+    "Meituan Dianping",
+    "美团点评"
+   ],
+   "domain": "meituan.com",
+   "cc": "CN",
+   "ticker": "3690.HK",
+   "mentions_7d": 2
+  },
+  {
    "name": "Bilibili",
    "zh": "B站",
    "aliases": [
@@ -960,6 +962,20 @@
    "domain": "bilibili.com",
    "cc": "CN",
    "ticker": "BILI",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Coforge",
+   "zh": "Coforge",
+   "aliases": [
+    "Coforge",
+    "Coforge Ltd",
+    "Coforge Limited",
+    "NIIT Technologies"
+   ],
+   "domain": "coforge.com",
+   "cc": "IN",
+   "ticker": "COFORGE.NS",
    "mentions_7d": 2
   },
   {
@@ -1017,20 +1033,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "Faraday Future",
-   "zh": "法拉第未来",
-   "aliases": [
-    "Faraday Future",
-    "FF",
-    "法拉第未来",
-    "FFAI"
-   ],
-   "domain": "ff.com",
-   "cc": "US",
-   "ticker": "FFIE",
-   "mentions_7d": 2
-  },
-  {
    "name": "Alipay",
    "zh": "支付宝",
    "aliases": [
@@ -1085,6 +1087,20 @@
    "mentions_7d": 1
   },
   {
+   "name": "Micron",
+   "zh": "美光",
+   "aliases": [
+    "Micron",
+    "美光",
+    "美光科技",
+    "Micron Technology"
+   ],
+   "domain": "micron.com",
+   "cc": "US",
+   "ticker": "MU",
+   "mentions_7d": 1
+  },
+  {
    "name": "LG",
    "zh": "乐金",
    "aliases": [
@@ -1129,20 +1145,6 @@
    "mentions_7d": 1
   },
   {
-   "name": "Friend",
-   "zh": "Friend",
-   "aliases": [
-    "Friend",
-    "Friend.com",
-    "Friend AI",
-    "Friend 吊坠"
-   ],
-   "domain": "friend.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 1
-  },
-  {
    "name": "Dreame",
    "zh": "追觅",
    "aliases": [
@@ -1169,6 +1171,20 @@
    "domain": "baidu.com",
    "cc": "CN",
    "ticker": "BIDU",
+   "mentions_7d": 1
+  },
+  {
+   "name": "Faraday Future",
+   "zh": "法拉第未来",
+   "aliases": [
+    "Faraday Future",
+    "FF",
+    "法拉第未来",
+    "FFAI"
+   ],
+   "domain": "ff.com",
+   "cc": "US",
+   "ticker": "FFIE",
    "mentions_7d": 1
   }
  ]
