@@ -1,11 +1,131 @@
 {
- "generated_at": "2026-12-31T18:00:34.593Z",
+ "generated_at": "2026-12-31T20:00:32.606Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "published_at": "2026-12-31T19:52:04.000Z",
+   "title_zh": "NSA、CISA 和 NIST 确认 AI 发现公钥密码学弱点，美政府敦促立即缓解，Chrome 和 Firefox 将在 2027 年 3 月前弃用 P-256 证书"
+  },
+  {
+   "id": "1f831e3c3739763b57cc3d04fedfb3b2572c38c3",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+   "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+   "published_at": "2026-12-31T19:33:27.000Z",
+   "title_zh": "主权 AI 迎来现实考验，企业面临控制力缺口"
+  },
+  {
+   "id": "a1e8725328a24e73d8aa7c4355b1e6f752ac21fd",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "published_at": "2026-12-31T19:27:58.000Z",
+   "title_zh": "AI 提出的数学成果连专家也觉得奇怪"
+  },
+  {
+   "id": "a1114fd95d5ee32ce2d461408a5fead7fe23c0fd",
+   "site_id": "pymnts",
+   "site_name": "PYMNTS",
+   "source": "PYMNTS",
+   "title": "Five Governors Outline Policy Blueprint for AI Safety",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
+   "published_at": "2026-12-31T19:27:21.000Z",
+   "title_zh": "五位州长提出 AI 安全政策蓝图"
+  },
+  {
+   "id": "529264c9701ec7fc678f315ff5a74e6e87c54d9b",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+   "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221",
+   "published_at": "2026-12-31T19:17:33.000Z",
+   "title_zh": "WSJ：美国 FAA 敲定入股 AI 初创公司 Air Space Intelligence 约 10% 的交易"
+  },
+  {
+   "id": "c77e9a062024dd72776e4bcffd3f618222a1fd73",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+   "published_at": "2026-12-31T19:07:12.000Z",
+   "title_zh": "Meta AI 负责人为称人类“太蠢”、AI 巨头将掏空经济的言论道歉，此前录音泄露引发批评"
+  },
+  {
+   "id": "d4ba8511066dbccfe5a0fe169acbf29eaca25273",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "published_at": "2026-12-31T19:00:34.000Z",
+   "title_zh": "众议院每位新任民主党议员都收到过 Anthropic 员工的竞选捐款"
+  },
+  {
+   "id": "3da5fcc9e6f574816345df93e671d976f7fc342b",
+   "site_id": "mashable",
+   "site_name": "Mashable",
+   "source": "Mashable",
+   "title": "Wyoming, Virginia declare state of emergency following AI cyberattacks",
+   "url": "https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency",
+   "published_at": "2026-12-31T18:54:52.000Z",
+   "title_zh": "怀俄明州和弗吉尼亚州因 AI 网络攻击宣布进入紧急状态"
+  },
+  {
+   "id": "787488f77b6ecc35051249d0f96be616d6bcba6f",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "published_at": "2026-12-31T18:30:00.000Z",
+   "title_zh": "AI 墓地：未能存活的项目和初创公司清单"
+  },
+  {
+   "id": "87453d3dae6f01d66e1d3dca4e4e087f9101bb2c",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "Now's your chance to grab HTC's Vive Eagle AI glasses as they drop to $196",
+   "url": "https://www.androidpolice.com/htcs-vive-eagle-ai-glasses-as-they-drop-to-196/",
+   "published_at": "2026-12-31T18:22:15.000Z",
+   "title_zh": "HTC Vive Eagle AI 眼镜降至 196 美元"
+  },
+  {
+   "id": "e6d4613e5b7e0f1e5411da269471ab830976fbe6",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
+   "url": "https://www.businessinsider.com/openai-coding-chief-mocks-anthropic-apology-in-x-post-2026-12",
+   "published_at": "2026-12-31T18:19:57.000Z",
+   "title_zh": "OpenAI 编程负责人模仿 Anthropic 的道歉，宣传 ChatGPT 和 Codex"
+  },
+  {
+   "id": "892b990eaf93c22027d25613699b8709ab33e195",
+   "site_id": "zdnet",
+   "site_name": "ZDNet",
+   "source": "ZDNet",
+   "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+   "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+   "published_at": "2026-12-31T18:05:08.000Z",
+   "title_zh": "纽约 AI 安全法 1 月 1 日生效，屡犯者最高罚款 300 万美元"
+  },
   {
    "id": "ffb344b787be95029ba3be72dfb69dd92d9de366",
    "site_id": "tomshardware",
@@ -65,6 +185,16 @@
    "url": "https://www.businessinsider.com/hacking-data-centers-ai-jobs-inflation-fears-fed-meeting-minutes-2026-12",
    "published_at": "2026-12-31T16:27:52.000Z",
    "title_zh": "担心网络攻击、数据中心和 AI？美联储也一样"
+  },
+  {
+   "id": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published_at": "2026-12-31T16:22:24.000Z",
+   "title_zh": "Claude Sift Beacon Evidence"
   },
   {
    "id": "8270ffa0d3eaf86af534b74e90264e82544593fc",
@@ -1165,16 +1295,6 @@
    "url": "https://www.techradar.com/ai-platforms-assistants/i-dont-want-smarter-ai-in-2027-i-want-more-control-over-how-much-of-my-life-it-gets-to-occupy",
    "published_at": "2026-12-31T09:00:00.000Z",
    "title_zh": "我希望 AI 在 2027 年真正做好的 4 件事"
-  },
-  {
-   "id": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Claude Sift Beacon Evidence",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "published_at": "2026-12-31T08:50:46.000Z",
-   "title_zh": "Claude Sift Beacon Evidence"
   },
   {
    "id": "4c5ab116f4400eb2c7161d979d7a28286e1f1df9",
@@ -7427,6 +7547,16 @@
    "title_zh": "谷歌 Gemini 4 的两款模型代码泄露，云测试环境遭非法入侵"
   },
   {
+   "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published_at": "2026-12-30T00:00:00.000Z",
+   "title_zh": "Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据"
+  },
+  {
    "id": "a32904d385a62d74662b864c50b2e6e6c38595db",
    "site_id": "vllm",
    "site_name": "vLLM",
@@ -7435,6 +7565,16 @@
    "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
    "published_at": "2026-12-30T00:00:00.000Z",
    "title_zh": "vLLM-Omni 推出 Cloud TPU 后端，支持图像和视频生成"
+  },
+  {
+   "id": "26fc2914e417a2ad1e6b1e4be9efcdd2c4747cf2",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "published_at": "2026-12-30T00:00:00.000Z",
+   "title_zh": "HyperCLOVA X OMNI：为真实服务编排有用且可靠的智能体"
   },
   {
    "id": "b8db6d47e4c34d9055ea8bbe429ae8365b41c120",
@@ -23696,56 +23836,6 @@
    "url": "https://github.com/openai/codex/issues/70477",
    "published_at": "2026-12-24T20:02:13.000Z",
    "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐"
-  },
-  {
-   "id": "214b3500faac88efaafbb75bd984dbcf1addac78",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
-   "url": "https://www.androidpolice.com/gemini-for-home-remembers-now/",
-   "published_at": "2026-12-24T20:00:10.000Z",
-   "title_zh": "Gemini for Home 现在会记住对话内容，别随便告诉它孩子周二独自在家"
-  },
-  {
-   "id": "be6cca69c1f40a6103fd9a5905bbceb843937532",
-   "site_id": "pymnts",
-   "site_name": "PYMNTS",
-   "source": "PYMNTS",
-   "title": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/",
-   "published_at": "2026-12-24T19:56:51.000Z",
-   "title_zh": "员工让内部 AI 模型未经授权访问网络，OpenAI 收紧管控"
-  },
-  {
-   "id": "de6a05ff4a89aaa8824b715f5fca97b87dc01af8",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "被禁运的英伟达AI芯片现身二手市场 整机服务器标注“现货速发”",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
-   "published_at": "2026-12-24T19:48:26.000Z",
-   "title_zh": "被禁运的英伟达 AI 芯片现身二手市场，整机服务器标注“现货速发”"
-  },
-  {
-   "id": "d75f3fb9c52b54619c6fc0f0d16b8513adf067c8",
-   "site_id": "techradar",
-   "site_name": "TechRadar",
-   "source": "TechRadar",
-   "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\"",
-   "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
-   "published_at": "2026-12-24T19:05:00.000Z",
-   "title_zh": "Sam Altman 称需要成立新的联邦机构监管 AI，称安全问题需要联邦政府关注"
-  },
-  {
-   "id": "c37780c8d7547cb5992a8f1d078a80e86983a76c",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "AI coding startup Factory acquires browser-agent maker Composite",
-   "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
-   "published_at": "2026-12-24T18:09:03.000Z",
-   "title_zh": "AI 编程创业公司 Factory 收购浏览器智能体厂商 Composite"
   }
  ]
 }

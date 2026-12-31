@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:00:34.593Z",
+ "updated_at": "2026-12-31T20:00:32.606Z",
  "min_mentions": 3,
  "count": 86,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 290
+   "mentions_7d": 292
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 221
+   "mentions_7d": 220
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 102
+   "mentions_7d": 101
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 55
+   "mentions_7d": 56
   },
   {
    "name": "xAI",
@@ -452,6 +452,20 @@
    "mentions_7d": 7
   },
   {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -515,20 +529,6 @@
    "cc": "US",
    "ticker": null,
    "mentions_7d": 6
-  },
-  {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 5
   },
   {
    "name": "JD.com",
@@ -659,6 +659,19 @@
    "domain": "sand.ai",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Naver",
+   "zh": "Naver",
+   "aliases": [
+    "Naver",
+    "NAVER",
+    "네이버"
+   ],
+   "domain": "naver.com",
+   "cc": "KR",
+   "ticker": "035420.KS",
    "mentions_7d": 4
   },
   {
@@ -842,19 +855,6 @@
    "domain": "abc.xyz",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Naver",
-   "zh": "Naver",
-   "aliases": [
-    "Naver",
-    "NAVER",
-    "네이버"
-   ],
-   "domain": "naver.com",
-   "cc": "KR",
-   "ticker": "035420.KS",
    "mentions_7d": 3
   },
   {
