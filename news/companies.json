@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:00:30.847Z",
+ "updated_at": "2026-12-31T14:00:34.577Z",
  "min_mentions": 3,
  "count": 86,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 285
+   "mentions_7d": 284
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 233
+   "mentions_7d": 229
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 131
+   "mentions_7d": 132
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 97
+   "mentions_7d": 99
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 58
+   "mentions_7d": 57
   },
   {
    "name": "xAI",
@@ -252,22 +252,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 20
-  },
-  {
-   "name": "Sony",
-   "zh": "索尼",
-   "aliases": [
-    "索尼",
-    "Sony",
-    "Sony Group",
-    "Sony Corporation",
-    "索尼集团"
-   ],
-   "domain": "sony.com",
-   "cc": "JP",
-   "ticker": "6758.T",
-   "mentions_7d": 15
+   "mentions_7d": 19
   },
   {
    "name": "Oracle",
@@ -282,6 +267,21 @@
    "domain": "oracle.com",
    "cc": "US",
    "ticker": "ORCL",
+   "mentions_7d": 14
+  },
+  {
+   "name": "Sony",
+   "zh": "索尼",
+   "aliases": [
+    "索尼",
+    "Sony",
+    "Sony Group",
+    "Sony Corporation",
+    "索尼集团"
+   ],
+   "domain": "sony.com",
+   "cc": "JP",
+   "ticker": "6758.T",
    "mentions_7d": 14
   },
   {
@@ -313,19 +313,6 @@
    "mentions_7d": 12
   },
   {
-   "name": "Intel",
-   "zh": "英特尔",
-   "aliases": [
-    "英特尔",
-    "Intel",
-    "Intel Corporation"
-   ],
-   "domain": "intel.com",
-   "cc": "US",
-   "ticker": "INTC",
-   "mentions_7d": 12
-  },
-  {
    "name": "Broadcom",
    "zh": "博通",
    "aliases": [
@@ -338,6 +325,19 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 12
+  },
+  {
+   "name": "Intel",
+   "zh": "英特尔",
+   "aliases": [
+    "英特尔",
+    "Intel",
+    "Intel Corporation"
+   ],
+   "domain": "intel.com",
+   "cc": "US",
+   "ticker": "INTC",
+   "mentions_7d": 11
   },
   {
    "name": "Zhipu AI",
@@ -384,20 +384,6 @@
    "mentions_7d": 9
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 8
-  },
-  {
    "name": "XPeng",
    "zh": "小鹏",
    "aliases": [
@@ -437,6 +423,20 @@
    "cc": "FR",
    "ticker": null,
    "mentions_7d": 8
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 7
   },
   {
    "name": "Meizu",
@@ -491,22 +491,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "TSMC",
-   "zh": "台积电",
-   "aliases": [
-    "台积电",
-    "台積電",
-    "TSMC",
-    "Taiwan Semiconductor",
-    "台积",
-    "TSM"
-   ],
-   "domain": "tsmc.com",
-   "cc": "TW",
-   "ticker": "2330.TW",
-   "mentions_7d": 6
-  },
-  {
    "name": "Spotify",
    "zh": "声田",
    "aliases": [
@@ -558,6 +542,22 @@
    "domain": "jd.com",
    "cc": "CN",
    "ticker": "JD",
+   "mentions_7d": 5
+  },
+  {
+   "name": "TSMC",
+   "zh": "台积电",
+   "aliases": [
+    "台积电",
+    "台積電",
+    "TSMC",
+    "Taiwan Semiconductor",
+    "台积",
+    "TSM"
+   ],
+   "domain": "tsmc.com",
+   "cc": "TW",
+   "ticker": "2330.TW",
    "mentions_7d": 5
   },
   {
@@ -684,6 +684,20 @@
     "Ollama"
    ],
    "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 3
@@ -920,20 +934,6 @@
    "domain": "horizonrobotics.com",
    "cc": "CN",
    "ticker": "9660.HK",
-   "mentions_7d": 2
-  },
-  {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
    "mentions_7d": 2
   },
   {
