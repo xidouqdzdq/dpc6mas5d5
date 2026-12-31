@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:00:34.577Z",
+ "updated_at": "2026-12-31T18:00:34.593Z",
  "min_mentions": 3,
  "count": 86,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 284
+   "mentions_7d": 290
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 229
+   "mentions_7d": 221
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 132
+   "mentions_7d": 133
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 99
+   "mentions_7d": 102
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 65
+   "mentions_7d": 66
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 57
+   "mentions_7d": 55
   },
   {
    "name": "xAI",
@@ -90,7 +90,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 37
+   "mentions_7d": 38
   },
   {
    "name": "Tencent",
@@ -155,7 +155,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 30
+   "mentions_7d": 29
   },
   {
    "name": "NVIDIA",
@@ -172,21 +172,6 @@
    "mentions_7d": 29
   },
   {
-   "name": "Ant Group",
-   "zh": "蚂蚁集团",
-   "aliases": [
-    "Ant Group",
-    "Ant",
-    "蚂蚁集团",
-    "蚂蚁",
-    "蚂蚁金服"
-   ],
-   "domain": "antgroup.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 27
-  },
-  {
    "name": "Moore Threads",
    "zh": "摩尔线程",
    "aliases": [
@@ -200,6 +185,21 @@
    "mentions_7d": 27
   },
   {
+   "name": "Ant Group",
+   "zh": "蚂蚁集团",
+   "aliases": [
+    "Ant Group",
+    "Ant",
+    "蚂蚁集团",
+    "蚂蚁",
+    "蚂蚁金服"
+   ],
+   "domain": "antgroup.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 26
+  },
+  {
    "name": "Alibaba",
    "zh": "阿里巴巴",
    "aliases": [
@@ -210,7 +210,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 23
+   "mentions_7d": 22
   },
   {
    "name": "Samsung",
@@ -224,7 +224,7 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 23
+   "mentions_7d": 21
   },
   {
    "name": "Huawei",
@@ -237,7 +237,7 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 21
+   "mentions_7d": 20
   },
   {
    "name": "Amazon",
@@ -299,20 +299,6 @@
    "mentions_7d": 13
   },
   {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 12
-  },
-  {
    "name": "Broadcom",
    "zh": "博通",
    "aliases": [
@@ -325,6 +311,20 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 12
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 11
   },
   {
    "name": "Intel",
@@ -356,20 +356,6 @@
    "mentions_7d": 11
   },
   {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
-   "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
-   ],
-   "domain": "moonshot.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 9
-  },
-  {
    "name": "Tesla",
    "zh": "特斯拉",
    "aliases": [
@@ -384,18 +370,17 @@
    "mentions_7d": 9
   },
   {
-   "name": "XPeng",
-   "zh": "小鹏",
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
    "aliases": [
-    "小鹏",
-    "小鹏汽车",
-    "XPeng",
-    "XPeng Motors",
-    "XPeng Inc."
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
    ],
-   "domain": "xiaopeng.com",
+   "domain": "moonshot.cn",
    "cc": "CN",
-   "ticker": "XPEV",
+   "ticker": null,
    "mentions_7d": 8
   },
   {
@@ -436,6 +421,21 @@
    "domain": "amd.com",
    "cc": "US",
    "ticker": "AMD",
+   "mentions_7d": 7
+  },
+  {
+   "name": "XPeng",
+   "zh": "小鹏",
+   "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
+   ],
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
    "mentions_7d": 7
   },
   {
@@ -662,6 +662,22 @@
    "mentions_7d": 4
   },
   {
+   "name": "Geely",
+   "zh": "吉利",
+   "aliases": [
+    "吉利",
+    "吉利汽车",
+    "吉利控股",
+    "Geely",
+    "Geely Auto",
+    "Geely Holding"
+   ],
+   "domain": "geely.com",
+   "cc": "CN",
+   "ticker": "0175.HK",
+   "mentions_7d": 4
+  },
+  {
    "name": "360",
    "zh": "360",
    "aliases": [
@@ -730,33 +746,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "ModelBest",
-   "zh": "面壁智能",
-   "aliases": [
-    "面壁智能",
-    "ModelBest",
-    "面壁智能科技"
-   ],
-   "domain": "modelbest.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Lenovo",
-   "zh": "联想",
-   "aliases": [
-    "联想",
-    "联想集团",
-    "Lenovo",
-    "Lenovo Group"
-   ],
-   "domain": "lenovo.com",
-   "cc": "CN",
-   "ticker": "0992.HK",
-   "mentions_7d": 3
-  },
-  {
    "name": "Kuaishou",
    "zh": "快手",
    "aliases": [
@@ -787,18 +776,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Xerox",
-   "zh": "施乐",
-   "aliases": [
-    "Xerox",
-    "施乐"
-   ],
-   "domain": "xerox.com",
-   "cc": "US",
-   "ticker": "XRX",
-   "mentions_7d": 3
-  },
-  {
    "name": "Kawasaki Heavy Industries",
    "zh": "川崎重工",
    "aliases": [
@@ -812,20 +789,6 @@
    "domain": "khi.co.jp",
    "cc": "JP",
    "ticker": "7012.T",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Rabbit",
-   "zh": "Rabbit",
-   "aliases": [
-    "Rabbit",
-    "Rabbit Inc.",
-    "Rabbit R1",
-    "兔子"
-   ],
-   "domain": "rabbit.tech",
-   "cc": null,
-   "ticker": null,
    "mentions_7d": 3
   },
   {
@@ -849,18 +812,6 @@
     "Cerebras Systems Inc."
    ],
    "domain": "cerebras.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "Pangram",
-   "zh": "Pangram",
-   "aliases": [
-    "Pangram",
-    "Pangram Labs"
-   ],
-   "domain": "pangramlabs.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 3
@@ -907,19 +858,17 @@
    "mentions_7d": 3
   },
   {
-   "name": "Geely",
-   "zh": "吉利",
+   "name": "Samsung Electro-Mechanics",
+   "zh": "三星电机",
    "aliases": [
-    "吉利",
-    "吉利汽车",
-    "吉利控股",
-    "Geely",
-    "Geely Auto",
-    "Geely Holding"
+    "三星电机",
+    "Samsung Electro-Mechanics",
+    "Samsung Electro Mechanics",
+    "SEMCO"
    ],
-   "domain": "geely.com",
-   "cc": "CN",
-   "ticker": "0175.HK",
+   "domain": "samsungsem.com",
+   "cc": "KR",
+   "ticker": "009150.KS",
    "mentions_7d": 3
   },
   {
@@ -979,6 +928,33 @@
    "mentions_7d": 2
   },
   {
+   "name": "ModelBest",
+   "zh": "面壁智能",
+   "aliases": [
+    "面壁智能",
+    "ModelBest",
+    "面壁智能科技"
+   ],
+   "domain": "modelbest.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
+   "name": "Lenovo",
+   "zh": "联想",
+   "aliases": [
+    "联想",
+    "联想集团",
+    "Lenovo",
+    "Lenovo Group"
+   ],
+   "domain": "lenovo.com",
+   "cc": "CN",
+   "ticker": "0992.HK",
+   "mentions_7d": 2
+  },
+  {
    "name": "Mizuho",
    "zh": "瑞穗金融集团",
    "aliases": [
@@ -992,19 +968,6 @@
    "domain": "mizuhogroup.com",
    "cc": "JP",
    "ticker": "8411.T",
-   "mentions_7d": 2
-  },
-  {
-   "name": "Gigabyte",
-   "zh": "技嘉",
-   "aliases": [
-    "技嘉",
-    "Gigabyte",
-    "GIGABYTE"
-   ],
-   "domain": "gigabyte.com",
-   "cc": "TW",
-   "ticker": "2376.TW",
    "mentions_7d": 2
   },
   {
@@ -1033,15 +996,40 @@
    "mentions_7d": 2
   },
   {
-   "name": "Alipay",
-   "zh": "支付宝",
+   "name": "Xerox",
+   "zh": "施乐",
    "aliases": [
-    "支付宝",
-    "Alipay",
-    "支付宝（中国）"
+    "Xerox",
+    "施乐"
    ],
-   "domain": "alipay.com",
-   "cc": "CN",
+   "domain": "xerox.com",
+   "cc": "US",
+   "ticker": "XRX",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Rabbit",
+   "zh": "Rabbit",
+   "aliases": [
+    "Rabbit",
+    "Rabbit Inc.",
+    "Rabbit R1",
+    "兔子"
+   ],
+   "domain": "rabbit.tech",
+   "cc": null,
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
+   "name": "Pangram",
+   "zh": "Pangram",
+   "aliases": [
+    "Pangram",
+    "Pangram Labs"
+   ],
+   "domain": "pangramlabs.com",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 2
   },
@@ -1129,22 +1117,6 @@
    "mentions_7d": 1
   },
   {
-   "name": "S&P Global",
-   "zh": "标普全球",
-   "aliases": [
-    "S&P Global",
-    "S&P",
-    "标普全球",
-    "标普",
-    "标普全球评级",
-    "S&P Global Ratings"
-   ],
-   "domain": "spglobal.com",
-   "cc": "US",
-   "ticker": "SPGI",
-   "mentions_7d": 1
-  },
-  {
    "name": "Dreame",
    "zh": "追觅",
    "aliases": [
@@ -1156,6 +1128,19 @@
    "domain": "dreame.tech",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 1
+  },
+  {
+   "name": "Gigabyte",
+   "zh": "技嘉",
+   "aliases": [
+    "技嘉",
+    "Gigabyte",
+    "GIGABYTE"
+   ],
+   "domain": "gigabyte.com",
+   "cc": "TW",
+   "ticker": "2376.TW",
    "mentions_7d": 1
   },
   {
@@ -1185,6 +1170,19 @@
    "domain": "ff.com",
    "cc": "US",
    "ticker": "FFIE",
+   "mentions_7d": 1
+  },
+  {
+   "name": "Alipay",
+   "zh": "支付宝",
+   "aliases": [
+    "支付宝",
+    "Alipay",
+    "支付宝（中国）"
+   ],
+   "domain": "alipay.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 1
   }
  ]
