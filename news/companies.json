@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T12:00:33.755Z",
+ "updated_at": "2027-01-01T14:00:28.442Z",
  "min_mentions": 3,
- "count": 85,
+ "count": 86,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 300
+   "mentions_7d": 301
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 212
+   "mentions_7d": 209
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 140
+   "mentions_7d": 139
   },
   {
    "name": "Nvidia",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 54
+   "mentions_7d": 56
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 50
+   "mentions_7d": 49
   },
   {
    "name": "DeepSeek",
@@ -115,7 +115,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 34
+   "mentions_7d": 33
   },
   {
    "name": "Tencent",
@@ -128,7 +128,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 28
+   "mentions_7d": 29
   },
   {
    "name": "NVIDIA",
@@ -252,7 +252,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 17
+   "mentions_7d": 18
   },
   {
    "name": "Tesla",
@@ -299,22 +299,6 @@
    "mentions_7d": 14
   },
   {
-   "name": "Zhipu AI",
-   "zh": "智谱",
-   "aliases": [
-    "Zhipu AI",
-    "Zhipu",
-    "智谱",
-    "智谱AI",
-    "智谱华章",
-    "Z.ai"
-   ],
-   "domain": "zhipuai.cn",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 10
-  },
-  {
    "name": "Broadcom",
    "zh": "博通",
    "aliases": [
@@ -339,6 +323,22 @@
    "domain": "intel.com",
    "cc": "US",
    "ticker": "INTC",
+   "mentions_7d": 9
+  },
+  {
+   "name": "Zhipu AI",
+   "zh": "智谱",
+   "aliases": [
+    "Zhipu AI",
+    "Zhipu",
+    "智谱",
+    "智谱AI",
+    "智谱华章",
+    "Z.ai"
+   ],
+   "domain": "zhipuai.cn",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 9
   },
   {
@@ -599,22 +599,6 @@
    "mentions_7d": 4
   },
   {
-   "name": "TSMC",
-   "zh": "台积电",
-   "aliases": [
-    "台积电",
-    "台積電",
-    "TSMC",
-    "Taiwan Semiconductor",
-    "台积",
-    "TSM"
-   ],
-   "domain": "tsmc.com",
-   "cc": "TW",
-   "ticker": "2330.TW",
-   "mentions_7d": 4
-  },
-  {
    "name": "AgiBot",
    "zh": "智元机器人",
    "aliases": [
@@ -729,6 +713,22 @@
    "mentions_7d": 3
   },
   {
+   "name": "TSMC",
+   "zh": "台积电",
+   "aliases": [
+    "台积电",
+    "台積電",
+    "TSMC",
+    "Taiwan Semiconductor",
+    "台积",
+    "TSM"
+   ],
+   "domain": "tsmc.com",
+   "cc": "TW",
+   "ticker": "2330.TW",
+   "mentions_7d": 3
+  },
+  {
    "name": "JPMorgan",
    "zh": "摩根大通",
    "aliases": [
@@ -773,19 +773,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Cerebras",
-   "zh": "Cerebras",
-   "aliases": [
-    "Cerebras",
-    "Cerebras Systems",
-    "Cerebras Systems Inc."
-   ],
-   "domain": "cerebras.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "1X",
    "zh": "1X",
    "aliases": [
@@ -825,6 +812,19 @@
    "domain": "samsungsem.com",
    "cc": "KR",
    "ticker": "009150.KS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "Sift",
+   "zh": "Sift",
+   "aliases": [
+    "Sift",
+    "Sift Science",
+    "Sift Science 公司"
+   ],
+   "domain": "sift.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 3
   },
   {
@@ -1018,6 +1018,19 @@
    "domain": "xerox.com",
    "cc": "US",
    "ticker": "XRX",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Cerebras",
+   "zh": "Cerebras",
+   "aliases": [
+    "Cerebras",
+    "Cerebras Systems",
+    "Cerebras Systems Inc."
+   ],
+   "domain": "cerebras.ai",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 2
   },
   {

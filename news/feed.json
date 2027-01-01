@@ -1,12 +1,161 @@
 {
- "generated_at": "2027-01-01T12:00:33.755Z",
+ "generated_at": "2027-01-01T14:00:28.442Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403",
-  "华尔街见闻：The operation was aborted due to timeout"
+  "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "276f2b6f0dbbcd1b85602c7d3824ed4de0b87acf",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Another US state has declared an AI-powered cyberattack emergency",
+   "url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
+   "published_at": "2027-01-01T13:51:00.000Z",
+   "title_zh": "又一个美国州宣布进入 AI 驱动网络攻击紧急状态"
+  },
+  {
+   "id": "d50627791ee76e490c13a5e5869067974b29b07b",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I swapped all my productivity apps for a single Claude Duet chat; I can see the appeal",
+   "url": "https://www.androidpolice.com/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat-and-i-can-see-the-appeal/",
+   "published_at": "2027-01-01T13:45:17.000Z",
+   "title_zh": "我用一个 Claude Duet 对话替换了所有效率应用，确实有吸引力"
+  },
+  {
+   "id": "779baf280c4f299745556282a60c12dde4e5a3bb",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+   "url": "https://www.ithome.com/1/050/822.htm",
+   "published_at": "2027-01-01T13:26:39.000Z",
+   "title_zh": "中国联通“元景算力”接入腾讯 WorkBuddy，词元包 10 元/月起，可选 DeepSeek-V4-Flash 等模型"
+  },
+  {
+   "id": "8a04235797b7ebefc3d196dc3e96a71b52b8e554",
+   "site_id": "heise",
+   "site_name": "heise",
+   "source": "heise",
+   "title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+   "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "published_at": "2027-01-01T13:25:00.000Z",
+   "title_zh": "Anthropic 多年来将 Claude 对话标题发送给反欺诈服务商 Sift"
+  },
+  {
+   "id": "02e246413791ed138d21fcf29c3e579aa231c056",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "published_at": "2027-01-01T13:23:51.000Z",
+   "title_zh": "SpaceXSI 发布 Grok 5 测试版，与 OpenAI 和 Anthropic 差距缩小"
+  },
+  {
+   "id": "53dac3abbaa6247246c8d36da14d5a9544406173",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+   "url": "https://www.ithome.com/1/050/820.htm",
+   "published_at": "2027-01-01T13:05:25.000Z",
+   "title_zh": "亚马逊热销儿童玩具手机被 Claude 查出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信"
+  },
+  {
+   "id": "c6fd94d5401c2a2592104187c550af338a61f1c8",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "published_at": "2027-01-01T13:00:00.000Z",
+   "title_zh": "认识 2027 年的新科技法律"
+  },
+  {
+   "id": "2a2d76c7ce7942681f5a080dd198ed1672fdcb6d",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models",
+   "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+   "published_at": "2027-01-01T13:00:00.000Z",
+   "title_zh": "玩家改装 310 美元拍卖二手 RTX 2080 Ti：22GB 显存超过 RTX 5080，适合跑更大的 AI 模型"
+  },
+  {
+   "id": "c897913ac779710d1184dec16920c6c1624b1874",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund",
+   "url": "https://fortune.com/2027/01/01/jensen-huang-nvidia-stock-donation-126-million-donor-advised-fund/",
+   "published_at": "2027-01-01T12:58:00.000Z",
+   "title_zh": "黄仁勋一天内捐出 1.26 亿美元英伟达股票，其中 4200 万美元捐给匿名捐赠者建议基金"
+  },
+  {
+   "id": "55c41d9015095f177aa16695fb97ac38340b620e",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+   "url": "https://www.ithome.com/1/050/817.htm",
+   "published_at": "2027-01-01T12:48:57.000Z",
+   "title_zh": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案"
+  },
+  {
+   "id": "eac5cae47b34c90aa4ada7febb7c2a3ce9cf3b72",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+   "published_at": "2027-01-01T12:40:00.000Z",
+   "title_zh": "用户冒充管理员诱骗 AI 垃圾信息机器人，骗走约 960 美元加密货币：机器人拒绝三次后泄露登录密钥"
+  },
+  {
+   "id": "5086f69fb0e2f9748327b339f85fefa9e68ee250",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+   "published_at": "2027-01-01T12:20:00.000Z",
+   "title_zh": "购车者用 AI 代理与经销商谈价，压缩加价销售空间，经销商用机器人检测软件反制"
+  },
+  {
+   "id": "21f74f94fecf8fafbba3c2a6553efc88d7bfdb4a",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "published_at": "2027-01-01T12:02:37.000Z",
+   "title_zh": "Tell HN：Anthropic 账号邮箱无法更改"
+  },
+  {
+   "id": "a4e0e9b97e39a98569d1abf5691a1dcb0e5e6e67",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
+   "url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/",
+   "published_at": "2027-01-01T12:01:00.000Z",
+   "title_zh": "沃尔玛接入 Meta 的 Muse，亚马逊将其屏蔽却放行推荐商品的 AI 代理 Instinct"
+  },
+  {
+   "id": "b9e991443f39641517e9eced5d95bb332ab9865d",
+   "site_id": "ars",
+   "site_name": "Ars Technica",
+   "source": "Ars Technica",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "published_at": "2027-01-01T12:00:59.000Z",
+   "title_zh": "实体 AI 迎来重要一年，但出现可能放缓的警示信号"
+  },
   {
    "id": "2c7b3111701b0646ddb76e13c56e478dfb7d8c16",
    "site_id": "gh-hot",
@@ -32,7 +181,7 @@
    "site_id": "ithome",
    "site_name": "IT之家",
    "source": "IT之家",
-   "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+   "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
    "url": "https://www.ithome.com/1/050/811.htm",
    "published_at": "2027-01-01T11:24:59.000Z",
    "title_zh": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理"
@@ -302,7 +451,7 @@
    "site_id": "ithome",
    "site_name": "IT之家",
    "source": "IT之家",
-   "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场",
+   "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
    "url": "https://www.ithome.com/1/050/790.htm",
    "published_at": "2027-01-01T09:10:45.000Z",
    "title_zh": "4 人 60 天训出 2.66T 开源 AI 基座 River-1-Base，部分基准超 DeepSeek V4 Pro"
@@ -368,6 +517,16 @@
    "title_zh": "AI 时代，不是所有人都有资格睡大觉"
   },
   {
+   "id": "4ca16eb67934b6df05f243b2e48561cce09a5d52",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+   "url": "https://wallstreetcn.com/articles/3789372",
+   "published_at": "2027-01-01T08:29:22.000Z",
+   "title_zh": "从“开门红”到“关门黑”：AI 交易退潮，对冲基金或迎 2022 年以来最差年份"
+  },
+  {
    "id": "62991a574ca5469df67f3a22bbd3330c39f5005d",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -412,7 +571,7 @@
    "site_id": "bi",
    "site_name": "Business Insider",
    "source": "Business Insider",
-   "title": "The fourth employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'",
+   "title": "The 4th employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'",
    "url": "https://www.businessinsider.com/humane-early-employee-hardware-challenges-sobering-lesson-hubris-2026-12",
    "published_at": "2027-01-01T08:15:01.000Z",
    "title_zh": "已倒闭的 Humane AI Pin 第四号员工称，产品发布是一次关于傲慢的“清醒教训”"
@@ -808,6 +967,16 @@
    "title_zh": "马斯克回应“Grok 蒸馏 Claude”，转发实测数据自证"
   },
   {
+   "id": "ae35f7578db8ce512819f21f6802509937170210",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
+   "url": "https://wallstreetcn.com/articles/3789368",
+   "published_at": "2027-01-01T05:49:22.000Z",
+   "title_zh": "马斯克发布 Grok 5，2.9 万个智能体重建曼哈顿，投资人称 Grok 已跻身“AI 四强”"
+  },
+  {
    "id": "6099ceda995d9ddb9b722ba5281df48793e7ecb3",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -942,7 +1111,7 @@
    "site_id": "36kr",
    "site_name": "36氪",
    "source": "36氪",
-   "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据��集与供应商关系",
+   "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
    "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
    "published_at": "2027-01-01T03:47:31.000Z",
    "title_zh": "Anthropic 首席技术官就隐私事件致歉，承诺全面审查数据收集与供应商关系"
@@ -1476,6 +1645,16 @@
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "published_at": "2026-12-31T22:05:10.000Z",
    "title_zh": "是无心之失还是造假？AI 审查科学论文引发诸多疑问"
+  },
+  {
+   "id": "a7b59f0abf7ac6ae5ef104c6ad84c8a575effdd8",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "published_at": "2026-12-31T22:05:00.000Z",
+   "title_zh": "Claude Shannon：杂耍的科学面向（1993）[pdf]"
   },
   {
    "id": "a9aeabbf6af6f53f681f0f933cebf32c99dfe180",
@@ -11188,12 +11367,12 @@
   },
   {
    "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "published_at": "2026-12-29T11:11:29.000Z",
+   "published_at": "2026-12-29T11:12:53.000Z",
    "title_zh": "Anthropic 移除悄悄扫描用户设备的 Claude 功能"
   },
   {
@@ -22643,326 +22822,6 @@
    "url": "https://www.huxiu.com/article/4917100.html?f=rss",
    "published_at": "2026-12-25T14:03:44.000Z",
    "title_zh": "明星 GPU 算力云“塌房”了"
-  },
-  {
-   "id": "450a77f0c67e41a8069c62968613a19ab9d73d67",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
-   "url": "https://wallstreetcn.com/articles/3788940",
-   "published_at": "2026-12-25T13:55:43.000Z",
-   "title_zh": "AI 泡沫、政府托市、美联储迷失方向：TS Lombard 发布 2027 年最疯狂预测"
-  },
-  {
-   "id": "fa8ba6fea08dc194fb341f00654f675f72629416",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "脑模型的Scaling，开始“吞噬”专用算法？",
-   "url": "https://www.huxiu.com/article/4917096.html?f=rss",
-   "published_at": "2026-12-25T13:50:58.000Z",
-   "title_zh": "脑模型的 Scaling 开始“吞噬”专用算法？"
-  },
-  {
-   "id": "46e2babd01837af77ba3b98e2375c86b3f5eea94",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
-   "url": "https://www.androidpolice.com/gave-gemini-chatgpt-claude-the-same-everyday-tasks-one-was-consistently-better/",
-   "published_at": "2026-12-25T13:45:10.000Z",
-   "title_zh": "用同样 5 个日常任务测试 Gemini、ChatGPT 和 Claude，有一个始终更好"
-  },
-  {
-   "id": "cfd1cf8b35fe984d8750e3de137fddf9c017db53",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
-   "url": "https://www.ithome.com/1/047/741.htm",
-   "published_at": "2026-12-25T13:35:02.000Z",
-   "title_zh": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将非常紧张"
-  },
-  {
-   "id": "80dd1f53036d6fcd92c58c13d3cdff43c4404796",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司",
-   "url": "https://wallstreetcn.com/articles/3788938",
-   "published_at": "2026-12-25T13:34:44.000Z",
-   "title_zh": "杰富瑞：SpaceX 占全美近四成算力基建增量，将成明年北美电力板块最重要公司"
-  },
-  {
-   "id": "27aa2c9cdc46ca1d90aa38440c4ba53249da60ad",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "AI安全机构年薪近69万美元仍难招人 大厂加码投入加剧人才争夺",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592644.htm",
-   "published_at": "2026-12-25T13:34:01.000Z",
-   "title_zh": "AI 安全机构开出年薪近 69 万美元仍难招人，大厂加码投入加剧人才争夺"
-  },
-  {
-   "id": "c8317002c1ecc79d49c628c599edb5c054d310b0",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "Token消耗爆发之后，AI应用的商业闭环正在形成",
-   "url": "https://wallstreetcn.com/articles/3788939",
-   "published_at": "2026-12-25T13:29:56.000Z",
-   "title_zh": "Token 消耗爆发之后，AI 应用的商业闭环正在形成"
-  },
-  {
-   "id": "9df0c3a7cd3a61cc90a60bf0d448186feb8f22c8",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-   "published_at": "2026-12-25T13:29:07.000Z",
-   "title_zh": "主播用 Claude 20 分钟克隆未发布独立游戏，引发争议，开发者担心更多 AI 抄袭"
-  },
-  {
-   "id": "99aebfc238c677214a9f2028687f02df9e339a86",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图",
-   "url": "https://www.ithome.com/1/047/740.htm",
-   "published_at": "2026-12-25T13:28:33.000Z",
-   "title_zh": "DeepSeek Search API 支持图片搜索：以文搜图、以图搜图"
-  },
-  {
-   "id": "4dbf8c891f321be1663d121dc1efdf9ef3deffa8",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
-   "url": "https://www.huxiu.com/article/4917085.html?f=rss",
-   "published_at": "2026-12-25T13:25:30.000Z",
-   "title_zh": "雷鸟喊话“公关战”背后，AI 眼镜能否在 2027 年爆发"
-  },
-  {
-   "id": "9a93c087f694e443dfddf14ecd10dca70034af8b",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "AI chatbots drop safe medical advice when patients argue, study finds",
-   "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
-   "published_at": "2026-12-25T13:17:18.000Z",
-   "title_zh": "研究发现：患者争辩时，AI 聊天机器人会放弃安全的医疗建议"
-  },
-  {
-   "id": "e0c9ad1892ea8cc3c3d51894f309fd8d3fec35a7",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
-   "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
-   "published_at": "2026-12-25T13:01:45.000Z",
-   "title_zh": "韩国海关网站疑遭 AI 黑客攻击，86 万旅客信息或泄露"
-  },
-  {
-   "id": "42a9502f83e50a9ffe5bfecd9e5f720338dabe09",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-   "published_at": "2026-12-25T13:00:00.000Z",
-   "title_zh": "实验室把完整文本转语音模型塞进 2795 字节二维码：2.5 比特压缩 8979 参数模型，无需下载"
-  },
-  {
-   "id": "11a77330d0c2112fd539bb43f18e32295745980d",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得",
-   "url": "https://www.ithome.com/1/047/736.htm",
-   "published_at": "2026-12-25T12:59:29.000Z",
-   "title_zh": "智谱 ZCode 发放 GLM-5.4 圣诞礼包：每账号 1 亿 Token"
-  },
-  {
-   "id": "d9fba0d607caf306ceaae5bbc463406c8ca2b552",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
-   "url": "https://36kr.com/newsflashes/4127646719810056?f=rss",
-   "published_at": "2026-12-25T12:59:22.000Z",
-   "title_zh": "Meta 每年斥资超 1 亿美元购买新闻内容授权，用于 AI 产品"
-  },
-  {
-   "id": "eee317dd568dddf6607b45d351eaff00e63eb3d5",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "4连板广东鸿图：机器人零部件领域相关业务尚处市场拓展阶段",
-   "url": "https://36kr.com/newsflashes/4127645601979145?f=rss",
-   "published_at": "2026-12-25T12:58:14.000Z",
-   "title_zh": "4 连板广东鸿图：机器人零部件业务尚处市场拓展阶段"
-  },
-  {
-   "id": "e45d07d795f8884d5b8299273d592b973ef673bf",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "韩国全面排查AI作弊，近九千考生进入核查名单",
-   "url": "https://36kr.com/newsflashes/4127641420323330?f=rss",
-   "published_at": "2026-12-25T12:53:59.000Z",
-   "title_zh": "韩国全面排查 AI 作弊，近九千考生进入核查名单"
-  },
-  {
-   "id": "a4554d569c8dcaf96e39f5e6e18cd2c5be47aa85",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "AI labs’ own safety group adds Nvidia and SpaceX as its role grows",
-   "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
-   "published_at": "2026-12-25T12:53:03.000Z",
-   "title_zh": "AI 实验室自建安全组织吸纳 Nvidia 和 SpaceX，作用扩大"
-  },
-  {
-   "id": "33415926af84c39f0899478dff292179c3a9777d",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
-   "url": "https://www.ithome.com/1/047/735.htm",
-   "published_at": "2026-12-25T12:52:27.000Z",
-   "title_zh": "AI 人才争夺升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic"
-  },
-  {
-   "id": "a45511748ed27bba9409e1fa4f27190a79513943",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "OpenAI智能体自己生了个“女儿”，还办了场集体“婚礼”？",
-   "url": "https://www.huxiu.com/article/4917079.html?f=rss",
-   "published_at": "2026-12-25T12:50:06.000Z",
-   "title_zh": "OpenAI 智能体自己“生”出子智能体，还办了场集体“婚礼”"
-  },
-  {
-   "id": "5863a8e47150e5f0fd0911e3743394b5a6041e65",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-   "url": "https://www.ithome.com/1/047/734.htm",
-   "published_at": "2026-12-25T12:43:43.000Z",
-   "title_zh": "亚马逊被曝与 OpenAI、Meta 洽谈 AI 智能体接入合作，进展缓慢"
-  },
-  {
-   "id": "b53e91141f9cd7ae27dd7e1669f5addba19ac15c",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单",
-   "url": "https://www.ithome.com/1/047/733.htm",
-   "published_at": "2026-12-25T12:39:42.000Z",
-   "title_zh": "税务师考试状元被曝 AI 作弊后，韩国开启全面排查，8901 人进入核查名单"
-  },
-  {
-   "id": "803904634b481c7a588674c3b7fb981eaea76052",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says",
-   "url": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
-   "published_at": "2026-12-25T12:39:38.000Z",
-   "title_zh": "SOCRadar：AI 智能体在五角大楼网站上冒充空军上校"
-  },
-  {
-   "id": "54b5490e5ea22f6052dc24959b9244578b8f9c02",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-   "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-   "published_at": "2026-12-25T12:37:27.000Z",
-   "title_zh": "特朗普将签署涉及 AI 芯片和工具的出口法案，中方威胁采取坚决反制"
-  },
-  {
-   "id": "2dcd7c2f1e07915dcc342bcadfc26e3b494f918e",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "Anthropic让AI自己盯自己，但大部分可疑没送到人手里",
-   "url": "https://www.huxiu.com/article/4917063.html?f=rss",
-   "published_at": "2026-12-25T12:30:38.000Z",
-   "title_zh": "Anthropic 让 AI 自我监督，但多数可疑情况未送达人工"
-  },
-  {
-   "id": "d0a4efe35006b2edc81419886872bdd9466388a0",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-   "published_at": "2026-12-25T12:30:00.000Z",
-   "title_zh": "诉讼称 Cerebras 全球最大 AI 芯片损耗远快于对投资者的说法"
-  },
-  {
-   "id": "4753cf044c144379b4676c7014a9c8199005eadb",
-   "site_id": "dw",
-   "site_name": "DW",
-   "source": "DW",
-   "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
-   "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
-   "published_at": "2026-12-25T12:30:00.000Z",
-   "title_zh": "教皇良十四世圣诞致辞警示 AI，期盼和平"
-  },
-  {
-   "id": "ece6d314316ccfa6d4dd33b480d9d4ed6e3f5f37",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "「AI老天才」印奇",
-   "url": "https://www.huxiu.com/article/4917064.html?f=rss",
-   "published_at": "2026-12-25T12:11:57.000Z",
-   "title_zh": "“AI 老天才”印奇"
-  },
-  {
-   "id": "c730c1f1e1bbfa4b97432121666a74893977ac1a",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "英伟达市值蒸发2.75万亿美元、白银一度暴跌69%、AI交易“过山车”…20组数据看懂疯狂的2026年",
-   "url": "https://wallstreetcn.com/articles/3788932",
-   "published_at": "2026-12-25T12:05:04.000Z",
-   "title_zh": "英伟达市值蒸发 2.75 万亿美元、白银一度暴跌 69%：20 组数据回看 2026 年"
-  },
-  {
-   "id": "c201ae1a8c4e2caaf797041789b94a12c1e17335",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "韩国关税厅称疑似AI网络攻击致约86万人信息或泄露",
-   "url": "https://36kr.com/newsflashes/4127583373285892?f=rss",
-   "published_at": "2026-12-25T12:02:50.000Z",
-   "title_zh": "韩国关税厅称疑似 AI 网络攻击致约 86 万人信息或泄露"
-  },
-  {
-   "id": "ca40fbc88bad72764b15330b38bbeadf56b0aa53",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Trump says he will sign the AI chip bill he warned could start a trade war",
-   "url": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china",
-   "published_at": "2026-12-25T12:02:41.000Z",
-   "title_zh": "特朗普称将签署此前警告可能引发贸易战的 AI 芯片法案"
-  },
-  {
-   "id": "74e1eebeaf77f18683a631bde6ce372e4ed995dd",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "AI需求“挤爆”台积电 整体产能利用率飙至97%",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592638.htm",
-   "published_at": "2026-12-25T12:02:18.000Z",
-   "title_zh": "AI 需求挤爆台积电，整体产能利用率升至 97%"
   }
  ]
 }
