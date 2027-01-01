@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:00:30.216Z",
+ "generated_at": "2027-01-01T12:00:33.755Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -7,6 +7,236 @@
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "2c7b3111701b0646ddb76e13c56e478dfb7d8c16",
+   "site_id": "gh-hot",
+   "site_name": "GitHub",
+   "source": "GitHub",
+   "title": "GitHub 今日热门项目 firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "published_at": "2027-01-01T12:00:33.755Z",
+   "title_zh": "GitHub 热门项目 firecrawl：为智能体连接网络与知识库的基础设施"
+  },
+  {
+   "id": "ce2621cfdb8b98f0111646d160efd732e923c144",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "published_at": "2027-01-01T11:40:00.000Z",
+   "title_zh": "开发者在 TI-84 计算器上跑起不到 1MB 的 AI 模型，可离线自动编写程序（48MHz CPU、150KB 内存、374 万参数）"
+  },
+  {
+   "id": "42c322a9720b49ce042706ae58795a1532717788",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+   "url": "https://www.ithome.com/1/050/811.htm",
+   "published_at": "2027-01-01T11:24:59.000Z",
+   "title_zh": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理"
+  },
+  {
+   "id": "9046632e1dfc70bda3b208905edc1bc598ddbfc7",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Musk’s Grok 5 nearly catches Claude and GPT, but few people can use it",
+   "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
+   "published_at": "2027-01-01T11:21:44.000Z",
+   "title_zh": "马斯克的 Grok 5 性能逼近 Claude 和 GPT，但能用的人很少"
+  },
+  {
+   "id": "cdf2e25dcc0df3bc2bcc95b238cdfdf62f133433",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+   "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+   "published_at": "2027-01-01T11:11:52.000Z",
+   "title_zh": "马斯克称 SpaceX 的新 Grok 模型用于竞争对手 AI 研究时不会受限"
+  },
+  {
+   "id": "69abcfe0775d7fd7c9b9b9d4aaf06ba012e94284",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+   "published_at": "2027-01-01T11:10:12.000Z",
+   "title_zh": "纽约 AI 安全法生效：开发者须在 72 小时内报告重大事件"
+  },
+  {
+   "id": "78819462c954f9f4398b8142126e31ef8a20f3c2",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "AI labs have hired safety auditors, US spy chief says, but few are named",
+   "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
+   "published_at": "2027-01-01T11:03:38.000Z",
+   "title_zh": "美国情报负责人称 AI 实验室已聘请安全审计方，但公开名字的很少"
+  },
+  {
+   "id": "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "published_at": "2027-01-01T11:00:01.000Z",
+   "title_zh": "OpenAI、Anthropic、Google、Meta 等将受纽约 RAISE 法案监管，1 月 1 日起生效"
+  },
+  {
+   "id": "9658990ff143cd2174c36443a47f3c8b2054b761",
+   "site_id": "gh-ollama",
+   "site_name": "Ollama",
+   "source": "Ollama",
+   "title": "Ollama v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+   "published_at": "2027-01-01T10:59:28.000Z",
+   "title_zh": "Ollama v0.41.0-rc3：修复 macOS 上“移到应用程序”后的升级问题"
+  },
+  {
+   "id": "04b7d1d1715a0b79d7087c9cd22d3a7acf8ab2aa",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+   "published_at": "2027-01-01T10:54:23.000Z",
+   "title_zh": "AI 热点：特朗普空袭古巴、谷歌遭黑客攻击、辛顿发出 AI 切尔诺贝利式警告"
+  },
+  {
+   "id": "e6fe1fbd27ab80eb4e1ac48ff8dce8b3316dee8d",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Starcloud may launch 88,000 AI satellites, despite problems with its first",
+   "url": "https://thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space",
+   "published_at": "2027-01-01T10:53:57.000Z",
+   "title_zh": "Starcloud 或将发射 88000 颗 AI 卫星，尽管首颗卫星出现问题"
+  },
+  {
+   "id": "78bc791c16b98050b318fcc18979d051a1fd8c50",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "智能体卖的是结果，还是账期？",
+   "url": "https://www.huxiu.com/article/4919133.html?f=rss",
+   "published_at": "2027-01-01T10:45:43.000Z",
+   "title_zh": "智能体卖的是结果，还是账期？"
+  },
+  {
+   "id": "7cce15ac82a6603f7156331f4bb4d94077f11250",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "OpenAI’s gravity proof may settle a 1997 bet against Stephen Hawking",
+   "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+   "published_at": "2027-01-01T10:45:40.000Z",
+   "title_zh": "OpenAI 的引力证明或将了结 1997 年与霍金的一场赌约"
+  },
+  {
+   "id": "30269583a53917fe061d7c47b1a702039c13b3b4",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+   "published_at": "2027-01-01T10:43:05.000Z",
+   "title_zh": "让 AI 谈判购车价格，租赁费用省下 1000 美元"
+  },
+  {
+   "id": "6bc00d2766adbb673c851a8d71627412e330deb5",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+   "published_at": "2027-01-01T10:42:12.000Z",
+   "title_zh": "用 AI 改造显示器固件，实现厂商未提供的功能"
+  },
+  {
+   "id": "3c295582f772657be9959e8a5c4cbfbb8bb7c9dd",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "The U.S. and UAE are taking different approaches to AI rules. That could shape where companies invest",
+   "url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "published_at": "2027-01-01T10:38:00.000Z",
+   "title_zh": "美国与阿联酋采取不同的 AI 监管思路，或影响企业投资方向"
+  },
+  {
+   "id": "0d3b29daf086714294bee9821ef21d6f7cce03cc",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "FAA gets an option on 10% of the AI start-up behind its air traffic tool",
+   "url": "https://thenextweb.com/news/faa-stake-air-space-intelligence-smart-ai-warrant",
+   "published_at": "2027-01-01T10:35:19.000Z",
+   "title_zh": "FAA 获得空管工具背后 AI 初创公司 10% 股权的期权"
+  },
+  {
+   "id": "aaded6b31320645a2aaadd8b9e9b11af2339b5eb",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "LG将在CES 2027推出Onspire品牌 要让汽车从“加装AI”走向“围绕AI打造”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593698.htm",
+   "published_at": "2027-01-01T10:32:47.000Z",
+   "title_zh": "LG 将在 CES 2027 推出 Onspire 品牌，让汽车从“加装 AI”转向“围绕 AI 打造”"
+  },
+  {
+   "id": "ed3a7d6a94d0b27c845d2d4cdca0eb46498e551c",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "China’s draft AI law could force companies to destroy an AI system",
+   "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+   "published_at": "2027-01-01T10:25:59.000Z",
+   "title_zh": "中国 AI 法律草案或要求企业销毁 AI 系统"
+  },
+  {
+   "id": "b8e67b8a0be51d6bf90da8230f78f0d7a5e6f734",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Snap SVP says engineers are now holding standups with their AI agents",
+   "url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
+   "published_at": "2027-01-01T10:16:01.000Z",
+   "title_zh": "Snap 高级副总裁称工程师现在与 AI 智能体开站会"
+  },
+  {
+   "id": "0d8d3ee4719acfa8591b9e2fd2fc7f82dad44ae2",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
+   "url": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
+   "published_at": "2027-01-01T10:11:12.000Z",
+   "title_zh": "OpenAI 的 Codex 应用即使关闭分析也会上传用户未完成的代码"
+  },
+  {
+   "id": "29fd832ef9bee70b01ffe5cd454a8cc5565ae9b3",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "谷歌 TPU 外售、AMD 机柜反攻：英伟达的算力霸权，终于裂了一道缝",
+   "url": "https://www.huxiu.com/article/4919123.html?f=rss",
+   "published_at": "2027-01-01T10:04:58.000Z",
+   "title_zh": "谷歌 TPU 外售、AMD 机柜反攻：英伟达的算力霸权出现裂缝"
+  },
+  {
+   "id": "5ad16065798861f5305550b7f3c9b84a06f2cbb1",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Execs from Mars, BCG, and H&R Block reveal what they’re bringing into 2027: smarter AI habits, 4:30 a.m. morning routines, and human connection",
+   "url": "https://fortune.com/2027/01/01/execs-mars-bcg-hr-blcok-reveal-bringing-into-2027-smarter-ai-habits-430-am-morning-routine-human-connection/",
+   "published_at": "2027-01-01T10:00:00.000Z",
+   "title_zh": "Mars、BCG、H&R Block 高管谈 2027 年计划：更聪明的 AI 习惯、凌晨 4:30 早起与人际连接"
+  },
   {
    "id": "1bb9132324dc83617827d209eafd34101173aaae",
    "site_id": "huxiu",
@@ -72,7 +302,7 @@
    "site_id": "ithome",
    "site_name": "IT之家",
    "source": "IT之家",
-   "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
+   "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场",
    "url": "https://www.ithome.com/1/050/790.htm",
    "published_at": "2027-01-01T09:10:45.000Z",
    "title_zh": "4 人 60 天训出 2.66T 开源 AI 基座 River-1-Base，部分基准超 DeepSeek V4 Pro"
@@ -712,7 +942,7 @@
    "site_id": "36kr",
    "site_name": "36氪",
    "source": "36氪",
-   "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
+   "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据��集与供应商关系",
    "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
    "published_at": "2027-01-01T03:47:31.000Z",
    "title_zh": "Anthropic 首席技术官就隐私事件致歉，承诺全面审查数据收集与供应商关系"
@@ -1862,7 +2092,7 @@
    "site_id": "tnw",
    "site_name": "The Next Web",
    "source": "The Next Web",
-   "title": "Claude’s Mac app sent chat titles to an outside firm, researcher says",
+   "title": "Anthropic admits Claude sent chat titles to an outside firm for 2.5 years",
    "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
    "published_at": "2026-12-31T13:34:22.000Z",
    "title_zh": "研究者称 Claude 的 Mac 应用把聊天标题发送给外部公司"
@@ -4538,26 +4768,6 @@
    "title_zh": "国内视频大模型密集迭代，头部模型能力差距明显缩小"
   },
   {
-   "id": "a26021867a907a47a06cd3a7acc21ca99cf8c546",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "\"묻는 AI에서 일 맡기는 AI로\" - 12월 영풍문고 AI 베스트셀러 10선",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=219028",
-   "published_at": "2026-12-31T00:00:00.000Z",
-   "title_zh": "从“提问的 AI”到“交办工作的 AI”：12 月永丰文库 AI 畅销书十选"
-  },
-  {
-   "id": "9de14dee8e4bb40bc1b27665f2d67592fe3bbcc2",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI리더의 서가] AI 시대 수학 펀더멘털",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218780",
-   "published_at": "2026-12-31T00:00:00.000Z",
-   "title_zh": "AI 时代的数学基础"
-  },
-  {
    "id": "6721465e5ec53b1a989237c78d9408a4c316bdec",
    "site_id": "hf-papers",
    "site_name": "Hugging Face Papers",
@@ -4626,6 +4836,26 @@
    "url": "https://huggingface.co/papers/2612.47191",
    "published_at": "2026-12-31T00:00:00.000Z",
    "title_zh": "PreciseGen：在统一多模态模型中实现精确的图像生成与编辑"
+  },
+  {
+   "id": "a26021867a907a47a06cd3a7acc21ca99cf8c546",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "\"묻는 AI에서 일 맡기는 AI로\" - 12월 영풍문고 AI 베스트셀러 10선",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219028",
+   "published_at": "2026-12-31T00:00:00.000Z",
+   "title_zh": "从“提问的 AI”到“交办工作的 AI”：12 月永丰文库 AI 畅销书十选"
+  },
+  {
+   "id": "9de14dee8e4bb40bc1b27665f2d67592fe3bbcc2",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[AI리더의 서가] AI 시대 수학 펀더멘털",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218780",
+   "published_at": "2026-12-31T00:00:00.000Z",
+   "title_zh": "AI 时代的数学基础"
   },
   {
    "id": "9445833e8d595af79f82d74bbb6b6bb80589f2eb",
@@ -22733,286 +22963,6 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1592638.htm",
    "published_at": "2026-12-25T12:02:18.000Z",
    "title_zh": "AI 需求挤爆台积电，整体产能利用率升至 97%"
-  },
-  {
-   "id": "d5444169b69de5770936e1b09c666669b2b2ba41",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "published_at": "2026-12-25T12:00:01.000Z",
-   "title_zh": "AI 加速网络攻击，但攻击套路并不陌生"
-  },
-  {
-   "id": "c1091c55604d60f6c2c34a84264fae6431734663",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "published_at": "2026-12-25T12:00:00.000Z",
-   "title_zh": "黄仁勋与创始人神话的阴暗面"
-  },
-  {
-   "id": "3e024b28a80a11168ed1d92ce422a441e9bdd6dc",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "教皇利奥十四世圣诞弥撒再谈AI风险：别让经济利益凌驾于人的尊严之上",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592632.htm",
-   "published_at": "2026-12-25T11:53:21.000Z",
-   "title_zh": "教皇利奥十四世圣诞弥撒再谈 AI 风险：经济利益不应凌驾于人的尊严"
-  },
-  {
-   "id": "5a4fc1e73a54332deacfec63d80f476c0957d183",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592628.htm",
-   "published_at": "2026-12-25T11:51:52.000Z",
-   "title_zh": "亚马逊正洽谈接入 Meta 与 OpenAI 的 AI 智能代理"
-  },
-  {
-   "id": "4258e078675868852eb89b350f2035c99864abd1",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "行云科技：签订3.13亿元算力服务合同",
-   "url": "https://36kr.com/newsflashes/4127564934765056?f=rss",
-   "published_at": "2026-12-25T11:49:02.000Z",
-   "title_zh": "行云科技签订 3.13 亿元算力服务合同"
-  },
-  {
-   "id": "a47b7b6744a8a1779547b273c85245a0decdebd4",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
-   "url": "https://36kr.com/newsflashes/4127547186469638?f=rss",
-   "published_at": "2026-12-25T11:35:01.000Z",
-   "title_zh": "亚马逊正洽谈接入 Meta 与 OpenAI 的 AI 智能代理"
-  },
-  {
-   "id": "61637ecb84ed96e5f6c553fba73e82e48c2cb105",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "I put passkeys on Gmail, PayPal, and 3 more accounts in case AI learns to watch me type",
-   "url": "https://www.androidpolice.com/5-accounts-need-passkeys/",
-   "published_at": "2026-12-25T11:30:10.000Z",
-   "title_zh": "我给 Gmail、PayPal 等 5 个账户启用了通行密钥，以防 AI 学会窥视我的键盘输入"
-  },
-  {
-   "id": "1b5850d498be880a5c33880e268ddc612800ee1a",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
-   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-   "published_at": "2026-12-25T11:30:00.000Z",
-   "title_zh": "微软将 Notepad 的 7 项 AI 工具和 Paint 的 Image Creator 设为付费，每月 9.99 美元起，Generative Erase 仍免费"
-  },
-  {
-   "id": "e4790290876898780576933232a7c805187cba36",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-   "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-   "published_at": "2026-12-25T11:23:20.000Z",
-   "title_zh": "法庭文件显示，Meta 每年花费“超过 1 亿美元”授权新闻内容用于 AI"
-  },
-  {
-   "id": "8c6b849fa12220688d25b46f141b824fba0d5eb5",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "天融信：股票交易异常波动，后量子密码及AI安全业务暂未形成大规模收入",
-   "url": "https://36kr.com/newsflashes/4127538224880136?f=rss",
-   "published_at": "2026-12-25T11:21:50.000Z",
-   "title_zh": "天融信：股票交易异常波动，后量子密码及 AI 安全业务暂未形成大规模收入"
-  },
-  {
-   "id": "50d031d14f1cc7f96aa8e128fa43eba23ae72289",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "又一家70亿美金独角兽，给AI做搜索，一门被低估的超级生意",
-   "url": "https://www.huxiu.com/article/4917052.html?f=rss",
-   "published_at": "2026-12-25T11:19:03.000Z",
-   "title_zh": "又一家估值 70 亿美元的独角兽做 AI 搜索，一门被低估的大生意"
-  },
-  {
-   "id": "8a96b30d9c9f85cb47e8e573be873e0282e260e0",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "马斯克：明年AI将在全部领域超越人类",
-   "url": "https://wallstreetcn.com/articles/3788924",
-   "published_at": "2026-12-25T11:16:40.000Z",
-   "title_zh": "马斯克：明年 AI 将在所有领域超越人类"
-  },
-  {
-   "id": "286e6d6e75e84daa2b4e89bf35c78b0ae981d7a9",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "十年后：柯洁再谈AI，樊麾蒸馏了自己",
-   "url": "https://www.huxiu.com/article/4917051.html?f=rss",
-   "published_at": "2026-12-25T11:16:25.000Z",
-   "title_zh": "十年后柯洁再谈 AI，樊麾蒸馏了自己"
-  },
-  {
-   "id": "5c6a2b594d9eb3b53f367ed6014c502e5287b772",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "江波龙：AI Storage Core已向全球知名机器人企业送样及导入",
-   "url": "https://36kr.com/newsflashes/4127536694663941?f=rss",
-   "published_at": "2026-12-25T11:14:24.000Z",
-   "title_zh": "江波龙：AI Storage Core 已向全球知名机器人企业送样并导入"
-  },
-  {
-   "id": "f45f749bc94ad1c40dddf18f4f6a7c0d7e4b6fd2",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
-   "url": "https://www.ithome.com/1/047/681.htm",
-   "published_at": "2026-12-25T11:13:48.000Z",
-   "title_zh": "女子用 AI 开发“任务”App 意外走红，让男友像玩《GTA 6》一样做任务"
-  },
-  {
-   "id": "7f025e354f2ec405f4dc04a28b7226afe62d363f",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-   "url": "https://www.tmtpost.com/8252822.html",
-   "published_at": "2026-12-25T11:07:08.000Z",
-   "title_zh": "算力成为生息资产，国银金租瞄准 AI 产业的另一门生意"
-  },
-  {
-   "id": "e1eb952dd062e618c927a2f5813e81af7d924561",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
-   "url": "https://www.tmtpost.com/8252005.html",
-   "published_at": "2026-12-25T11:07:05.000Z",
-   "title_zh": "Anthropic 要建一座“黄金图书馆”，收纳人类几千年的知识"
-  },
-  {
-   "id": "d04453183f6fff810dfc94c80a20f04df709589f",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom",
-   "url": "https://www.businessinsider.com/jensen-huang",
-   "published_at": "2026-12-25T11:03:01.000Z",
-   "title_zh": "黄仁勋的职业历程：英伟达创始人，如今深陷 AI 热潮争议"
-  },
-  {
-   "id": "50d532ed965d5c7d7b70f98e71d4057f0e36738e",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
-   "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
-   "published_at": "2026-12-25T11:00:00.000Z",
-   "title_zh": "从黎曼猜想到灾害预测：定义 2026 年的 10 项 AI 突破"
-  },
-  {
-   "id": "38f417c9a3d36494abaedee6f5088a80097e1294",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
-   "url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
-   "published_at": "2026-12-25T10:52:01.000Z",
-   "title_zh": "从大厂跳槽创办 AI 初创公司，接下来的挑战是赚钱"
-  },
-  {
-   "id": "4e486c85223ee477fe3abe44db337c10ccb60e06",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%",
-   "url": "https://wallstreetcn.com/articles/3788912",
-   "published_at": "2026-12-25T10:42:15.000Z",
-   "title_zh": "中国 AI 云市场上半年同比增长 123%，阿里和火山引擎合占 52.8%"
-  },
-  {
-   "id": "54310d786ded6de5a647c8917422ab981c4de533",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "当时间不再回眸，AI为什么让我们开始厌恶“进步”？",
-   "url": "https://www.huxiu.com/article/4917027.html?f=rss",
-   "published_at": "2026-12-25T10:29:11.000Z",
-   "title_zh": "当时间不再回头，AI 为何让我们开始厌恶“进步”？"
-  },
-  {
-   "id": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
-   "site_id": "gh-vllm",
-   "site_name": "vLLM",
-   "source": "vLLM",
-   "title": "vLLM v0.36.0",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-   "published_at": "2026-12-25T10:21:27.000Z",
-   "title_zh": "vLLM v0.36.0 发布"
-  },
-  {
-   "id": "f18390fc4258a4ff8462a3e1f5379abff1238fbe",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "不卷基模的AI公司，凭什么留在牌桌上？",
-   "url": "https://www.tmtpost.com/8253063.html",
-   "published_at": "2026-12-25T10:19:14.000Z",
-   "title_zh": "不卷基础模型的 AI 公司，凭什么留在牌桌上？"
-  },
-  {
-   "id": "23b3088b2063dd6b2e924365c0dcf605e7c456d3",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-   "published_at": "2026-12-25T10:15:53.000Z",
-   "title_zh": "研究显示，AI 智能体仍难以把会议视频转化为完成的文件编辑"
-  },
-  {
-   "id": "d601ff4d9dff5791e1fd889b0d96c747d541ef3a",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "Math students are flooding some elite grad schools, even as AI upends the field",
-   "url": "https://www.businessinsider.com/math-ai-grad-school-enrollment-2026-12",
-   "published_at": "2026-12-25T10:07:02.000Z",
-   "title_zh": "尽管 AI 冲击数学领域，数学专业学生仍涌入部分顶尖研究生院"
-  },
-  {
-   "id": "6988874b0c94492e58f5bdac3d768c8a730bd061",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "3.25亿并购，航天腕表厂押注机器人关节股价创新高",
-   "url": "https://www.huxiu.com/article/4917020.html?f=rss",
-   "published_at": "2026-12-25T10:06:55.000Z",
-   "title_zh": "航天腕表厂以 3.25 亿元并购机器人关节业务，股价创新高"
-  },
-  {
-   "id": "ea02f53a0f717c00bbf7c8c4b2ccd3da6eb232fe",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "This 12-year-old created an AI investment research analyst reachable via iMessage",
-   "url": "https://www.businessinsider.com/gen-alpha-founder-ai-stock-research-analyst-text-message-2026-12",
-   "published_at": "2026-12-25T10:02:01.000Z",
-   "title_zh": "12 岁少年打造可通过 iMessage 使用的 AI 投研分析师"
   }
  ]
 }

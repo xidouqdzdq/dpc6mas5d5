@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01T10:00:30.216Z",
+ "updated_at": "2027-01-01T12:00:33.755Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2298,
+ "count": 2293,
  "items": [
   {
    "id": "c425ac571b6762a804ba5136a82f0df546be1376",
@@ -107,6 +107,22 @@
    "source_url": "https://aiera.com.cn/asi-post.html?id=129419",
    "published_at": "2026-12-26T00:00:54.000Z",
    "score": 8
+  },
+  {
+   "id": "ce2621cfdb8b98f0111646d160efd732e923c144",
+   "title": "开发者在 TI-84 计算器上跑起不到 1MB 的 AI 模型，可离线自动编写程序（48MHz CPU、150KB 内存、374 万参数）",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "published_at": "2027-01-01T11:40:00.000Z",
+   "score": 7
+  },
+  {
+   "id": "9046632e1dfc70bda3b208905edc1bc598ddbfc7",
+   "title": "马斯克的 Grok 5 性能逼近 Claude 和 GPT，但能用的人很少",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
+   "published_at": "2027-01-01T11:21:44.000Z",
+   "score": 7
   },
   {
    "id": "7b2dc9d0758bedec18481c16238237af2f0c8d08",
@@ -987,6 +1003,30 @@
    "source_url": "https://www.ithome.com/1/047/740.htm",
    "published_at": "2026-12-25T13:28:33.000Z",
    "score": 7
+  },
+  {
+   "id": "69abcfe0775d7fd7c9b9b9d4aaf06ba012e94284",
+   "title": "纽约 AI 安全法生效：开发者须在 72 小时内报告重大事件",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+   "published_at": "2027-01-01T11:10:12.000Z",
+   "score": 6
+  },
+  {
+   "id": "0d8d3ee4719acfa8591b9e2fd2fc7f82dad44ae2",
+   "title": "OpenAI 的 Codex 应用即使关闭分析也会上传用户未完成的代码",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
+   "published_at": "2027-01-01T10:11:12.000Z",
+   "score": 6
+  },
+  {
+   "id": "29fd832ef9bee70b01ffe5cd454a8cc5565ae9b3",
+   "title": "谷歌 TPU 外售、AMD 机柜反攻：英伟达的算力霸权出现裂缝",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919123.html?f=rss",
+   "published_at": "2027-01-01T10:04:58.000Z",
+   "score": 6
   },
   {
    "id": "1bb9132324dc83617827d209eafd34101173aaae",
@@ -4053,36 +4093,44 @@
    "score": 6
   },
   {
-   "id": "5a4fc1e73a54332deacfec63d80f476c0957d183",
-   "title": "亚马逊正洽谈接入 Meta 与 OpenAI 的 AI 智能代理",
-   "source": "cnBeta",
-   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592628.htm",
-   "published_at": "2026-12-25T11:51:52.000Z",
-   "score": 6
+   "id": "2c7b3111701b0646ddb76e13c56e478dfb7d8c16",
+   "title": "GitHub 热门项目 firecrawl：为智能体连接网络与知识库的基础设施",
+   "source": "GitHub",
+   "source_url": "https://github.com/firecrawl/firecrawl",
+   "published_at": "2027-01-01T12:00:33.755Z",
+   "score": 5
   },
   {
-   "id": "1b5850d498be880a5c33880e268ddc612800ee1a",
-   "title": "微软将 Notepad 的 7 项 AI 工具和 Paint 的 Image Creator 设为付费，每月 9.99 美元起，Generative Erase 仍免费",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-   "published_at": "2026-12-25T11:30:00.000Z",
-   "score": 6
+   "id": "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
+   "title": "OpenAI、Anthropic、Google、Meta 等将受纽约 RAISE 法案监管，1 月 1 日起生效",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "published_at": "2027-01-01T11:00:01.000Z",
+   "score": 5
   },
   {
-   "id": "e4790290876898780576933232a7c805187cba36",
-   "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”授权新闻内容用于 AI",
+   "id": "7cce15ac82a6603f7156331f4bb4d94077f11250",
+   "title": "OpenAI 的引力证明或将了结 1997 年与霍金的一场赌约",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+   "published_at": "2027-01-01T10:45:40.000Z",
+   "score": 5
+  },
+  {
+   "id": "ed3a7d6a94d0b27c845d2d4cdca0eb46498e551c",
+   "title": "中国 AI 法律草案或要求企业销毁 AI 系统",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+   "published_at": "2027-01-01T10:25:59.000Z",
+   "score": 5
+  },
+  {
+   "id": "b8e67b8a0be51d6bf90da8230f78f0d7a5e6f734",
+   "title": "Snap 高级副总裁称工程师现在与 AI 智能体开站会",
    "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-   "published_at": "2026-12-25T11:23:20.000Z",
-   "score": 6
-  },
-  {
-   "id": "23b3088b2063dd6b2e924365c0dcf605e7c456d3",
-   "title": "研究显示，AI 智能体仍难以把会议视频转化为完成的文件编辑",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-   "published_at": "2026-12-25T10:15:53.000Z",
-   "score": 6
+   "source_url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
+   "published_at": "2027-01-01T10:16:01.000Z",
+   "score": 5
   },
   {
    "id": "1096715710e1349b4177112ae9f127eeee8a232b",
@@ -8509,60 +8557,76 @@
    "score": 5
   },
   {
-   "id": "d5444169b69de5770936e1b09c666669b2b2ba41",
-   "title": "AI 加速网络攻击，但攻击套路并不陌生",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "published_at": "2026-12-25T12:00:01.000Z",
-   "score": 5
+   "id": "cdf2e25dcc0df3bc2bcc95b238cdfdf62f133433",
+   "title": "马斯克称 SpaceX 的新 Grok 模型用于竞争对手 AI 研究时不会受限",
+   "source": "Business Insider",
+   "source_url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+   "published_at": "2027-01-01T11:11:52.000Z",
+   "score": 4
   },
   {
-   "id": "50d031d14f1cc7f96aa8e128fa43eba23ae72289",
-   "title": "又一家估值 70 亿美元的独角兽做 AI 搜索，一门被低估的大生意",
+   "id": "78819462c954f9f4398b8142126e31ef8a20f3c2",
+   "title": "美国情报负责人称 AI 实验室已聘请安全审计方，但公开名字的很少",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
+   "published_at": "2027-01-01T11:03:38.000Z",
+   "score": 4
+  },
+  {
+   "id": "e6fe1fbd27ab80eb4e1ac48ff8dce8b3316dee8d",
+   "title": "Starcloud 或将发射 88000 颗 AI 卫星，尽管首颗卫星出现问题",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space",
+   "published_at": "2027-01-01T10:53:57.000Z",
+   "score": 4
+  },
+  {
+   "id": "78bc791c16b98050b318fcc18979d051a1fd8c50",
+   "title": "智能体卖的是结果，还是账期？",
    "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917052.html?f=rss",
-   "published_at": "2026-12-25T11:19:03.000Z",
-   "score": 5
+   "source_url": "https://www.huxiu.com/article/4919133.html?f=rss",
+   "published_at": "2027-01-01T10:45:43.000Z",
+   "score": 4
   },
   {
-   "id": "e1eb952dd062e618c927a2f5813e81af7d924561",
-   "title": "Anthropic 要建一座“黄金图书馆”，收纳人类几千年的知识",
-   "source": "钛媒体",
-   "source_url": "https://www.tmtpost.com/8252005.html",
-   "published_at": "2026-12-25T11:07:05.000Z",
-   "score": 5
+   "id": "30269583a53917fe061d7c47b1a702039c13b3b4",
+   "title": "让 AI 谈判购车价格，租赁费用省下 1000 美元",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+   "published_at": "2027-01-01T10:43:05.000Z",
+   "score": 4
   },
   {
-   "id": "50d532ed965d5c7d7b70f98e71d4057f0e36738e",
-   "title": "从黎曼猜想到灾害预测：定义 2026 年的 10 项 AI 突破",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
-   "published_at": "2026-12-25T11:00:00.000Z",
-   "score": 5
+   "id": "6bc00d2766adbb673c851a8d71627412e330deb5",
+   "title": "用 AI 改造显示器固件，实现厂商未提供的功能",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+   "published_at": "2027-01-01T10:42:12.000Z",
+   "score": 4
   },
   {
-   "id": "4e486c85223ee477fe3abe44db337c10ccb60e06",
-   "title": "中国 AI 云市场上半年同比增长 123%，阿里和火山引擎合占 52.8%",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788912",
-   "published_at": "2026-12-25T10:42:15.000Z",
-   "score": 5
+   "id": "3c295582f772657be9959e8a5c4cbfbb8bb7c9dd",
+   "title": "美国与阿联酋采取不同的 AI 监管思路，或影响企业投资方向",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "published_at": "2027-01-01T10:38:00.000Z",
+   "score": 4
   },
   {
-   "id": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
-   "title": "vLLM v0.36.0 发布",
-   "source": "vLLM",
-   "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-   "published_at": "2026-12-25T10:21:27.000Z",
-   "score": 5
+   "id": "0d3b29daf086714294bee9821ef21d6f7cce03cc",
+   "title": "FAA 获得空管工具背后 AI 初创公司 10% 股权的期权",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/faa-stake-air-space-intelligence-smart-ai-warrant",
+   "published_at": "2027-01-01T10:35:19.000Z",
+   "score": 4
   },
   {
-   "id": "f18390fc4258a4ff8462a3e1f5379abff1238fbe",
-   "title": "不卷基础模型的 AI 公司，凭什么留在牌桌上？",
-   "source": "钛媒体",
-   "source_url": "https://www.tmtpost.com/8253063.html",
-   "published_at": "2026-12-25T10:19:14.000Z",
-   "score": 5
+   "id": "aaded6b31320645a2aaadd8b9e9b11af2339b5eb",
+   "title": "LG 将在 CES 2027 推出 Onspire 品牌，让汽车从“加装 AI”转向“围绕 AI 打造”",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593698.htm",
+   "published_at": "2027-01-01T10:32:47.000Z",
+   "score": 4
   },
   {
    "id": "253ac9c35f74e5899cd38abfefe6f9e2343ab02e",
@@ -13157,44 +13221,12 @@
    "score": 4
   },
   {
-   "id": "c1091c55604d60f6c2c34a84264fae6431734663",
-   "title": "黄仁勋与创始人神话的阴暗面",
-   "source": "The Verge",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "published_at": "2026-12-25T12:00:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "a47b7b6744a8a1779547b273c85245a0decdebd4",
-   "title": "亚马逊正洽谈接入 Meta 与 OpenAI 的 AI 智能代理",
-   "source": "36氪",
-   "source_url": "https://36kr.com/newsflashes/4127547186469638?f=rss",
-   "published_at": "2026-12-25T11:35:01.000Z",
-   "score": 4
-  },
-  {
-   "id": "286e6d6e75e84daa2b4e89bf35c78b0ae981d7a9",
-   "title": "十年后柯洁再谈 AI，樊麾蒸馏了自己",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917051.html?f=rss",
-   "published_at": "2026-12-25T11:16:25.000Z",
-   "score": 4
-  },
-  {
-   "id": "7f025e354f2ec405f4dc04a28b7226afe62d363f",
-   "title": "算力成为生息资产，国银金租瞄准 AI 产业的另一门生意",
-   "source": "钛媒体",
-   "source_url": "https://www.tmtpost.com/8252822.html",
-   "published_at": "2026-12-25T11:07:08.000Z",
-   "score": 4
-  },
-  {
-   "id": "d04453183f6fff810dfc94c80a20f04df709589f",
-   "title": "黄仁勋的职业历程：英伟达创始人，如今深陷 AI 热潮争议",
-   "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/jensen-huang",
-   "published_at": "2026-12-25T11:03:01.000Z",
-   "score": 4
+   "id": "9658990ff143cd2174c36443a47f3c8b2054b761",
+   "title": "Ollama v0.41.0-rc3：修复 macOS 上“移到应用程序”后的升级问题",
+   "source": "Ollama",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+   "published_at": "2027-01-01T10:59:28.000Z",
+   "score": 3
   },
   {
    "id": "e2b62f6eeb7069cb11dbb5cc9d16ebe9ecfd83c7",
@@ -16733,92 +16765,28 @@
    "score": 3
   },
   {
-   "id": "3e024b28a80a11168ed1d92ce422a441e9bdd6dc",
-   "title": "教皇利奥十四世圣诞弥撒再谈 AI 风险：经济利益不应凌驾于人的尊严",
-   "source": "cnBeta",
-   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592632.htm",
-   "published_at": "2026-12-25T11:53:21.000Z",
-   "score": 3
-  },
-  {
-   "id": "4258e078675868852eb89b350f2035c99864abd1",
-   "title": "行云科技签订 3.13 亿元算力服务合同",
-   "source": "36氪",
-   "source_url": "https://36kr.com/newsflashes/4127564934765056?f=rss",
-   "published_at": "2026-12-25T11:49:02.000Z",
-   "score": 3
-  },
-  {
-   "id": "61637ecb84ed96e5f6c553fba73e82e48c2cb105",
-   "title": "我给 Gmail、PayPal 等 5 个账户启用了通行密钥，以防 AI 学会窥视我的键盘输入",
-   "source": "Android Police",
-   "source_url": "https://www.androidpolice.com/5-accounts-need-passkeys/",
-   "published_at": "2026-12-25T11:30:10.000Z",
-   "score": 3
-  },
-  {
-   "id": "8a96b30d9c9f85cb47e8e573be873e0282e260e0",
-   "title": "马斯克：明年 AI 将在所有领域超越人类",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788924",
-   "published_at": "2026-12-25T11:16:40.000Z",
-   "score": 3
-  },
-  {
-   "id": "5c6a2b594d9eb3b53f367ed6014c502e5287b772",
-   "title": "江波龙：AI Storage Core 已向全球知名机器人企业送样并导入",
-   "source": "36氪",
-   "source_url": "https://36kr.com/newsflashes/4127536694663941?f=rss",
-   "published_at": "2026-12-25T11:14:24.000Z",
-   "score": 3
-  },
-  {
-   "id": "f45f749bc94ad1c40dddf18f4f6a7c0d7e4b6fd2",
-   "title": "女子用 AI 开发“任务”App 意外走红，让男友像玩《GTA 6》一样做任务",
+   "id": "42c322a9720b49ce042706ae58795a1532717788",
+   "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/681.htm",
-   "published_at": "2026-12-25T11:13:48.000Z",
-   "score": 3
+   "source_url": "https://www.ithome.com/1/050/811.htm",
+   "published_at": "2027-01-01T11:24:59.000Z",
+   "score": 2
   },
   {
-   "id": "38f417c9a3d36494abaedee6f5088a80097e1294",
-   "title": "从大厂跳槽创办 AI 初创公司，接下来的挑战是赚钱",
-   "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
-   "published_at": "2026-12-25T10:52:01.000Z",
-   "score": 3
+   "id": "04b7d1d1715a0b79d7087c9cd22d3a7acf8ab2aa",
+   "title": "AI 热点：特朗普空袭古巴、谷歌遭黑客攻击、辛顿发出 AI 切尔诺贝利式警告",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+   "published_at": "2027-01-01T10:54:23.000Z",
+   "score": 2
   },
   {
-   "id": "54310d786ded6de5a647c8917422ab981c4de533",
-   "title": "当时间不再回头，AI 为何让我们开始厌恶“进步”？",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917027.html?f=rss",
-   "published_at": "2026-12-25T10:29:11.000Z",
-   "score": 3
-  },
-  {
-   "id": "d601ff4d9dff5791e1fd889b0d96c747d541ef3a",
-   "title": "尽管 AI 冲击数学领域，数学专业学生仍涌入部分顶尖研究生院",
-   "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/math-ai-grad-school-enrollment-2026-12",
-   "published_at": "2026-12-25T10:07:02.000Z",
-   "score": 3
-  },
-  {
-   "id": "6988874b0c94492e58f5bdac3d768c8a730bd061",
-   "title": "航天腕表厂以 3.25 亿元并购机器人关节业务，股价创新高",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917020.html?f=rss",
-   "published_at": "2026-12-25T10:06:55.000Z",
-   "score": 3
-  },
-  {
-   "id": "ea02f53a0f717c00bbf7c8c4b2ccd3da6eb232fe",
-   "title": "12 岁少年打造可通过 iMessage 使用的 AI 投研分析师",
-   "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/gen-alpha-founder-ai-stock-research-analyst-text-message-2026-12",
-   "published_at": "2026-12-25T10:02:01.000Z",
-   "score": 3
+   "id": "5ad16065798861f5305550b7f3c9b84a06f2cbb1",
+   "title": "Mars、BCG、H&R Block 高管谈 2027 年计划：更聪明的 AI 习惯、凌晨 4:30 早起与人际连接",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/2027/01/01/execs-mars-bcg-hr-blcok-reveal-bringing-into-2027-smarter-ai-habits-430-am-morning-routine-human-connection/",
+   "published_at": "2027-01-01T10:00:00.000Z",
+   "score": 2
   },
   {
    "id": "53b690908727dd7f0729be74c20bd595624e5847",
@@ -18130,14 +18098,6 @@
    "source": "PC Gamer",
    "source_url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
    "published_at": "2026-12-25T16:00:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "8c6b849fa12220688d25b46f141b824fba0d5eb5",
-   "title": "天融信：股票交易异常波动，后量子密码及 AI 安全业务暂未形成大规模收入",
-   "source": "36氪",
-   "source_url": "https://36kr.com/newsflashes/4127538224880136?f=rss",
-   "published_at": "2026-12-25T11:21:50.000Z",
    "score": 2
   },
   {
