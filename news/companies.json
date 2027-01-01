@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:00:27.078Z",
+ "updated_at": "2027-01-01T20:00:24.952Z",
  "min_mentions": 3,
  "count": 85,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 301
+   "mentions_7d": 299
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 206
+   "mentions_7d": 205
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 139
+   "mentions_7d": 140
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 99
+   "mentions_7d": 100
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 57
+   "mentions_7d": 58
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 49
+   "mentions_7d": 50
   },
   {
    "name": "DeepSeek",
@@ -115,7 +115,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 33
+   "mentions_7d": 34
   },
   {
    "name": "Apple",
@@ -971,17 +971,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "METR",
-   "zh": "METR",
-   "aliases": [
-    "METR"
-   ],
-   "domain": "metr.org",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 2
-  },
-  {
    "name": "UBTech",
    "zh": "优必选",
    "aliases": [
@@ -1110,6 +1099,17 @@
    "domain": "gigabyte.com",
    "cc": "TW",
    "ticker": "2376.TW",
+   "mentions_7d": 1
+  },
+  {
+   "name": "METR",
+   "zh": "METR",
+   "aliases": [
+    "METR"
+   ],
+   "domain": "metr.org",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 1
   },
   {

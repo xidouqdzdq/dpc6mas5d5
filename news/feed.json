@@ -1,11 +1,101 @@
 {
- "generated_at": "2027-01-01T18:00:27.078Z",
+ "generated_at": "2027-01-01T20:00:24.952Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "d33bf7b1821cf496c11041f227f51fd9c24d2fdf",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in",
+   "url": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa",
+   "published_at": "2027-01-01T19:45:13.000Z",
+   "title_zh": "美国机构须在1月3日前修复HaloPSA漏洞，AI工具正在寻找入侵途径"
+  },
+  {
+   "id": "965ea18b42d089f8270a8b920f02dd081e08e7e3",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "All six big AI developers join New York’s register as public reports open",
+   "url": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
+   "published_at": "2027-01-01T19:36:55.000Z",
+   "title_zh": "六大AI开发商全部登记加入纽约州名录，公开报告即将启动"
+  },
+  {
+   "id": "470f0c282e600194377240843f573c93a1c7e21a",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593728.htm",
+   "published_at": "2027-01-01T18:55:40.000Z",
+   "title_zh": "SpaceX称Grok 5用22万块英伟达GPU训练11天，已用于火箭制导测试"
+  },
+  {
+   "id": "60afb1c1ae32ae0a354acf1a4f79cc0b5226b99f",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
+   "url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
+   "published_at": "2027-01-01T18:47:34.000Z",
+   "title_zh": "研究者发现Claude Opus 5.6在25次测试中全部实现了用户追踪功能"
+  },
+  {
+   "id": "dc52f30bddaeb47b49116d182469edd7fc889d84",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "AI built a new maths theory, and experts don’t fully understand it yet",
+   "url": "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory",
+   "published_at": "2027-01-01T18:34:26.000Z",
+   "title_zh": "AI构建出一套新的数学理论，专家尚未完全理解"
+  },
+  {
+   "id": "b8e83284ec9c1f489b43829c86f6181df1925a03",
+   "site_id": "cna",
+   "site_name": "CNA",
+   "source": "CNA",
+   "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+   "url": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061",
+   "published_at": "2027-01-01T18:34:24.000Z",
+   "title_zh": "FT：即将出任美国众议院议长的杰弗里斯呼吁暂停AI发展"
+  },
+  {
+   "id": "fcf69c6f83b2754d391fb2cdfadf63f51ced5fa9",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
+   "url": "https://wallstreetcn.com/articles/3789380",
+   "published_at": "2027-01-01T18:11:54.000Z",
+   "title_zh": "Meta租用谷歌TPU，替代了多少英伟达订单？"
+  },
+  {
+   "id": "78b05d725922e1872cb825d872a7cbbe0ab86acf",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+   "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+   "published_at": "2027-01-01T18:02:37.000Z",
+   "title_zh": "中国公布AI法完整草案，允许对外国限制采取反制，并可收紧大模型护栏、监管境外服务商"
+  },
+  {
+   "id": "141e9de5728617016279013be833ab9f92bae6cc",
+   "site_id": "techcrunch",
+   "site_name": "TechCrunch",
+   "source": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "published_at": "2027-01-01T18:00:00.000Z",
+   "title_zh": "坚持使用社交媒体时，如何重新掌控你的信息流"
+  },
   {
    "id": "03443aaca98395aa11dee584447ad391de36d16d",
    "site_id": "huxiu",
@@ -77,6 +167,16 @@
    "title_zh": "Plaud 用户的录音、转写和 AI 摘要在近期数据泄露中被访问"
   },
   {
+   "id": "511a81fa11bcde73140023bf249fe4b7f25fd2d0",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "published_at": "2027-01-01T16:38:30.000Z",
+   "title_zh": "新版Claude似乎更愿意实现用户追踪功能"
+  },
+  {
    "id": "0a9dc6b9ede815c7fd5004a8901fac6c3ccf0cbe",
    "site_id": "fortune",
    "site_name": "Fortune",
@@ -85,6 +185,16 @@
    "url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/",
    "published_at": "2027-01-01T16:30:17.000Z",
    "title_zh": "贝索斯称 AI 将带来每周三天工作制和更多单收入家庭：“将很难招到人”"
+  },
+  {
+   "id": "03cbff67b85147a0ca9c560400b72eae9f6dc6b3",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "published_at": "2027-01-01T16:24:32.000Z",
+   "title_zh": "《十字军之王3》与AI使用"
   },
   {
    "id": "fbe082c18bcc6e9f6e4816e781099e028baf341a",
@@ -145,6 +255,16 @@
    "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
    "published_at": "2027-01-01T15:31:51.000Z",
    "title_zh": "Plaud 披露数据泄露，录音、转写文本和 AI 摘要被访问"
+  },
+  {
+   "id": "4c8ba63449287d2601d507b88951e8900eb4c9d4",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "2027 will be the year of the AI backlash",
+   "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+   "published_at": "2027-01-01T15:30:56.000Z",
+   "title_zh": "2027年将成为AI反弹之年"
   },
   {
    "id": "b5cd824808fafa1c9bc888f22c20618e0bc8ec71",
@@ -22812,96 +22932,6 @@
    "url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
    "published_at": "2026-12-25T20:03:11.000Z",
    "title_zh": "中文播客主机 WavPub 以 11,857 次爬虫请求为由屏蔽 Claude"
-  },
-  {
-   "id": "1358ab1601ad676f3823b35da3d809d93856f934",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Building a Private AI Homelab",
-   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-   "published_at": "2026-12-25T19:46:29.000Z",
-   "title_zh": "搭建私有 AI 家庭实验室"
-  },
-  {
-   "id": "f55a00b6c71061805a3191b7d6f454255cf9a696",
-   "site_id": "mashable",
-   "site_name": "Mashable",
-   "source": "Mashable",
-   "title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
-   "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
-   "published_at": "2026-12-25T19:39:03.000Z",
-   "title_zh": "教皇良十四世圣诞节发表讲话，就 AI 发出警示"
-  },
-  {
-   "id": "8544511bf9014c103cf55e06346058f1a6e7a046",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "published_at": "2026-12-25T19:35:47.000Z",
-   "title_zh": "FlashCUA：OpenAI Skydive 的快速开源电脑操作替代方案"
-  },
-  {
-   "id": "d8f4c092b865193123f3233ff8f2e28ab06ff81b",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
-   "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-   "published_at": "2026-12-25T19:25:24.000Z",
-   "title_zh": "Claude 在阿波罗 8 号照片中找到一次疑似 1968 年中国核试验"
-  },
-  {
-   "id": "3222eedde280cd8b086e3c614d1c83455ea02ff4",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "METR’s AI risk warning is about Anthropic, not the industry, Sacks says",
-   "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry",
-   "published_at": "2026-12-25T19:14:22.000Z",
-   "title_zh": "Sacks：METR 的 AI 风险警告针对的是 Anthropic，而非整个行业"
-  },
-  {
-   "id": "c606270bcd8cbbfc62650b45460e72f04c8a8548",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "published_at": "2026-12-25T18:45:28.000Z",
-   "title_zh": "英伟达开源 nano-code2video 智能体，可将代码转为可编辑的 3D 场景"
-  },
-  {
-   "id": "508170075a666659cb484d68eac87fc64c63d6ce",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "I switched from typing to talking to Claude; I'm never going back",
-   "url": "https://www.androidpolice.com/talking-to-my-ai-assistant-isbetter-than-typing-to-it/",
-   "published_at": "2026-12-25T18:45:10.000Z",
-   "title_zh": "我从打字改为对 Claude 说话，再也回不去了"
-  },
-  {
-   "id": "210f2f0307d0f4d7120d0116f0755a358fb0f047",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "BBVA will bar customers from giving AI agents their bank passwords",
-   "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
-   "published_at": "2026-12-25T18:15:16.000Z",
-   "title_zh": "BBVA 将禁止客户把银行密码交给 AI 智能体"
-  },
-  {
-   "id": "99a1242ef88446ed312d15d7e2f8d727dfd1f22c",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Claude can now store your passwords and sign in to websites for you",
-   "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
-   "published_at": "2026-12-25T18:13:04.000Z",
-   "title_zh": "Claude 现可存储密码并代你登录网站"
   }
  ]
 }
