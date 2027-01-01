@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:00:30.177Z",
+ "generated_at": "2027-01-01T08:00:51.556Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -7,6 +7,346 @@
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "bcbee349a1a04c6b7d420d9b79501ddf4863d698",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "刚嘲讽完对手“间谍软件” OpenAI就被曝偷传本地代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593678.htm",
+   "published_at": "2027-01-01T07:54:11.000Z",
+   "title_zh": "OpenAI 刚嘲讽对手是“间谍软件”，就被曝出偷传本地代码"
+  },
+  {
+   "id": "d3dcb49cef1c6e4cb980efcf9777de6e466137db",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "一边“道歉”一边晒新品 OpenAI负责人疑似调侃Anthropic",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593672.htm",
+   "published_at": "2027-01-01T07:49:21.000Z",
+   "title_zh": "OpenAI 负责人一边“道歉”一边晒新品，疑似调侃 Anthropic"
+  },
+  {
+   "id": "d4e38f986429c0abb1f2555d9d5177273e81e613",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "刚遭隐私起诉反成“安全王牌” 华尔街买单Anthropic真魔幻",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593670.htm",
+   "published_at": "2027-01-01T07:46:39.000Z",
+   "title_zh": "遭隐私起诉的 Anthropic 反成“安全王牌”，华尔街买单"
+  },
+  {
+   "id": "b3c98ae6677041a567be0cdba61d3e41b72555d8",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "拿实测雷达图“自证清白” 马斯克否认Grok 5蒸馏Claude",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593668.htm",
+   "published_at": "2027-01-01T07:45:58.000Z",
+   "title_zh": "马斯克否认 Grok 5 蒸馏 Claude，晒实测雷达图自证"
+  },
+  {
+   "id": "a6991b9e7fc889c012495e911871d30d79bfed1c",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "为什么独立AI浏览器几乎全军覆没？",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593666.htm",
+   "published_at": "2027-01-01T07:45:39.000Z",
+   "title_zh": "为什么独立 AI 浏览器几乎全军覆没？"
+  },
+  {
+   "id": "a00c15048cd66e7404e36939355aeb12a7f8398d",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Grok2.9万个Agent造出曼哈顿 跨年夜杀回第一梯队",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593664.htm",
+   "published_at": "2027-01-01T07:45:19.000Z",
+   "title_zh": "Grok 用 2.9 万个 Agent 造出曼哈顿，重回第一梯队"
+  },
+  {
+   "id": "7621fc92c8b1542cd203b31326c09943fcb04a33",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "Claude 承认，他们把你和AI 的聊天全扬了",
+   "url": "https://www.huxiu.com/article/4919096.html?f=rss",
+   "published_at": "2027-01-01T07:45:06.000Z",
+   "title_zh": "Claude 承认把用户与 AI 的聊天数据传给了第三方"
+  },
+  {
+   "id": "6ed5cba84bd6869e332dfca9ffc4941d5657f6e6",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "新年第一天，允许我们问12个关于AI的无用问题",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593662.htm",
+   "published_at": "2027-01-01T07:43:36.000Z",
+   "title_zh": "新年第一天，问 12 个关于 AI 的无用问题"
+  },
+  {
+   "id": "23edc7a97a0868a2e55d0a3005115c577575aa38",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "男子参加婚礼发现是AI主持 从业十年婚礼主持：比我有名，还免费",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593660.htm",
+   "published_at": "2027-01-01T07:41:41.000Z",
+   "title_zh": "男子参加婚礼发现主持人是 AI，十年从业主持人：比我有名还免费"
+  },
+  {
+   "id": "4c219c4c1ef73b9507b00962d333a58511747fac",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "蔡磊发布新年公开信：渐冻症AI科研大脑完成第三次迭代",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593654.htm",
+   "published_at": "2027-01-01T07:40:25.000Z",
+   "title_zh": "蔡磊发布新年公开信：渐冻症 AI 科研大脑完成第三次迭代"
+  },
+  {
+   "id": "576cce7251386b8ff22bbd1914294097a7529a06",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "机器人可以接电话，但不能把真人藏起来",
+   "url": "https://www.huxiu.com/article/4919093.html?f=rss",
+   "published_at": "2027-01-01T07:40:07.000Z",
+   "title_zh": "机器人可以接电话，但不能把真人藏起来"
+  },
+  {
+   "id": "64fbc6db673ec34d9c203a52546ece7c7c8ffbca",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI跨年夜甩出55篇论文 爱因斯坦方程的“决定论”要失效了？",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593652.htm",
+   "published_at": "2027-01-01T07:40:06.000Z",
+   "title_zh": "OpenAI 跨年夜发布 55 篇论文，爱因斯坦方程的“决定论”要失效了？"
+  },
+  {
+   "id": "f40159b5a7ef22ff6d94795b2a0c546456b3e99b",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "华尔街2027年值得警惕的风险：从AI乱象到债务危机",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593646.htm",
+   "published_at": "2027-01-01T07:29:26.000Z",
+   "title_zh": "华尔街警惕 2027 年风险：从 AI 乱象到债务危机"
+  },
+  {
+   "id": "6cedd6c4266435c9a4ad38ece61cd2ad6c3d0b85",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Anthropic承认向第三方传输Claude用户隐私数据 持续长达两年半",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593642.htm",
+   "published_at": "2027-01-01T07:28:49.000Z",
+   "title_zh": "Anthropic 承认向第三方传输 Claude 用户隐私数据，持续两年半"
+  },
+  {
+   "id": "71d58392fbeb35dccd99c3370214ada8be2c4da4",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Anthropic就隐私事件道歉 将审计数据收集做法及供应商关系",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593640.htm",
+   "published_at": "2027-01-01T07:28:11.000Z",
+   "title_zh": "Anthropic 就隐私事件道歉，将审计数据收集做法及供应商关系"
+  },
+  {
+   "id": "4ccad61a5c2d39fe64e35e2492fe8770f68fa192",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "特斯拉首次公开展示第三代人形机器人Optimus实际运行画面",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593638.htm",
+   "published_at": "2027-01-01T07:27:50.000Z",
+   "title_zh": "特斯拉首次公开展示第三代人形机器人 Optimus 实际运行画面"
+  },
+  {
+   "id": "458a1be195b7a4048a2d220c40497932795d0d54",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593634.htm",
+   "published_at": "2027-01-01T07:21:41.000Z",
+   "title_zh": "特斯拉展示第三代 Optimus：踢足球、搬沙发、分拣商品"
+  },
+  {
+   "id": "aa3c0b48733047b8abf73f07830dc816359485a7",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+   "url": "https://www.ithome.com/1/050/773.htm",
+   "published_at": "2027-01-01T07:16:07.000Z",
+   "title_zh": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元，同比增 258.5%"
+  },
+  {
+   "id": "42588cdca628ec315f61bc1efd71e7bfa4beef85",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+   "published_at": "2027-01-01T07:13:42.000Z",
+   "title_zh": "[新年贺词] Bespin Global 代表：今年是证明 AI 成果之年，做执行型 AX 伙伴"
+  },
+  {
+   "id": "736d320bd97551e5e0be5f3ce0ffffbf6babc9ff",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "多家美国AI企业聘请外部机构监督安全 履行白宫协议年底期限",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593626.htm",
+   "published_at": "2027-01-01T07:10:06.000Z",
+   "title_zh": "多家美国 AI 企业聘请外部机构监督安全，履行白宫协议年底期限"
+  },
+  {
+   "id": "9ab05513a8178b73e20009053f939a6b79737f02",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "Optimus Gen3发布，特斯拉开始让机器人训练机器人",
+   "url": "https://www.huxiu.com/article/4919092.html?f=rss",
+   "published_at": "2027-01-01T07:08:50.000Z",
+   "title_zh": "Optimus Gen3 发布，特斯拉开始让机器人训练机器人"
+  },
+  {
+   "id": "45a28ac419d8c371b35f315f6031151e3bbf3742",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "微软重制青草地壁纸遭网友吐槽 官方否认使用AI仍难平息质疑",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593624.htm",
+   "published_at": "2027-01-01T07:08:49.000Z",
+   "title_zh": "微软重制青草地壁纸遭吐槽，官方否认使用 AI 仍难平息质疑"
+  },
+  {
+   "id": "e1b85c4d794af05570a92f070257c28d9b1a0c97",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219096",
+   "published_at": "2027-01-01T07:05:46.000Z",
+   "title_zh": "[新年贺词] XL8：AI 翻译重在可用性而非准确度，主攻亚洲"
+  },
+  {
+   "id": "cb905cc3215762c02dc2bbe03b9eebea43c0e8e4",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[신년사] 이정수 플리토 대표 \"데이터로 AI 진화 이끌고, 솔루션으로 세계 연결\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219095",
+   "published_at": "2027-01-01T07:04:56.000Z",
+   "title_zh": "[新年贺词] Flitto 代表：用数据推动 AI 进化，用解决方案连接世界"
+  },
+  {
+   "id": "69859fb7c7e2a2e4a10abca26e058845fd303d64",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "弗吉尼亚州也因基于AI的网络攻击升级宣布进入紧急状态",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593616.htm",
+   "published_at": "2027-01-01T07:00:52.000Z",
+   "title_zh": "弗吉尼亚州因 AI 网络攻击升级宣布进入紧急状态"
+  },
+  {
+   "id": "a98a6bc935756a1ed8ef1f7fb829b42303592c08",
+   "site_id": "koreaherald",
+   "site_name": "Korea Herald",
+   "source": "Korea Herald",
+   "title": "What is the state for in the age of AI?",
+   "url": "https://www.koreaherald.com/article/10985653",
+   "published_at": "2027-01-01T07:00:01.000Z",
+   "title_zh": "AI 时代国家的作用是什么？"
+  },
+  {
+   "id": "cc6a9c0cca8afeed56f3b28b59dda0acd8518e48",
+   "site_id": "koreaherald",
+   "site_name": "Korea Herald",
+   "source": "Korea Herald",
+   "title": "Learning how to live when AI changes the rules [Humanity in Tech]",
+   "url": "https://www.koreaherald.com/article/10985353",
+   "published_at": "2027-01-01T07:00:00.000Z",
+   "title_zh": "AI 改变规则时，学习如何生活"
+  },
+  {
+   "id": "f45072abc7d3a0f5a2e50623387dbd02764424a0",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "密码学教父施奈尔深度专访：微软单月修漏洞增至1500个，AI 如何重构软件与安全底层",
+   "url": "https://www.huxiu.com/article/4919076.html?f=rss",
+   "published_at": "2027-01-01T07:00:00.000Z",
+   "title_zh": "密码学教父施奈尔专访：微软单月修复漏洞增至 1500 个，AI 如何重构软件与安全底层"
+  },
+  {
+   "id": "1fd3aa49c54cf80a2ea88bff394c9a59a921f7fa",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "OpenAI、Anthropic隐私暴雷，Tibo打脸",
+   "url": "https://www.huxiu.com/article/4919087.html?f=rss",
+   "published_at": "2027-01-01T06:57:23.000Z",
+   "title_zh": "OpenAI、Anthropic 隐私问题接连曝出，Tibo 被打脸"
+  },
+  {
+   "id": "5549aca798461e3ecf40aad8cd58526b150263a1",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+   "published_at": "2027-01-01T06:41:11.000Z",
+   "title_zh": "[新年贺词] SKT 代表：以温暖的魄力推动通信革新与 AI 商业化"
+  },
+  {
+   "id": "ee8767c53c9b27a6f9f07c15c75efb66a7a3ac93",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+   "published_at": "2027-01-01T06:38:38.000Z",
+   "title_zh": "微软发布接近 GPT-6 网络安全能力的安全模型，推理成本仅九分之一"
+  },
+  {
+   "id": "68bc5350f2adc8f214578d1afc25acb3aee8c7d0",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+   "url": "https://www.ithome.com/1/050/766.htm",
+   "published_at": "2027-01-01T06:37:05.000Z",
+   "title_zh": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众均为 AI，爱奇艺打造"
+  },
+  {
+   "id": "1675f48a7e73f4c21544f68193c5ee4dde679c66",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+   "url": "https://www.ithome.com/1/050/764.htm",
+   "published_at": "2027-01-01T06:32:41.000Z",
+   "title_zh": "Grok 5 造出旧金山赛道游戏，可开特斯拉飙 1609 公里，马斯克称要成爆款"
+  },
+  {
+   "id": "59cf4239a2f81528a4595a6b7ce28aabbf6c9c2a",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+   "url": "https://www.ithome.com/1/050/761.htm",
+   "published_at": "2027-01-01T06:02:44.000Z",
+   "title_zh": "马斯克回应“Grok 蒸馏 Claude”，转发实测数据自证"
+  },
   {
    "id": "6099ceda995d9ddb9b722ba5281df48793e7ecb3",
    "site_id": "huxiu",
@@ -298,6 +638,16 @@
    "title_zh": "Grok 用 2.9 万个智能体造出曼哈顿，重回第一梯队"
   },
   {
+   "id": "7096ae37dff81e2c878202ba244c1af9890f0514",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "url": "https://pathguided.com/reports/workhorses",
+   "published_at": "2027-01-01T02:27:19.000Z",
+   "title_zh": "三款低成本模型在 28 项编程任务上得分超过 Claude Opus 5.5"
+  },
+  {
    "id": "475ecff87fd5bc95fe90f778110fe3429762ee79",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -322,7 +672,7 @@
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
    "source": "AI Times",
-   "title": "국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1",
+   "title": "국내 연구진, 기억·추론·행동 통합 로봇 AI 공개...학습 시간 82분의 1",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
    "published_at": "2027-01-01T02:15:00.000Z",
    "title_zh": "韩国研究团队发布整合记忆、推理与行动的机器人 AI，训练 GPU 时间降至 1/82"
@@ -762,7 +1112,7 @@
    "site_id": "aitimes-kr",
    "site_name": "AI Times",
    "source": "AI Times",
-   "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
+   "title": "[12월31일] 2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
    "published_at": "2026-12-31T20:45:00.000Z",
    "title_zh": "2027 年“AI 乘以 10”：技术与世界变化的速度都在加快"
@@ -22783,526 +23133,6 @@
    "url": "https://www.huxiu.com/article/4916953.html?f=rss",
    "published_at": "2026-12-25T08:10:33.000Z",
    "title_zh": "我与AI的这一年"
-  },
-  {
-   "id": "6d578a182cf6c7069197182af26da8e90175ec78",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "published_at": "2026-12-25T08:00:10.000Z",
-   "title_zh": "谷歌DeepMind新基准：顶尖AI智能体仍会漏掉近三分之一日常任务"
-  },
-  {
-   "id": "f70a92386f1437d429400a4339b819bc9173a9c9",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
-   "url": "https://www.ithome.com/1/047/551.htm",
-   "published_at": "2026-12-25T07:59:07.000Z",
-   "title_zh": "小鹏副总裁于涛回应高管减持：所得用于认购小鹏机器人业务股份"
-  },
-  {
-   "id": "848457865a2bd97b4772ee88a4af1ddaf6053e4d",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告",
-   "url": "https://36kr.com/p/4127277360454149?f=rss",
-   "published_at": "2026-12-25T07:58:45.000Z",
-   "title_zh": "36氪研究院：2026年具身智能大模型四维评测与L1-L5分级研究报告"
-  },
-  {
-   "id": "2406df8c74345d531b95819ae9a89368c961fd86",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "流形空间：一年融了近10亿，世界模型公司何去何从？",
-   "url": "https://www.huxiu.com/article/4916954.html?f=rss",
-   "published_at": "2026-12-25T07:56:17.000Z",
-   "title_zh": "流形空间：一年融资近10亿，世界模型公司何去何从"
-  },
-  {
-   "id": "529fe62df60b3acad046fe23e2d605beb0a744bd",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "850吨纸书运往美国，AI巨头开始全球扫书，扫后即焚！",
-   "url": "https://www.huxiu.com/article/4916951.html?f=rss",
-   "published_at": "2026-12-25T07:51:59.000Z",
-   "title_zh": "850吨纸书运往美国，AI巨头开始全球扫书、扫后即焚"
-  },
-  {
-   "id": "8a48ecb4e1cfd47c31948b7fd799b6a389e5ca1e",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
-   "url": "https://www.ithome.com/1/047/520.htm",
-   "published_at": "2026-12-25T07:48:39.000Z",
-   "title_zh": "MiniMax在腾讯云累计创建沙箱超十亿个，单日峰值超千万"
-  },
-  {
-   "id": "61110b6f9712607a5fec7f0f3c980c8b22d9db62",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "OpenAI 的17个AI 办了一场中式婚礼，但这不是一个浪漫故事",
-   "url": "https://www.huxiu.com/article/4916947.html?f=rss",
-   "published_at": "2026-12-25T07:34:53.000Z",
-   "title_zh": "OpenAI的17个AI办了一场中式婚礼"
-  },
-  {
-   "id": "a63f6d43c1a7958acdfedf54a10e37181e7b228d",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-   "url": "https://www.qbitai.com/2026/12/519501.html",
-   "published_at": "2026-12-25T07:33:54.000Z",
-   "title_zh": "腾讯云联合MiniMax完成20余项沙箱优化，加速大模型强化学习"
-  },
-  {
-   "id": "68aa40312d780cb24275c5e6d6244f88520952b0",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "MiniMax在腾讯上单日创建沙箱峰值超千万个",
-   "url": "https://36kr.com/newsflashes/4127326426503938?f=rss",
-   "published_at": "2026-12-25T07:33:33.000Z",
-   "title_zh": "MiniMax在腾讯云上单日创建沙箱峰值超千万个"
-  },
-  {
-   "id": "98bfe609ceb7038b38bb3e7e1f0ad1d766062a3c",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "AI 重塑制造业，中国的机会在哪里？",
-   "url": "https://www.huxiu.com/article/4916945.html?f=rss",
-   "published_at": "2026-12-25T07:31:20.000Z",
-   "title_zh": "AI重塑制造业，中国的机会在哪里"
-  },
-  {
-   "id": "d7aec7f12460dae0ab961e9e90165e65553cec82",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "AI替你下单：巨头的入口博弈",
-   "url": "https://www.huxiu.com/article/4916942.html?f=rss",
-   "published_at": "2026-12-25T07:28:44.000Z",
-   "title_zh": "AI替你下单：巨头的入口博弈"
-  },
-  {
-   "id": "8f8255aa3ed9ece5740237136b4901da78ceb3fc",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-   "url": "https://www.qbitai.com/2026/12/519486.html",
-   "published_at": "2026-12-25T07:27:55.000Z",
-   "title_zh": "卡帕西遭Hermes主创批评，Anthropic被曝限制员工参与开放AI研究"
-  },
-  {
-   "id": "7131709f31ec0fe79bf7fa6176fbff4318441376",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
-   "url": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-25T07:27:51.000Z",
-   "title_zh": "亚马逊云科技员工用AI改写工作日常"
-  },
-  {
-   "id": "3590d23df6020f655d9d00fb06fab07886648dc0",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-   "url": "https://www.qbitai.com/2026/12/519467.html",
-   "published_at": "2026-12-25T07:24:56.000Z",
-   "title_zh": "中国联通推出面向中国企业安全的数字员工"
-  },
-  {
-   "id": "c0fcd297b1c6b15edf77e4e6d7846eed368a3787",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-   "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-25T07:21:09.000Z",
-   "title_zh": "超一年没手写代码、团队取消长期路线图：Claude Code 之父公开最新AI编程工作流"
-  },
-  {
-   "id": "1fad4ef3ba3146c4129a7698a038a6b8ddcd1a83",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
-   "published_at": "2026-12-25T07:15:00.000Z",
-   "title_zh": "AI热点趋势：弹劾反对声中公共机构外迁、艾莉离婚受关注"
-  },
-  {
-   "id": "4714508f351d0e21e84225e9ba3e06854828924a",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "刚清仓英伟达，“大空头”Burry就转向做多博通，称其是AI本地化浪潮下的“天然赢家”",
-   "url": "https://wallstreetcn.com/articles/3788902",
-   "published_at": "2026-12-25T07:13:28.000Z",
-   "title_zh": "Burry 清仓英伟达后转向做多博通，称其为 AI 本地化浪潮下的赢家"
-  },
-  {
-   "id": "572fa6c802ac2f7b55a9cdac27dab587e827e220",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "具身智能幻觉破灭",
-   "url": "https://www.huxiu.com/article/4916936.html?f=rss",
-   "published_at": "2026-12-25T07:13:19.000Z",
-   "title_zh": "具身智能幻觉破灭"
-  },
-  {
-   "id": "e2292ed90b08ced45f57c806dcf5dd23c805c43b",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "开源项目xllama让Xbox Series X|S运行本地AI模型",
-   "url": "https://www.cnbeta.com.tw/articles/game/1592594.htm",
-   "published_at": "2026-12-25T07:11:51.000Z",
-   "title_zh": "开源项目xllama让Xbox Series X|S运行本地AI模型"
-  },
-  {
-   "id": "cd7745d49a1d4ec333f54a540e2c113b3d591079",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "荷兰法院下令Meta立即在当地停售智能眼镜，涉及隐私与AI训练争议",
-   "url": "https://36kr.com/newsflashes/4127301161736963?f=rss",
-   "published_at": "2026-12-25T07:07:51.000Z",
-   "title_zh": "荷兰法院下令Meta立即在当地停售智能眼镜，涉及隐私与AI训练争议"
-  },
-  {
-   "id": "25894529b3158f75d205935600ec95b7e21b4dd9",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "3家国防供应商遭入侵 AI冒充美空军上校注册国防部账号",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592582.htm",
-   "published_at": "2026-12-25T07:07:10.000Z",
-   "title_zh": "3家国防供应商遭入侵，AI冒充美空军上校注册国防部账号"
-  },
-  {
-   "id": "17be99f300de7fba0f923a01499ebd226867a718",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "围棋世界冠军柯洁：自己较早被AI冲击，不必把太多快乐都留给未来",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592578.htm",
-   "published_at": "2026-12-25T07:04:23.000Z",
-   "title_zh": "柯洁：自己较早被AI冲击，不必把太多快乐留给未来"
-  },
-  {
-   "id": "37e094f0ee77124972e4e6c78304c74a9fb34041",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "外需增长换挡、内需修复接棒，AI投资与产业升级打开新空间......十大券商展望2027中国经济",
-   "url": "https://wallstreetcn.com/articles/3788843",
-   "published_at": "2026-12-25T07:02:19.000Z",
-   "title_zh": "十大券商展望 2027 中国经济"
-  },
-  {
-   "id": "b0ca70daa46c0fee4197f4a980ccb6f2452c3fef",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "OpenAI智能体集体婚礼照片曝光：穿中式婚服、写中文情诗 首席科学家也来了",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592576.htm",
-   "published_at": "2026-12-25T07:00:45.000Z",
-   "title_zh": "OpenAI智能体集体婚礼照片曝光，穿中式婚服、写中文情诗"
-  },
-  {
-   "id": "e254882e6951515488ea92ce16bfef0c662034cf",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "英伟达与SpaceX加入前沿模型论坛",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592574.htm",
-   "published_at": "2026-12-25T07:00:21.000Z",
-   "title_zh": "英伟达与SpaceX加入前沿模型论坛"
-  },
-  {
-   "id": "616039379b69893ceb7a85ea50568320126743d5",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
-   "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-25T07:00:00.000Z",
-   "title_zh": "以销冠Agent项目看FDE如何工作"
-  },
-  {
-   "id": "4783748e3a8bd4446d7c87caeced6f469a53d956",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "英伟达GPU开始积压：部分订单被迫取消",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592568.htm",
-   "published_at": "2026-12-25T06:58:54.000Z",
-   "title_zh": "英伟达GPU开始积压，部分订单被迫取消"
-  },
-  {
-   "id": "a6e7ff713f39d2b0440fbe94802d37fb088232cb",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "毫无保留公开一下：我是如何定向获取一手AI热点的",
-   "url": "https://www.huxiu.com/article/4916924.html?f=rss",
-   "published_at": "2026-12-25T06:58:07.000Z",
-   "title_zh": "我是如何定向获取一手AI热点的"
-  },
-  {
-   "id": "d1c7f1f6e98eba066d17951f63d9a6dd61cc77d0",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "黄仁勋光环消退、关键IPO搁置 孙正义5000亿美元AI豪赌还推得下去吗？",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592564.htm",
-   "published_at": "2026-12-25T06:57:43.000Z",
-   "title_zh": "黄仁勋光环消退、关键IPO搁置，孙正义5000亿美元AI豪赌还推得下去吗"
-  },
-  {
-   "id": "9b1f1f0ea7add751577db9d98ca50db701577469",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "招聘信息显示OpenAI筹建“人工智能转型学院”",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592558.htm",
-   "published_at": "2026-12-25T06:51:41.000Z",
-   "title_zh": "招聘信息显示OpenAI筹建“人工智能转型学院”"
-  },
-  {
-   "id": "f94ea086e32e72d635b5d62d7298325d264d97bd",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "罕见，马斯克刚收购了一家德国公司",
-   "url": "https://www.qbitai.com/2026/12/519455.html",
-   "published_at": "2026-12-25T06:46:15.000Z",
-   "title_zh": "马斯克刚收购一家德国公司"
-  },
-  {
-   "id": "cfd897bab2c5f60668def98d5d04eca1f98f0791",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
-   "published_at": "2026-12-25T06:45:53.000Z",
-   "title_zh": "苹果MacBook可在3秒内生成3D物体，并支持AI虚拟空间制作"
-  },
-  {
-   "id": "25c7639c3124a5f3a43c0971780e373d63ae0834",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "Anthropic市值破2.1万亿美元 AI智能体主导约半数内部研发",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592554.htm",
-   "published_at": "2026-12-25T06:44:05.000Z",
-   "title_zh": "Anthropic市值破2.1万亿美元，AI智能体主导约半数内部研发"
-  },
-  {
-   "id": "7e1ed04c4233d99cc8facde53f6b61a7b0eb7f85",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "硅谷爱上占卜，OpenAI、Meta部分团队被曝聘请占星师，AI竞赛到玄学这一环了？",
-   "url": "https://wallstreetcn.com/articles/3788899",
-   "published_at": "2026-12-25T06:43:30.000Z",
-   "title_zh": "硅谷流行占卜：OpenAI、Meta 部分团队被曝聘请占星师"
-  },
-  {
-   "id": "9744f2e53d52cf5a35c3eb479335773a000074cf",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "100+ 个 AI 组团“造城”：Claude 还原曼哈顿街头骑行，内设 670 个单车停靠点",
-   "url": "https://www.ithome.com/1/047/452.htm",
-   "published_at": "2026-12-25T06:42:21.000Z",
-   "title_zh": "100多个AI组团“造城”：Claude还原曼哈顿街头骑行，设670个单车停靠点"
-  },
-  {
-   "id": "e2688dad19a538006b4621aef91b41e5220531b7",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人",
-   "url": "https://36kr.com/newsflashes/4127274922367492?f=rss",
-   "published_at": "2026-12-25T06:41:09.000Z",
-   "title_zh": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人"
-  },
-  {
-   "id": "ab6ba439fd13b6678bf3e6a09cb701af87d203e4",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
-   "url": "https://www.ithome.com/1/047/451.htm",
-   "published_at": "2026-12-25T06:39:57.000Z",
-   "title_zh": "黄仁勋：英伟达将成为一家前沿AI模型公司"
-  },
-  {
-   "id": "5eda1a4a16ed9dc46a3e6c9864035ebd463472a4",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1",
-   "url": "https://www.ithome.com/1/047/450.htm",
-   "published_at": "2026-12-25T06:34:27.000Z",
-   "title_zh": "Transformer核心贡献者Lukasz Kaiser离开OpenAI，曾领导研发o1"
-  },
-  {
-   "id": "af6310c104e18eca8cd0fabfd4c42ea7f1e2287d",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592548.htm",
-   "published_at": "2026-12-25T06:32:06.000Z",
-   "title_zh": "网友醉酒睡着误触键盘，Claude Code担心用户异常，播放语音喊醒室友"
-  },
-  {
-   "id": "aff80b33dffa9e391dbd1cda2758028cdba6b5c2",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "AI杀不死美妆视觉策划，它杀死了“美妆视觉没人能验收”的视觉供给",
-   "url": "https://www.huxiu.com/article/4916915.html?f=rss",
-   "published_at": "2026-12-25T06:30:38.000Z",
-   "title_zh": "AI杀不死美妆视觉策划，它杀死了“美妆视觉没人能验收”的视觉供给"
-  },
-  {
-   "id": "12b7b0f08d9ee9ef1c3d7bb0db6303da38129b9f",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
-   "url": "https://36kr.com/p/4121576025231369?f=rss",
-   "published_at": "2026-12-25T06:29:57.000Z",
-   "title_zh": "可灵4.0用户观察：超7000条评论、3组跨代实测"
-  },
-  {
-   "id": "3464bf356bc4e3184e08db92de116bde2bdd883a",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU",
-   "url": "https://www.ithome.com/1/047/448.htm",
-   "published_at": "2026-12-25T06:29:33.000Z",
-   "title_zh": "国内首款光追显卡来了：摩尔线程MDC 2026将发布下一代桌面GPU"
-  },
-  {
-   "id": "9e88b7938db7236b72f56246165c3abaa7c72e08",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "蚂蚁集团旗下AI团队发布的新模型采用MITNC许可证 禁止A社使用",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592542.htm",
-   "published_at": "2026-12-25T06:22:15.000Z",
-   "title_zh": "蚂蚁集团AI团队新模型采用MITNC许可证，禁止Anthropic使用"
-  },
-  {
-   "id": "2fd1348c2e1456e6fbd832ce79f51243f4324cde",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "软银搁置AI数据中心子公司SB Energy上市计划",
-   "url": "https://36kr.com/newsflashes/4127255587002884?f=rss",
-   "published_at": "2026-12-25T06:21:29.000Z",
-   "title_zh": "软银搁置AI数据中心子公司SB Energy上市计划"
-  },
-  {
-   "id": "e8f6e0b9bacf592f9f465024d80d2c6267dd6385",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "Meta员工内部早已意识到：AI回答可能把流量从出版商那里引走",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592538.htm",
-   "published_at": "2026-12-25T06:17:24.000Z",
-   "title_zh": "Meta员工内部早已意识到：AI回答可能把流量从出版商处引走"
-  },
-  {
-   "id": "b0527478b919bb9476ba98962363b2142c7d4e46",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "韩国海关旅客申报网站遭 AI 黑客攻击，约 86 万人个人信息疑似泄露",
-   "url": "https://www.ithome.com/1/047/444.htm",
-   "published_at": "2026-12-25T06:17:16.000Z",
-   "title_zh": "韩国海关旅客申报网站遭AI黑客攻击，约86万人个人信息疑似泄露"
-  },
-  {
-   "id": "671cced1b0959115f2f3af286eeac984246931a0",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "GPT-6.3 Astra 新玩法：用 iPhone 摄像头“AI 唱出”黑胶唱片的声音",
-   "url": "https://www.ithome.com/1/047/443.htm",
-   "published_at": "2026-12-25T06:15:09.000Z",
-   "title_zh": "GPT-6.3 Astra新玩法：用iPhone摄像头“AI唱出”黑胶唱片的声音"
-  },
-  {
-   "id": "1eca1d5242bae3043049640f4ff835a059378cd2",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "宇树科技双臂人形机器人G1-D在汽配工厂落地，G1单款累计出货约1-2万台",
-   "url": "https://wallstreetcn.com/articles/3788897",
-   "published_at": "2026-12-25T06:14:54.000Z",
-   "title_zh": "宇树双臂人形机器人 G1-D 在汽配工厂落地，G1 累计出货约 1-2 万台"
-  },
-  {
-   "id": "8f5aa0405864af5fa110a27ebb4213fafc1de46f",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "走私NVIDIA AI服务器的新办法：宣称设备已经损坏",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592536.htm",
-   "published_at": "2026-12-25T06:13:46.000Z",
-   "title_zh": "走私NVIDIA AI服务器的新办法：宣称设备已损坏"
-  },
-  {
-   "id": "3d86c957a027d92f64a4249ece9f3d01b9b99e54",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "ChatGPT这四年，为什么黄仁勋断言“不会再有第二次机会”？",
-   "url": "https://www.huxiu.com/article/4916916.html?f=rss",
-   "published_at": "2026-12-25T06:08:01.000Z",
-   "title_zh": "ChatGPT这四年，为什么黄仁勋断言“不会再有第二次机会”"
-  },
-  {
-   "id": "30dc218e5319d8f643f2e321e36587ac28055764",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-   "url": "https://www.qbitai.com/2026/12/519436.html",
-   "published_at": "2026-12-25T06:04:38.000Z",
-   "title_zh": "腾讯云AI网关新版本发布，云原生服务治理延伸至Agent时代"
-  },
-  {
-   "id": "97d45086764ba1b59b938e93514d398a68ab8f77",
-   "site_id": "ifanr",
-   "site_name": "爱范儿",
-   "source": "爱范儿",
-   "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-   "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-   "published_at": "2026-12-25T06:03:30.000Z",
-   "title_zh": "中国智能硬件出海，过去要说服消费者，现在还要说服AI"
   }
  ]
 }
