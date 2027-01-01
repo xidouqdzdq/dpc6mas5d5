@@ -1,11 +1,132 @@
 {
- "generated_at": "2027-01-01T04:00:25.468Z",
+ "generated_at": "2027-01-01T06:00:30.177Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403"
+  "Tech.eu：HTTP 403",
+  "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "6099ceda995d9ddb9b722ba5281df48793e7ecb3",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "让写星链和星舰软件的人重写AI 技术栈，马斯克用C/C++ 跑通22万卡Grok5",
+   "url": "https://www.huxiu.com/article/4919069.html?f=rss",
+   "published_at": "2027-01-01T05:31:08.000Z",
+   "title_zh": "马斯克让星链和星舰软件团队重写 AI 技术栈，用 C/C++ 跑通 22 万卡 Grok 5"
+  },
+  {
+   "id": "f94c94146b69d9619371276dff8e149645ddf868",
+   "site_id": "aim",
+   "site_name": "Analytics India Magazine",
+   "source": "Analytics India Magazine",
+   "title": "The Coming of Age for AI Coding Agents",
+   "url": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+   "published_at": "2027-01-01T05:30:00.000Z",
+   "title_zh": "AI 编程智能体走向成熟"
+  },
+  {
+   "id": "b71eb38d290e33c72bcb413fa543e691f9a70388",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+   "url": "https://www.tmtpost.com/8259994.html",
+   "published_at": "2027-01-01T05:24:13.000Z",
+   "title_zh": "2027 年十二大预判：大重估——NextFin.AI 创始人赵何娟新年信"
+  },
+  {
+   "id": "e32a161c2f5c340b358c4963ad4fb86ecc11e292",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+   "url": "https://www.ithome.com/1/050/743.htm",
+   "published_at": "2027-01-01T05:19:47.000Z",
+   "title_zh": "刚称对手是“间谍软件”，OpenAI 被曝上传本地代码"
+  },
+  {
+   "id": "cd022d22dec13b1798d1756c5eb8441fa961513b",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+   "url": "https://www.ithome.com/1/050/742.htm",
+   "published_at": "2027-01-01T05:17:07.000Z",
+   "title_zh": "Anthropic 承认两年半来错误向合作方共享用户聊天标题、位置等信息"
+  },
+  {
+   "id": "7b81cf6f5edc014a8f5bdb01097648f516a47be2",
+   "site_id": "digiday",
+   "site_name": "Digiday",
+   "source": "Digiday",
+   "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+   "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "published_at": "2027-01-01T05:01:00.000Z",
+   "title_zh": "从智能体广告到真人忠诚度：出版商的 2027 年大胆预测"
+  },
+  {
+   "id": "29a0153698bded826ebcc9e46a7647b5d0fe15ea",
+   "site_id": "digiday",
+   "site_name": "Digiday",
+   "source": "Digiday",
+   "title": "Why indie agencies are handing over their operation to AI agents",
+   "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "published_at": "2027-01-01T05:01:00.000Z",
+   "title_zh": "独立广告代理为何把运营交给 AI 智能体"
+  },
+  {
+   "id": "b32e9a7b14717660fc4660393fd7a87b56766d1a",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
+   "url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
+   "published_at": "2027-01-01T05:00:01.000Z",
+   "title_zh": "想避免商家信息被 AI 淹没？AEO 专家给出 3 条建议"
+  },
+  {
+   "id": "c888d9625c1e71d55da85ddf2a3567bbc004142c",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+   "url": "https://www.ithome.com/1/050/738.htm",
+   "published_at": "2027-01-01T04:57:46.000Z",
+   "title_zh": "特斯拉第三代“擎天柱”展示拧螺栓，灵巧手动作刷屏"
+  },
+  {
+   "id": "1737ada5bd2df00a7d6971550874984409227c12",
+   "site_id": "bi",
+   "site_name": "Business Insider",
+   "source": "Business Insider",
+   "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "published_at": "2027-01-01T04:53:16.000Z",
+   "title_zh": "Anthropic 称“无意中”向外部公司发送了两年的用户数据"
+  },
+  {
+   "id": "97083d586fedd01cd2e18341a68a0896e198b2ef",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+   "url": "https://www.ithome.com/1/050/732.htm",
+   "published_at": "2027-01-01T04:15:45.000Z",
+   "title_zh": "天钡 AI 迷你主机 NEX S 开启预售：192GB 内存加 2TB 存储，39999 元"
+  },
+  {
+   "id": "ef7634f7268eb0d1a345e9e35182a6b890dd399e",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+   "url": "https://www.ithome.com/1/050/731.htm",
+   "published_at": "2027-01-01T04:02:43.000Z",
+   "title_zh": "马斯克称 Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰"
+  },
   {
    "id": "7ea3f0b7980ebb211cc82873f9de9a337dd0cea5",
    "site_id": "ithome",
@@ -43,7 +164,7 @@
    "source": "虎嗅",
    "title": "新年第一天，允许我们问12个关于AI的无用问题",
    "url": "https://www.huxiu.com/article/4919048.html?f=rss",
-   "published_at": "2027-01-01T03:37:30.000Z",
+   "published_at": "2027-01-01T03:37:31.000Z",
    "title_zh": "新年第一天，问12个关于AI的无用问题"
   },
   {
@@ -147,6 +268,16 @@
    "title_zh": "SK 电讯 CEO 誓言加速电信业务的 AI 转型"
   },
   {
+   "id": "3528bebdba3a1d7bed6932f2b059e845b36412dc",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
+   "url": "https://www.ithome.com/1/050/713.htm",
+   "published_at": "2027-01-01T02:49:58.000Z",
+   "title_zh": "特斯拉第三代“擎天柱”展示全自主踢足球、抬沙发"
+  },
+  {
    "id": "b8d1c88476029db37197a9128833a20a9d9cdd00",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -155,6 +286,16 @@
    "url": "https://www.ithome.com/1/050/712.htm",
    "published_at": "2027-01-01T02:48:34.000Z",
    "title_zh": "蔡磊发布致渐冻症病友的 2027 新年公开信，将全面拥抱人工智能"
+  },
+  {
+   "id": "555a11312afdc5c43d4bb039bbbbf93b48c01bb7",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "url": "https://www.tmtpost.com/8259885.html",
+   "published_at": "2027-01-01T02:34:06.000Z",
+   "title_zh": "Grok 用 2.9 万个智能体造出曼哈顿，重回第一梯队"
   },
   {
    "id": "475ecff87fd5bc95fe90f778110fe3429762ee79",
@@ -185,6 +326,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
    "published_at": "2027-01-01T02:15:00.000Z",
    "title_zh": "韩国研究团队发布整合记忆、推理与行动的机器人 AI，训练 GPU 时间降至 1/82"
+  },
+  {
+   "id": "c3ebb06ec499f60ac634a2f2e62243f7c6dbf9ef",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+   "url": "https://www.tmtpost.com/8259641.html",
+   "published_at": "2027-01-01T02:06:00.000Z",
+   "title_zh": "汤臣倍健今年投资超 7 亿元，成为 AI 领域“隐形金主”"
   },
   {
    "id": "60b636e2de6687fd5355c40f850c985073067536",
@@ -245,6 +396,16 @@
    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
    "published_at": "2027-01-01T01:20:18.000Z",
    "title_zh": "失控的不是 AI，而是它的 CEO 们"
+  },
+  {
+   "id": "1cd3586d2f24d6a00bf6a921cf4aa85fe07ddc58",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "Edge AI Daily 早报（1月1日）",
+   "url": "https://www.tmtpost.com/8259821.html",
+   "published_at": "2027-01-01T01:12:00.000Z",
+   "title_zh": "Edge AI Daily 早报（1月1日）"
   },
   {
    "id": "31112a89d87f5f5f809c063b2cea71675ec5d692",
@@ -511,7 +672,7 @@
    "site_id": "hn",
    "site_name": "Hacker News",
    "source": "Hacker News",
-   "title": "Ask HN: Good Alternatives to Claude?",
+   "title": "Ask HN: Good alternatives to Claude?",
    "url": "https://news.ycombinator.com/item?id=51139409",
    "published_at": "2026-12-31T22:05:00.000Z",
    "title_zh": "Ask HN：Claude 有哪些好的替代品？"
@@ -875,6 +1036,16 @@
    "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
    "published_at": "2026-12-31T16:12:36.000Z",
    "title_zh": "举报人称 Supermicro CEO 知晓 AI GPU 走私案中的贿赂"
+  },
+  {
+   "id": "0cd0c302970edee38a6aed387be4dc53cd9b31c5",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+   "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+   "published_at": "2026-12-31T16:12:00.000Z",
+   "title_zh": "2027 年第一天，全球 AI 大佬集体立下开年 Flag"
   },
   {
    "id": "b080f12791e13e0110932a656451fed5dc6e9345",
@@ -2057,6 +2228,16 @@
    "title_zh": "中国即使没有权重，只窃取 AI 训练技术也能在 4 个月内追上美国"
   },
   {
+   "id": "11d6f47d7014b004d76c7c41c38683ebeddab822",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "这年头具身大模型的就业面，属实有点广了啊…",
+   "url": "https://www.qbitai.com/2026/12/520408.html",
+   "published_at": "2026-12-31T08:16:03.000Z",
+   "title_zh": "具身大模型的就业面越来越广"
+  },
+  {
    "id": "5633bc729c12dd294c191362c8376d236c1ccd48",
    "site_id": "tmtpost",
    "site_name": "钛媒体",
@@ -2065,6 +2246,16 @@
    "url": "https://www.tmtpost.com/8259245.html",
    "published_at": "2026-12-31T08:13:03.000Z",
    "title_zh": "AI 算力的下一个瓶颈在网络建设"
+  },
+  {
+   "id": "ffeff0e4ff8206d6972757704f9a449cf2c5242c",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+   "url": "https://www.qbitai.com/2026/12/520409.html",
+   "published_at": "2026-12-31T08:08:17.000Z",
+   "title_zh": "亚历山大王因“反人类”言论上热搜，称 AI 创业会被巨头碾压"
   },
   {
    "id": "599daa7b5f214cc2977c9c32ce4818924a09c61a",
@@ -2117,6 +2308,16 @@
    "title_zh": "界面新闻评选2026年度风光公司：AI生态博弈与超级公司时代"
   },
   {
+   "id": "689ab220c4849cc6a7de7bd6e80f01d1e26717a9",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+   "url": "https://www.qbitai.com/2026/12/520392.html",
+   "published_at": "2026-12-31T07:51:19.000Z",
+   "title_zh": "马未都谈 AI 短剧：中国人的审美三千年来由雅到俗"
+  },
+  {
    "id": "b44a119e7c2b008135f9df1793b8fc4855a76545",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -2125,6 +2326,16 @@
    "url": "https://www.huxiu.com/article/4918816.html?f=rss",
    "published_at": "2026-12-31T07:50:56.000Z",
    "title_zh": "Flash 模型这么多，Kimi K3.2-Flash 真的好用吗？"
+  },
+  {
+   "id": "5e81ffb2469bdc6f69d96e5ea4d67e18320446df",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "清华三兄弟：Skydive还需要更本质的创新",
+   "url": "https://www.qbitai.com/2026/12/520348.html",
+   "published_at": "2026-12-31T07:40:32.000Z",
+   "title_zh": "清华三兄弟：Skydive 还需要更本质的创新"
   },
   {
    "id": "f0bb21cd7113d7df893fb01e1e3babe0fbb44390",
@@ -2477,6 +2688,16 @@
    "title_zh": "从地铁广告到企业工位，AI办公的钱被谁赚了？"
   },
   {
+   "id": "22de9d3e45cd8bd4ff3c771858dcb53e0808147a",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+   "url": "https://www.qbitai.com/2026/12/520322.html",
+   "published_at": "2026-12-31T06:30:02.000Z",
+   "title_zh": "全球 AI 最野考场藏在 B 站，吸引顶尖模型厂商围观"
+  },
+  {
    "id": "987be7b797d8169577c34444218368a8e713bfeb",
    "site_id": "ifanr",
    "site_name": "爱范儿",
@@ -2647,6 +2868,16 @@
    "title_zh": "腾讯新年全员信：所有核心业务站上 AI 前线，开启新一轮创业"
   },
   {
+   "id": "afc811269d6ab3fc7e9022b8bcc7d99cfe303a5d",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+   "url": "https://www.qbitai.com/2026/12/520317.html",
+   "published_at": "2026-12-31T05:28:39.000Z",
+   "title_zh": "Manifold AI 流形空间获超 3 亿元 A1 轮融资，打造国产具身 Astra"
+  },
+  {
    "id": "091563af7f5eb090fc1d17362d79f89d5e4a40d5",
    "site_id": "cnbeta",
    "site_name": "cnBeta",
@@ -2665,6 +2896,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=219066",
    "published_at": "2026-12-31T05:26:12.000Z",
    "title_zh": "韩国中小风险企业部：利用中小企业数据开发 AI 服务，向 100 家企业支持 100 亿韩元"
+  },
+  {
+   "id": "2cba09c1474f3175e70e60cb9715319cce9ad97f",
+   "site_id": "qbitai",
+   "site_name": "量子位",
+   "source": "量子位",
+   "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+   "url": "https://www.qbitai.com/2026/12/520306.html",
+   "published_at": "2026-12-31T05:21:39.000Z",
+   "title_zh": "百曜科技发布生命科学研发智能体 Halo，登顶国际双榜"
   },
   {
    "id": "c34027a436ba7f49ed9aae023e38aee581d41e91",
@@ -23062,156 +23303,6 @@
    "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
    "published_at": "2026-12-25T06:03:30.000Z",
    "title_zh": "中国智能硬件出海，过去要说服消费者，现在还要说服AI"
-  },
-  {
-   "id": "459c24b56746a6613a6d2df31cda9a4f0cfd94bd",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
-   "url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-25T06:00:00.000Z",
-   "title_zh": "GitLab 19.6强化智能体开发，升级AI治理与安全自动化能力"
-  },
-  {
-   "id": "cd36dd8e206dbb15613a9feb0d5d0d45a94d610c",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "中国大模型，不再只靠便宜赢得世界",
-   "url": "https://www.huxiu.com/article/4916288.html?f=rss",
-   "published_at": "2026-12-25T06:00:00.000Z",
-   "title_zh": "中国大模型不再只靠便宜赢得世界"
-  },
-  {
-   "id": "0d0517cf1ab99855c94e0d8039f671dc7590727b",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "智谱GLM-5.4开放权重，7540亿参数，如何挑战3万亿参数模型？",
-   "url": "https://www.huxiu.com/article/4916913.html?f=rss",
-   "published_at": "2026-12-25T05:56:06.000Z",
-   "title_zh": "智谱GLM-5.4开放权重，7540亿参数，如何挑战3万亿参数模型"
-  },
-  {
-   "id": "531ab31d6128eb61d3dba5c74f7655ce8a75b53e",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
-   "url": "https://36kr.com/newsflashes/4127220394957569?f=rss",
-   "published_at": "2026-12-25T05:45:41.000Z",
-   "title_zh": "高盛：AI 通胀影响或明年见顶，存储价格 2028 年明显回落"
-  },
-  {
-   "id": "d7320ea15ab7717301b9cf73da8ae02da10b3a07",
-   "site_id": "cna",
-   "site_name": "CNA",
-   "source": "CNA",
-   "title": "EQT-backed AI services firm Straive files for IPO in India",
-   "url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
-   "published_at": "2026-12-25T05:43:18.000Z",
-   "title_zh": "贝恩资本旗下 EQT 支持的 AI 服务公司 Straive 在印度提交 IPO 申请"
-  },
-  {
-   "id": "ed673873bbd567a18c8fd90ef95d15327c8e1b3b",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "梁汝波接管大模型两周后，字节Seed原负责人吴永辉将离职",
-   "url": "https://wallstreetcn.com/articles/3788895",
-   "published_at": "2026-12-25T05:40:13.000Z",
-   "title_zh": "梁汝波接管大模型两周后，字节 Seed 原负责人吴永辉将离职"
-  },
-  {
-   "id": "7f9a880189bcf0ecf405a6efdc5a3e18e15146f4",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "豆包手机这场压力测试，字节很难独享答案",
-   "url": "https://www.huxiu.com/article/4916905.html?f=rss",
-   "published_at": "2026-12-25T05:37:04.000Z",
-   "title_zh": "豆包手机这场压力测试，字节很难独享答案"
-  },
-  {
-   "id": "7731e1de14427a245f1fcbf5744a71ff6773815c",
-   "site_id": "aim",
-   "site_name": "Analytics India Magazine",
-   "source": "Analytics India Magazine",
-   "title": "Out, Back, Gone: The AI Leadership Shocks of 2026",
-   "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
-   "published_at": "2026-12-25T05:30:00.000Z",
-   "title_zh": "退出、回归、离场：2026 年的 AI 领导层震荡"
-  },
-  {
-   "id": "e97ffb5d303724b77b67337dee4a85aaa9093086",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
-   "url": "https://www.ithome.com/1/047/416.htm",
-   "published_at": "2026-12-25T05:26:26.000Z",
-   "title_zh": "Counterpoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍是生态铺开的主要障碍"
-  },
-  {
-   "id": "649368921ccf3d62dae82242fc5e8113a23c4fae",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "AI火热，旅游创投融资为何越来越冷？",
-   "url": "https://www.huxiu.com/article/4916902.html?f=rss",
-   "published_at": "2026-12-25T05:14:32.000Z",
-   "title_zh": "AI 火热，旅游创投融资为何越来越冷？"
-  },
-  {
-   "id": "142d994aa6070600252a7c35e7df9f53c4a4a132",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "I quit my AI Ph.D. after recovering from cancer and moved to Taiwan to learn Mandarin",
-   "url": "https://www.businessinsider.com/cambridge-doctorate-quit-after-cancer-relocated-taiwan-learn-mandarin-2026-12",
-   "published_at": "2026-12-25T05:00:02.000Z",
-   "title_zh": "我在癌症康复后退出 AI 博士学业，搬到台湾学中文"
-  },
-  {
-   "id": "6a4c5cf23c8f943b9ee47d1faeaf41f2021ea4ca",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
-   "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-25T05:00:00.000Z",
-   "title_zh": "使用 Maestro 和 MCP 构建移动测试自动化框架"
-  },
-  {
-   "id": "f59288db6d42ee56dc62ac72bbc0f00b4244b896",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
-   "url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-25T05:00:00.000Z",
-   "title_zh": "学 AI 的和干业务的各忙各的，先用四步找出真场景：从业务想法到跑通工作台"
-  },
-  {
-   "id": "24a5961239c85f65870bb253d648fce4786f3855",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
-   "url": "https://www.ithome.com/1/047/403.htm",
-   "published_at": "2026-12-25T04:43:52.000Z",
-   "title_zh": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”"
-  },
-  {
-   "id": "dd6ceb82c7e88813b7641438260c4be728b5a643",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
-   "url": "https://www.tmtpost.com/8249428.html",
-   "published_at": "2026-12-25T04:12:15.000Z",
-   "title_zh": "AI 重构增长，老板请回答！20 余位重磅嘉宾给出答案｜2027 节点增长大会"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T04:00:25.468Z",
+ "updated_at": "2027-01-01T06:00:30.177Z",
  "min_mentions": 3,
  "count": 85,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 292
+   "mentions_7d": 294
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 208
+   "mentions_7d": 209
   },
   {
    "name": "Google",
@@ -90,7 +90,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 44
+   "mentions_7d": 47
   },
   {
    "name": "SpaceX",
@@ -103,7 +103,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 35
+   "mentions_7d": 36
   },
   {
    "name": "Tencent",
@@ -142,20 +142,7 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 30
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 28
+   "mentions_7d": 29
   },
   {
    "name": "NVIDIA",
@@ -183,6 +170,19 @@
    "cc": "CN",
    "ticker": "688795.SS",
    "mentions_7d": 27
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 26
   },
   {
    "name": "Ant Group",
@@ -285,6 +285,20 @@
    "mentions_7d": 14
   },
   {
+   "name": "Tesla",
+   "zh": "特斯拉",
+   "aliases": [
+    "特斯拉",
+    "Tesla",
+    "Tesla Inc.",
+    "Tesla, Inc."
+   ],
+   "domain": "tesla.com",
+   "cc": "US",
+   "ticker": "TSLA",
+   "mentions_7d": 13
+  },
+  {
    "name": "MiniMax",
    "zh": "MiniMax",
    "aliases": [
@@ -326,35 +340,7 @@
    "domain": "zhipuai.cn",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 11
-  },
-  {
-   "name": "Tesla",
-   "zh": "特斯拉",
-   "aliases": [
-    "特斯拉",
-    "Tesla",
-    "Tesla Inc.",
-    "Tesla, Inc."
-   ],
-   "domain": "tesla.com",
-   "cc": "US",
-   "ticker": "TSLA",
-   "mentions_7d": 11
-  },
-  {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 9
+   "mentions_7d": 10
   },
   {
    "name": "Intel",
@@ -368,6 +354,20 @@
    "cc": "US",
    "ticker": "INTC",
    "mentions_7d": 9
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 8
   },
   {
    "name": "Moonshot AI",
@@ -745,6 +745,20 @@
    "mentions_7d": 3
   },
   {
+   "name": "Bilibili",
+   "zh": "B站",
+   "aliases": [
+    "哔哩哔哩",
+    "B站",
+    "Bilibili",
+    "bilibili"
+   ],
+   "domain": "bilibili.com",
+   "cc": "CN",
+   "ticker": "BILI",
+   "mentions_7d": 3
+  },
+  {
    "name": "Kuaishou",
    "zh": "快手",
    "aliases": [
@@ -913,20 +927,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "Bilibili",
-   "zh": "B站",
-   "aliases": [
-    "哔哩哔哩",
-    "B站",
-    "Bilibili",
-    "bilibili"
-   ],
-   "domain": "bilibili.com",
-   "cc": "CN",
-   "ticker": "BILI",
-   "mentions_7d": 2
-  },
-  {
    "name": "Coforge",
    "zh": "Coforge",
    "aliases": [
@@ -1002,20 +1002,6 @@
    "domain": "xerox.com",
    "cc": "US",
    "ticker": "XRX",
-   "mentions_7d": 2
-  },
-  {
-   "name": "Rabbit",
-   "zh": "Rabbit",
-   "aliases": [
-    "Rabbit",
-    "Rabbit Inc.",
-    "Rabbit R1",
-    "兔子"
-   ],
-   "domain": "rabbit.tech",
-   "cc": null,
-   "ticker": null,
    "mentions_7d": 2
   },
   {
@@ -1156,6 +1142,20 @@
    "domain": "ff.com",
    "cc": "US",
    "ticker": "FFIE",
+   "mentions_7d": 1
+  },
+  {
+   "name": "Rabbit",
+   "zh": "Rabbit",
+   "aliases": [
+    "Rabbit",
+    "Rabbit Inc.",
+    "Rabbit R1",
+    "兔子"
+   ],
+   "domain": "rabbit.tech",
+   "cc": null,
+   "ticker": null,
    "mentions_7d": 1
   },
   {
