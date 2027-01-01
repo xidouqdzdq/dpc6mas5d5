@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:00:51.556Z",
+ "updated_at": "2027-01-01T10:00:30.216Z",
  "min_mentions": 3,
  "count": 85,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 297
+   "mentions_7d": 299
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 207
+   "mentions_7d": 210
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 97
+   "mentions_7d": 96
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 64
+   "mentions_7d": 63
   },
   {
    "name": "Meta",
@@ -90,7 +90,19 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 51
+   "mentions_7d": 52
+  },
+  {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 35
   },
   {
    "name": "SpaceX",
@@ -102,18 +114,6 @@
    ],
    "domain": "spacex.com",
    "cc": "US",
-   "ticker": null,
-   "mentions_7d": 35
-  },
-  {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
    "ticker": null,
    "mentions_7d": 33
   },
@@ -128,7 +128,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 30
+   "mentions_7d": 28
   },
   {
    "name": "NVIDIA",
@@ -159,14 +159,16 @@
    "mentions_7d": 27
   },
   {
-   "name": "ByteDance",
-   "zh": "字节跳动",
+   "name": "Ant Group",
+   "zh": "蚂蚁集团",
    "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
+    "Ant Group",
+    "Ant",
+    "蚂蚁集团",
+    "蚂蚁",
+    "蚂蚁金服"
    ],
-   "domain": "bytedance.com",
+   "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 26
@@ -185,32 +187,17 @@
    "mentions_7d": 26
   },
   {
-   "name": "Ant Group",
-   "zh": "蚂蚁集团",
+   "name": "ByteDance",
+   "zh": "字节跳动",
    "aliases": [
-    "Ant Group",
-    "Ant",
-    "蚂蚁集团",
-    "蚂蚁",
-    "蚂蚁金服"
+    "字节跳动",
+    "字节",
+    "ByteDance"
    ],
-   "domain": "antgroup.com",
+   "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 25
-  },
-  {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
-   "mentions_7d": 21
   },
   {
    "name": "Samsung",
@@ -225,6 +212,19 @@
    "cc": "KR",
    "ticker": "005930.KS",
    "mentions_7d": 21
+  },
+  {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 20
   },
   {
    "name": "Huawei",
@@ -299,20 +299,6 @@
    "mentions_7d": 14
   },
   {
-   "name": "Broadcom",
-   "zh": "博通",
-   "aliases": [
-    "博通",
-    "Broadcom",
-    "Broadcom Inc.",
-    "AVGO"
-   ],
-   "domain": "broadcom.com",
-   "cc": "US",
-   "ticker": "AVGO",
-   "mentions_7d": 11
-  },
-  {
    "name": "Zhipu AI",
    "zh": "智谱",
    "aliases": [
@@ -329,6 +315,20 @@
    "mentions_7d": 10
   },
   {
+   "name": "Broadcom",
+   "zh": "博通",
+   "aliases": [
+    "博通",
+    "Broadcom",
+    "Broadcom Inc.",
+    "AVGO"
+   ],
+   "domain": "broadcom.com",
+   "cc": "US",
+   "ticker": "AVGO",
+   "mentions_7d": 10
+  },
+  {
    "name": "Intel",
    "zh": "英特尔",
    "aliases": [
@@ -339,20 +339,6 @@
    "domain": "intel.com",
    "cc": "US",
    "ticker": "INTC",
-   "mentions_7d": 9
-  },
-  {
-   "name": "MiniMax",
-   "zh": "MiniMax",
-   "aliases": [
-    "MiniMax",
-    "稀宇科技",
-    "上海稀宇科技",
-    "Minimax"
-   ],
-   "domain": "minimax.io",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 9
   },
   {
@@ -370,15 +356,15 @@
    "mentions_7d": 8
   },
   {
-   "name": "Moonshot AI",
-   "zh": "月之暗面",
+   "name": "MiniMax",
+   "zh": "MiniMax",
    "aliases": [
-    "Moonshot AI",
-    "Moonshot",
-    "月之暗面",
-    "月之暗面科技"
+    "MiniMax",
+    "稀宇科技",
+    "上海稀宇科技",
+    "Minimax"
    ],
-   "domain": "moonshot.cn",
+   "domain": "minimax.io",
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 8
@@ -463,6 +449,20 @@
    "mentions_7d": 6
   },
   {
+   "name": "Moonshot AI",
+   "zh": "月之暗面",
+   "aliases": [
+    "Moonshot AI",
+    "Moonshot",
+    "月之暗面",
+    "月之暗面科技"
+   ],
+   "domain": "moonshot.cn",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Megaspeed",
    "zh": "Megaspeed",
    "aliases": [
@@ -542,6 +542,20 @@
    "domain": "deepmind.google",
    "cc": "GB",
    "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Bilibili",
+   "zh": "B站",
+   "aliases": [
+    "哔哩哔哩",
+    "B站",
+    "Bilibili",
+    "bilibili"
+   ],
+   "domain": "bilibili.com",
+   "cc": "CN",
+   "ticker": "BILI",
    "mentions_7d": 4
   },
   {
@@ -712,20 +726,6 @@
    "domain": "nio.com",
    "cc": "CN",
    "ticker": "NIO",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Bilibili",
-   "zh": "B站",
-   "aliases": [
-    "哔哩哔哩",
-    "B站",
-    "Bilibili",
-    "bilibili"
-   ],
-   "domain": "bilibili.com",
-   "cc": "CN",
-   "ticker": "BILI",
    "mentions_7d": 3
   },
   {
