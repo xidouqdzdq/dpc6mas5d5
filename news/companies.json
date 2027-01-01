@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T00:00:31.649Z",
+ "updated_at": "2027-01-01T02:00:29.406Z",
  "min_mentions": 3,
- "count": 86,
+ "count": 85,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 289
+   "mentions_7d": 288
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 214
+   "mentions_7d": 207
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 100
+   "mentions_7d": 102
   },
   {
    "name": "Microsoft",
@@ -116,7 +116,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 35
+   "mentions_7d": 34
   },
   {
    "name": "DeepSeek",
@@ -313,20 +313,6 @@
    "mentions_7d": 12
   },
   {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 11
-  },
-  {
    "name": "Intel",
    "zh": "英特尔",
    "aliases": [
@@ -368,6 +354,20 @@
    "cc": "US",
    "ticker": "TSLA",
    "mentions_7d": 11
+  },
+  {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 9
   },
   {
    "name": "Moonshot AI",
@@ -452,20 +452,6 @@
    "mentions_7d": 7
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 6
-  },
-  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -531,45 +517,18 @@
    "mentions_7d": 6
   },
   {
-   "name": "JD.com",
-   "zh": "京东",
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
    "aliases": [
-    "京东",
-    "JD.com",
-    "JD",
-    "京东集团"
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
    ],
-   "domain": "jd.com",
-   "cc": "CN",
-   "ticker": "JD",
-   "mentions_7d": 5
-  },
-  {
-   "name": "TSMC",
-   "zh": "台积电",
-   "aliases": [
-    "台积电",
-    "台積電",
-    "TSMC",
-    "Taiwan Semiconductor",
-    "台积",
-    "TSM"
-   ],
-   "domain": "tsmc.com",
-   "cc": "TW",
-   "ticker": "2330.TW",
-   "mentions_7d": 5
-  },
-  {
-   "name": "Ollama",
-   "zh": "Ollama",
-   "aliases": [
-    "Ollama"
-   ],
-   "domain": "ollama.com",
+   "domain": "huggingface.co",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 4
+   "mentions_7d": 5
   },
   {
    "name": "Google DeepMind",
@@ -584,7 +543,21 @@
    "domain": "deepmind.google",
    "cc": "GB",
    "ticker": null,
-   "mentions_7d": 4
+   "mentions_7d": 5
+  },
+  {
+   "name": "JD.com",
+   "zh": "京东",
+   "aliases": [
+    "京东",
+    "JD.com",
+    "JD",
+    "京东集团"
+   ],
+   "domain": "jd.com",
+   "cc": "CN",
+   "ticker": "JD",
+   "mentions_7d": 5
   },
   {
    "name": "Unitree",
@@ -628,6 +601,22 @@
    "domain": "softbank.jp",
    "cc": "JP",
    "ticker": "9984.T",
+   "mentions_7d": 4
+  },
+  {
+   "name": "TSMC",
+   "zh": "台积电",
+   "aliases": [
+    "台积电",
+    "台積電",
+    "TSMC",
+    "Taiwan Semiconductor",
+    "台积",
+    "TSM"
+   ],
+   "domain": "tsmc.com",
+   "cc": "TW",
+   "ticker": "2330.TW",
    "mentions_7d": 4
   },
   {
@@ -718,15 +707,12 @@
    "mentions_7d": 3
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
+   "name": "Ollama",
+   "zh": "Ollama",
    "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
+    "Ollama"
    ],
-   "domain": "epicgames.com",
+   "domain": "ollama.com",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 3
@@ -883,6 +869,20 @@
    "domain": "horizonrobotics.com",
    "cc": "CN",
    "ticker": "9660.HK",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 2
   },
   {
@@ -1114,20 +1114,6 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
-   "mentions_7d": 1
-  },
-  {
-   "name": "Dreame",
-   "zh": "追觅",
-   "aliases": [
-    "追觅",
-    "追觅科技",
-    "Dreame",
-    "Dreame Technology"
-   ],
-   "domain": "dreame.tech",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 1
   },
   {
