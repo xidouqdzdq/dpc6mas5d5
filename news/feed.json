@@ -1,11 +1,71 @@
 {
- "generated_at": "2027-01-01T20:00:24.952Z",
+ "generated_at": "2027-01-01T22:00:49.392Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "322a48e3a2a62db9d68c17a30ed06663fe0f1e33",
+   "site_id": "androidpolice",
+   "site_name": "Android Police",
+   "source": "Android Police",
+   "title": "I tried Claude's Quick Write; now I want more from Gboard on Android",
+   "url": "https://www.androidpolice.com/i-tried-claude-quick-write-i-want-more-from-gboard-android/",
+   "published_at": "2027-01-01T22:00:17.000Z",
+   "title_zh": "体验 Claude 的 Quick Write 后，我更希望安卓 Gboard 也有类似功能"
+  },
+  {
+   "id": "51d23a277cd237a07dc680e15b729b508d929124",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published_at": "2027-01-01T21:08:31.000Z",
+   "title_zh": "Plaud 称黑客可能访问了用户的私人录音和对话"
+  },
+  {
+   "id": "3374e95b0162f66ff75eca2b8c1308380317dc2b",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Four people trained a giant open AI model for $7.5M, River AI says",
+   "url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million",
+   "published_at": "2027-01-01T20:33:29.000Z",
+   "title_zh": "River AI 称四人团队以 750 万美元训练出大型开源 AI 模型"
+  },
+  {
+   "id": "8e39722443053de343224dd9851b24c868a5218a",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
+   "url": "https://wallstreetcn.com/articles/3789381",
+   "published_at": "2027-01-01T20:13:50.000Z",
+   "title_zh": "候任众议长呼吁暂停先进 AI 模型开发，被视为科技巨头与美国国会对峙的明确信号"
+  },
+  {
+   "id": "83b24c3299e4686d9f1f9c68041207e427223df8",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Meta’s AI chief tells staff humans are not ‘stupid or replaceable’",
+   "url": "https://thenextweb.com/news/alexandr-wang-memo-meta-staff-apology-khanna",
+   "published_at": "2027-01-01T20:06:37.000Z",
+   "title_zh": "Meta AI 负责人告诉员工：人类并非“愚蠢或可替代”"
+  },
+  {
+   "id": "e649bd026ba09edc0a124262d0008691d710f1a9",
+   "site_id": "itmedia",
+   "site_name": "ITmedia",
+   "source": "ITmedia",
+   "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+   "published_at": "2027-01-01T20:00:00.000Z",
+   "title_zh": "2027 年能否成为“AI 落地元年”的分水岭是什么"
+  },
   {
    "id": "d33bf7b1821cf496c11041f227f51fd9c24d2fdf",
    "site_id": "tnw",
@@ -1755,6 +1815,16 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=219088",
    "published_at": "2027-01-01T01:41:51.000Z",
    "title_zh": "美国新年起 AI 监管落地，纽约等 6 个州的法律开始施行"
+  },
+  {
+   "id": "89d21443e7e2334620ed30b3258b7169c83e3a5b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+   "url": "https://opengamemaster.com/",
+   "published_at": "2027-01-01T01:22:38.000Z",
+   "title_zh": "Open Game Master：自托管的 AI 地下城主 D&D 服务器"
   },
   {
    "id": "fa35ced1d3e0e8e689d8b34aa2aa34cc6ebbff37",
@@ -11416,16 +11486,6 @@
    "title_zh": "TIM 据报放弃董事会对意大利欧盟 AI 超级工厂竞标的审议"
   },
   {
-   "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "published_at": "2026-12-29T13:00:00.000Z",
-   "title_zh": "Claude 办公套件是职场“垃圾内容化”的合理一步"
-  },
-  {
    "id": "8e3692b2c1cf9b9e85225d5b82cd1799aa95e659",
    "site_id": "heise",
    "site_name": "heise",
@@ -11434,6 +11494,16 @@
    "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-29T13:00:00.000Z",
    "title_zh": "AI Agent 的“自我生命”：OpenAI 据称提供了大量辅导"
+  },
+  {
+   "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "published_at": "2026-12-29T13:00:00.000Z",
+   "title_zh": "Claude 办公套件是职场“垃圾内容化”的合理一步"
   },
   {
    "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
@@ -22832,106 +22902,6 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
    "published_at": "2026-12-25T22:40:15.000Z",
    "title_zh": "教皇与查尔斯国王在圣诞致辞中警示 AI：人类应是技术发展的标准"
-  },
-  {
-   "id": "e03cf6cafebb87122954ce24ac8b08759c738288",
-   "site_id": "itmedia",
-   "site_name": "ITmedia",
-   "source": "ITmedia",
-   "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
-   "published_at": "2026-12-25T22:00:00.000Z",
-   "title_zh": "专访 NEC 社长：“物理 AI”的胜算与“AI・DX 业务达1万亿日元”的挑战"
-  },
-  {
-   "id": "9728f6abace99ebf937650057f8741abdb06b503",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
-   "published_at": "2026-12-25T21:52:28.000Z",
-   "title_zh": "韩国关税厅遭疑似 AI 黑客攻击，86万旅客个人信息泄露"
-  },
-  {
-   "id": "809204507c2abb9b4d65e44fc85cf580b79f032d",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标",
-   "url": "https://wallstreetcn.com/articles/3788955",
-   "published_at": "2026-12-25T21:48:15.000Z",
-   "title_zh": "伊朗警告美国：若再遭袭击，将摧毁美国在中东的AI数据中心，军舰也是潜在目标"
-  },
-  {
-   "id": "294289296a653a686cdf5c5f895ec10b8db32814",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
-   "published_at": "2026-12-25T21:20:00.000Z",
-   "title_zh": "SpaceX 大模型训练提速，马斯克称原本6个多月的任务现在约20天可完成"
-  },
-  {
-   "id": "4b510a6f71de3ac7e67bd50eaf868c91ab88fa1b",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "King Charles says AI shouldn't eclipse humanity in Christmas address",
-   "url": "https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
-   "published_at": "2026-12-25T20:31:21.000Z",
-   "title_zh": "英国国王圣诞致辞：AI 不应凌驾于人性之上"
-  },
-  {
-   "id": "50508679ecb982709589b77df18e2812a303e06e",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "马斯克圣诞许愿“Grok训练出色”，称自研技术栈大幅缩短训练时间，回应为何落后Anthropic",
-   "url": "https://wallstreetcn.com/articles/3788952",
-   "published_at": "2026-12-25T20:25:37.000Z",
-   "title_zh": "马斯克圣诞称期待“Grok训练出色”，称自研技术栈大幅缩短训练时间，并回应为何落后于 Anthropic"
-  },
-  {
-   "id": "a03610f627d4df351ed71a76695b777f717bbbe5",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Open-source AI backers plan Washington push against ID checks for models",
-   "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
-   "published_at": "2026-12-25T20:19:36.000Z",
-   "title_zh": "开源 AI 支持者计划赴华盛顿游说，反对对模型进行身份核验"
-  },
-  {
-   "id": "56f9ba95c26f175858adf04d72d8e39d96d4a04e",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等",
-   "url": "https://wallstreetcn.com/articles/3788951",
-   "published_at": "2026-12-25T20:08:42.000Z",
-   "title_zh": "中星微技术科创板 IPO 获受理，拟募资38.5亿元投向分布式 AI、XPU 芯片架构等"
-  },
-  {
-   "id": "1fa42809357f8fbceb8d12281fe2984f5708c9d5",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "UK judge publishes AI prompts after chatbot-written claims slow tribunals",
-   "url": "https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge",
-   "published_at": "2026-12-25T20:08:37.000Z",
-   "title_zh": "英国法官公开 AI 提示词，因聊天机器人撰写的诉求拖慢法庭审理"
-  },
-  {
-   "id": "2f0ba30e2dcaf5d8e54374c1542aded05befbdc5",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests",
-   "url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
-   "published_at": "2026-12-25T20:03:11.000Z",
-   "title_zh": "中文播客主机 WavPub 以 11,857 次爬虫请求为由屏蔽 Claude"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01T20:00:24.952Z",
+ "updated_at": "2027-01-01T22:00:49.392Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2290,
+ "count": 2287,
  "items": [
   {
    "id": "02e246413791ed138d21fcf29c3e579aa231c056",
@@ -1011,6 +1011,30 @@
    "source_url": "https://wallstreetcn.com/articles/3788957",
    "published_at": "2026-12-25T23:07:39.000Z",
    "score": 7
+  },
+  {
+   "id": "51d23a277cd237a07dc680e15b729b508d929124",
+   "title": "Plaud 称黑客可能访问了用户的私人录音和对话",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published_at": "2027-01-01T21:08:31.000Z",
+   "score": 6
+  },
+  {
+   "id": "3374e95b0162f66ff75eca2b8c1308380317dc2b",
+   "title": "River AI 称四人团队以 750 万美元训练出大型开源 AI 模型",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million",
+   "published_at": "2027-01-01T20:33:29.000Z",
+   "score": 6
+  },
+  {
+   "id": "8e39722443053de343224dd9851b24c868a5218a",
+   "title": "候任众议长呼吁暂停先进 AI 模型开发，被视为科技巨头与美国国会对峙的明确信号",
+   "source": "华尔街见闻",
+   "source_url": "https://wallstreetcn.com/articles/3789381",
+   "published_at": "2027-01-01T20:13:50.000Z",
+   "score": 6
   },
   {
    "id": "60afb1c1ae32ae0a354acf1a4f79cc0b5226b99f",
@@ -4061,14 +4085,6 @@
    "score": 6
   },
   {
-   "id": "294289296a653a686cdf5c5f895ec10b8db32814",
-   "title": "SpaceX 大模型训练提速，马斯克称原本6个多月的任务现在约20天可完成",
-   "source": "cnBeta",
-   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
-   "published_at": "2026-12-25T21:20:00.000Z",
-   "score": 6
-  },
-  {
    "id": "965ea18b42d089f8270a8b920f02dd081e08e7e3",
    "title": "六大AI开发商全部登记加入纽约州名录，公开报告即将启动",
    "source": "The Next Web",
@@ -4418,6 +4434,14 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
    "published_at": "2027-01-01T02:15:00.000Z",
+   "score": 5
+  },
+  {
+   "id": "89d21443e7e2334620ed30b3258b7169c83e3a5b",
+   "title": "Open Game Master：自托管的 AI 地下城主 D&D 服务器",
+   "source": "Hacker News",
+   "source_url": "https://opengamemaster.com/",
+   "published_at": "2027-01-01T01:22:38.000Z",
    "score": 5
   },
   {
@@ -8517,44 +8541,20 @@
    "score": 5
   },
   {
-   "id": "9728f6abace99ebf937650057f8741abdb06b503",
-   "title": "韩国关税厅遭疑似 AI 黑客攻击，86万旅客个人信息泄露",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
-   "published_at": "2026-12-25T21:52:28.000Z",
-   "score": 5
+   "id": "322a48e3a2a62db9d68c17a30ed06663fe0f1e33",
+   "title": "体验 Claude 的 Quick Write 后，我更希望安卓 Gboard 也有类似功能",
+   "source": "Android Police",
+   "source_url": "https://www.androidpolice.com/i-tried-claude-quick-write-i-want-more-from-gboard-android/",
+   "published_at": "2027-01-01T22:00:17.000Z",
+   "score": 4
   },
   {
-   "id": "809204507c2abb9b4d65e44fc85cf580b79f032d",
-   "title": "伊朗警告美国：若再遭袭击，将摧毁美国在中东的AI数据中心，军舰也是潜在目标",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788955",
-   "published_at": "2026-12-25T21:48:15.000Z",
-   "score": 5
-  },
-  {
-   "id": "50508679ecb982709589b77df18e2812a303e06e",
-   "title": "马斯克圣诞称期待“Grok训练出色”，称自研技术栈大幅缩短训练时间，并回应为何落后于 Anthropic",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788952",
-   "published_at": "2026-12-25T20:25:37.000Z",
-   "score": 5
-  },
-  {
-   "id": "a03610f627d4df351ed71a76695b777f717bbbe5",
-   "title": "开源 AI 支持者计划赴华盛顿游说，反对对模型进行身份核验",
+   "id": "83b24c3299e4686d9f1f9c68041207e427223df8",
+   "title": "Meta AI 负责人告诉员工：人类并非“愚蠢或可替代”",
    "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
-   "published_at": "2026-12-25T20:19:36.000Z",
-   "score": 5
-  },
-  {
-   "id": "2f0ba30e2dcaf5d8e54374c1542aded05befbdc5",
-   "title": "中文播客主机 WavPub 以 11,857 次爬虫请求为由屏蔽 Claude",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
-   "published_at": "2026-12-25T20:03:11.000Z",
-   "score": 5
+   "source_url": "https://thenextweb.com/news/alexandr-wang-memo-meta-staff-apology-khanna",
+   "published_at": "2027-01-01T20:06:37.000Z",
+   "score": 4
   },
   {
    "id": "d33bf7b1821cf496c11041f227f51fd9c24d2fdf",
@@ -13173,28 +13173,12 @@
    "score": 4
   },
   {
-   "id": "e03cf6cafebb87122954ce24ac8b08759c738288",
-   "title": "专访 NEC 社长：“物理 AI”的胜算与“AI・DX 业务达1万亿日元”的挑战",
+   "id": "e649bd026ba09edc0a124262d0008691d710f1a9",
+   "title": "2027 年能否成为“AI 落地元年”的分水岭是什么",
    "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
-   "published_at": "2026-12-25T22:00:00.000Z",
-   "score": 4
-  },
-  {
-   "id": "56f9ba95c26f175858adf04d72d8e39d96d4a04e",
-   "title": "中星微技术科创板 IPO 获受理，拟募资38.5亿元投向分布式 AI、XPU 芯片架构等",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788951",
-   "published_at": "2026-12-25T20:08:42.000Z",
-   "score": 4
-  },
-  {
-   "id": "1fa42809357f8fbceb8d12281fe2984f5708c9d5",
-   "title": "英国法官公开 AI 提示词，因聊天机器人撰写的诉求拖慢法庭审理",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge",
-   "published_at": "2026-12-25T20:08:37.000Z",
-   "score": 4
+   "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+   "published_at": "2027-01-01T20:00:00.000Z",
+   "score": 3
   },
   {
    "id": "03cbff67b85147a0ca9c560400b72eae9f6dc6b3",
@@ -18082,14 +18066,6 @@
    "source": "Analytics India Magazine",
    "source_url": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
    "published_at": "2026-12-25T23:30:00.000Z",
-   "score": 2
-  },
-  {
-   "id": "4b510a6f71de3ac7e67bd50eaf868c91ab88fa1b",
-   "title": "英国国王圣诞致辞：AI 不应凌驾于人性之上",
-   "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
-   "published_at": "2026-12-25T20:31:21.000Z",
    "score": 2
   },
   {
