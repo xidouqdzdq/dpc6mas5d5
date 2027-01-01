@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T22:00:26.032Z",
+ "updated_at": "2027-01-01T00:00:31.649Z",
  "min_mentions": 3,
  "count": 86,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 292
+   "mentions_7d": 289
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 217
+   "mentions_7d": 214
   },
   {
    "name": "Google",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 64
+   "mentions_7d": 63
   },
   {
    "name": "Meta",
@@ -90,7 +90,20 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 41
+   "mentions_7d": 44
+  },
+  {
+   "name": "SpaceX",
+   "zh": "SpaceX",
+   "aliases": [
+    "SpaceX",
+    "太空探索技术公司",
+    "太空探索"
+   ],
+   "domain": "spacex.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 36
   },
   {
    "name": "Tencent",
@@ -106,19 +119,6 @@
    "mentions_7d": 35
   },
   {
-   "name": "SpaceX",
-   "zh": "SpaceX",
-   "aliases": [
-    "SpaceX",
-    "太空探索技术公司",
-    "太空探索"
-   ],
-   "domain": "spacex.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 34
-  },
-  {
    "name": "DeepSeek",
    "zh": "深度求索",
    "aliases": [
@@ -129,19 +129,6 @@
    "cc": "CN",
    "ticker": null,
    "mentions_7d": 33
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 30
   },
   {
    "name": "Apple",
@@ -156,6 +143,19 @@
    "cc": "US",
    "ticker": "AAPL",
    "mentions_7d": 30
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 29
   },
   {
    "name": "NVIDIA",
@@ -197,7 +197,7 @@
    "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 26
+   "mentions_7d": 25
   },
   {
    "name": "Alibaba",
@@ -367,7 +367,7 @@
    "domain": "tesla.com",
    "cc": "US",
    "ticker": "TSLA",
-   "mentions_7d": 9
+   "mentions_7d": 11
   },
   {
    "name": "Moonshot AI",
@@ -561,6 +561,17 @@
    "mentions_7d": 5
   },
   {
+   "name": "Ollama",
+   "zh": "Ollama",
+   "aliases": [
+    "Ollama"
+   ],
+   "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
    "name": "Google DeepMind",
    "zh": "谷歌DeepMind",
    "aliases": [
@@ -704,17 +715,6 @@
    "domain": "360.cn",
    "cc": "CN",
    "ticker": "601360.SS",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Ollama",
-   "zh": "Ollama",
-   "aliases": [
-    "Ollama"
-   ],
-   "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
    "mentions_7d": 3
   },
   {
