@@ -1,15 +1,15 @@
 {
- "updated_at": "2027-01-01T16:00:39.711Z",
+ "updated_at": "2027-01-01T18:00:27.078Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2279,
+ "count": 2287,
  "items": [
   {
    "id": "02e246413791ed138d21fcf29c3e579aa231c056",
    "title": "SpaceXSI 发布 Grok 5 测试版，与 OpenAI 和 Anthropic 差距缩小",
    "source": "The Decoder",
    "source_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-   "published_at": "2027-01-01T13:23:51.000Z",
+   "published_at": "2027-01-01T16:01:51.000Z",
    "score": 8
   },
   {
@@ -1013,6 +1013,14 @@
    "score": 7
   },
   {
+   "id": "953292800cf8febcfb94218079263322cdd8da3d",
+   "title": "Anthropic 称“无意中”向第三方发送了聊天和位置数据",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "published_at": "2027-01-01T16:56:47.000Z",
+   "score": 6
+  },
+  {
    "id": "ebfe9e54040e6e2ef548531080c315f662603451",
    "title": "报告称谷歌 TPU 成为英伟达主要对手，2026 年中算力占比超 25%",
    "source": "Tom's Hardware",
@@ -1637,6 +1645,14 @@
    "score": 6
   },
   {
+   "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
+   "title": "Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据",
+   "source": "Hugging Face",
+   "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published_at": "2026-12-31T00:00:00.000Z",
+   "score": 6
+  },
+  {
    "id": "6721465e5ec53b1a989237c78d9408a4c316bdec",
    "title": "Youtu-VL-GUI：面向高性能电脑操作的紧凑型纯 GUI 智能体",
    "source": "Hugging Face Papers",
@@ -2194,14 +2210,6 @@
    "source": "新智元",
    "source_url": "https://aiera.com.cn/asi-post.html?id=130206",
    "published_at": "2026-12-30T00:03:03.000Z",
-   "score": 6
-  },
-  {
-   "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
-   "title": "Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据",
-   "source": "Hugging Face",
-   "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "published_at": "2026-12-30T00:00:00.000Z",
    "score": 6
   },
   {
@@ -4053,20 +4061,44 @@
    "score": 6
   },
   {
-   "id": "c3d83cd7ba75eecdb79865c4faa88e39e36e5ab7",
-   "title": "瑞穗：AI 推理重塑芯片格局，明年 ASIC 出货量将超过 GPU，博通受益最大",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788945",
-   "published_at": "2026-12-25T17:50:46.000Z",
-   "score": 6
+   "id": "03443aaca98395aa11dee584447ad391de36d16d",
+   "title": "算力美元：美元霸权的新形态，私人信用的新风险",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919170.html?f=rss",
+   "published_at": "2027-01-01T17:51:58.000Z",
+   "score": 5
   },
   {
-   "id": "52fa28a560e8890958b65bda47e0f93e6f758403",
-   "title": "谷歌如何用 ADK 和 MCP 构建数据中心供应链AI平台",
-   "source": "Hacker News",
-   "source_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-   "published_at": "2026-12-25T17:35:19.000Z",
-   "score": 6
+   "id": "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
+   "title": "OpenAI、Anthropic、Google、Meta 等将受纽约 RAISE 法案监管，1 月 1 日起生效",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "published_at": "2027-01-01T17:22:10.000Z",
+   "score": 5
+  },
+  {
+   "id": "08aac68ad42933d80349875de32be8946f1f4eb5",
+   "title": "AI 让网络攻击更便宜、更易自动化，黑客在假日季格外忙碌",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "published_at": "2027-01-01T17:12:50.000Z",
+   "score": 5
+  },
+  {
+   "id": "bcf10d82564d9d4678c4ce7adbe12d295eb5e092",
+   "title": "Plaud 用户的录音、转写和 AI 摘要在近期数据泄露中被访问",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "published_at": "2027-01-01T16:50:29.000Z",
+   "score": 5
+  },
+  {
+   "id": "fbe082c18bcc6e9f6e4816e781099e028baf341a",
+   "title": "Anthropic 持续的隐私风波考验本地运行 AI 的价值",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+   "published_at": "2027-01-01T16:20:00.000Z",
+   "score": 5
   },
   {
    "id": "97584a5908fdd04df8ad15b007ce6bd4805b8644",
@@ -4178,14 +4210,6 @@
    "source": "GitHub",
    "source_url": "https://github.com/firecrawl/firecrawl",
    "published_at": "2027-01-01T12:00:33.755Z",
-   "score": 5
-  },
-  {
-   "id": "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
-   "title": "OpenAI、Anthropic、Google、Meta 等将受纽约 RAISE 法案监管，1 月 1 日起生效",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "published_at": "2027-01-01T11:00:01.000Z",
    "score": 5
   },
   {
@@ -8531,6 +8555,46 @@
    "source_url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
    "published_at": "2026-12-25T18:15:16.000Z",
    "score": 5
+  },
+  {
+   "id": "e4c655b6c331e1fc4027acfd40ce97e1400c939c",
+   "title": "马斯克称 Grok 5 不限制用于 AI 研究，但使用条款禁止竞争对手使用",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals",
+   "published_at": "2027-01-01T17:09:43.000Z",
+   "score": 4
+  },
+  {
+   "id": "0a9dc6b9ede815c7fd5004a8901fac6c3ccf0cbe",
+   "title": "贝索斯称 AI 将带来每周三天工作制和更多单收入家庭：“将很难招到人”",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/",
+   "published_at": "2027-01-01T16:30:17.000Z",
+   "score": 4
+  },
+  {
+   "id": "d8b598bd1532c664b828d98daa1adb045f88018a",
+   "title": "追踪数据显示，Spotify 头部 AI 艺人六个月内流失 42% 听众",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
+   "published_at": "2027-01-01T16:17:26.000Z",
+   "score": 4
+  },
+  {
+   "id": "14f95923e7af6470297fa71903dd4d68f629f323",
+   "title": "法官拒绝让 25 名前 Meta 员工在 AI 裁员案中复职",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/meta-ai-layoffs-judge-denies-injunction-25-workers",
+   "published_at": "2027-01-01T16:00:37.000Z",
+   "score": 4
+  },
+  {
+   "id": "0d418c92aa20eeaadc65895a2e250d7512a14e00",
+   "title": "AI 时代 Show HN 的种种烦恼",
+   "source": "Hacker News",
+   "source_url": "https://timjansen.id/p/feed/post/21",
+   "published_at": "2027-01-01T15:42:20.000Z",
+   "score": 4
   },
   {
    "id": "564e451d91d7915bcadfd4f74a5757fb684df0f9",
@@ -13117,12 +13181,12 @@
    "score": 4
   },
   {
-   "id": "0fea10b9acc2b3a2c76e6dfcd142cd5f87b1ae18",
-   "title": "17 个 OpenAI 智能体的奇特虚拟婚礼",
-   "source": "Mashable",
-   "source_url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-   "published_at": "2026-12-25T16:54:36.000Z",
-   "score": 4
+   "id": "6f442c8be2079d012d43750d6d191d61cad391f1",
+   "title": "硅谷对 AI 的痴迷看起来很像宗教（2024）",
+   "source": "Hacker News",
+   "source_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "published_at": "2027-01-01T15:04:49.000Z",
+   "score": 3
   },
   {
    "id": "66fdfbc6a85eb0eaab3222f9141d33d901003fb9",
@@ -13130,6 +13194,14 @@
    "source": "PYMNTS",
    "source_url": "https://www.pymnts.com/news/artificial-intelligence/2027/deep-ai-rollouts-expose-readiness-gaps-locked-in-before-2022/",
    "published_at": "2027-01-01T15:00:43.000Z",
+   "score": 3
+  },
+  {
+   "id": "a4b09ac8ea2bbe8e9e97f54b14fc0f56615a2e6b",
+   "title": "Ask HN：AI 取代开发者后你会转行做什么？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51146328",
+   "published_at": "2027-01-01T13:04:49.000Z",
    "score": 3
   },
   {
@@ -13346,6 +13418,14 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
    "published_at": "2026-12-31T20:45:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "ba579399dba842042a16b76fb9cb8363c41f5422",
+   "title": "2027 年将是 AI 反弹之年",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/2026/12/31/2027-will-be-the-year-of-the-ai-backlash/",
+   "published_at": "2026-12-31T20:30:56.000Z",
    "score": 3
   },
   {
@@ -16645,20 +16725,12 @@
    "score": 3
   },
   {
-   "id": "d3da0bbb2cbc5fd4f7961f99534210a6846d421d",
-   "title": "教皇良十四世在圣诞演讲中称 AI 时代需要“良知的觉醒”",
-   "source": "Business Insider",
-   "source_url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
-   "published_at": "2026-12-25T17:16:20.000Z",
-   "score": 3
-  },
-  {
-   "id": "d6f1688d6f675db72340052d3c3d1868d5524247",
-   "title": "Steve Jurvetson：AI 更像养育孩子，而不是编程",
-   "source": "钛媒体",
-   "source_url": "https://www.tmtpost.com/8253796.html",
-   "published_at": "2026-12-25T16:13:05.000Z",
-   "score": 3
+   "id": "1c531788febb5284243d18e970c67d2c64715f40",
+   "title": "她曾参与建设巴塔哥尼亚国家公园，如今 AI 也盯上了这里",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/patagonia-ai-data-centres-kris-tompkins-national-parks",
+   "published_at": "2027-01-01T17:45:58.000Z",
+   "score": 2
   },
   {
    "id": "55c41d9015095f177aa16695fb97ac38340b620e",
@@ -18226,14 +18298,6 @@
    "source": "AI Times",
    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
    "published_at": "2026-12-26T01:00:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "f0fa9ca0537fe05ead868c6035de8475298fcd9f",
-   "title": "圣诞开放讨论：你的家人在用 AI 做什么？",
-   "source": "404 Media",
-   "source_url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
-   "published_at": "2026-12-25T17:24:22.000Z",
    "score": 1
   }
  ]

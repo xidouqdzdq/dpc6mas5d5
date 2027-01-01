@@ -1,11 +1,141 @@
 {
- "generated_at": "2027-01-01T16:00:39.711Z",
+ "generated_at": "2027-01-01T18:00:27.078Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
   "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "03443aaca98395aa11dee584447ad391de36d16d",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "算力美元：美元霸权的新形态，私人信用的新风险",
+   "url": "https://www.huxiu.com/article/4919170.html?f=rss",
+   "published_at": "2027-01-01T17:51:58.000Z",
+   "title_zh": "算力美元：美元霸权的新形态，私人信用的新风险"
+  },
+  {
+   "id": "1c531788febb5284243d18e970c67d2c64715f40",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "She helped build national parks in Patagonia, now AI is eyeing it too",
+   "url": "https://thenextweb.com/news/patagonia-ai-data-centres-kris-tompkins-national-parks",
+   "published_at": "2027-01-01T17:45:58.000Z",
+   "title_zh": "她曾参与建设巴塔哥尼亚国家公园，如今 AI 也盯上了这里"
+  },
+  {
+   "id": "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "published_at": "2027-01-01T17:22:10.000Z",
+   "title_zh": "OpenAI、Anthropic、Google、Meta 等将受纽约 RAISE 法案监管，1 月 1 日起生效"
+  },
+  {
+   "id": "08aac68ad42933d80349875de32be8946f1f4eb5",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "published_at": "2027-01-01T17:12:50.000Z",
+   "title_zh": "AI 让网络攻击更便宜、更易自动化，黑客在假日季格外忙碌"
+  },
+  {
+   "id": "e4c655b6c331e1fc4027acfd40ce97e1400c939c",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Musk says Grok 5 isn’t limited for AI research, but its rules ban rivals",
+   "url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals",
+   "published_at": "2027-01-01T17:09:43.000Z",
+   "title_zh": "马斯克称 Grok 5 不限制用于 AI 研究，但使用条款禁止竞争对手使用"
+  },
+  {
+   "id": "953292800cf8febcfb94218079263322cdd8da3d",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "published_at": "2027-01-01T16:56:47.000Z",
+   "title_zh": "Anthropic 称“无意中”向第三方发送了聊天和位置数据"
+  },
+  {
+   "id": "bcf10d82564d9d4678c4ce7adbe12d295eb5e092",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "published_at": "2027-01-01T16:50:29.000Z",
+   "title_zh": "Plaud 用户的录音、转写和 AI 摘要在近期数据泄露中被访问"
+  },
+  {
+   "id": "0a9dc6b9ede815c7fd5004a8901fac6c3ccf0cbe",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI: ‘It’s going to be difficult to hire people’",
+   "url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/",
+   "published_at": "2027-01-01T16:30:17.000Z",
+   "title_zh": "贝索斯称 AI 将带来每周三天工作制和更多单收入家庭：“将很难招到人”"
+  },
+  {
+   "id": "fbe082c18bcc6e9f6e4816e781099e028baf341a",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+   "published_at": "2027-01-01T16:20:00.000Z",
+   "title_zh": "Anthropic 持续的隐私风波考验本地运行 AI 的价值"
+  },
+  {
+   "id": "d8b598bd1532c664b828d98daa1adb045f88018a",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Spotify’s top AI artists lost 42% of listeners in six months, tracker says",
+   "url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
+   "published_at": "2027-01-01T16:17:26.000Z",
+   "title_zh": "追踪数据显示，Spotify 头部 AI 艺人六个月内流失 42% 听众"
+  },
+  {
+   "id": "02e246413791ed138d21fcf29c3e579aa231c056",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "published_at": "2027-01-01T16:01:51.000Z",
+   "title_zh": "SpaceXSI 发布 Grok 5 测试版，与 OpenAI 和 Anthropic 差距缩小"
+  },
+  {
+   "id": "14f95923e7af6470297fa71903dd4d68f629f323",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Judge won’t give 25 ex-Meta workers their jobs back in AI layoffs case",
+   "url": "https://thenextweb.com/news/meta-ai-layoffs-judge-denies-injunction-25-workers",
+   "published_at": "2027-01-01T16:00:37.000Z",
+   "title_zh": "法官拒绝让 25 名前 Meta 员工在 AI 裁员案中复职"
+  },
+  {
+   "id": "0d418c92aa20eeaadc65895a2e250d7512a14e00",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "published_at": "2027-01-01T15:42:20.000Z",
+   "title_zh": "AI 时代 Show HN 的种种烦恼"
+  },
   {
    "id": "97584a5908fdd04df8ad15b007ce6bd4805b8644",
    "site_id": "9to5mac",
@@ -45,6 +175,16 @@
    "url": "https://www.huxiu.com/article/4919157.html?f=rss",
    "published_at": "2027-01-01T15:05:45.000Z",
    "title_zh": "AI 模型换代写进系数表，价格写在月费里"
+  },
+  {
+   "id": "6f442c8be2079d012d43750d6d191d61cad391f1",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "published_at": "2027-01-01T15:04:49.000Z",
+   "title_zh": "硅谷对 AI 的痴迷看起来很像宗教（2024）"
   },
   {
    "id": "66fdfbc6a85eb0eaab3222f9141d33d901003fb9",
@@ -187,16 +327,6 @@
    "title_zh": "Anthropic 多年来将 Claude 对话标题发送给反欺诈服务商 Sift"
   },
   {
-   "id": "02e246413791ed138d21fcf29c3e579aa231c056",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-   "published_at": "2027-01-01T13:23:51.000Z",
-   "title_zh": "SpaceXSI 发布 Grok 5 测试版，与 OpenAI 和 Anthropic 差距缩小"
-  },
-  {
    "id": "53dac3abbaa6247246c8d36da14d5a9544406173",
    "site_id": "ithome",
    "site_name": "IT之家",
@@ -205,6 +335,16 @@
    "url": "https://www.ithome.com/1/050/820.htm",
    "published_at": "2027-01-01T13:05:25.000Z",
    "title_zh": "亚马逊热销儿童玩具手机被 Claude 查出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信"
+  },
+  {
+   "id": "a4b09ac8ea2bbe8e9e97f54b14fc0f56615a2e6b",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "published_at": "2027-01-01T13:04:49.000Z",
+   "title_zh": "Ask HN：AI 取代开发者后你会转行做什么？"
   },
   {
    "id": "c6fd94d5401c2a2592104187c550af338a61f1c8",
@@ -365,16 +505,6 @@
    "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
    "published_at": "2027-01-01T11:03:38.000Z",
    "title_zh": "美国情报负责人称 AI 实验室已聘请安全审计方，但公开名字的很少"
-  },
-  {
-   "id": "2a4c0f1be20f63cf21eeefe78cd290e53b5b3750",
-   "site_id": "cnbc",
-   "site_name": "CNBC",
-   "source": "CNBC",
-   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "published_at": "2027-01-01T11:00:01.000Z",
-   "title_zh": "OpenAI、Anthropic、Google、Meta 等将受纽约 RAISE 法案监管，1 月 1 日起生效"
   },
   {
    "id": "9658990ff143cd2174c36443a47f3c8b2054b761",
@@ -1915,6 +2045,16 @@
    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/",
    "published_at": "2026-12-31T20:38:29.000Z",
    "title_zh": "AI 硬件设备或在 2027 年成为焦点"
+  },
+  {
+   "id": "ba579399dba842042a16b76fb9cb8363c41f5422",
+   "site_id": "siliconangle",
+   "site_name": "SiliconANGLE",
+   "source": "SiliconANGLE",
+   "title": "2027 will be the year of the AI backlash",
+   "url": "https://siliconangle.com/2026/12/31/2027-will-be-the-year-of-the-ai-backlash/",
+   "published_at": "2026-12-31T20:30:56.000Z",
+   "title_zh": "2027 年将是 AI 反弹之年"
   },
   {
    "id": "72c3bb0d437f60eff64a3307f0f755526c47c53b",
@@ -5085,6 +5225,16 @@
    "url": "https://36kr.com/newsflashes/4135367874963200?f=rss",
    "published_at": "2026-12-31T00:00:36.000Z",
    "title_zh": "国内视频大模型密集迭代，头部模型能力差距明显缩小"
+  },
+  {
+   "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
+   "site_id": "huggingface",
+   "site_name": "Hugging Face",
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published_at": "2026-12-31T00:00:00.000Z",
+   "title_zh": "Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据"
   },
   {
    "id": "6721465e5ec53b1a989237c78d9408a4c316bdec",
@@ -9597,16 +9747,6 @@
    "title_zh": "谷歌 Gemini 4 的两款模型代码泄露，云测试环境遭非法入侵"
   },
   {
-   "id": "5ad9c8e16bd3f66930d7c9fbde315ed60c7727cb",
-   "site_id": "huggingface",
-   "site_name": "Hugging Face",
-   "source": "Hugging Face",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "published_at": "2026-12-30T00:00:00.000Z",
-   "title_zh": "Agentic Resource Discovery 1.0 与 Banyan：让智能体连接全球开放数据"
-  },
-  {
    "id": "a32904d385a62d74662b864c50b2e6e6c38595db",
    "site_id": "vllm",
    "site_name": "vLLM",
@@ -11166,16 +11306,6 @@
    "title_zh": "Claude 办公套件是职场“垃圾内容化”的合理一步"
   },
   {
-   "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
-   "site_id": "verge",
-   "site_name": "The Verge",
-   "source": "The Verge",
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "published_at": "2026-12-29T13:00:00.000Z",
-   "title_zh": "国会针对大型科技公司的重大计划指南"
-  },
-  {
    "id": "8e3692b2c1cf9b9e85225d5b82cd1799aa95e659",
    "site_id": "heise",
    "site_name": "heise",
@@ -11184,6 +11314,16 @@
    "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "published_at": "2026-12-29T13:00:00.000Z",
    "title_zh": "AI Agent 的“自我生命”：OpenAI 据称提供了大量辅导"
+  },
+  {
+   "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
+   "site_id": "verge",
+   "site_name": "The Verge",
+   "source": "The Verge",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "published_at": "2026-12-29T13:00:00.000Z",
+   "title_zh": "国会针对大型科技公司的重大计划指南"
   },
   {
    "id": "d045c1fddcc8c96fb081bad0114b62f1af217062",
@@ -22762,66 +22902,6 @@
    "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
    "published_at": "2026-12-25T18:13:04.000Z",
    "title_zh": "Claude 现可存储密码并代你登录网站"
-  },
-  {
-   "id": "c3d83cd7ba75eecdb79865c4faa88e39e36e5ab7",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家",
-   "url": "https://wallstreetcn.com/articles/3788945",
-   "published_at": "2026-12-25T17:50:46.000Z",
-   "title_zh": "瑞穗：AI 推理重塑芯片格局，明年 ASIC 出货量将超过 GPU，博通受益最大"
-  },
-  {
-   "id": "52fa28a560e8890958b65bda47e0f93e6f758403",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-   "published_at": "2026-12-25T17:35:19.000Z",
-   "title_zh": "谷歌如何用 ADK 和 MCP 构建数据中心供应链AI平台"
-  },
-  {
-   "id": "f0fa9ca0537fe05ead868c6035de8475298fcd9f",
-   "site_id": "404media",
-   "site_name": "404 Media",
-   "source": "404 Media",
-   "title": "Christmas Open Thread: What Is Your Family Using AI For?",
-   "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
-   "published_at": "2026-12-25T17:24:22.000Z",
-   "title_zh": "圣诞开放讨论：你的家人在用 AI 做什么？"
-  },
-  {
-   "id": "d3da0bbb2cbc5fd4f7961f99534210a6846d421d",
-   "site_id": "bi",
-   "site_name": "Business Insider",
-   "source": "Business Insider",
-   "title": "Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech",
-   "url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
-   "published_at": "2026-12-25T17:16:20.000Z",
-   "title_zh": "教皇良十四世在圣诞演讲中称 AI 时代需要“良知的觉醒”"
-  },
-  {
-   "id": "0fea10b9acc2b3a2c76e6dfcd142cd5f87b1ae18",
-   "site_id": "mashable",
-   "site_name": "Mashable",
-   "source": "Mashable",
-   "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
-   "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-   "published_at": "2026-12-25T16:54:36.000Z",
-   "title_zh": "17 个 OpenAI 智能体的奇特虚拟婚礼"
-  },
-  {
-   "id": "d6f1688d6f675db72340052d3c3d1868d5524247",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
-   "url": "https://www.tmtpost.com/8253796.html",
-   "published_at": "2026-12-25T16:13:05.000Z",
-   "title_zh": "Steve Jurvetson：AI 更像养育孩子，而不是编程"
   }
  ]
 }

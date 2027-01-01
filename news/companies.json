@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T16:00:39.711Z",
+ "updated_at": "2027-01-01T18:00:27.078Z",
  "min_mentions": 3,
- "count": 86,
+ "count": 85,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 299
+   "mentions_7d": 301
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 207
+   "mentions_7d": 206
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 140
+   "mentions_7d": 139
   },
   {
    "name": "Nvidia",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 56
+   "mentions_7d": 57
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 48
+   "mentions_7d": 49
   },
   {
    "name": "DeepSeek",
@@ -252,7 +252,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 18
+   "mentions_7d": 19
   },
   {
    "name": "Tesla",
@@ -312,20 +312,6 @@
    "mentions_7d": 10
   },
   {
-   "name": "Broadcom",
-   "zh": "博通",
-   "aliases": [
-    "博通",
-    "Broadcom",
-    "Broadcom Inc.",
-    "AVGO"
-   ],
-   "domain": "broadcom.com",
-   "cc": "US",
-   "ticker": "AVGO",
-   "mentions_7d": 10
-  },
-  {
    "name": "AMD",
    "zh": "AMD",
    "aliases": [
@@ -353,6 +339,20 @@
    "domain": "zhipuai.cn",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 9
+  },
+  {
+   "name": "Broadcom",
+   "zh": "博通",
+   "aliases": [
+    "博通",
+    "Broadcom",
+    "Broadcom Inc.",
+    "AVGO"
+   ],
+   "domain": "broadcom.com",
+   "cc": "US",
+   "ticker": "AVGO",
    "mentions_7d": 9
   },
   {
@@ -410,19 +410,6 @@
    "mentions_7d": 8
   },
   {
-   "name": "Meizu",
-   "zh": "魅族",
-   "aliases": [
-    "魅族",
-    "Meizu",
-    "魅族科技"
-   ],
-   "domain": "meizu.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 7
-  },
-  {
    "name": "Spotify",
    "zh": "声田",
    "aliases": [
@@ -433,6 +420,19 @@
    "domain": "spotify.com",
    "cc": "SE",
    "ticker": "SPOT",
+   "mentions_7d": 8
+  },
+  {
+   "name": "Meizu",
+   "zh": "魅族",
+   "aliases": [
+    "魅族",
+    "Meizu",
+    "魅族科技"
+   ],
+   "domain": "meizu.com",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 7
   },
   {
@@ -1097,22 +1097,6 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
-   "mentions_7d": 1
-  },
-  {
-   "name": "Mizuho",
-   "zh": "瑞穗金融集团",
-   "aliases": [
-    "Mizuho",
-    "Mizuho Financial Group",
-    "瑞穗",
-    "瑞穗金融",
-    "瑞穗金融集团",
-    "瑞穗银行"
-   ],
-   "domain": "mizuhogroup.com",
-   "cc": "JP",
-   "ticker": "8411.T",
    "mentions_7d": 1
   },
   {
