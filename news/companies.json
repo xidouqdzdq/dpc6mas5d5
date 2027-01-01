@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:00:29.406Z",
+ "updated_at": "2027-01-01T04:00:25.468Z",
  "min_mentions": 3,
  "count": 85,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 288
+   "mentions_7d": 292
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 207
+   "mentions_7d": 208
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 137
+   "mentions_7d": 138
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 102
+   "mentions_7d": 104
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 63
+   "mentions_7d": 62
   },
   {
    "name": "Meta",
@@ -76,7 +76,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 56
+   "mentions_7d": 55
   },
   {
    "name": "xAI",
@@ -103,7 +103,7 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 36
+   "mentions_7d": 35
   },
   {
    "name": "Tencent",
@@ -155,7 +155,7 @@
    "domain": "bytedance.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 29
+   "mentions_7d": 28
   },
   {
    "name": "NVIDIA",
@@ -169,7 +169,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 29
+   "mentions_7d": 28
   },
   {
    "name": "Moore Threads",
@@ -197,7 +197,7 @@
    "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 25
+   "mentions_7d": 26
   },
   {
    "name": "Alibaba",
@@ -252,7 +252,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 19
+   "mentions_7d": 20
   },
   {
    "name": "Oracle",
@@ -296,7 +296,7 @@
    "domain": "minimax.io",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 13
+   "mentions_7d": 12
   },
   {
    "name": "Broadcom",
@@ -311,19 +311,6 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 12
-  },
-  {
-   "name": "Intel",
-   "zh": "英特尔",
-   "aliases": [
-    "英特尔",
-    "Intel",
-    "Intel Corporation"
-   ],
-   "domain": "intel.com",
-   "cc": "US",
-   "ticker": "INTC",
-   "mentions_7d": 11
   },
   {
    "name": "Zhipu AI",
@@ -370,6 +357,19 @@
    "mentions_7d": 9
   },
   {
+   "name": "Intel",
+   "zh": "英特尔",
+   "aliases": [
+    "英特尔",
+    "Intel",
+    "Intel Corporation"
+   ],
+   "domain": "intel.com",
+   "cc": "US",
+   "ticker": "INTC",
+   "mentions_7d": 9
+  },
+  {
    "name": "Moonshot AI",
    "zh": "月之暗面",
    "aliases": [
@@ -410,35 +410,6 @@
    "mentions_7d": 8
   },
   {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 7
-  },
-  {
-   "name": "XPeng",
-   "zh": "小鹏",
-   "aliases": [
-    "小鹏",
-    "小鹏汽车",
-    "XPeng",
-    "XPeng Motors",
-    "XPeng Inc."
-   ],
-   "domain": "xiaopeng.com",
-   "cc": "CN",
-   "ticker": "XPEV",
-   "mentions_7d": 7
-  },
-  {
    "name": "Meizu",
    "zh": "魅族",
    "aliases": [
@@ -452,6 +423,19 @@
    "mentions_7d": 7
   },
   {
+   "name": "Spotify",
+   "zh": "声田",
+   "aliases": [
+    "Spotify",
+    "声田",
+    "Spotify Technology"
+   ],
+   "domain": "spotify.com",
+   "cc": "SE",
+   "ticker": "SPOT",
+   "mentions_7d": 7
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -462,6 +446,20 @@
    "domain": "mistral.ai",
    "cc": "FR",
    "ticker": null,
+   "mentions_7d": 6
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
    "mentions_7d": 6
   },
   {
@@ -491,16 +489,18 @@
    "mentions_7d": 6
   },
   {
-   "name": "Spotify",
-   "zh": "声田",
+   "name": "XPeng",
+   "zh": "小鹏",
    "aliases": [
-    "Spotify",
-    "声田",
-    "Spotify Technology"
+    "小鹏",
+    "小鹏汽车",
+    "XPeng",
+    "XPeng Motors",
+    "XPeng Inc."
    ],
-   "domain": "spotify.com",
-   "cc": "SE",
-   "ticker": "SPOT",
+   "domain": "xiaopeng.com",
+   "cc": "CN",
+   "ticker": "XPEV",
    "mentions_7d": 6
   },
   {
@@ -558,20 +558,6 @@
    "cc": "CN",
    "ticker": "JD",
    "mentions_7d": 5
-  },
-  {
-   "name": "Unitree",
-   "zh": "宇树科技",
-   "aliases": [
-    "Unitree",
-    "Unitree Robotics",
-    "宇树科技",
-    "宇树"
-   ],
-   "domain": "unitree.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 4
   },
   {
    "name": "SK hynix",
@@ -731,6 +717,20 @@
    "mentions_7d": 3
   },
   {
+   "name": "Unitree",
+   "zh": "宇树科技",
+   "aliases": [
+    "Unitree",
+    "Unitree Robotics",
+    "宇树科技",
+    "宇树"
+   ],
+   "domain": "unitree.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 3
+  },
+  {
    "name": "NIO",
    "zh": "蔚来",
    "aliases": [
@@ -858,6 +858,19 @@
    "mentions_7d": 3
   },
   {
+   "name": "Perplexity",
+   "zh": "Perplexity",
+   "aliases": [
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
+   ],
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 2
+  },
+  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -955,22 +968,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "Mizuho",
-   "zh": "瑞穗金融集团",
-   "aliases": [
-    "Mizuho",
-    "Mizuho Financial Group",
-    "瑞穗",
-    "瑞穗金融",
-    "瑞穗金融集团",
-    "瑞穗银行"
-   ],
-   "domain": "mizuhogroup.com",
-   "cc": "JP",
-   "ticker": "8411.T",
-   "mentions_7d": 2
-  },
-  {
    "name": "METR",
    "zh": "METR",
    "aliases": [
@@ -1062,19 +1059,6 @@
    "mentions_7d": 1
   },
   {
-   "name": "Perplexity",
-   "zh": "Perplexity",
-   "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
-   ],
-   "domain": "perplexity.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 1
-  },
-  {
    "name": "Micron",
    "zh": "美光",
    "aliases": [
@@ -1114,6 +1098,22 @@
    "domain": "ibm.com",
    "cc": "US",
    "ticker": "IBM",
+   "mentions_7d": 1
+  },
+  {
+   "name": "Mizuho",
+   "zh": "瑞穗金融集团",
+   "aliases": [
+    "Mizuho",
+    "Mizuho Financial Group",
+    "瑞穗",
+    "瑞穗金融",
+    "瑞穗金融集团",
+    "瑞穗银行"
+   ],
+   "domain": "mizuhogroup.com",
+   "cc": "JP",
+   "ticker": "8411.T",
    "mentions_7d": 1
   },
   {
