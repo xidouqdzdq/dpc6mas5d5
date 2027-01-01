@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:00:28.442Z",
+ "updated_at": "2027-01-01T16:00:39.711Z",
  "min_mentions": 3,
  "count": 86,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 301
+   "mentions_7d": 299
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 209
+   "mentions_7d": 207
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 139
+   "mentions_7d": 140
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 95
+   "mentions_7d": 99
   },
   {
    "name": "Microsoft",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 49
+   "mentions_7d": 48
   },
   {
    "name": "DeepSeek",
@@ -118,6 +118,20 @@
    "mentions_7d": 33
   },
   {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 30
+  },
+  {
    "name": "Tencent",
    "zh": "腾讯",
    "aliases": [
@@ -143,20 +157,6 @@
    "cc": "US",
    "ticker": "NVDA",
    "mentions_7d": 28
-  },
-  {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 27
   },
   {
    "name": "Ant Group",
@@ -299,6 +299,19 @@
    "mentions_7d": 14
   },
   {
+   "name": "Intel",
+   "zh": "英特尔",
+   "aliases": [
+    "英特尔",
+    "Intel",
+    "Intel Corporation"
+   ],
+   "domain": "intel.com",
+   "cc": "US",
+   "ticker": "INTC",
+   "mentions_7d": 10
+  },
+  {
    "name": "Broadcom",
    "zh": "博通",
    "aliases": [
@@ -313,16 +326,17 @@
    "mentions_7d": 10
   },
   {
-   "name": "Intel",
-   "zh": "英特尔",
+   "name": "AMD",
+   "zh": "AMD",
    "aliases": [
-    "英特尔",
-    "Intel",
-    "Intel Corporation"
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
    ],
-   "domain": "intel.com",
+   "domain": "amd.com",
    "cc": "US",
-   "ticker": "INTC",
+   "ticker": "AMD",
    "mentions_7d": 9
   },
   {
@@ -394,20 +408,6 @@
    "cc": "FR",
    "ticker": null,
    "mentions_7d": 8
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 7
   },
   {
    "name": "Meizu",
@@ -828,19 +828,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Perplexity",
-   "zh": "Perplexity",
-   "aliases": [
-    "Perplexity",
-    "Perplexity AI",
-    "Perplexity.ai"
-   ],
-   "domain": "perplexity.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 2
-  },
-  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -1071,6 +1058,19 @@
    "domain": "arm.com",
    "cc": "GB",
    "ticker": "ARM",
+   "mentions_7d": 1
+  },
+  {
+   "name": "Perplexity",
+   "zh": "Perplexity",
+   "aliases": [
+    "Perplexity",
+    "Perplexity AI",
+    "Perplexity.ai"
+   ],
+   "domain": "perplexity.ai",
+   "cc": "US",
+   "ticker": null,
    "mentions_7d": 1
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:00:28.442Z",
+ "updated_at": "2027-01-01T16:00:39.711Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
  "count": 2279,
@@ -115,6 +115,14 @@
    "source_url": "https://aiera.com.cn/asi-post.html?id=129419",
    "published_at": "2026-12-26T00:00:54.000Z",
    "score": 8
+  },
+  {
+   "id": "b5cd824808fafa1c9bc888f22c20618e0bc8ec71",
+   "title": "第三方开发者让苹果芯片 Mac 重获外接显卡支持，M4 Mac mini 搭配英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/841.htm",
+   "published_at": "2027-01-01T15:16:02.000Z",
+   "score": 7
   },
   {
    "id": "ce2621cfdb8b98f0111646d160efd732e923c144",
@@ -1003,6 +1011,22 @@
    "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
    "published_at": "2026-12-25T18:45:28.000Z",
    "score": 7
+  },
+  {
+   "id": "ebfe9e54040e6e2ef548531080c315f662603451",
+   "title": "报告称谷歌 TPU 成为英伟达主要对手，2026 年中算力占比超 25%",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+   "published_at": "2027-01-01T15:00:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "05b5244a14b65241d869df9ce19c59443c6c73aa",
+   "title": "开源驱动支持在苹果 M4 上使用英伟达和 AMD 显卡",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "published_at": "2027-01-01T14:40:00.000Z",
+   "score": 6
   },
   {
    "id": "b9e991443f39641517e9eced5d95bb332ab9865d",
@@ -4045,28 +4069,44 @@
    "score": 6
   },
   {
-   "id": "8ff933a20ff886e908ca8544358f49a7c036399e",
-   "title": "研究发现：患者一反驳，AI 聊天机器人就放弃原本偏安全的医疗建议",
-   "source": "cnBeta",
-   "source_url": "https://www.cnbeta.com.tw/articles/tech/1592652.htm",
-   "published_at": "2026-12-25T15:46:18.000Z",
-   "score": 6
+   "id": "97584a5908fdd04df8ad15b007ce6bd4805b8644",
+   "title": "Plaud 披露数据泄露，录音、转写文本和 AI 摘要被访问",
+   "source": "9to5Mac",
+   "source_url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+   "published_at": "2027-01-01T15:31:51.000Z",
+   "score": 5
   },
   {
-   "id": "3b64c997e0579bfb16ece0dee8a7423549b33ecf",
-   "title": "特朗普接受 AI 芯片出口禁令，中国威胁报复",
-   "source": "heise",
-   "source_url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-25T14:54:00.000Z",
-   "score": 6
+   "id": "3dab52fa0f966617c34078e83ce050cb1840d911",
+   "title": "AI 辅助攻击 4 个月增长 91 倍，网安团队满负荷，超六成从业者称缺人",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/840.htm",
+   "published_at": "2027-01-01T15:15:51.000Z",
+   "score": 5
   },
   {
-   "id": "3a27f28c632ad18cba5eee8c6425b324bc92c9a0",
-   "title": "荷兰法院责令 Meta 立即停售其 AI 智能眼镜",
+   "id": "2fb550db409c6b545581125cacaefef9ae273cfb",
+   "title": "四人数周、硬件成本不足 800 万美元：River AI 发布 River-1，首次尝试更高效的 AI 训练",
    "source": "The Decoder",
-   "source_url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-   "published_at": "2026-12-25T14:43:05.000Z",
-   "score": 6
+   "source_url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "published_at": "2027-01-01T14:58:32.000Z",
+   "score": 5
+  },
+  {
+   "id": "a233c9fc30e0f325fdddcde318ea340b22fb1a4a",
+   "title": "意大利公用事业公司 A2A 称客户数据在 AI 辅助网络攻击中被盗",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+   "published_at": "2027-01-01T14:55:36.000Z",
+   "score": 5
+  },
+  {
+   "id": "b9ebbf6961e8768e41b2e7912825c56a3af344da",
+   "title": "初创公司推出免费 DLSS 竞品，为英伟达、AMD、英特尔显卡提供 AI 超分与光线重建",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "published_at": "2027-01-01T14:00:00.000Z",
+   "score": 5
   },
   {
    "id": "276f2b6f0dbbcd1b85602c7d3824ed4de0b87acf",
@@ -8493,36 +8533,44 @@
    "score": 5
   },
   {
-   "id": "360c5098ec9fc76e33ea11bd4e1cc431010ac2df",
-   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/753.htm",
-   "published_at": "2026-12-25T14:46:30.000Z",
-   "score": 5
-  },
-  {
-   "id": "819ce1be281f6a91b14aea0b1b5eecc8e938f1d3",
-   "title": "企业志｜OpenAI：最传统的医疗迎来最强大的 AI",
+   "id": "564e451d91d7915bcadfd4f74a5757fb684df0f9",
+   "title": "AI 模型换代写进系数表，价格写在月费里",
    "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917109.html?f=rss",
-   "published_at": "2026-12-25T14:46:28.000Z",
-   "score": 5
+   "source_url": "https://www.huxiu.com/article/4919157.html?f=rss",
+   "published_at": "2027-01-01T15:05:45.000Z",
+   "score": 4
   },
   {
-   "id": "305b6cba958ef92102a9b896e0f36880203070b6",
-   "title": "OpenAI 解释个人数据如何影响 ChatGPT 的网络搜索结果",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "published_at": "2026-12-25T14:32:20.000Z",
-   "score": 5
-  },
-  {
-   "id": "186ae4469fcebaa71321f24d84309bb587750259",
-   "title": "明星 GPU 算力云“塌房”了",
+   "id": "f4766704a78ae293e6ad7acaae60773364a563c8",
+   "title": "具身智能能治好养老的鲍莫尔病吗？先算两本账",
    "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917100.html?f=rss",
-   "published_at": "2026-12-25T14:03:44.000Z",
-   "score": 5
+   "source_url": "https://www.huxiu.com/article/4919154.html?f=rss",
+   "published_at": "2027-01-01T14:48:53.000Z",
+   "score": 4
+  },
+  {
+   "id": "a9fc79031b9aca5899ef4328af9e4cd2a8e0a9b5",
+   "title": "网络安全从业者：AI 网络攻击频繁，应急团队跟不上节奏",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593718.htm",
+   "published_at": "2027-01-01T14:45:46.000Z",
+   "score": 4
+  },
+  {
+   "id": "84193978c65466e4ad16907f90118e6f6aaf60e6",
+   "title": "当十倍速的 AI 撞上一倍速的社会：关于 2027 的 5 个猜想",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919153.html?f=rss",
+   "published_at": "2027-01-01T14:33:12.000Z",
+   "score": 4
+  },
+  {
+   "id": "3b7a2bade8d031988a17af9e11e33c573e47ddde",
+   "title": "苹果 2027 年产品阵容曝光：智能眼镜、二十周年版 iPhone 与更强 Siri AI",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593710.htm",
+   "published_at": "2027-01-01T14:30:06.000Z",
+   "score": 4
   },
   {
    "id": "d50627791ee76e490c13a5e5869067974b29b07b",
@@ -13077,52 +13125,12 @@
    "score": 4
   },
   {
-   "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
-   "title": "Inference Cooperative：由用户掌控的 AI",
-   "source": "Hacker News",
-   "source_url": "https://docs.inference.coop/",
-   "published_at": "2026-12-25T15:49:54.000Z",
-   "score": 4
-  },
-  {
-   "id": "4f2ac1f04158205363152861b528159cbbf171db",
-   "title": "Ask HN：Anthropic 是否用已选择退出的 Claude 记录构建强化学习环境？",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/item?id=51050528",
-   "published_at": "2026-12-25T15:34:21.000Z",
-   "score": 4
-  },
-  {
-   "id": "5238ee8f8c4403b0507bd1d5f98435da69dc9873",
-   "title": "AI 数据中心扩张引发争议：日本印西市数据中心距公寓楼仅 11 米，遭居民起诉",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/762.htm",
-   "published_at": "2026-12-25T15:25:32.000Z",
-   "score": 4
-  },
-  {
-   "id": "bd4e0d9346c7ae53914dc0ae26f755cac958941c",
-   "title": "AI 能救 VR 头显吗？",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917119.html?f=rss",
-   "published_at": "2026-12-25T15:18:16.000Z",
-   "score": 4
-  },
-  {
-   "id": "e9d263bb2307affe42d5df26c1046dc8297abd6f",
-   "title": "英国备案文件显示，获 Anthropic 支持的 AI 咨询公司融资 2020 万英镑",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings",
-   "published_at": "2026-12-25T15:08:25.000Z",
-   "score": 4
-  },
-  {
-   "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
-   "title": "“Grug 式大脑”AI 开发者：LLM 附录（2025）",
-   "source": "Hacker News",
-   "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-   "published_at": "2026-12-25T14:59:14.000Z",
-   "score": 4
+   "id": "66fdfbc6a85eb0eaab3222f9141d33d901003fb9",
+   "title": "深度 AI 部署暴露 2022 年前就已固化的准备度缺口",
+   "source": "PYMNTS",
+   "source_url": "https://www.pymnts.com/news/artificial-intelligence/2027/deep-ai-rollouts-expose-readiness-gaps-locked-in-before-2022/",
+   "published_at": "2027-01-01T15:00:43.000Z",
+   "score": 3
   },
   {
    "id": "c6fd94d5401c2a2592104187c550af338a61f1c8",
@@ -17986,14 +17994,6 @@
    "source": "Mashable",
    "source_url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
    "published_at": "2026-12-25T19:39:03.000Z",
-   "score": 2
-  },
-  {
-   "id": "255d8b6c8ee10d062d4ecbb908a3ad4bfe9d6075",
-   "title": "2026 年，AI 迎来了“资本主义下没有道德消费”的时刻",
-   "source": "PC Gamer",
-   "source_url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-   "published_at": "2026-12-25T16:00:00.000Z",
    "score": 2
   },
   {
