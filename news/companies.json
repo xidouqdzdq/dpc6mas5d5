@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:00:27.251Z",
+ "updated_at": "2027-01-02T16:00:25.435Z",
  "min_mentions": 3,
  "count": 89,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 291
+   "mentions_7d": 294
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 213
+   "mentions_7d": 212
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 140
+   "mentions_7d": 139
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 91
+   "mentions_7d": 92
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 60
+   "mentions_7d": 62
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 52
+   "mentions_7d": 51
   },
   {
    "name": "SpaceX",
@@ -118,20 +118,6 @@
    "mentions_7d": 29
   },
   {
-   "name": "Apple",
-   "zh": "苹果",
-   "aliases": [
-    "苹果",
-    "Apple",
-    "Apple Inc.",
-    "苹果公司"
-   ],
-   "domain": "apple.com",
-   "cc": "US",
-   "ticker": "AAPL",
-   "mentions_7d": 29
-  },
-  {
    "name": "NVIDIA",
    "zh": "英伟达",
    "aliases": [
@@ -144,6 +130,20 @@
    "cc": "US",
    "ticker": "NVDA",
    "mentions_7d": 28
+  },
+  {
+   "name": "Apple",
+   "zh": "苹果",
+   "aliases": [
+    "苹果",
+    "Apple",
+    "Apple Inc.",
+    "苹果公司"
+   ],
+   "domain": "apple.com",
+   "cc": "US",
+   "ticker": "AAPL",
+   "mentions_7d": 27
   },
   {
    "name": "Tencent",
@@ -266,7 +266,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 17
+   "mentions_7d": 16
   },
   {
    "name": "Oracle",
@@ -312,6 +312,20 @@
    "mentions_7d": 10
   },
   {
+   "name": "Goldman Sachs",
+   "zh": "高盛",
+   "aliases": [
+    "高盛",
+    "Goldman Sachs",
+    "Goldman",
+    "GS"
+   ],
+   "domain": "goldmansachs.com",
+   "cc": "US",
+   "ticker": "GS",
+   "mentions_7d": 9
+  },
+  {
    "name": "Broadcom",
    "zh": "博通",
    "aliases": [
@@ -324,20 +338,6 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 9
-  },
-  {
-   "name": "Goldman Sachs",
-   "zh": "高盛",
-   "aliases": [
-    "高盛",
-    "Goldman Sachs",
-    "Goldman",
-    "GS"
-   ],
-   "domain": "goldmansachs.com",
-   "cc": "US",
-   "ticker": "GS",
-   "mentions_7d": 8
   },
   {
    "name": "Zhipu AI",
@@ -570,6 +570,20 @@
    "mentions_7d": 4
   },
   {
+   "name": "Epic Games",
+   "zh": "Epic Games",
+   "aliases": [
+    "Epic Games",
+    "Epic",
+    "Epic 游戏",
+    "虚幻引擎开发商"
+   ],
+   "domain": "epicgames.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
    "name": "Bilibili",
    "zh": "B站",
    "aliases": [
@@ -581,20 +595,6 @@
    "domain": "bilibili.com",
    "cc": "CN",
    "ticker": "BILI",
-   "mentions_7d": 4
-  },
-  {
-   "name": "JD.com",
-   "zh": "京东",
-   "aliases": [
-    "京东",
-    "JD.com",
-    "JD",
-    "京东集团"
-   ],
-   "domain": "jd.com",
-   "cc": "CN",
-   "ticker": "JD",
    "mentions_7d": 4
   },
   {
@@ -727,20 +727,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Epic Games",
-   "zh": "Epic Games",
-   "aliases": [
-    "Epic Games",
-    "Epic",
-    "Epic 游戏",
-    "虚幻引擎开发商"
-   ],
-   "domain": "epicgames.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "Morgan Stanley",
    "zh": "摩根士丹利",
    "aliases": [
@@ -765,6 +751,20 @@
    "domain": "nio.com",
    "cc": "CN",
    "ticker": "NIO",
+   "mentions_7d": 3
+  },
+  {
+   "name": "JD.com",
+   "zh": "京东",
+   "aliases": [
+    "京东",
+    "JD.com",
+    "JD",
+    "京东集团"
+   ],
+   "domain": "jd.com",
+   "cc": "CN",
+   "ticker": "JD",
    "mentions_7d": 3
   },
   {
@@ -797,18 +797,6 @@
    "domain": "khi.co.jp",
    "cc": "JP",
    "ticker": "7012.T",
-   "mentions_7d": 3
-  },
-  {
-   "name": "Netflix",
-   "zh": "奈飞",
-   "aliases": [
-    "Netflix",
-    "奈飞"
-   ],
-   "domain": "netflix.com",
-   "cc": "US",
-   "ticker": "NFLX",
    "mentions_7d": 3
   },
   {
@@ -1032,6 +1020,18 @@
    "domain": "xerox.com",
    "cc": "US",
    "ticker": "XRX",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Netflix",
+   "zh": "奈飞",
+   "aliases": [
+    "Netflix",
+    "奈飞"
+   ],
+   "domain": "netflix.com",
+   "cc": "US",
+   "ticker": "NFLX",
    "mentions_7d": 2
   },
   {

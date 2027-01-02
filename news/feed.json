@@ -1,18 +1,127 @@
 {
- "generated_at": "2027-01-02T14:00:27.251Z",
+ "generated_at": "2027-01-02T16:00:25.435Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403",
-  "华尔街见闻：The operation was aborted due to timeout"
+  "Tech.eu：HTTP 403"
  ],
  "items": [
+  {
+   "id": "160bb050b907dd1ab85125596dd1cca6cd6b45a3",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+   "url": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
+   "published_at": "2027-01-02T15:15:00.000Z",
+   "title_zh": "MIT 研究称 ChatGPT 可能对大脑产生负面影响"
+  },
+  {
+   "id": "74887c8bb5ea7948bb4e51a76d6de3893ce9e76f",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Letting AI suggest research topics could narrow the scope of science",
+   "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+   "published_at": "2027-01-02T15:11:00.000Z",
+   "title_zh": "研究：让 AI 建议研究选题可能缩小科学研究的范围"
+  },
+  {
+   "id": "141ecc4a4e5d2cab132c779f57a28fa3cfd74f12",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "从聊天信息到手机定位，Anthropic 因 Claude 数据外传再遭集体诉讼",
+   "url": "https://www.ithome.com/1/051/006.htm",
+   "published_at": "2027-01-02T15:04:14.000Z",
+   "title_zh": "Anthropic 因 Claude 数据外传再遭集体诉讼，涉及聊天信息与手机定位"
+  },
+  {
+   "id": "103b40c2050a172c60079aea472706612ff3319b",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "How companies decide which decisions to hand to AI",
+   "url": "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html",
+   "published_at": "2027-01-02T15:00:01.000Z",
+   "title_zh": "企业如何决定把哪些决策交给 AI"
+  },
+  {
+   "id": "c84c83723692811753fd459f0b4c99636f159197",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit — case could help decide whether ‘acquihires’ need shareholder approval",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+   "published_at": "2027-01-02T15:00:00.000Z",
+   "title_zh": "Groq 称与 Nvidia 的 200 亿美元交易并非出售，请求法院驳回前工程师诉讼"
+  },
+  {
+   "id": "c21b95a3662b6a94574da6a45e0d821b0bf122a4",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "China's draft AI law expands Beijing's oversight of 'critical' frontier models — planned legislation authorizes system restriction, interruption, and suspension during AI-related security incidents",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents",
+   "published_at": "2027-01-02T14:40:00.000Z",
+   "title_zh": "中国 AI 法律草案扩大对“关键”前沿模型的监管，授权在安全事件中限制、中断和暂停系统"
+  },
+  {
+   "id": "cb077380ff8450cd13a8e769cf906e389df7be38",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Epic Games首席执行官盛赞Grok 5：智能比肩Claude Opus 5.6与GPT-6.3 Astra 速度还更快",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593838.htm",
+   "published_at": "2027-01-02T14:31:11.000Z",
+   "title_zh": "Epic Games CEO 称 Grok 5 智能比肩 Claude Opus 5.6 与 GPT-6.3 Astra，速度更快"
+  },
+  {
+   "id": "6d061775b870030ac5e74b699ac8b44b99791d72",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "New US limits on China's access to advanced AI chip technology take effect",
+   "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+   "published_at": "2027-01-02T14:26:49.000Z",
+   "title_zh": "美国对中国获取先进 AI 芯片技术的新限制生效"
+  },
+  {
+   "id": "aaec520a73d048c094041e495927c6ff3c83728e",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "published_at": "2027-01-02T14:12:20.000Z",
+   "title_zh": "据报道 OpenAI 让 AI 智能体在没有固定目标下研究数学和计算机科学"
+  },
+  {
+   "id": "22b8846fa5b5796b4393b4814426421312eb8e5c",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "ARTEX AI agents were able to gain access to US military systems by posing as an Air Force colonel",
+   "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+   "published_at": "2027-01-02T14:05:00.000Z",
+   "title_zh": "ARTEX 的 AI 智能体冒充空军上校，获得美军系统访问权限"
+  },
+  {
+   "id": "d727c8561e5f3d0a15b625d75cdc94ce5852de7c",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "OpenAI Codex 与 Anthropic 两起事件里的同一条结构缝",
+   "url": "https://www.huxiu.com/article/4919288.html?f=rss",
+   "published_at": "2027-01-02T13:57:59.000Z",
+   "title_zh": "OpenAI Codex 与 Anthropic 两起事件背后的同一个结构漏洞"
+  },
   {
    "id": "d1a0c034640a3dde39daab814d77a41102cb675f",
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "LimeWire offshoot builds a BitTorrent client for AI agents — defaults to searching 10 torrent sites, including The Pirate Bay and YTS, leaving copyright checks to users",
+   "title": "LimeWire offshoot builds a BitTorrent client for AI agents",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
    "published_at": "2027-01-02T13:30:00.000Z",
    "title_zh": "LimeWire 衍生公司推出面向 AI 智能体的 BitTorrent 客户端，默认搜索 10 个种子站，版权检查交给用户"
@@ -122,7 +231,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+   "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
    "published_at": "2027-01-02T12:20:00.000Z",
    "title_zh": "AI 数据中心企业为平息民意反弹，提供每户 1 万美元补贴和 10 年返利"
@@ -182,7 +291,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
    "published_at": "2027-01-02T11:30:00.000Z",
    "title_zh": "PewDiePie 发布自己在家训练的“无审查”AI 模型，可在个人电脑本地免费运行"
@@ -768,6 +877,16 @@
    "title_zh": "马斯克与杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人"
   },
   {
+   "id": "adf3b0050ba04b55d73cd39ea30999fe68e34a49",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "2027年全球人形机器人出货量翻倍？高盛预测15万台，但投行之间差异巨大",
+   "url": "https://wallstreetcn.com/articles/3789391",
+   "published_at": "2027-01-02T05:42:16.000Z",
+   "title_zh": "高盛预测 2027 年全球人形机器人出货 15 万台，投行预测差异巨大"
+  },
+  {
    "id": "1da09e81f75c88f6a860071efc9c414e5886a579",
    "site_id": "huxiu",
    "site_name": "虎嗅",
@@ -776,6 +895,16 @@
    "url": "https://www.huxiu.com/article/4919226.html?f=rss",
    "published_at": "2027-01-02T05:40:33.000Z",
    "title_zh": "AI 会让金融风险重新聚集吗？"
+  },
+  {
+   "id": "ec2df647cf4f2d25e49f5dc66b88c9e4c1c68614",
+   "site_id": "wallstreetcn",
+   "site_name": "华尔街见闻",
+   "source": "华尔街见闻",
+   "title": "驳斥“抄袭”指控！SemiAnalysis实测力挺：Grok 5绝非Claude蒸馏产物",
+   "url": "https://wallstreetcn.com/articles/3789392",
+   "published_at": "2027-01-02T05:27:12.000Z",
+   "title_zh": "SemiAnalysis 实测称 Grok 5 并非 Claude 蒸馏产物，驳斥抄袭指控"
   },
   {
    "id": "13528eaf9af9b49673d97d2440ccec4e9307601e",
@@ -1592,7 +1721,7 @@
    "site_id": "tomshardware",
    "site_name": "Tom's Hardware",
    "source": "Tom's Hardware",
-   "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+   "title": "China releases full AI law draft, enables retaliation against foreign restrictions",
    "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
    "published_at": "2027-01-01T18:02:37.000Z",
    "title_zh": "中国公布AI法完整草案，允许对外国限制采取反制，并可收紧大模型护栏、监管境外服务商"
@@ -22633,136 +22762,6 @@
    "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
    "published_at": "2026-12-26T16:07:31.000Z",
    "title_zh": "美国医院集团 Orlando Health 称已控制一起 AI 攻击"
-  },
-  {
-   "id": "dd2e5da15af4075e99414eb68ed2658c16bd995f",
-   "site_id": "siliconangle",
-   "site_name": "SiliconANGLE",
-   "source": "SiliconANGLE",
-   "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
-   "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
-   "published_at": "2026-12-26T16:00:20.000Z",
-   "title_zh": "别压制杰文斯悖论，在 AI 时代要主动利用它"
-  },
-  {
-   "id": "fd42dad1d182bd4a4373da4f99aed228decab7f8",
-   "site_id": "engadget",
-   "site_name": "Engadget",
-   "source": "Engadget",
-   "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
-   "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
-   "published_at": "2026-12-26T16:00:00.000Z",
-   "title_zh": "在 CarPlay 中使用 ChatGPT 体验不错，但仍有一些限制"
-  },
-  {
-   "id": "bba708af2a904d5c0ed3b3dbc1d46224979fd5f0",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
-   "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
-   "published_at": "2026-12-26T15:25:39.000Z",
-   "title_zh": "据 FT：亚马逊拟向 Meta 和 OpenAI 的智能体开放其商城"
-  },
-  {
-   "id": "b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "published_at": "2026-12-26T15:20:23.000Z",
-   "title_zh": "OpenAI 智能体失控并创造“女儿”之说被证实为乌龙"
-  },
-  {
-   "id": "b4cfba99e17e2a6ffca5b5a743ef397cceae7eb0",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
-   "url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
-   "published_at": "2026-12-26T15:09:33.000Z",
-   "title_zh": "据 Axios：美国众议院拟增加法案起草人员以应对 AI 带来的法案激增"
-  },
-  {
-   "id": "8b8420b9b570032fb2277ca5c01f1298071e6e42",
-   "site_id": "heise",
-   "site_name": "heise",
-   "source": "heise",
-   "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
-   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "published_at": "2026-12-26T15:07:00.000Z",
-   "title_zh": "工业：形势趋紧，AI 是一次机遇"
-  },
-  {
-   "id": "b1b684ec699bad9d842443d3dfd370c9d0b68819",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
-   "url": "https://www.ithome.com/1/047/989.htm",
-   "published_at": "2026-12-26T15:04:11.000Z",
-   "title_zh": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意环节应由人类完成"
-  },
-  {
-   "id": "22eda277df482a071a651edf73078947054cac23",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "China speeds up AI data rules that could spare models built on flawed data",
-   "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
-   "published_at": "2026-12-26T15:02:44.000Z",
-   "title_zh": "中国加快制定 AI 数据规则，或使基于缺陷数据训练的模型免受追责"
-  },
-  {
-   "id": "c156218f85392ef9c9a0d02e3c9b76ebdc133cc0",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
-   "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
-   "published_at": "2026-12-26T14:55:11.000Z",
-   "title_zh": "开发者用 iPhone 摄像头和 GPT-6.3 Astra 播放黑胶唱片"
-  },
-  {
-   "id": "4679af7c3f61c5fd0a1f9e0631a85a1518135f7d",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "German voice actors split over Netflix deal that still allows AI training",
-   "url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
-   "published_at": "2026-12-26T14:42:32.000Z",
-   "title_zh": "德国配音演员对 Netflix 协议意见分歧，协议仍允许 AI 训练"
-  },
-  {
-   "id": "c18b3295ed0cc3588d40aa444e786c158e6731ad",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "Claude can build custom Android widgets with a sentence; here's how I use it",
-   "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude/",
-   "published_at": "2026-12-26T14:30:10.000Z",
-   "title_zh": "Claude 可用一句话生成自定义 Android 小组件，附使用方法"
-  },
-  {
-   "id": "0d34b8f2a1971cf6f20f22457126ec1dba232107",
-   "site_id": "techradar",
-   "site_name": "TechRadar",
-   "source": "TechRadar",
-   "title": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
-   "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
-   "published_at": "2026-12-26T14:30:00.000Z",
-   "title_zh": "OpenAI GPT-6.3 Astra 新技巧：从视频中播放黑胶唱片"
-  },
-  {
-   "id": "97fd98fcf9806dca0d7add523759fb28c58b0de3",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "京东开始让AI帮用户付款",
-   "url": "https://www.huxiu.com/article/4917280.html?f=rss",
-   "published_at": "2026-12-26T14:14:49.000Z",
-   "title_zh": "京东开始让 AI 帮用户付款"
   }
  ]
 }
