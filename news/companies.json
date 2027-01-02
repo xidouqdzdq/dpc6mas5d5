@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T00:00:26.470Z",
+ "updated_at": "2027-01-02T02:00:32.100Z",
  "min_mentions": 3,
- "count": 88,
+ "count": 89,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 299
+   "mentions_7d": 294
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 205
+   "mentions_7d": 208
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 143
+   "mentions_7d": 142
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 98
+   "mentions_7d": 97
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 56
+   "mentions_7d": 60
   },
   {
    "name": "Meta",
@@ -102,7 +102,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 35
+   "mentions_7d": 34
   },
   {
    "name": "SpaceX",
@@ -266,7 +266,7 @@
    "domain": "tesla.com",
    "cc": "US",
    "ticker": "TSLA",
-   "mentions_7d": 17
+   "mentions_7d": 19
   },
   {
    "name": "Oracle",
@@ -489,6 +489,20 @@
    "mentions_7d": 6
   },
   {
+   "name": "SK hynix",
+   "zh": "SK海力士",
+   "aliases": [
+    "SK海力士",
+    "海力士",
+    "SK hynix",
+    "Hynix"
+   ],
+   "domain": "skhynix.com",
+   "cc": "KR",
+   "ticker": "000660.KS",
+   "mentions_7d": 5
+  },
+  {
    "name": "GitHub",
    "zh": "GitHub",
    "aliases": [
@@ -499,20 +513,6 @@
    "domain": "github.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 6
-  },
-  {
-   "name": "JD.com",
-   "zh": "京东",
-   "aliases": [
-    "京东",
-    "JD.com",
-    "JD",
-    "京东集团"
-   ],
-   "domain": "jd.com",
-   "cc": "CN",
-   "ticker": "JD",
    "mentions_7d": 5
   },
   {
@@ -570,17 +570,17 @@
    "mentions_7d": 4
   },
   {
-   "name": "SK hynix",
-   "zh": "SK海力士",
+   "name": "JD.com",
+   "zh": "京东",
    "aliases": [
-    "SK海力士",
-    "海力士",
-    "SK hynix",
-    "Hynix"
+    "京东",
+    "JD.com",
+    "JD",
+    "京东集团"
    ],
-   "domain": "skhynix.com",
-   "cc": "KR",
-   "ticker": "000660.KS",
+   "domain": "jd.com",
+   "cc": "CN",
+   "ticker": "JD",
    "mentions_7d": 4
   },
   {
@@ -868,6 +868,20 @@
    "mentions_7d": 3
   },
   {
+   "name": "Ecovacs",
+   "zh": "科沃斯",
+   "aliases": [
+    "科沃斯",
+    "科沃斯机器人",
+    "Ecovacs",
+    "Ecovacs Robotics"
+   ],
+   "domain": "ecovacs.com",
+   "cc": "CN",
+   "ticker": "603486.SS",
+   "mentions_7d": 3
+  },
+  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -1116,16 +1130,16 @@
    "mentions_7d": 1
   },
   {
-   "name": "Gigabyte",
-   "zh": "技嘉",
+   "name": "Cloudflare",
+   "zh": "Cloudflare",
    "aliases": [
-    "技嘉",
-    "Gigabyte",
-    "GIGABYTE"
+    "Cloudflare",
+    "Cloudflare, Inc.",
+    "Cloudflare 公司"
    ],
-   "domain": "gigabyte.com",
-   "cc": "TW",
-   "ticker": "2376.TW",
+   "domain": "cloudflare.com",
+   "cc": "US",
+   "ticker": "NET",
    "mentions_7d": 1
   },
   {
