@@ -1,11 +1,91 @@
 {
- "generated_at": "2027-01-02T16:00:25.435Z",
+ "generated_at": "2027-01-02T18:00:43.938Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403"
+  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT"
  ],
  "items": [
+  {
+   "id": "33aca396d449e974e854d3fd372af720f1a30a86",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Nvidia’s RTX 5090 leads 2026’s 16-pin meltdown tally with 144 of nearly 300 reported cases — most listed no warning signs before things got heated",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-5090-leads-2026s-16-pin-meltdown-tally-with-144-of-nearly-300-reported-cases-most-listed-no-warning-signs-before-things-got-heated",
+   "published_at": "2027-01-02T17:48:36.000Z",
+   "title_zh": "RTX 5090 居 2026 年 16 针接口烧毁榜首，近 300 例报告中占 144 例，多数事前无预警"
+  },
+  {
+   "id": "f706a6aaa29922e501297e604aafe1a6da99d8cb",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "How to use Claude Projects so you stop having to repeat yourself in every chat",
+   "url": "https://www.engadget.com/2357747/claude-projects-how-to-use-stop-repeating-yourself/",
+   "published_at": "2027-01-02T17:30:00.000Z",
+   "title_zh": "如何使用 Claude Projects，避免在每次对话中重复说明"
+  },
+  {
+   "id": "fbd2f6db5dd8d3ed3ba8d3a6c3bf4873ff67aefc",
+   "site_id": "cnbc",
+   "site_name": "CNBC",
+   "source": "CNBC",
+   "title": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+   "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+   "published_at": "2027-01-02T17:28:55.000Z",
+   "title_zh": "华尔街圣诞行情落空，但我们长期看好两只 AI 股票"
+  },
+  {
+   "id": "a2ce04391509e32ae38ec31c8b4e91f0689540e8",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "5 uses of NVIDIA's chips and technology you might not know",
+   "url": "https://www.engadget.com/2357214/nvidia-chip-tech-uses-you-might-not-know/",
+   "published_at": "2027-01-02T17:15:00.000Z",
+   "title_zh": "你可能不知道的 NVIDIA 芯片与技术的 5 种用途"
+  },
+  {
+   "id": "6c1432d9fcf05b915c881f9cb10c7c11a30788a1",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "CES2027全景前瞻：千余家中国企业集结，AI硬件、机器人和新显示集中登场",
+   "url": "https://www.huxiu.com/article/4919300.html?f=rss",
+   "published_at": "2027-01-02T16:54:45.000Z",
+   "title_zh": "CES2027 全景前瞻：千余家中国企业集结，AI 硬件、机器人和新显示集中登场"
+  },
+  {
+   "id": "09a5be966a4bb17e712c96849a0777703bbe2483",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "AI doesn't seem to have lifted productivity",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "published_at": "2027-01-02T16:32:42.000Z",
+   "title_zh": "AI 似乎并未提升生产率"
+  },
+  {
+   "id": "656739449b6c8de2f4a352325f0aac8ec8434c04",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Southeast Asian data centers being sold at up to 50% discount due to uncertainty of AI chip supply — analyst claims unusually large sell-off of Nvidia GPUs, including B300-class chips",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips",
+   "published_at": "2027-01-02T16:00:00.000Z",
+   "title_zh": "因 AI 芯片供应不确定，东南亚数据中心最高五折甩卖；分析称 Nvidia GPU 出现异常大规模抛售，含 B300 级芯片"
+  },
+  {
+   "id": "c3e7463936340f03b3412f468a248c0870fa2879",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+   "url": "https://www.ithome.com/1/051/009.htm",
+   "published_at": "2027-01-02T15:54:00.000Z",
+   "title_zh": "科学家自认研究速度不及 AI：OpenAI 不再给智能体指定题目，允许其自主探索数学和计算机科学"
+  },
   {
    "id": "160bb050b907dd1ab85125596dd1cca6cd6b45a3",
    "site_id": "engadget",
@@ -25,6 +105,16 @@
    "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
    "published_at": "2027-01-02T15:11:00.000Z",
    "title_zh": "研究：让 AI 建议研究选题可能缩小科学研究的范围"
+  },
+  {
+   "id": "8e82b1e5067f7a704c8180fa262716243efe0265",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "published_at": "2027-01-02T15:07:19.000Z",
+   "title_zh": "Anthropic 就分享 Claude 聊天与位置数据道歉"
   },
   {
    "id": "141ecc4a4e5d2cab132c779f57a28fa3cfd74f12",
@@ -22692,76 +22782,6 @@
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "published_at": "2026-12-26T18:25:12.000Z",
    "title_zh": "研究发现：用户反驳时，AI 聊天机器人会放弃安全的医疗建议"
-  },
-  {
-   "id": "255d61540e88b8ed223c2625fe2088d7726044c7",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
-   "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-   "published_at": "2026-12-26T17:30:00.000Z",
-   "title_zh": "Thermalright 推出带 4.58 英寸 LCD 的显卡支撑架，售价 60 美元"
-  },
-  {
-   "id": "f28eec3a84b2e89e2781cb97e75a9fb70157530a",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Reid Hoffman blames open-weight AI for a coming ‘cybersecurity apocalypse’",
-   "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
-   "published_at": "2026-12-26T17:29:10.000Z",
-   "title_zh": "Reid Hoffman 称开源权重 AI 将引发“网络安全末日”"
-  },
-  {
-   "id": "cba9a4f4f7ff15f13d9c03e9fe1e649ea5e3ea24",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "url": "https://news.ycombinator.com/item?id=51063812",
-   "published_at": "2026-12-26T17:23:59.000Z",
-   "title_zh": "Ask HN：AI 时代你打算如何创业？"
-  },
-  {
-   "id": "76af67898a46b139d74b5cbb119e5ee9996111fb",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Iran threatens US AI investments in the Middle East if strikes resume",
-   "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
-   "published_at": "2026-12-26T16:56:38.000Z",
-   "title_zh": "伊朗威胁称，若冲突重启将打击美国在中东的 AI 投资"
-  },
-  {
-   "id": "ada30f1d438aafba546d83593d52a9c23026f7d1",
-   "site_id": "bleeping",
-   "site_name": "BleepingComputer",
-   "source": "BleepingComputer",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "published_at": "2026-12-26T16:49:38.000Z",
-   "title_zh": "Orlando Health 确认业务中断系 AI 驱动的 ARTEX 网络攻击所致"
-  },
-  {
-   "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "published_at": "2026-12-26T16:19:19.000Z",
-   "title_zh": "前沿 AI 能力约 11 个月后即可在笔记本级开源模型上实现"
-  },
-  {
-   "id": "240461171079bc4b4742845f588bd09de901bab8",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "US hospital group Orlando Health believes it has contained an AI attack",
-   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-   "published_at": "2026-12-26T16:07:31.000Z",
-   "title_zh": "美国医院集团 Orlando Health 称已控制一起 AI 攻击"
   }
  ]
 }

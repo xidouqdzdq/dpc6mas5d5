@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T16:00:25.435Z",
+ "updated_at": "2027-01-02T18:00:43.938Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2273,
+ "count": 2275,
  "items": [
   {
    "id": "e6b2930d4b8888efb916a276517ab2d066e08a94",
@@ -131,6 +131,14 @@
    "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
    "published_at": "2026-12-27T10:45:24.000Z",
    "score": 8
+  },
+  {
+   "id": "c3e7463936340f03b3412f468a248c0870fa2879",
+   "title": "科学家自认研究速度不及 AI：OpenAI 不再给智能体指定题目，允许其自主探索数学和计算机科学",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/051/009.htm",
+   "published_at": "2027-01-02T15:54:00.000Z",
+   "score": 7
   },
   {
    "id": "c21b95a3662b6a94574da6a45e0d821b0bf122a4",
@@ -1005,11 +1013,27 @@
    "score": 7
   },
   {
+   "id": "656739449b6c8de2f4a352325f0aac8ec8434c04",
+   "title": "因 AI 芯片供应不确定，东南亚数据中心最高五折甩卖；分析称 Nvidia GPU 出现异常大规模抛售，含 B300 级芯片",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips",
+   "published_at": "2027-01-02T16:00:00.000Z",
+   "score": 6
+  },
+  {
    "id": "74887c8bb5ea7948bb4e51a76d6de3893ce9e76f",
    "title": "研究：让 AI 建议研究选题可能缩小科学研究的范围",
    "source": "The Decoder",
    "source_url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
    "published_at": "2027-01-02T15:11:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "8e82b1e5067f7a704c8180fa262716243efe0265",
+   "title": "Anthropic 就分享 Claude 聊天与位置数据道歉",
+   "source": "Hacker News",
+   "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "published_at": "2027-01-02T15:07:19.000Z",
    "score": 6
   },
   {
@@ -4029,12 +4053,12 @@
    "score": 6
   },
   {
-   "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
-   "title": "前沿 AI 能力约 11 个月后即可在笔记本级开源模型上实现",
+   "id": "09a5be966a4bb17e712c96849a0777703bbe2483",
+   "title": "AI 似乎并未提升生产率",
    "source": "Hacker News",
-   "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "published_at": "2026-12-26T16:19:19.000Z",
-   "score": 6
+   "source_url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "published_at": "2027-01-02T16:32:42.000Z",
+   "score": 5
   },
   {
    "id": "141ecc4a4e5d2cab132c779f57a28fa3cfd74f12",
@@ -8485,28 +8509,20 @@
    "score": 5
   },
   {
-   "id": "f28eec3a84b2e89e2781cb97e75a9fb70157530a",
-   "title": "Reid Hoffman 称开源权重 AI 将引发“网络安全末日”",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
-   "published_at": "2026-12-26T17:29:10.000Z",
-   "score": 5
+   "id": "33aca396d449e974e854d3fd372af720f1a30a86",
+   "title": "RTX 5090 居 2026 年 16 针接口烧毁榜首，近 300 例报告中占 144 例，多数事前无预警",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-5090-leads-2026s-16-pin-meltdown-tally-with-144-of-nearly-300-reported-cases-most-listed-no-warning-signs-before-things-got-heated",
+   "published_at": "2027-01-02T17:48:36.000Z",
+   "score": 4
   },
   {
-   "id": "76af67898a46b139d74b5cbb119e5ee9996111fb",
-   "title": "伊朗威胁称，若冲突重启将打击美国在中东的 AI 投资",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
-   "published_at": "2026-12-26T16:56:38.000Z",
-   "score": 5
-  },
-  {
-   "id": "ada30f1d438aafba546d83593d52a9c23026f7d1",
-   "title": "Orlando Health 确认业务中断系 AI 驱动的 ARTEX 网络攻击所致",
-   "source": "BleepingComputer",
-   "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "published_at": "2026-12-26T16:49:38.000Z",
-   "score": 5
+   "id": "f706a6aaa29922e501297e604aafe1a6da99d8cb",
+   "title": "如何使用 Claude Projects，避免在每次对话中重复说明",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2357747/claude-projects-how-to-use-stop-repeating-yourself/",
+   "published_at": "2027-01-02T17:30:00.000Z",
+   "score": 4
   },
   {
    "id": "160bb050b907dd1ab85125596dd1cca6cd6b45a3",
@@ -13061,20 +13077,20 @@
    "score": 4
   },
   {
-   "id": "cba9a4f4f7ff15f13d9c03e9fe1e649ea5e3ea24",
-   "title": "Ask HN：AI 时代你打算如何创业？",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/item?id=51063812",
-   "published_at": "2026-12-26T17:23:59.000Z",
-   "score": 4
+   "id": "a2ce04391509e32ae38ec31c8b4e91f0689540e8",
+   "title": "你可能不知道的 NVIDIA 芯片与技术的 5 种用途",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2357214/nvidia-chip-tech-uses-you-might-not-know/",
+   "published_at": "2027-01-02T17:15:00.000Z",
+   "score": 3
   },
   {
-   "id": "240461171079bc4b4742845f588bd09de901bab8",
-   "title": "美国医院集团 Orlando Health 称已控制一起 AI 攻击",
-   "source": "The Next Web",
-   "source_url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-   "published_at": "2026-12-26T16:07:31.000Z",
-   "score": 4
+   "id": "6c1432d9fcf05b915c881f9cb10c7c11a30788a1",
+   "title": "CES2027 全景前瞻：千余家中国企业集结，AI 硬件、机器人和新显示集中登场",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919300.html?f=rss",
+   "published_at": "2027-01-02T16:54:45.000Z",
+   "score": 3
   },
   {
    "id": "d1a0c034640a3dde39daab814d77a41102cb675f",
@@ -16621,6 +16637,14 @@
    "score": 3
   },
   {
+   "id": "fbd2f6db5dd8d3ed3ba8d3a6c3bf4873ff67aefc",
+   "title": "华尔街圣诞行情落空，但我们长期看好两只 AI 股票",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+   "published_at": "2027-01-02T17:28:55.000Z",
+   "score": 2
+  },
+  {
    "id": "208cde5a833af90761f5be32abfa0dbf075d6c92",
    "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
    "source": "cnBeta",
@@ -18178,14 +18202,6 @@
    "source": "Mashable",
    "source_url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
    "published_at": "2026-12-27T09:00:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "255d61540e88b8ed223c2625fe2088d7726044c7",
-   "title": "Thermalright 推出带 4.58 英寸 LCD 的显卡支撑架，售价 60 美元",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-   "published_at": "2026-12-26T17:30:00.000Z",
    "score": 1
   }
  ]
