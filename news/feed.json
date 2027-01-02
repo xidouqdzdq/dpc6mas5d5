@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:00:31.731Z",
+ "generated_at": "2027-01-02T12:00:30.166Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -7,6 +7,156 @@
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "9f4c7b859127271994aaacd175057135adfb7298",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "published_at": "2027-01-02T11:30:00.000Z",
+   "title_zh": "PewDiePie 发布自己在家训练的“无审查”AI 模型，可在个人电脑本地免费运行"
+  },
+  {
+   "id": "6a5e025b3e754a4c7c7d98f73df021dfed7bbd25",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+   "url": "https://www.ithome.com/1/050/986.htm",
+   "published_at": "2027-01-02T11:22:09.000Z",
+   "title_zh": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照"
+  },
+  {
+   "id": "9e63bbfa298115c97107053fb9f21b6dc9fead21",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "China's proposed AI law would protect open-source developers from liability",
+   "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+   "published_at": "2027-01-02T11:21:22.000Z",
+   "title_zh": "中国AI法草案拟保护开源开发者免于承担责任"
+  },
+  {
+   "id": "9309cecafaecd1f2c5bdf7393bb18546114fb9bc",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+   "published_at": "2027-01-02T11:07:39.000Z",
+   "title_zh": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1"
+  },
+  {
+   "id": "2395dd1783e3774b56ec000c588f8c9bf0b50811",
+   "site_id": "hf-inclusionai",
+   "site_name": "蚂蚁百灵",
+   "source": "蚂蚁百灵",
+   "title": "蚂蚁百灵 在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1",
+   "published_at": "2027-01-02T11:00:59.000Z",
+   "title_zh": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1"
+  },
+  {
+   "id": "18f794e14a458313c34cfda0205aa5193e40bec9",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+   "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+   "published_at": "2027-01-02T11:00:00.000Z",
+   "title_zh": "Linux 内核开发者清理 Motorola 68000 代码积弊，让 47 岁的 Sun-3 工作站复活，Claude 协助修复"
+  },
+  {
+   "id": "9cdaee81980dbd341fa26033a309ec40a56593a0",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "EU plans copyright changes to help creators get paid by AI companies",
+   "url": "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
+   "published_at": "2027-01-02T10:57:12.000Z",
+   "title_zh": "欧盟计划修改版权规则，帮助创作者从 AI 公司获得报酬"
+  },
+  {
+   "id": "bd3b5d5f88437ef2c5d10b35b036dc99752681d7",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "머스크 \"그록으로 경쟁 AI 개발 허용\"...증류는 금지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219121",
+   "published_at": "2027-01-02T10:51:31.000Z",
+   "title_zh": "马斯克称允许用 Grok 开发竞争 AI，但禁止蒸馏"
+  },
+  {
+   "id": "e265a3e0a37e930a92effff12e78590d26467197",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "马斯克和杨立昆抖出了特斯拉机器人的AI底牌",
+   "url": "https://www.huxiu.com/article/4919245.html?f=rss",
+   "published_at": "2027-01-02T10:33:04.000Z",
+   "title_zh": "马斯克和杨立昆披露特斯拉机器人的 AI 底层思路"
+  },
+  {
+   "id": "19247a0aeacb4c3e9816dac1bcb8cc11cbb28307",
+   "site_id": "fortune",
+   "site_name": "Fortune",
+   "source": "Fortune",
+   "title": "United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’",
+   "url": "https://fortune.com/2027/01/02/united-airlines-ceo-scott-kirby-reads-books-daily-warning-for-gen-z-against-ai-overreliance/",
+   "published_at": "2027-01-02T10:29:00.000Z",
+   "title_zh": "美联航 CEO 每天读书三小时，提醒 Z 世代用 AI 做摘要只会平庸"
+  },
+  {
+   "id": "224dad7d04ae0395cd9d7d9a1be2bd5d00687008",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219118",
+   "published_at": "2027-01-02T10:23:38.000Z",
+   "title_zh": "LG CNS 网络入侵影响持续，LG AI 研究院员工个人信息也遭泄露"
+  },
+  {
+   "id": "7478bc30436336d2bc36c97c50d6bc9b62b7efab",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "\"AI 시대 유토피아와 디스토피아 가르는 것은 부의 분배\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219120",
+   "published_at": "2027-01-02T10:22:18.000Z",
+   "title_zh": "AI 时代是乌托邦还是反乌托邦，取决于财富如何分配"
+  },
+  {
+   "id": "06b2f710d4afa32d9495cde97ed251d76d820e46",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "CES 2027 ：PC 厂商想让你给 AI 单配一台电脑",
+   "url": "https://www.tmtpost.com/8260361.html",
+   "published_at": "2027-01-02T10:20:43.000Z",
+   "title_zh": "CES 2027：PC 厂商想让你为 AI 单独配一台电脑"
+  },
+  {
+   "id": "e6b2930d4b8888efb916a276517ab2d066e08a94",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "81条划定红线，中国首部AI法：禁止恶意挖角与模型投毒、最高罚千万",
+   "url": "https://www.huxiu.com/article/4919265.html?f=rss",
+   "published_at": "2027-01-02T09:59:14.000Z",
+   "title_zh": "81 条划定红线，中国首部 AI 法草案：禁止恶意挖角与模型投毒，最高罚千万"
+  },
+  {
+   "id": "218ea45efe898aa177378249f4b248d7c1e24c5d",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "全球网络攻击潮背后：AI时代攻防力量已严重失衡",
+   "url": "https://www.huxiu.com/article/4919262.html?f=rss",
+   "published_at": "2027-01-02T09:56:14.000Z",
+   "title_zh": "全球网络攻击潮背后：AI 时代攻防力量严重失衡"
+  },
   {
    "id": "1381e16b24f1e7bf5538fd2fb203772cb58f699f",
    "site_id": "bi",
@@ -22633,176 +22783,6 @@
    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
    "published_at": "2026-12-26T12:15:00.000Z",
    "title_zh": "英伟达工程师拒绝免费的 GeForce GPU 共享 Linux 内核驱动，称开发者邮件是“无意义的 LLM 废话”"
-  },
-  {
-   "id": "4de1ecd2bf3f4ffe7f9d14006e079b02bb6257a5",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "We thought quantum computing was encryption’s next big threat. Then came AI",
-   "url": "https://fortune.com/2026/12/26/ai-quantum-encryption-post-quantum-migration-najwa-aaraj-tii/",
-   "published_at": "2026-12-26T12:00:00.000Z",
-   "title_zh": "我们以为量子计算是加密的下一个威胁，后来 AI 出现了"
-  },
-  {
-   "id": "0faaedf0101e7bbd120c9dcd750e4d14f4784b2c",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
-   "published_at": "2026-12-26T11:52:36.000Z",
-   "title_zh": "得克萨斯州拟禁止 AI 结婚和拥有财产，称其“不是人而是产品”"
-  },
-  {
-   "id": "767ea598722f7e7eb3781855136d4bece8ff56e5",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "人人都是 AI 建设者",
-   "url": "https://www.huxiu.com/article/4917259.html?f=rss",
-   "published_at": "2026-12-26T11:43:40.000Z",
-   "title_zh": "人人都是 AI 建设者"
-  },
-  {
-   "id": "c925bd0f32229bb5ca514a987c96e807e616c523",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-   "url": "https://www.qbitai.com/2026/12/519715.html",
-   "published_at": "2026-12-26T11:41:30.000Z",
-   "title_zh": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜"
-  },
-  {
-   "id": "22b33a370bba7a43ff2d3593eeb73737e5b11af7",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-   "published_at": "2026-12-26T11:33:58.000Z",
-   "title_zh": "黄仁勋：用 Nemotron 切入专用 AI，与通用模型形成差异"
-  },
-  {
-   "id": "ca68fee5cfc77fe65f165ad45ba1c7ffec88c1d2",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "published_at": "2026-12-26T11:32:50.000Z",
-   "title_zh": "去年 AI 在科学论文中生成超 10 万条虚假引用，同行评审漏掉近一半"
-  },
-  {
-   "id": "745260809b29e31e1348f2ef033b88c05190fb1f",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "America’s richest self-made woman got rich on AI. How she’ll give away her billions is an open question",
-   "url": "https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/",
-   "published_at": "2026-12-26T11:28:00.000Z",
-   "title_zh": "美国白手起家女首富靠 AI 致富，巨额财富将如何捐出仍未知"
-  },
-  {
-   "id": "03ff1b06d3b171ab31437255c0157939c86f4e79",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
-   "url": "https://www.ithome.com/1/047/967.htm",
-   "published_at": "2026-12-26T11:25:11.000Z",
-   "title_zh": "谷歌联手通用汽车打造基于 Gemini 的新一代 OnStar 助手，2027 款凯迪拉克 LYRIQ 首发"
-  },
-  {
-   "id": "0ba7c14fdb419290ebe4a22a1272b2cde6e36371",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "卷不过Seedance 们，第一批AI 视频独角兽都进厂拧螺丝了",
-   "url": "https://www.huxiu.com/article/4917256.html?f=rss",
-   "published_at": "2026-12-26T11:17:03.000Z",
-   "title_zh": "卷不过 Seedance，第一批 AI 视频独角兽转向进厂做工"
-  },
-  {
-   "id": "4282c2d4c84a43b4f68f19b2c4fbafa37978ba11",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
-   "published_at": "2026-12-26T11:12:05.000Z",
-   "title_zh": "盗取 4 亿美元的朝鲜黑客在作案全程使用美国 AI"
-  },
-  {
-   "id": "b046d7f2d46c0b6ceb4941e448746aa6a579e26f",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller",
-   "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-   "published_at": "2026-12-26T11:00:00.000Z",
-   "title_zh": "Snapmaker 3D 打印机内置屏幕以 30 帧运行 Doom 3，也可玩 Quake III 和 Diablo"
-  },
-  {
-   "id": "b5cf9cd4e81fa71278d9d83726c212e5ef1bbbd6",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
-   "published_at": "2026-12-26T10:58:25.000Z",
-   "title_zh": "亚马逊与 OpenAI、Meta 洽谈购物合作，转变阻止 AI 的策略"
-  },
-  {
-   "id": "29bf8afe79ad295f5194927ad4bfa894bde27886",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
-   "published_at": "2026-12-26T10:46:47.000Z",
-   "title_zh": "软银全押 OpenAI，暂缓数据中心子公司上市，借款负担加重"
-  },
-  {
-   "id": "6c02b62e141d9a4e17bf0e6fe5d569d139d92601",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
-   "url": "https://www.ithome.com/1/047/960.htm",
-   "published_at": "2026-12-26T10:32:20.000Z",
-   "title_zh": "传三星人形机器人将在 CES 2027 上跳 K-POP 舞，已邀编舞师指导训练"
-  },
-  {
-   "id": "c2ac9fa1e6e7099db9730901c7d3990f235c44d0",
-   "site_id": "wired",
-   "site_name": "Wired",
-   "source": "Wired",
-   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "published_at": "2026-12-26T10:30:00.000Z",
-   "title_zh": "Google Gemini 的 Gems 将变为 Skills，所有人免费使用"
-  },
-  {
-   "id": "1f770a7e6da5d544161354eb5d02643bb86b657c",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
-   "published_at": "2026-12-26T10:22:31.000Z",
-   "title_zh": "克莱数学研究所将 3 个已有 AI 解法的千禧年难题移出“未解决”名单"
-  },
-  {
-   "id": "f3b0f44b8affc34cab9ab6c273352a0122e1c588",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-   "published_at": "2026-12-26T10:19:36.000Z",
-   "title_zh": "阿里发布 AI 音乐模型 HappyShrimp 2.0，可复刻歌手音色和口音"
   }
  ]
 }

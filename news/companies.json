@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T10:00:31.731Z",
+ "updated_at": "2027-01-02T12:00:30.166Z",
  "min_mentions": 3,
- "count": 90,
+ "count": 89,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 288
+   "mentions_7d": 289
   },
   {
    "name": "OpenAI",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 142
+   "mentions_7d": 140
   },
   {
    "name": "Nvidia",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 61
+   "mentions_7d": 62
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 52
+   "mentions_7d": 51
   },
   {
    "name": "SpaceX",
@@ -143,7 +143,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 29
+   "mentions_7d": 28
   },
   {
    "name": "Tencent",
@@ -183,19 +183,6 @@
    "domain": "samsung.com",
    "cc": "KR",
    "ticker": "005930.KS",
-   "mentions_7d": 22
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 21
   },
   {
@@ -211,6 +198,33 @@
    "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
+   "mentions_7d": 21
+  },
+  {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 20
+  },
+  {
+   "name": "Tesla",
+   "zh": "特斯拉",
+   "aliases": [
+    "特斯拉",
+    "Tesla",
+    "Tesla Inc.",
+    "Tesla, Inc."
+   ],
+   "domain": "tesla.com",
+   "cc": "US",
+   "ticker": "TSLA",
    "mentions_7d": 20
   },
   {
@@ -239,21 +253,7 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 19
-  },
-  {
-   "name": "Tesla",
-   "zh": "特斯拉",
-   "aliases": [
-    "特斯拉",
-    "Tesla",
-    "Tesla Inc.",
-    "Tesla, Inc."
-   ],
-   "domain": "tesla.com",
-   "cc": "US",
-   "ticker": "TSLA",
-   "mentions_7d": 19
+   "mentions_7d": 18
   },
   {
    "name": "Alibaba",
@@ -266,7 +266,7 @@
    "domain": "alibabagroup.com",
    "cc": "CN",
    "ticker": "BABA",
-   "mentions_7d": 18
+   "mentions_7d": 17
   },
   {
    "name": "Oracle",
@@ -436,6 +436,20 @@
    "mentions_7d": 7
   },
   {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Mistral AI",
    "zh": "Mistral AI",
    "aliases": [
@@ -551,20 +565,6 @@
     "Ollama"
    ],
    "domain": "ollama.com",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 4
-  },
-  {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 4
@@ -697,6 +697,22 @@
    "domain": "360.cn",
    "cc": "CN",
    "ticker": "601360.SS",
+   "mentions_7d": 3
+  },
+  {
+   "name": "LG",
+   "zh": "乐金",
+   "aliases": [
+    "LG",
+    "LG集团",
+    "乐金",
+    "LG Group",
+    "LG Corp",
+    "LG AI Research"
+   ],
+   "domain": "lg.com",
+   "cc": "KR",
+   "ticker": "003550.KS",
    "mentions_7d": 3
   },
   {
@@ -910,22 +926,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "LG",
-   "zh": "乐金",
-   "aliases": [
-    "LG",
-    "LG集团",
-    "乐金",
-    "LG Group",
-    "LG Corp",
-    "LG AI Research"
-   ],
-   "domain": "lg.com",
-   "cc": "KR",
-   "ticker": "003550.KS",
-   "mentions_7d": 2
-  },
-  {
    "name": "Meituan",
    "zh": "美团",
    "aliases": [
@@ -1009,22 +1009,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "SoftBank",
-   "zh": "软银",
-   "aliases": [
-    "软银",
-    "SoftBank",
-    "SoftBank Group",
-    "软银集团",
-    "SBG",
-    "Softbank Corp"
-   ],
-   "domain": "softbank.jp",
-   "cc": "JP",
-   "ticker": "9984.T",
-   "mentions_7d": 2
-  },
-  {
    "name": "UBTech",
    "zh": "优必选",
    "aliases": [
@@ -1076,21 +1060,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "Arm",
-   "zh": "Arm",
-   "aliases": [
-    "Arm",
-    "ARM",
-    "Arm Holdings",
-    "安谋",
-    "安谋控股"
-   ],
-   "domain": "arm.com",
-   "cc": "GB",
-   "ticker": "ARM",
-   "mentions_7d": 1
-  },
-  {
    "name": "Perplexity",
    "zh": "Perplexity",
    "aliases": [
@@ -1140,6 +1109,22 @@
    "domain": "cloudflare.com",
    "cc": "US",
    "ticker": "NET",
+   "mentions_7d": 1
+  },
+  {
+   "name": "SoftBank",
+   "zh": "软银",
+   "aliases": [
+    "软银",
+    "SoftBank",
+    "SoftBank Group",
+    "软银集团",
+    "SBG",
+    "Softbank Corp"
+   ],
+   "domain": "softbank.jp",
+   "cc": "JP",
+   "ticker": "9984.T",
    "mentions_7d": 1
   },
   {

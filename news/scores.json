@@ -1,9 +1,17 @@
 {
- "updated_at": "2027-01-02T10:00:31.731Z",
+ "updated_at": "2027-01-02T12:00:30.166Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2277,
+ "count": 2275,
  "items": [
+  {
+   "id": "e6b2930d4b8888efb916a276517ab2d066e08a94",
+   "title": "81 条划定红线，中国首部 AI 法草案：禁止恶意挖角与模型投毒，最高罚千万",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919265.html?f=rss",
+   "published_at": "2027-01-02T09:59:14.000Z",
+   "score": 8
+  },
   {
    "id": "3bdc7308154021210c708a9e06179e8bdf90076f",
    "title": "OpenAI 承认 Codex Desktop 违规上传用户本地代码，关闭分析功能后仍收集 Git 差异数据",
@@ -997,20 +1005,20 @@
    "score": 7
   },
   {
-   "id": "c925bd0f32229bb5ca514a987c96e807e616c523",
-   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/519715.html",
-   "published_at": "2026-12-26T11:41:30.000Z",
-   "score": 7
+   "id": "9e63bbfa298115c97107053fb9f21b6dc9fead21",
+   "title": "中国AI法草案拟保护开源开发者免于承担责任",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+   "published_at": "2027-01-02T11:21:22.000Z",
+   "score": 6
   },
   {
-   "id": "ca68fee5cfc77fe65f165ad45ba1c7ffec88c1d2",
-   "title": "去年 AI 在科学论文中生成超 10 万条虚假引用，同行评审漏掉近一半",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "published_at": "2026-12-26T11:32:50.000Z",
-   "score": 7
+   "id": "bd3b5d5f88437ef2c5d10b35b036dc99752681d7",
+   "title": "马斯克称允许用 Grok 开发竞争 AI，但禁止蒸馏",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219121",
+   "published_at": "2027-01-02T10:51:31.000Z",
+   "score": 6
   },
   {
    "id": "e2d266a4b4793a4ef65cd4efe4d69540622c0429",
@@ -3989,28 +3997,44 @@
    "score": 6
   },
   {
-   "id": "b5cf9cd4e81fa71278d9d83726c212e5ef1bbbd6",
-   "title": "亚马逊与 OpenAI、Meta 洽谈购物合作，转变阻止 AI 的策略",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
-   "published_at": "2026-12-26T10:58:25.000Z",
-   "score": 6
+   "id": "9f4c7b859127271994aaacd175057135adfb7298",
+   "title": "PewDiePie 发布自己在家训练的“无审查”AI 模型，可在个人电脑本地免费运行",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "published_at": "2027-01-02T11:30:00.000Z",
+   "score": 5
   },
   {
-   "id": "1f770a7e6da5d544161354eb5d02643bb86b657c",
-   "title": "克莱数学研究所将 3 个已有 AI 解法的千禧年难题移出“未解决”名单",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
-   "published_at": "2026-12-26T10:22:31.000Z",
-   "score": 6
+   "id": "18f794e14a458313c34cfda0205aa5193e40bec9",
+   "title": "Linux 内核开发者清理 Motorola 68000 代码积弊，让 47 岁的 Sun-3 工作站复活，Claude 协助修复",
+   "source": "Tom's Hardware",
+   "source_url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+   "published_at": "2027-01-02T11:00:00.000Z",
+   "score": 5
   },
   {
-   "id": "f3b0f44b8affc34cab9ab6c273352a0122e1c588",
-   "title": "阿里发布 AI 音乐模型 HappyShrimp 2.0，可复刻歌手音色和口音",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-   "published_at": "2026-12-26T10:19:36.000Z",
-   "score": 6
+   "id": "9cdaee81980dbd341fa26033a309ec40a56593a0",
+   "title": "欧盟计划修改版权规则，帮助创作者从 AI 公司获得报酬",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
+   "published_at": "2027-01-02T10:57:12.000Z",
+   "score": 5
+  },
+  {
+   "id": "e265a3e0a37e930a92effff12e78590d26467197",
+   "title": "马斯克和杨立昆披露特斯拉机器人的 AI 底层思路",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919245.html?f=rss",
+   "published_at": "2027-01-02T10:33:04.000Z",
+   "score": 5
+  },
+  {
+   "id": "218ea45efe898aa177378249f4b248d7c1e24c5d",
+   "title": "全球网络攻击潮背后：AI 时代攻防力量严重失衡",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919262.html?f=rss",
+   "published_at": "2027-01-02T09:56:14.000Z",
+   "score": 5
   },
   {
    "id": "7b0182bc125ba478fb60b32e2aff7929819bff80",
@@ -8429,52 +8453,12 @@
    "score": 5
   },
   {
-   "id": "22b33a370bba7a43ff2d3593eeb73737e5b11af7",
-   "title": "黄仁勋：用 Nemotron 切入专用 AI，与通用模型形成差异",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-   "published_at": "2026-12-26T11:33:58.000Z",
-   "score": 5
-  },
-  {
-   "id": "03ff1b06d3b171ab31437255c0157939c86f4e79",
-   "title": "谷歌联手通用汽车打造基于 Gemini 的新一代 OnStar 助手，2027 款凯迪拉克 LYRIQ 首发",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/967.htm",
-   "published_at": "2026-12-26T11:25:11.000Z",
-   "score": 5
-  },
-  {
-   "id": "0ba7c14fdb419290ebe4a22a1272b2cde6e36371",
-   "title": "卷不过 Seedance，第一批 AI 视频独角兽转向进厂做工",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917256.html?f=rss",
-   "published_at": "2026-12-26T11:17:03.000Z",
-   "score": 5
-  },
-  {
-   "id": "4282c2d4c84a43b4f68f19b2c4fbafa37978ba11",
-   "title": "盗取 4 亿美元的朝鲜黑客在作案全程使用美国 AI",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
-   "published_at": "2026-12-26T11:12:05.000Z",
-   "score": 5
-  },
-  {
-   "id": "29bf8afe79ad295f5194927ad4bfa894bde27886",
-   "title": "软银全押 OpenAI，暂缓数据中心子公司上市，借款负担加重",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
-   "published_at": "2026-12-26T10:46:47.000Z",
-   "score": 5
-  },
-  {
-   "id": "c2ac9fa1e6e7099db9730901c7d3990f235c44d0",
-   "title": "Google Gemini 的 Gems 将变为 Skills，所有人免费使用",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "published_at": "2026-12-26T10:30:00.000Z",
-   "score": 5
+   "id": "06b2f710d4afa32d9495cde97ed251d76d820e46",
+   "title": "CES 2027：PC 厂商想让你为 AI 单独配一台电脑",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8260361.html",
+   "published_at": "2027-01-02T10:20:43.000Z",
+   "score": 4
   },
   {
    "id": "659c6f115e42f3927a76064c449ba1336c1c780b",
@@ -13069,12 +13053,44 @@
    "score": 4
   },
   {
-   "id": "4de1ecd2bf3f4ffe7f9d14006e079b02bb6257a5",
-   "title": "我们以为量子计算是加密的下一个威胁，后来 AI 出现了",
+   "id": "9309cecafaecd1f2c5bdf7393bb18546114fb9bc",
+   "title": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+   "source": "蚂蚁百灵",
+   "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+   "published_at": "2027-01-02T11:07:39.000Z",
+   "score": 3
+  },
+  {
+   "id": "2395dd1783e3774b56ec000c588f8c9bf0b50811",
+   "title": "蚂蚁百灵在 Hugging Face 开源 Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1",
+   "source": "蚂蚁百灵",
+   "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1",
+   "published_at": "2027-01-02T11:00:59.000Z",
+   "score": 3
+  },
+  {
+   "id": "19247a0aeacb4c3e9816dac1bcb8cc11cbb28307",
+   "title": "美联航 CEO 每天读书三小时，提醒 Z 世代用 AI 做摘要只会平庸",
    "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/26/ai-quantum-encryption-post-quantum-migration-najwa-aaraj-tii/",
-   "published_at": "2026-12-26T12:00:00.000Z",
-   "score": 4
+   "source_url": "https://fortune.com/2027/01/02/united-airlines-ceo-scott-kirby-reads-books-daily-warning-for-gen-z-against-ai-overreliance/",
+   "published_at": "2027-01-02T10:29:00.000Z",
+   "score": 3
+  },
+  {
+   "id": "224dad7d04ae0395cd9d7d9a1be2bd5d00687008",
+   "title": "LG CNS 网络入侵影响持续，LG AI 研究院员工个人信息也遭泄露",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219118",
+   "published_at": "2027-01-02T10:23:38.000Z",
+   "score": 3
+  },
+  {
+   "id": "7478bc30436336d2bc36c97c50d6bc9b62b7efab",
+   "title": "AI 时代是乌托邦还是反乌托邦，取决于财富如何分配",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219120",
+   "published_at": "2027-01-02T10:22:18.000Z",
+   "score": 3
   },
   {
    "id": "1381e16b24f1e7bf5538fd2fb203772cb58f699f",
@@ -16605,46 +16621,6 @@
    "score": 3
   },
   {
-   "id": "0faaedf0101e7bbd120c9dcd750e4d14f4784b2c",
-   "title": "得克萨斯州拟禁止 AI 结婚和拥有财产，称其“不是人而是产品”",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
-   "published_at": "2026-12-26T11:52:36.000Z",
-   "score": 3
-  },
-  {
-   "id": "767ea598722f7e7eb3781855136d4bece8ff56e5",
-   "title": "人人都是 AI 建设者",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917259.html?f=rss",
-   "published_at": "2026-12-26T11:43:40.000Z",
-   "score": 3
-  },
-  {
-   "id": "745260809b29e31e1348f2ef033b88c05190fb1f",
-   "title": "美国白手起家女首富靠 AI 致富，巨额财富将如何捐出仍未知",
-   "source": "Fortune",
-   "source_url": "https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/",
-   "published_at": "2026-12-26T11:28:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "b046d7f2d46c0b6ceb4941e448746aa6a579e26f",
-   "title": "Snapmaker 3D 打印机内置屏幕以 30 帧运行 Doom 3，也可玩 Quake III 和 Diablo",
-   "source": "Tom's Hardware",
-   "source_url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-   "published_at": "2026-12-26T11:00:00.000Z",
-   "score": 3
-  },
-  {
-   "id": "6c02b62e141d9a4e17bf0e6fe5d569d139d92601",
-   "title": "传三星人形机器人将在 CES 2027 上跳 K-POP 舞，已邀编舞师指导训练",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/960.htm",
-   "published_at": "2026-12-26T10:32:20.000Z",
-   "score": 3
-  },
-  {
    "id": "208cde5a833af90761f5be32abfa0dbf075d6c92",
    "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
    "source": "cnBeta",
@@ -18003,6 +17979,14 @@
    "source_url": "https://www.huxiu.com/article/4917264.html?f=rss",
    "published_at": "2026-12-26T12:30:04.000Z",
    "score": 2
+  },
+  {
+   "id": "6a5e025b3e754a4c7c7d98f73df021dfed7bbd25",
+   "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/986.htm",
+   "published_at": "2027-01-02T11:22:09.000Z",
+   "score": 1
   },
   {
    "id": "80427309af862823c9eb972a9804b7885148d31c",
