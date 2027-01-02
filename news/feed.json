@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:00:30.166Z",
+ "generated_at": "2027-01-02T14:00:27.251Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
@@ -7,6 +7,176 @@
   "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "d1a0c034640a3dde39daab814d77a41102cb675f",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "LimeWire offshoot builds a BitTorrent client for AI agents — defaults to searching 10 torrent sites, including The Pirate Bay and YTS, leaving copyright checks to users",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+   "published_at": "2027-01-02T13:30:00.000Z",
+   "title_zh": "LimeWire 衍生公司推出面向 AI 智能体的 BitTorrent 客户端，默认搜索 10 个种子站，版权检查交给用户"
+  },
+  {
+   "id": "d73c3e7fe3c4dfd1529659e04c25d989c139bae5",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Claude users sue Anthropic over chat titles, the fourth case in three days",
+   "url": "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez",
+   "published_at": "2027-01-02T13:26:46.000Z",
+   "title_zh": "Claude 用户因聊天标题起诉 Anthropic，三天内第四起诉讼"
+  },
+  {
+   "id": "64fa7f8e7b3d8f474936f769a31ac5155f37cf20",
+   "site_id": "engadget",
+   "site_name": "Engadget",
+   "source": "Engadget",
+   "title": "4 unique Claude AI features you should be using",
+   "url": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
+   "published_at": "2027-01-02T13:15:00.000Z",
+   "title_zh": "值得使用的 4 个 Claude AI 特色功能"
+  },
+  {
+   "id": "30bb2668fb4ac04e1497dfa18e6e70af79126d1d",
+   "site_id": "decoder",
+   "site_name": "The Decoder",
+   "source": "The Decoder",
+   "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+   "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+   "published_at": "2027-01-02T13:14:11.000Z",
+   "title_zh": "开发者总是直接批准 AI 智能体的请求，Google DeepMind 将检查自动化"
+  },
+  {
+   "id": "bda38073f26e154c0ffcc0451dbc16331956fbb8",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "Steam 平台 2026 年上架 3.6 万款新游创新高：同比增长 71%，使用生成式 AI 占比 44.4%",
+   "url": "https://www.ithome.com/1/050/998.htm",
+   "published_at": "2027-01-02T13:10:57.000Z",
+   "title_zh": "Steam 2026 年上架 3.6 万款新游创新高，同比增长 71%，44.4% 使用生成式 AI"
+  },
+  {
+   "id": "d30faac8d583808f5ce3a820441626ff542aa089",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "Claude 开年大翻车，高管刚道歉又被告，用户聊天信息被偷传两年半",
+   "url": "https://www.huxiu.com/article/4919281.html?f=rss",
+   "published_at": "2027-01-02T13:07:40.000Z",
+   "title_zh": "Claude 开年翻车：高管刚道歉又被起诉，用户聊天信息被传输两年半"
+  },
+  {
+   "id": "d07f5a28d3ef73e110f607d0ce6b67cb10b60851",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "美国版DeepSeek来了：4人团队、750万美元与2.66万亿参数的River AI",
+   "url": "https://www.huxiu.com/article/4919278.html?f=rss",
+   "published_at": "2027-01-02T13:02:37.000Z",
+   "title_zh": "美国版 DeepSeek 来了：4 人团队、750 万美元、2.66 万亿参数的 River AI"
+  },
+  {
+   "id": "0bb582273b4c2492ff90cf399eb2a8f99881c79d",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Security firm’s AI agents tampered with its own public tools during a test",
+   "url": "https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test",
+   "published_at": "2027-01-02T12:59:55.000Z",
+   "title_zh": "安全公司的 AI 智能体在测试中篡改了自家公开工具"
+  },
+  {
+   "id": "2eff0f89aa2ec2c7922ce6cccc78567a9ca795cf",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "Italian energy firm A2A says hackers used AI to steal customer data",
+   "url": "https://thenextweb.com/news/a2a-hack-ai-customer-data-stolen-italy",
+   "published_at": "2027-01-02T12:54:39.000Z",
+   "title_zh": "意大利能源公司 A2A 称黑客利用 AI 窃取客户数据"
+  },
+  {
+   "id": "88996fc6c41827e5e1f57440659fcb4c741711bd",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI 已经能办跨年了，可撑住这一夜的还是活人歌手",
+   "url": "https://www.huxiu.com/article/4919273.html?f=rss",
+   "published_at": "2027-01-02T12:52:02.000Z",
+   "title_zh": "AI 已经能办跨年晚会，但撑住这一夜的仍是真人歌手"
+  },
+  {
+   "id": "d0ae5bf24f7fe82f34fd127c783894f4676eb3b7",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
+   "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes",
+   "published_at": "2027-01-02T12:40:00.000Z",
+   "title_zh": "科学家让志愿者在 fMRI 中玩驾驶游戏，完整绘制大脑导航功能，GPU 每 10 分钟处理 50GB 数据"
+  },
+  {
+   "id": "ad698a0399fcde85e07d583a785881b8b4aab7b1",
+   "site_id": "tomshardware",
+   "site_name": "Tom's Hardware",
+   "source": "Tom's Hardware",
+   "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+   "published_at": "2027-01-02T12:20:00.000Z",
+   "title_zh": "AI 数据中心企业为平息民意反弹，提供每户 1 万美元补贴和 10 年返利"
+  },
+  {
+   "id": "9adfe7aa99d41cc0cc9f8abcb7bfee2cce138a23",
+   "site_id": "tnw",
+   "site_name": "The Next Web",
+   "source": "The Next Web",
+   "title": "AI racks are outgrowing data centre wiring, so 800-volt power is coming",
+   "url": "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers",
+   "published_at": "2027-01-02T12:07:27.000Z",
+   "title_zh": "AI 机架功率超出数据中心布线承载，800 伏供电将到来"
+  },
+  {
+   "id": "7c0b818a14d04c4f8c8703860100315d4743ce24",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "韦神被AI逼着抢发了新论文：8年心血、2小时成稿",
+   "url": "https://www.huxiu.com/article/4919272.html?f=rss",
+   "published_at": "2027-01-02T12:01:08.000Z",
+   "title_zh": "韦神被 AI 逼着抢发新论文：8 年心血，2 小时成稿"
+  },
+  {
+   "id": "801642025b2491c59322dd13e1d89712f2eb6f60",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "published_at": "2027-01-02T11:58:16.000Z",
+   "title_zh": "Ajax 是 pewdiepie 基于 Qwen 3.5 9B 微调的模型"
+  },
+  {
+   "id": "e321f460770daf6e01e51ba63dc4a9ec6d3e8d42",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+   "url": "https://www.ithome.com/1/050/990.htm",
+   "published_at": "2027-01-02T11:51:51.000Z",
+   "title_zh": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持"
+  },
+  {
+   "id": "b291d90efb02c2b20f10c350de3e6343ee3f9210",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+   "url": "https://www.ithome.com/1/050/989.htm",
+   "published_at": "2027-01-02T11:36:01.000Z",
+   "title_zh": "微软高管谈 AI 转型：不喜欢新工作方式的员工可另谋出路，无人能保证十年后的岗位数量"
+  },
   {
    "id": "9f4c7b859127271994aaacd175057135adfb7298",
    "site_id": "tomshardware",
@@ -3928,6 +4098,16 @@
    "title_zh": "英伟达 GTX 1650 显卡“开核”：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070"
   },
   {
+   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "published_at": "2026-12-31T15:09:57.000Z",
+   "title_zh": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作"
+  },
+  {
    "id": "3fc130e1fa57935b96fb51f798b82e780f34a1fa",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -4216,16 +4396,6 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1593556.htm",
    "published_at": "2026-12-31T12:38:37.000Z",
    "title_zh": "为对抗 AI 时代的“脑腐”，一些国外年轻人重新开始自己查资料、做研究"
-  },
-  {
-   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-   "published_at": "2026-12-31T12:33:29.000Z",
-   "title_zh": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作"
   },
   {
    "id": "b70c55c929b6dfb2f1effa82be8b08e4e2d2f7ed",
@@ -22593,196 +22763,6 @@
    "url": "https://www.huxiu.com/article/4917280.html?f=rss",
    "published_at": "2026-12-26T14:14:49.000Z",
    "title_zh": "京东开始让 AI 帮用户付款"
-  },
-  {
-   "id": "e5be04fc1eb3c024864449ab993a5b800f27fc97",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
-   "url": "https://www.ithome.com/1/047/982.htm",
-   "published_at": "2026-12-26T14:00:34.000Z",
-   "title_zh": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业"
-  },
-  {
-   "id": "2b0e4f6e1f98e7d683c4e13c6338ec7fac73b40b",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-   "published_at": "2026-12-26T14:00:00.000Z",
-   "title_zh": "AI 初创公司把 264 亿参数推理模型压进 4.8GB，可在无风扇 MacBook Air 和 8GB 英伟达显卡上运行"
-  },
-  {
-   "id": "91e4af790948fe785b9d21c807761d3e4925bf2c",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-   "url": "https://www.qbitai.com/2026/12/519737.html",
-   "published_at": "2026-12-26T13:50:45.000Z",
-   "title_zh": "旧时代密码告危，量子计算创业投资已经抢起来了"
-  },
-  {
-   "id": "be0352bb98eb281f375eb0248396500715a3c679",
-   "site_id": "androidpolice",
-   "site_name": "Android Police",
-   "source": "Android Police",
-   "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
-   "url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
-   "published_at": "2026-12-26T13:45:10.000Z",
-   "title_zh": "Dots、Duet、Muse 和 Grok Bot：AI 智能体到底是什么，你需要吗"
-  },
-  {
-   "id": "50a8c245c7a53f4db65a1bad18c6def432254674",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-   "url": "https://news.ycombinator.com/item?id=51060903",
-   "published_at": "2026-12-26T13:37:46.000Z",
-   "title_zh": "Ask HN：AI 上一次诚实地回答“我不知道”是什么时候"
-  },
-  {
-   "id": "7f08fed84013be7e0a8a4fd4c8b595842c4afba8",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-   "published_at": "2026-12-26T13:36:24.000Z",
-   "title_zh": "研究警告：医疗建议方面不要过度依赖 ChatGPT 等聊天机器人"
-  },
-  {
-   "id": "77ec4b23416ade0222fd103d2492516f12328f62",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
-   "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
-   "published_at": "2026-12-26T13:34:12.000Z",
-   "title_zh": "WSJ：朝鲜黑客利用美国 AI 窃取人脸与加密货币"
-  },
-  {
-   "id": "88aed6623750196796d30277956e9fceeaac23fe",
-   "site_id": "tnw",
-   "site_name": "The Next Web",
-   "source": "The Next Web",
-   "title": "Claude Opus silently cut protein data, a Stanford researcher says",
-   "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
-   "published_at": "2026-12-26T13:23:22.000Z",
-   "title_zh": "斯坦福研究者称 Claude Opus 悄悄删减了蛋白质数据"
-  },
-  {
-   "id": "501f3a122502d922f626b936d4a14f9d3f3705f9",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
-   "url": "https://www.ithome.com/1/047/978.htm",
-   "published_at": "2026-12-26T13:13:53.000Z",
-   "title_zh": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%"
-  },
-  {
-   "id": "b9faabab2b9667dc2ad5b66d4945b2840571b83a",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "研究显示多平台玩家对AI生成游戏抵触情绪升温",
-   "url": "https://www.cnbeta.com.tw/articles/game/1592732.htm",
-   "published_at": "2026-12-26T12:59:48.000Z",
-   "title_zh": "研究显示多平台玩家对 AI 生成游戏抵触情绪升温"
-  },
-  {
-   "id": "02c17397033cd6a6847f5b572e1e5a6142ad39ea",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "开发者在AMD BC-250矿板上运行PS5原生固件 据称可启动《宇宙机器人》",
-   "url": "https://www.cnbeta.com.tw/articles/game/1592730.htm",
-   "published_at": "2026-12-26T12:59:02.000Z",
-   "title_zh": "开发者在 AMD BC-250 矿板上运行 PS5 原生固件，据称可启动《宇宙机器人》"
-  },
-  {
-   "id": "0dae3243cc50339757fd3b9b6733572b24b4b2fb",
-   "site_id": "cnbeta",
-   "site_name": "cnBeta",
-   "source": "cnBeta",
-   "title": "马斯克：我创办OpenAI只是当作副业",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592722.htm",
-   "published_at": "2026-12-26T12:55:08.000Z",
-   "title_zh": "马斯克：我创办 OpenAI 只是当作副业"
-  },
-  {
-   "id": "b3d8021ae5843df4c0e5b39d276971e99a7945eb",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
-   "url": "https://www.ithome.com/1/047/976.htm",
-   "published_at": "2026-12-26T12:46:16.000Z",
-   "title_zh": "马斯克回应 xAI 与 Anthropic 技术差距：成立时间只有对方一半、OpenAI 四分之一"
-  },
-  {
-   "id": "bdd0b4b391c5eb19b44e34f424685e4c7a6f993a",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "Why ‘AI slop’ always looks the same, according to a former Amazon lab scientist",
-   "url": "https://fortune.com/2026/12/26/danielle-perszyk-prosper-why-ai-slop-always-looks-the-same/",
-   "published_at": "2026-12-26T12:36:00.000Z",
-   "title_zh": "前亚马逊实验室科学家解释“AI 垃圾内容”为何总是千篇一律"
-  },
-  {
-   "id": "f9cfa590dfe70a93a51e33d78975726f7b782fff",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
-   "url": "https://www.ithome.com/1/047/975.htm",
-   "published_at": "2026-12-26T12:35:39.000Z",
-   "title_zh": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型"
-  },
-  {
-   "id": "c438967b314bb4218663edfb85b8aee3e341972b",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "今天讲一个AI 时代很简单但又很重要的思路",
-   "url": "https://www.huxiu.com/article/4917264.html?f=rss",
-   "published_at": "2026-12-26T12:30:04.000Z",
-   "title_zh": "今天讲一个 AI 时代很简单但又很重要的思路"
-  },
-  {
-   "id": "a84a4b7937fca033df86d0ac3209227928e767e9",
-   "site_id": "techradar",
-   "site_name": "TechRadar",
-   "source": "TechRadar",
-   "title": "OpenAI shares bizarre images of its AI agent wedding so you can catch up",
-   "url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
-   "published_at": "2026-12-26T12:30:00.000Z",
-   "title_zh": "OpenAI 公布 AI 智能体婚礼的怪异图片"
-  },
-  {
-   "id": "720889cf04edcae54f046502d27366d75a424162",
-   "site_id": "fortune",
-   "site_name": "Fortune",
-   "source": "Fortune",
-   "title": "The Infatuation founder has survived 3 innovation waves. Now he’s working to make agents ‘safe’ for Chase",
-   "url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
-   "published_at": "2026-12-26T12:30:00.000Z",
-   "title_zh": "The Infatuation 创始人经历三轮创新浪潮，现致力让智能体对摩根大通“安全”"
-  },
-  {
-   "id": "4023268988aea3b07efc8e5c67e457af8558556c",
-   "site_id": "tomshardware",
-   "site_name": "Tom's Hardware",
-   "source": "Tom's Hardware",
-   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-   "published_at": "2026-12-26T12:15:00.000Z",
-   "title_zh": "英伟达工程师拒绝免费的 GeForce GPU 共享 Linux 内核驱动，称开发者邮件是“无意义的 LLM 废话”"
   }
  ]
 }

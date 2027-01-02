@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:00:30.166Z",
+ "updated_at": "2027-01-02T14:00:27.251Z",
  "min_mentions": 3,
  "count": 89,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 289
+   "mentions_7d": 291
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 216
+   "mentions_7d": 213
   },
   {
    "name": "Google",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 93
+   "mentions_7d": 91
   },
   {
    "name": "Microsoft",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 63
+   "mentions_7d": 64
   },
   {
    "name": "xAI",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 62
+   "mentions_7d": 60
   },
   {
    "name": "Meta",
@@ -90,7 +90,7 @@
    "domain": "meta.com",
    "cc": "US",
    "ticker": "META",
-   "mentions_7d": 51
+   "mentions_7d": 52
   },
   {
    "name": "SpaceX",
@@ -106,6 +106,18 @@
    "mentions_7d": 32
   },
   {
+   "name": "DeepSeek",
+   "zh": "深度求索",
+   "aliases": [
+    "深度求索",
+    "DeepSeek"
+   ],
+   "domain": "deepseek.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 29
+  },
+  {
    "name": "Apple",
    "zh": "苹果",
    "aliases": [
@@ -117,18 +129,6 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 30
-  },
-  {
-   "name": "DeepSeek",
-   "zh": "深度求索",
-   "aliases": [
-    "深度求索",
-    "DeepSeek"
-   ],
-   "domain": "deepseek.com",
-   "cc": "CN",
-   "ticker": null,
    "mentions_7d": 29
   },
   {
@@ -241,6 +241,19 @@
    "mentions_7d": 19
   },
   {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 18
+  },
+  {
    "name": "Amazon",
    "zh": "亚马逊",
    "aliases": [
@@ -253,19 +266,6 @@
    "domain": "amazon.com",
    "cc": "US",
    "ticker": "AMZN",
-   "mentions_7d": 18
-  },
-  {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
    "mentions_7d": 17
   },
   {
@@ -296,7 +296,7 @@
    "domain": "sony.com",
    "cc": "JP",
    "ticker": "6758.T",
-   "mentions_7d": 14
+   "mentions_7d": 13
   },
   {
    "name": "Intel",
@@ -324,20 +324,6 @@
    "cc": "US",
    "ticker": "AVGO",
    "mentions_7d": 9
-  },
-  {
-   "name": "AMD",
-   "zh": "AMD",
-   "aliases": [
-    "AMD",
-    "Advanced Micro Devices",
-    "超威半导体",
-    "超威"
-   ],
-   "domain": "amd.com",
-   "cc": "US",
-   "ticker": "AMD",
-   "mentions_7d": 8
   },
   {
    "name": "Goldman Sachs",
@@ -394,6 +380,20 @@
    "cc": "SE",
    "ticker": "SPOT",
    "mentions_7d": 8
+  },
+  {
+   "name": "AMD",
+   "zh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices",
+    "超威半导体",
+    "超威"
+   ],
+   "domain": "amd.com",
+   "cc": "US",
+   "ticker": "AMD",
+   "mentions_7d": 7
   },
   {
    "name": "MiniMax",
@@ -463,6 +463,21 @@
    "mentions_7d": 6
   },
   {
+   "name": "Google DeepMind",
+   "zh": "谷歌DeepMind",
+   "aliases": [
+    "谷歌DeepMind",
+    "谷歌 DeepMind",
+    "DeepMind",
+    "Google DeepMind",
+    "Google Deepmind"
+   ],
+   "domain": "deepmind.google",
+   "cc": "GB",
+   "ticker": null,
+   "mentions_7d": 6
+  },
+  {
    "name": "Moonshot AI",
    "zh": "月之暗面",
    "aliases": [
@@ -501,21 +516,6 @@
    "cc": "KR",
    "ticker": "000660.KS",
    "mentions_7d": 6
-  },
-  {
-   "name": "Google DeepMind",
-   "zh": "谷歌DeepMind",
-   "aliases": [
-    "谷歌DeepMind",
-    "谷歌 DeepMind",
-    "DeepMind",
-    "Google DeepMind",
-    "Google Deepmind"
-   ],
-   "domain": "deepmind.google",
-   "cc": "GB",
-   "ticker": null,
-   "mentions_7d": 5
   },
   {
    "name": "SK hynix",
@@ -684,6 +684,17 @@
    "mentions_7d": 4
   },
   {
+   "name": "River AI",
+   "zh": "River AI",
+   "aliases": [
+    "River AI"
+   ],
+   "domain": null,
+   "cc": null,
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
    "name": "360",
    "zh": "360",
    "aliases": [
@@ -773,22 +784,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "JPMorgan",
-   "zh": "摩根大通",
-   "aliases": [
-    "JPMorgan",
-    "JP Morgan",
-    "J.P. Morgan",
-    "JPMorgan Chase",
-    "摩根大通",
-    "摩根"
-   ],
-   "domain": "jpmorganchase.com",
-   "cc": "US",
-   "ticker": "JPM",
-   "mentions_7d": 3
-  },
-  {
    "name": "Kawasaki Heavy Industries",
    "zh": "川崎重工",
    "aliases": [
@@ -868,17 +863,6 @@
    ],
    "domain": "sift.com",
    "cc": "US",
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
-   "name": "River AI",
-   "zh": "River AI",
-   "aliases": [
-    "River AI"
-   ],
-   "domain": null,
-   "cc": null,
    "ticker": null,
    "mentions_7d": 3
   },
@@ -1020,6 +1004,22 @@
    "domain": "ubtrobot.com",
    "cc": "CN",
    "ticker": "9880.HK",
+   "mentions_7d": 2
+  },
+  {
+   "name": "JPMorgan",
+   "zh": "摩根大通",
+   "aliases": [
+    "JPMorgan",
+    "JP Morgan",
+    "J.P. Morgan",
+    "JPMorgan Chase",
+    "摩根大通",
+    "摩根"
+   ],
+   "domain": "jpmorganchase.com",
+   "cc": "US",
+   "ticker": "JPM",
    "mentions_7d": 2
   },
   {
