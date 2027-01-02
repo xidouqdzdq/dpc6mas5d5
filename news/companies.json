@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T06:00:24.123Z",
+ "updated_at": "2027-01-02T08:00:37.747Z",
  "min_mentions": 3,
- "count": 89,
+ "count": 90,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 290
+   "mentions_7d": 293
   },
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "domain": "openai.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 209
+   "mentions_7d": 215
   },
   {
    "name": "Google",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 142
+   "mentions_7d": 141
   },
   {
    "name": "Nvidia",
@@ -62,7 +62,7 @@
    "domain": "microsoft.com",
    "cc": "US",
    "ticker": "MSFT",
-   "mentions_7d": 62
+   "mentions_7d": 64
   },
   {
    "name": "xAI",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 60
+   "mentions_7d": 61
   },
   {
    "name": "Meta",
@@ -115,7 +115,7 @@
    "domain": "deepseek.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 32
+   "mentions_7d": 30
   },
   {
    "name": "Apple",
@@ -156,7 +156,7 @@
    "domain": "tencent.com",
    "cc": "CN",
    "ticker": "0700.HK",
-   "mentions_7d": 28
+   "mentions_7d": 27
   },
   {
    "name": "Moore Threads",
@@ -170,34 +170,6 @@
    "cc": "CN",
    "ticker": "688795.SS",
    "mentions_7d": 26
-  },
-  {
-   "name": "Ant Group",
-   "zh": "蚂蚁集团",
-   "aliases": [
-    "Ant Group",
-    "Ant",
-    "蚂蚁集团",
-    "蚂蚁",
-    "蚂蚁金服"
-   ],
-   "domain": "antgroup.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 24
-  },
-  {
-   "name": "ByteDance",
-   "zh": "字节跳动",
-   "aliases": [
-    "字节跳动",
-    "字节",
-    "ByteDance"
-   ],
-   "domain": "bytedance.com",
-   "cc": "CN",
-   "ticker": null,
-   "mentions_7d": 23
   },
   {
    "name": "Samsung",
@@ -214,6 +186,34 @@
    "mentions_7d": 22
   },
   {
+   "name": "ByteDance",
+   "zh": "字节跳动",
+   "aliases": [
+    "字节跳动",
+    "字节",
+    "ByteDance"
+   ],
+   "domain": "bytedance.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 22
+  },
+  {
+   "name": "Ant Group",
+   "zh": "蚂蚁集团",
+   "aliases": [
+    "Ant Group",
+    "Ant",
+    "蚂蚁集团",
+    "蚂蚁",
+    "蚂蚁金服"
+   ],
+   "domain": "antgroup.com",
+   "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 22
+  },
+  {
    "name": "Huawei",
    "zh": "华为",
    "aliases": [
@@ -224,19 +224,6 @@
    "domain": "huawei.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 20
-  },
-  {
-   "name": "Alibaba",
-   "zh": "阿里巴巴",
-   "aliases": [
-    "阿里巴巴",
-    "阿里",
-    "Alibaba"
-   ],
-   "domain": "alibabagroup.com",
-   "cc": "CN",
-   "ticker": "BABA",
    "mentions_7d": 19
   },
   {
@@ -267,6 +254,19 @@
    "cc": "US",
    "ticker": "TSLA",
    "mentions_7d": 19
+  },
+  {
+   "name": "Alibaba",
+   "zh": "阿里巴巴",
+   "aliases": [
+    "阿里巴巴",
+    "阿里",
+    "Alibaba"
+   ],
+   "domain": "alibabagroup.com",
+   "cc": "CN",
+   "ticker": "BABA",
+   "mentions_7d": 18
   },
   {
    "name": "Oracle",
@@ -670,6 +670,20 @@
    "mentions_7d": 4
   },
   {
+   "name": "Plaud",
+   "zh": "Plaud",
+   "aliases": [
+    "Plaud",
+    "PLAUD",
+    "Plaud AI",
+    "Plaud NotePin"
+   ],
+   "domain": "plaud.ai",
+   "cc": null,
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
    "name": "360",
    "zh": "360",
    "aliases": [
@@ -828,20 +842,6 @@
    "mentions_7d": 3
   },
   {
-   "name": "Plaud",
-   "zh": "Plaud",
-   "aliases": [
-    "Plaud",
-    "PLAUD",
-    "Plaud AI",
-    "Plaud NotePin"
-   ],
-   "domain": "plaud.ai",
-   "cc": null,
-   "ticker": null,
-   "mentions_7d": 3
-  },
-  {
    "name": "River AI",
    "zh": "River AI",
    "aliases": [
@@ -992,6 +992,20 @@
    "domain": "lenovo.com",
    "cc": "CN",
    "ticker": "0992.HK",
+   "mentions_7d": 2
+  },
+  {
+   "name": "Dreame",
+   "zh": "追觅",
+   "aliases": [
+    "追觅",
+    "追觅科技",
+    "Dreame",
+    "Dreame Technology"
+   ],
+   "domain": "dreame.tech",
+   "cc": "CN",
+   "ticker": null,
    "mentions_7d": 2
   },
   {

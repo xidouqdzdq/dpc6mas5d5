@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T06:00:24.123Z",
+ "updated_at": "2027-01-02T08:00:37.747Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2289,
+ "count": 2291,
  "items": [
   {
    "id": "3bdc7308154021210c708a9e06179e8bdf90076f",
@@ -123,6 +123,14 @@
    "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
    "published_at": "2026-12-27T10:45:24.000Z",
    "score": 8
+  },
+  {
+   "id": "e773606ed9f2ed4dcfef0c855b7115439251af4e",
+   "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/961.htm",
+   "published_at": "2027-01-02T07:38:05.000Z",
+   "score": 7
   },
   {
    "id": "55d525f5f9ce7e9b6ecb503632525a7ad48c3a7b",
@@ -1005,12 +1013,28 @@
    "score": 7
   },
   {
-   "id": "a602584d0a15996abcdb8b840781408873acb7ae",
-   "title": "研究者剥离阿里 Qwen 模型97%的神经元，推理核心仍完好",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "published_at": "2026-12-26T08:00:06.000Z",
-   "score": 7
+   "id": "94d14bb6917f5c57003fa176fdfa8be384e44250",
+   "title": "中国拟立法管控失控人工智能模型",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593826.htm",
+   "published_at": "2027-01-02T07:36:06.000Z",
+   "score": 6
+  },
+  {
+   "id": "e05b7e0774b1a77c0433260245e68d85ba2fcf75",
+   "title": "Anthropic 承认向第三方共享 Claude 聊天标题及用户位置数据",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593808.htm",
+   "published_at": "2027-01-02T07:27:29.000Z",
+   "score": 6
+  },
+  {
+   "id": "b221c28b66492779ff2da5e0558326dad984178f",
+   "title": "OpenAI 承认 Codex 在关闭分析功能后仍上传开发者代码",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593806.htm",
+   "published_at": "2027-01-02T07:26:52.000Z",
+   "score": 6
   },
   {
    "id": "e95abc515d9f0f37ae9232ab89ca1a4dfe696635",
@@ -4013,36 +4037,28 @@
    "score": 6
   },
   {
-   "id": "50fb4abc1c53c8211837b07dd2f4075159fc40c7",
-   "title": "新紫光集团智遨通全球首款3D近存大算力 GPGPU 芯片“天胜一号”点亮",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/902.htm",
-   "published_at": "2026-12-26T07:59:12.000Z",
-   "score": 6
+   "id": "bece526be6b6164739e9c971c80cf4beb0b02013",
+   "title": "Anthropic 新规：即日起未满 18 岁禁用 Claude",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593766.htm",
+   "published_at": "2027-01-02T06:59:55.000Z",
+   "score": 5
   },
   {
-   "id": "5a1514ccefe6edde1f2bda623bba2dc01f2b727e",
-   "title": "英国机构改进AI模型，天气预报精细度提升，误差降低约13%",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/897.htm",
-   "published_at": "2026-12-26T07:35:54.000Z",
-   "score": 6
+   "id": "9c588ff42341073415a05e091bdffc9072a85092",
+   "title": "AI 助推网络攻击潮，美国一个月内已有 5 个州宣布进入紧急状态",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593758.htm",
+   "published_at": "2027-01-02T06:56:15.000Z",
+   "score": 5
   },
   {
-   "id": "e9e77752a778654343e4c88e9eeb1086023398e2",
-   "title": "AI能无限自我进化吗？谷歌等实测 DeepSeek 等模型，30轮实验后改进停滞",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/888.htm",
-   "published_at": "2026-12-26T07:04:49.000Z",
-   "score": 6
-  },
-  {
-   "id": "4c240012d94f5c985f956c88df97f6ea8587a1d8",
-   "title": "研究：患者抵触时，大模型会放弃安全的医疗建议",
-   "source": "Hacker News",
-   "source_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "published_at": "2026-12-26T06:21:09.000Z",
-   "score": 6
+   "id": "bc0e5a3b5183ae2f2f33b10b315c293f2c1b8b18",
+   "title": "纽约州 AI 安全新规生效，OpenAI、Anthropic 等须在 72 小时内报告重大事故",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593756.htm",
+   "published_at": "2027-01-02T06:55:36.000Z",
+   "score": 5
   },
   {
    "id": "373c5b297af3f27c69f6f14d1a175444c98329fe",
@@ -4178,6 +4194,14 @@
    "source": "The Next Web",
    "source_url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
    "published_at": "2027-01-01T22:29:24.000Z",
+   "score": 5
+  },
+  {
+   "id": "51ae959e4bf7011880b4af498adc49c0d7718175",
+   "title": "Grok 服务条款声称拥有不可撤销的权利使用、复制和再分发你的作品",
+   "source": "Hacker News",
+   "source_url": "https://spacexsi.com/legal/terms-of-service",
+   "published_at": "2027-01-01T21:44:14.000Z",
    "score": 5
   },
   {
@@ -8517,44 +8541,52 @@
    "score": 5
   },
   {
-   "id": "782ae6699a1871433b14d0cf32e85cafba71c246",
-   "title": "AI搜索的基础设施之争：元宝搜索做到了什么水平",
-   "source": "InfoQ",
-   "source_url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-26T07:42:31.000Z",
-   "score": 5
+   "id": "8ce7b5674c72df1c942e0c120a7ad1c0db8705ac",
+   "title": "微软高管谈 AI 转型：不适应新工作方式的员工可另谋出路",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593822.htm",
+   "published_at": "2027-01-02T07:34:29.000Z",
+   "score": 4
   },
   {
-   "id": "9d742902dfff5f3ec55bde78376329f68a2ec59c",
-   "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研类3D GPU，支持星闪2.0",
+   "id": "39e93a6a5818e2c01e13a506a1b92b562c7f1335",
+   "title": "韦神八年心血被迫提前交卷，只因 AI 频繁“抽卡”",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8260324.html",
+   "published_at": "2027-01-02T07:19:13.000Z",
+   "score": 4
+  },
+  {
+   "id": "31933da330c324a743971a67ab622d8eb8cb65a0",
+   "title": "Xbox 负责人认为 AI 或能降低游戏配置要求、节省硬件成本",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/game/1593800.htm",
+   "published_at": "2027-01-02T07:16:23.000Z",
+   "score": 4
+  },
+  {
+   "id": "3d4f25b0ad8cc899ddf14b7bbd97f2a02a998053",
+   "title": "担心被 AI 取代，美国律所就业反创近 40 年新高",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593794.htm",
+   "published_at": "2027-01-02T07:13:17.000Z",
+   "score": 4
+  },
+  {
+   "id": "2d33aaafd7bfc2eb9cb825f8527009e4a59545b5",
+   "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/896.htm",
-   "published_at": "2026-12-26T07:32:54.000Z",
-   "score": 5
+   "source_url": "https://www.ithome.com/1/050/952.htm",
+   "published_at": "2027-01-02T06:50:03.000Z",
+   "score": 4
   },
   {
-   "id": "98a53e3a193b63c22247da021b73399315be5f28",
-   "title": "国家数据局：加快支持合法获取的数据用于AI训练、推理",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/894.htm",
-   "published_at": "2026-12-26T07:28:06.000Z",
-   "score": 5
-  },
-  {
-   "id": "d054c5e4f106e29d8922909bfa5e11f905ce2195",
-   "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降40%，升级开发、设计、办公能力",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/889.htm",
-   "published_at": "2026-12-26T07:11:34.000Z",
-   "score": 5
-  },
-  {
-   "id": "f84e6893776e9341e92077a3bc0d44e31934eb73",
-   "title": "2027 年多模态 AI 十大预测：视频生成降本后，产业价值向何处转移",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788968",
-   "published_at": "2026-12-26T06:28:04.000Z",
-   "score": 5
+   "id": "e0a7fc0199b8c380607c2864f11e71d38a5b5acb",
+   "title": "CES 2027 前瞻：PC 厂商想让你为 AI 单配一台电脑",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919227.html?f=rss",
+   "published_at": "2027-01-02T06:02:57.000Z",
+   "score": 4
   },
   {
    "id": "1da09e81f75c88f6a860071efc9c414e5886a579",
@@ -9205,6 +9237,14 @@
    "score": 4
   },
   {
+   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
+   "title": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作",
+   "source": "Hacker News",
+   "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "published_at": "2026-12-31T15:09:57.000Z",
+   "score": 4
+  },
+  {
    "id": "e67c5ff803ec22d3c0042dcb4457646d7b1486b7",
    "title": "吉利银河 App 中被发现藏有“豆包 AI 生成”水印",
    "source": "IT之家",
@@ -9234,14 +9274,6 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1593572.htm",
    "published_at": "2026-12-31T13:00:17.000Z",
-   "score": 4
-  },
-  {
-   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
-   "title": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-   "published_at": "2026-12-31T12:33:29.000Z",
    "score": 4
   },
   {
@@ -13141,76 +13173,76 @@
    "score": 4
   },
   {
-   "id": "effe7b513b3de58ad9de2d8127af89a8142e21fc",
-   "title": "谁会先砍 AI 预算？美银调查：56% 的基金经理押注半年内有巨头出手",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788970",
-   "published_at": "2026-12-26T07:49:29.000Z",
-   "score": 4
-  },
-  {
-   "id": "3e9c610b4a804034e5481105ee318327d0e60f07",
-   "title": "蚂蚁集团位列开源模型智能指数第二，成为中国AI强者",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
-   "published_at": "2026-12-26T07:48:14.000Z",
-   "score": 4
-  },
-  {
-   "id": "8b3950e33805813f6fb4281d7137d4bbe28f3eaf",
-   "title": "韩国约四分之一出版社曾收到疑似AI训练用购书大单",
+   "id": "ae1c03ac1ee8ec3e6c7f2e6c44d2c86edeb7a5cd",
+   "title": "俄亥俄州立大学加码 AI，校长称学生是时代的“小白鼠”",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/892.htm",
-   "published_at": "2026-12-26T07:19:46.000Z",
-   "score": 4
+   "source_url": "https://www.ithome.com/1/050/962.htm",
+   "published_at": "2027-01-02T07:44:59.000Z",
+   "score": 3
   },
   {
-   "id": "8b0d997206c983f388b3f93de640825e93e7fdb3",
-   "title": "一颗GPU每小时先赚5美元：黄仁勋的算盘",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917200.html?f=rss",
-   "published_at": "2026-12-26T07:10:02.000Z",
-   "score": 4
+   "id": "456475f8e975abe18c59611b7152712c33c1d554",
+   "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
+   "source": "钛媒体",
+   "source_url": "https://www.tmtpost.com/8260323.html",
+   "published_at": "2027-01-02T07:18:20.000Z",
+   "score": 3
   },
   {
-   "id": "3826e69035ce53acdb53898eeb6a4b0f673697c2",
-   "title": "日本编列约7万亿韩元开发自主物理AI模型，为上年的2.2倍",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
-   "published_at": "2026-12-26T06:55:14.000Z",
-   "score": 4
+   "id": "cd479fed8caf1e0098c159862dd704fcf9c7c613",
+   "title": "实探追觅系人形机器人公司：苏州办公地几乎搬空，无锡总部工厂尚未投产",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593792.htm",
+   "published_at": "2027-01-02T07:12:12.000Z",
+   "score": 3
   },
   {
-   "id": "3fff20c0374576b4c882f88339eb553e67f9e24a",
-   "title": "OpenAI 要办学校了，年薪270万招校长",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/519708.html",
-   "published_at": "2026-12-26T06:43:31.000Z",
-   "score": 4
+   "id": "04c4c856898e464659009dc04a993337a0dffd7f",
+   "title": "躲过了健身房跑路，没躲过 AI 应用停服",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593788.htm",
+   "published_at": "2027-01-02T07:11:10.000Z",
+   "score": 3
   },
   {
-   "id": "4e7bf332ff97cfb4ae24608a1dcf8567805bc013",
-   "title": "openJiuwen让递归自我改进的轨迹可归因、可思考",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/519664.html",
-   "published_at": "2026-12-26T06:31:51.000Z",
-   "score": 4
+   "id": "1dde952ccf8c3f6d55c7a05fe653d982da814ce4",
+   "title": "OpenAI 被曝单季亏 135 亿美元，有投资人讨论换掉奥特曼",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593784.htm",
+   "published_at": "2027-01-02T07:08:23.000Z",
+   "score": 3
   },
   {
-   "id": "2dd57b3e56cf3de5353ead55ed46b3457c9aa9f3",
-   "title": "北坡：2027年AI+芯片会像 Vibe Coding 一样爆发",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/519644.html",
-   "published_at": "2026-12-26T06:25:13.000Z",
-   "score": 4
+   "id": "8f71490cc9376e7a8d2a5df2a79334bb45168298",
+   "title": "王腾谈 AI 对就业的影响：公司业绩涨 30%，不裁员也能少 30 个岗位",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593768.htm",
+   "published_at": "2027-01-02T07:00:24.000Z",
+   "score": 3
   },
   {
-   "id": "229848f6663e240fbf31186579b1fa739725e023",
-   "title": "DeepSeek 开放图片搜索 API，千次仅5元",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/519626.html",
-   "published_at": "2026-12-26T06:14:29.000Z",
-   "score": 4
+   "id": "530bf9240dff32ea74d42b1fe277b493b0a69390",
+   "title": "追觅扫地机器人元旦期间在欧洲多国掉线，部分用户无法手机操控",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593762.htm",
+   "published_at": "2027-01-02T06:57:31.000Z",
+   "score": 3
+  },
+  {
+   "id": "153be9e421203723f207b1f4ff8a2f39a571cb65",
+   "title": "私自上传用户未提交代码？OpenAI 回应",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/tech/1593754.htm",
+   "published_at": "2027-01-02T06:53:41.000Z",
+   "score": 3
+  },
+  {
+   "id": "9824ce2a24f8fca7e7ba7bd88ad08a8ba11862fb",
+   "title": "应对 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，可快速部署安全补丁",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/949.htm",
+   "published_at": "2027-01-02T06:26:02.000Z",
+   "score": 3
   },
   {
    "id": "369cec0f10e09066e241d4b107d2b3546d022677",
@@ -16709,44 +16741,28 @@
    "score": 3
   },
   {
-   "id": "875e41d94facf4ed3457cb90f224862a9766acaf",
-   "title": "他养的AI自己赚到1.5万美元，但花一分钱都要AI批准",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917227.html?f=rss",
-   "published_at": "2026-12-26T07:49:36.000Z",
-   "score": 3
+   "id": "208cde5a833af90761f5be32abfa0dbf075d6c92",
+   "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/science/1593786.htm",
+   "published_at": "2027-01-02T07:09:08.000Z",
+   "score": 2
   },
   {
-   "id": "b2c154a2ddb5750640b803ba08f10fdda708ca02",
-   "title": "抖音发布同质化AI剧治理公告：严重雷同账号当月限额上传",
+   "id": "15aca34b1594238a5fe46a4e8d16ca62f8889752",
+   "title": "韦神 8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑",
+   "source": "cnBeta",
+   "source_url": "https://www.cnbeta.com.tw/articles/science/1593780.htm",
+   "published_at": "2027-01-02T07:06:38.000Z",
+   "score": 2
+  },
+  {
+   "id": "53e9e90cdf9115a168456d49d27be41c2f0ff7e4",
+   "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
    "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/886.htm",
-   "published_at": "2026-12-26T06:58:42.000Z",
-   "score": 3
-  },
-  {
-   "id": "a42a2743e11d12218b07c8d8b1bf361eee58623b",
-   "title": "下一代 Agent 想要打开世界的大门？得需要这把钥匙",
-   "source": "量子位",
-   "source_url": "https://www.qbitai.com/2026/12/519693.html",
-   "published_at": "2026-12-26T06:40:41.000Z",
-   "score": 3
-  },
-  {
-   "id": "c3a501fb0ad8c67172d223a283bcfce101caab08",
-   "title": "造模型的人在劝大家睡大觉",
-   "source": "钛媒体",
-   "source_url": "https://www.tmtpost.com/8250663.html",
-   "published_at": "2026-12-26T06:27:04.000Z",
-   "score": 3
-  },
-  {
-   "id": "cf2916ec2c0e609286d5df736608056859f8b474",
-   "title": "2026年我国人形机器人出货量占全球九成以上，产量再创新高",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/869.htm",
-   "published_at": "2026-12-26T06:02:19.000Z",
-   "score": 3
+   "source_url": "https://www.ithome.com/1/050/954.htm",
+   "published_at": "2027-01-02T06:55:41.000Z",
+   "score": 2
   },
   {
    "id": "583edbb16947f01a37afe9cf4a84c7f10118d005",
@@ -18093,6 +18109,14 @@
    "score": 2
   },
   {
+   "id": "80427309af862823c9eb972a9804b7885148d31c",
+   "title": "当 AI 遇上健康：日常配饰成为健康伙伴",
+   "source": "Korea Herald",
+   "source_url": "https://www.koreaherald.com/article/10985430",
+   "published_at": "2027-01-02T07:00:00.000Z",
+   "score": 1
+  },
+  {
    "id": "223c8cc5aa5edf0467229e2136ba02cc3f955b2e",
    "title": "AI 漫画：Bob，资深 IT 人——历史会重演吗？",
    "source": "AI Times",
@@ -18306,14 +18330,6 @@
    "source": "Mashable",
    "source_url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
    "published_at": "2026-12-26T10:00:00.000Z",
-   "score": 1
-  },
-  {
-   "id": "52d36964f539f227c2916391a8749b14ae34c191",
-   "title": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售，集成LCD副屏，249元",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/879.htm",
-   "published_at": "2026-12-26T06:35:12.000Z",
    "score": 1
   }
  ]

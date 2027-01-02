@@ -1,13 +1,273 @@
 {
- "generated_at": "2027-01-02T06:00:24.123Z",
+ "generated_at": "2027-01-02T08:00:37.747Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
+  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT",
   "Tech.eu：HTTP 403",
-  "华尔街见闻：The operation was aborted due to timeout",
-  "cnBeta：HTTP 522"
+  "华尔街见闻：The operation was aborted due to timeout"
  ],
  "items": [
+  {
+   "id": "ae1c03ac1ee8ec3e6c7f2e6c44d2c86edeb7a5cd",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+   "url": "https://www.ithome.com/1/050/962.htm",
+   "published_at": "2027-01-02T07:44:59.000Z",
+   "title_zh": "俄亥俄州立大学加码 AI，校长称学生是时代的“小白鼠”"
+  },
+  {
+   "id": "e773606ed9f2ed4dcfef0c855b7115439251af4e",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+   "url": "https://www.ithome.com/1/050/961.htm",
+   "published_at": "2027-01-02T07:38:05.000Z",
+   "title_zh": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼"
+  },
+  {
+   "id": "94d14bb6917f5c57003fa176fdfa8be384e44250",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "中国拟立法管控失控人工智能模型",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593826.htm",
+   "published_at": "2027-01-02T07:36:06.000Z",
+   "title_zh": "中国拟立法管控失控人工智能模型"
+  },
+  {
+   "id": "8ce7b5674c72df1c942e0c120a7ad1c0db8705ac",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "微软高管谈AI转型：不适应新工作方式的员工可以另谋出路",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593822.htm",
+   "published_at": "2027-01-02T07:34:29.000Z",
+   "title_zh": "微软高管谈 AI 转型：不适应新工作方式的员工可另谋出路"
+  },
+  {
+   "id": "e05b7e0774b1a77c0433260245e68d85ba2fcf75",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Anthropic承认向第三方共享Claude聊天标题及用户位置数据",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593808.htm",
+   "published_at": "2027-01-02T07:27:29.000Z",
+   "title_zh": "Anthropic 承认向第三方共享 Claude 聊天标题及用户位置数据"
+  },
+  {
+   "id": "b221c28b66492779ff2da5e0558326dad984178f",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI承认Codex在关闭分析功能后仍上传开发者代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593806.htm",
+   "published_at": "2027-01-02T07:26:52.000Z",
+   "title_zh": "OpenAI 承认 Codex 在关闭分析功能后仍上传开发者代码"
+  },
+  {
+   "id": "39e93a6a5818e2c01e13a506a1b92b562c7f1335",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
+   "url": "https://www.tmtpost.com/8260324.html",
+   "published_at": "2027-01-02T07:19:13.000Z",
+   "title_zh": "韦神八年心血被迫提前交卷，只因 AI 频繁“抽卡”"
+  },
+  {
+   "id": "456475f8e975abe18c59611b7152712c33c1d554",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "OpenAI跨年夜最新研究：或许真的存在多元宇宙",
+   "url": "https://www.tmtpost.com/8260323.html",
+   "published_at": "2027-01-02T07:18:20.000Z",
+   "title_zh": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙"
+  },
+  {
+   "id": "31933da330c324a743971a67ab622d8eb8cb65a0",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Xbox掌门人认为AI或能降低游戏配置要求 节省硬件成本",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593800.htm",
+   "published_at": "2027-01-02T07:16:23.000Z",
+   "title_zh": "Xbox 负责人认为 AI 或能降低游戏配置要求、节省硬件成本"
+  },
+  {
+   "id": "3d4f25b0ad8cc899ddf14b7bbd97f2a02a998053",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "担心被AI取代，结果业务多到像吃“自助餐” 美国律所就业创近40年新高",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593794.htm",
+   "published_at": "2027-01-02T07:13:17.000Z",
+   "title_zh": "担心被 AI 取代，美国律所就业反创近 40 年新高"
+  },
+  {
+   "id": "cd479fed8caf1e0098c159862dd704fcf9c7c613",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "实探追觅系人形机器人公司：苏州一办公地几乎搬空 无锡总部工厂尚未投产",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593792.htm",
+   "published_at": "2027-01-02T07:12:12.000Z",
+   "title_zh": "实探追觅系人形机器人公司：苏州办公地几乎搬空，无锡总部工厂尚未投产"
+  },
+  {
+   "id": "04c4c856898e464659009dc04a993337a0dffd7f",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "躲过了健身房跑路 没躲过AI应用停服",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593788.htm",
+   "published_at": "2027-01-02T07:11:10.000Z",
+   "title_zh": "躲过了健身房跑路，没躲过 AI 应用停服"
+  },
+  {
+   "id": "208cde5a833af90761f5be32abfa0dbf075d6c92",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI跨年夜最新研究：或许真的存在多元宇宙",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593786.htm",
+   "published_at": "2027-01-02T07:09:08.000Z",
+   "title_zh": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙"
+  },
+  {
+   "id": "1dde952ccf8c3f6d55c7a05fe653d982da814ce4",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "OpenAI被曝单季亏135亿美元 有投资人讨论换掉奥特曼",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593784.htm",
+   "published_at": "2027-01-02T07:08:23.000Z",
+   "title_zh": "OpenAI 被曝单季亏 135 亿美元，有投资人讨论换掉奥特曼"
+  },
+  {
+   "id": "15aca34b1594238a5fe46a4e8d16ca62f8889752",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "连韦神都被AI逼急了 8年心血422页论文紧急交卷 只因有人靠AI抢跑",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593780.htm",
+   "published_at": "2027-01-02T07:06:38.000Z",
+   "title_zh": "韦神 8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑"
+  },
+  {
+   "id": "8f71490cc9376e7a8d2a5df2a79334bb45168298",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "王腾谈AI对就业的影响：公司业绩涨30% 不裁员也能少30个岗位",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593768.htm",
+   "published_at": "2027-01-02T07:00:24.000Z",
+   "title_zh": "王腾谈 AI 对就业的影响：公司业绩涨 30%，不裁员也能少 30 个岗位"
+  },
+  {
+   "id": "80427309af862823c9eb972a9804b7885148d31c",
+   "site_id": "koreaherald",
+   "site_name": "Korea Herald",
+   "source": "Korea Herald",
+   "title": "When AI meets wellness, everyday accessories become health companions",
+   "url": "https://www.koreaherald.com/article/10985430",
+   "published_at": "2027-01-02T07:00:00.000Z",
+   "title_zh": "当 AI 遇上健康：日常配饰成为健康伙伴"
+  },
+  {
+   "id": "bece526be6b6164739e9c971c80cf4beb0b02013",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "Anthropic新规：今日起未满18岁禁用Claude",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593766.htm",
+   "published_at": "2027-01-02T06:59:55.000Z",
+   "title_zh": "Anthropic 新规：即日起未满 18 岁禁用 Claude"
+  },
+  {
+   "id": "530bf9240dff32ea74d42b1fe277b493b0a69390",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "追觅扫地机器人元旦在欧洲多国掉线 部分用户无法通过手机操控",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593762.htm",
+   "published_at": "2027-01-02T06:57:31.000Z",
+   "title_zh": "追觅扫地机器人元旦期间在欧洲多国掉线，部分用户无法手机操控"
+  },
+  {
+   "id": "9c588ff42341073415a05e091bdffc9072a85092",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "AI助推网络攻击潮 美国一个月内已有5个州宣布进入紧急状态",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593758.htm",
+   "published_at": "2027-01-02T06:56:15.000Z",
+   "title_zh": "AI 助推网络攻击潮，美国一个月内已有 5 个州宣布进入紧急状态"
+  },
+  {
+   "id": "53e9e90cdf9115a168456d49d27be41c2f0ff7e4",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+   "url": "https://www.ithome.com/1/050/954.htm",
+   "published_at": "2027-01-02T06:55:41.000Z",
+   "title_zh": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super"
+  },
+  {
+   "id": "bc0e5a3b5183ae2f2f33b10b315c293f2c1b8b18",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "纽约州AI安全新规正式生效 OpenAI、Anthropic等巨头须在72小时内报告重大事故",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593756.htm",
+   "published_at": "2027-01-02T06:55:36.000Z",
+   "title_zh": "纽约州 AI 安全新规生效，OpenAI、Anthropic 等须在 72 小时内报告重大事故"
+  },
+  {
+   "id": "153be9e421203723f207b1f4ff8a2f39a571cb65",
+   "site_id": "cnbeta",
+   "site_name": "cnBeta",
+   "source": "cnBeta",
+   "title": "私自上传用户未提交代码？OpenAI回应",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593754.htm",
+   "published_at": "2027-01-02T06:53:41.000Z",
+   "title_zh": "私自上传用户未提交代码？OpenAI 回应"
+  },
+  {
+   "id": "2d33aaafd7bfc2eb9cb825f8527009e4a59545b5",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+   "url": "https://www.ithome.com/1/050/952.htm",
+   "published_at": "2027-01-02T06:50:03.000Z",
+   "title_zh": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问"
+  },
+  {
+   "id": "9824ce2a24f8fca7e7ba7bd88ad08a8ba11862fb",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+   "url": "https://www.ithome.com/1/050/949.htm",
+   "published_at": "2027-01-02T06:26:02.000Z",
+   "title_zh": "应对 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，可快速部署安全补丁"
+  },
+  {
+   "id": "e0a7fc0199b8c380607c2864f11e71d38a5b5acb",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "CES 2027 前瞻｜PC 厂商想让你给 AI 单配一台电脑",
+   "url": "https://www.huxiu.com/article/4919227.html?f=rss",
+   "published_at": "2027-01-02T06:02:57.000Z",
+   "title_zh": "CES 2027 前瞻：PC 厂商想让你为 AI 单配一台电脑"
+  },
   {
    "id": "373c5b297af3f27c69f6f14d1a175444c98329fe",
    "site_id": "ithome",
@@ -33,7 +293,7 @@
    "site_id": "ithome",
    "site_name": "IT之家",
    "source": "IT之家",
-   "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+   "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
    "url": "https://www.ithome.com/1/050/943.htm",
    "published_at": "2027-01-02T05:23:02.000Z",
    "title_zh": "代码显示苹果计划为 iOS 版 Apple Music 加入 AI 荐歌与一键生成歌单功能"
@@ -697,6 +957,16 @@
    "url": "https://www.androidpolice.com/i-tried-claude-quick-write-i-want-more-from-gboard-android/",
    "published_at": "2027-01-01T22:00:17.000Z",
    "title_zh": "体验 Claude 的 Quick Write 后，我更希望安卓 Gboard 也有类似功能"
+  },
+  {
+   "id": "51ae959e4bf7011880b4af498adc49c0d7718175",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "published_at": "2027-01-01T21:44:14.000Z",
+   "title_zh": "Grok 服务条款声称拥有不可撤销的权利使用、复制和再分发你的作品"
   },
   {
    "id": "51d23a277cd237a07dc680e15b729b508d929124",
@@ -3319,6 +3589,16 @@
    "title_zh": "英伟达 GTX 1650 显卡“开核”：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070"
   },
   {
+   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "published_at": "2026-12-31T15:09:57.000Z",
+   "title_zh": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作"
+  },
+  {
    "id": "3fc130e1fa57935b96fb51f798b82e780f34a1fa",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -3607,16 +3887,6 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1593556.htm",
    "published_at": "2026-12-31T12:38:37.000Z",
    "title_zh": "为对抗 AI 时代的“脑腐”，一些国外年轻人重新开始自己查资料、做研究"
-  },
-  {
-   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-   "published_at": "2026-12-31T12:33:29.000Z",
-   "title_zh": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作"
   },
   {
    "id": "b70c55c929b6dfb2f1effa82be8b08e4e2d2f7ed",
@@ -22674,256 +22944,6 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1592672.htm",
    "published_at": "2026-12-26T08:04:30.000Z",
    "title_zh": "英伟达开源新AI智能体，可生成可编辑三维场景代码"
-  },
-  {
-   "id": "a602584d0a15996abcdb8b840781408873acb7ae",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "published_at": "2026-12-26T08:00:06.000Z",
-   "title_zh": "研究者剥离阿里 Qwen 模型97%的神经元，推理核心仍完好"
-  },
-  {
-   "id": "50fb4abc1c53c8211837b07dd2f4075159fc40c7",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
-   "url": "https://www.ithome.com/1/047/902.htm",
-   "published_at": "2026-12-26T07:59:12.000Z",
-   "title_zh": "新紫光集团智遨通全球首款3D近存大算力 GPGPU 芯片“天胜一号”点亮"
-  },
-  {
-   "id": "875e41d94facf4ed3457cb90f224862a9766acaf",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "他养的AI 自己搞到1.5万美元，可想花一分钱都得AI 批准",
-   "url": "https://www.huxiu.com/article/4917227.html?f=rss",
-   "published_at": "2026-12-26T07:49:36.000Z",
-   "title_zh": "他养的AI自己赚到1.5万美元，但花一分钱都要AI批准"
-  },
-  {
-   "id": "effe7b513b3de58ad9de2d8127af89a8142e21fc",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手",
-   "url": "https://wallstreetcn.com/articles/3788970",
-   "published_at": "2026-12-26T07:49:29.000Z",
-   "title_zh": "谁会先砍 AI 预算？美银调查：56% 的基金经理押注半年内有巨头出手"
-  },
-  {
-   "id": "3e9c610b4a804034e5481105ee318327d0e60f07",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
-   "published_at": "2026-12-26T07:48:14.000Z",
-   "title_zh": "蚂蚁集团位列开源模型智能指数第二，成为中国AI强者"
-  },
-  {
-   "id": "782ae6699a1871433b14d0cf32e85cafba71c246",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-   "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-26T07:42:31.000Z",
-   "title_zh": "AI搜索的基础设施之争：元宝搜索做到了什么水平"
-  },
-  {
-   "id": "5a1514ccefe6edde1f2bda623bba2dc01f2b727e",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
-   "url": "https://www.ithome.com/1/047/897.htm",
-   "published_at": "2026-12-26T07:35:54.000Z",
-   "title_zh": "英国机构改进AI模型，天气预报精细度提升，误差降低约13%"
-  },
-  {
-   "id": "9d742902dfff5f3ec55bde78376329f68a2ec59c",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
-   "url": "https://www.ithome.com/1/047/896.htm",
-   "published_at": "2026-12-26T07:32:54.000Z",
-   "title_zh": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研类3D GPU，支持星闪2.0"
-  },
-  {
-   "id": "98a53e3a193b63c22247da021b73399315be5f28",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
-   "url": "https://www.ithome.com/1/047/894.htm",
-   "published_at": "2026-12-26T07:28:06.000Z",
-   "title_zh": "国家数据局：加快支持合法获取的数据用于AI训练、推理"
-  },
-  {
-   "id": "8b3950e33805813f6fb4281d7137d4bbe28f3eaf",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
-   "url": "https://www.ithome.com/1/047/892.htm",
-   "published_at": "2026-12-26T07:19:46.000Z",
-   "title_zh": "韩国约四分之一出版社曾收到疑似AI训练用购书大单"
-  },
-  {
-   "id": "d054c5e4f106e29d8922909bfa5e11f905ce2195",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
-   "url": "https://www.ithome.com/1/047/889.htm",
-   "published_at": "2026-12-26T07:11:34.000Z",
-   "title_zh": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降40%，升级开发、设计、办公能力"
-  },
-  {
-   "id": "8b0d997206c983f388b3f93de640825e93e7fdb3",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "一颗GPU，每小时先拿5美元：黄仁勋算盘打响了",
-   "url": "https://www.huxiu.com/article/4917200.html?f=rss",
-   "published_at": "2026-12-26T07:10:02.000Z",
-   "title_zh": "一颗GPU每小时先赚5美元：黄仁勋的算盘"
-  },
-  {
-   "id": "e9e77752a778654343e4c88e9eeb1086023398e2",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
-   "url": "https://www.ithome.com/1/047/888.htm",
-   "published_at": "2026-12-26T07:04:49.000Z",
-   "title_zh": "AI能无限自我进化吗？谷歌等实测 DeepSeek 等模型，30轮实验后改进停滞"
-  },
-  {
-   "id": "b2c154a2ddb5750640b803ba08f10fdda708ca02",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传",
-   "url": "https://www.ithome.com/1/047/886.htm",
-   "published_at": "2026-12-26T06:58:42.000Z",
-   "title_zh": "抖音发布同质化AI剧治理公告：严重雷同账号当月限额上传"
-  },
-  {
-   "id": "3826e69035ce53acdb53898eeb6a4b0f673697c2",
-   "site_id": "aitimes-kr",
-   "site_name": "AI Times",
-   "source": "AI Times",
-   "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
-   "published_at": "2026-12-26T06:55:14.000Z",
-   "title_zh": "日本编列约7万亿韩元开发自主物理AI模型，为上年的2.2倍"
-  },
-  {
-   "id": "3fff20c0374576b4c882f88339eb553e67f9e24a",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "OpenAI要办学校了，年薪270万招六边形校长",
-   "url": "https://www.qbitai.com/2026/12/519708.html",
-   "published_at": "2026-12-26T06:43:31.000Z",
-   "title_zh": "OpenAI 要办学校了，年薪270万招校长"
-  },
-  {
-   "id": "a42a2743e11d12218b07c8d8b1bf361eee58623b",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-   "url": "https://www.qbitai.com/2026/12/519693.html",
-   "published_at": "2026-12-26T06:40:41.000Z",
-   "title_zh": "下一代 Agent 想要打开世界的大门？得需要这把钥匙"
-  },
-  {
-   "id": "52d36964f539f227c2916391a8749b14ae34c191",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售：集成 LCD 副屏，249 元",
-   "url": "https://www.ithome.com/1/047/879.htm",
-   "published_at": "2026-12-26T06:35:12.000Z",
-   "title_zh": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售，集成LCD副屏，249元"
-  },
-  {
-   "id": "4e7bf332ff97cfb4ae24608a1dcf8567805bc013",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-   "url": "https://www.qbitai.com/2026/12/519664.html",
-   "published_at": "2026-12-26T06:31:51.000Z",
-   "title_zh": "openJiuwen让递归自我改进的轨迹可归因、可思考"
-  },
-  {
-   "id": "f84e6893776e9341e92077a3bc0d44e31934eb73",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
-   "url": "https://wallstreetcn.com/articles/3788968",
-   "published_at": "2026-12-26T06:28:04.000Z",
-   "title_zh": "2027 年多模态 AI 十大预测：视频生成降本后，产业价值向何处转移"
-  },
-  {
-   "id": "c3a501fb0ad8c67172d223a283bcfce101caab08",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "造模型的人在劝大家睡大觉",
-   "url": "https://www.tmtpost.com/8250663.html",
-   "published_at": "2026-12-26T06:27:04.000Z",
-   "title_zh": "造模型的人在劝大家睡大觉"
-  },
-  {
-   "id": "2dd57b3e56cf3de5353ead55ed46b3457c9aa9f3",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-   "url": "https://www.qbitai.com/2026/12/519644.html",
-   "published_at": "2026-12-26T06:25:13.000Z",
-   "title_zh": "北坡：2027年AI+芯片会像 Vibe Coding 一样爆发"
-  },
-  {
-   "id": "4c240012d94f5c985f956c88df97f6ea8587a1d8",
-   "site_id": "hn",
-   "site_name": "Hacker News",
-   "source": "Hacker News",
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "published_at": "2026-12-26T06:21:09.000Z",
-   "title_zh": "研究：患者抵触时，大模型会放弃安全的医疗建议"
-  },
-  {
-   "id": "229848f6663e240fbf31186579b1fa739725e023",
-   "site_id": "qbitai",
-   "site_name": "量子位",
-   "source": "量子位",
-   "title": "千次才5元！DeepSeek开放图片搜索API",
-   "url": "https://www.qbitai.com/2026/12/519626.html",
-   "published_at": "2026-12-26T06:14:29.000Z",
-   "title_zh": "DeepSeek 开放图片搜索 API，千次仅5元"
-  },
-  {
-   "id": "cf2916ec2c0e609286d5df736608056859f8b474",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
-   "url": "https://www.ithome.com/1/047/869.htm",
-   "published_at": "2026-12-26T06:02:19.000Z",
-   "title_zh": "2026年我国人形机器人出货量占全球九成以上，产量再创新高"
   }
  ]
 }
