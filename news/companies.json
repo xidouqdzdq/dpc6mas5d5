@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T22:00:49.392Z",
+ "updated_at": "2027-01-02T00:00:26.470Z",
  "min_mentions": 3,
- "count": 87,
+ "count": 88,
  "items": [
   {
    "name": "Anthropic",
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 298
+   "mentions_7d": 299
   },
   {
    "name": "OpenAI",
@@ -36,7 +36,7 @@
    "domain": "google.com",
    "cc": "US",
    "ticker": "GOOGL",
-   "mentions_7d": 141
+   "mentions_7d": 143
   },
   {
    "name": "Nvidia",
@@ -49,7 +49,7 @@
    "domain": "nvidia.com",
    "cc": "US",
    "ticker": "NVDA",
-   "mentions_7d": 100
+   "mentions_7d": 98
   },
   {
    "name": "Microsoft",
@@ -76,7 +76,7 @@
    "domain": "x.ai",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 57
+   "mentions_7d": 56
   },
   {
    "name": "Meta",
@@ -115,7 +115,20 @@
    "domain": "spacex.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 33
+   "mentions_7d": 34
+  },
+  {
+   "name": "Tencent",
+   "zh": "腾讯",
+   "aliases": [
+    "腾讯",
+    "Tencent",
+    "騰訊"
+   ],
+   "domain": "tencent.com",
+   "cc": "CN",
+   "ticker": "0700.HK",
+   "mentions_7d": 29
   },
   {
    "name": "Apple",
@@ -129,19 +142,6 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
-   "mentions_7d": 30
-  },
-  {
-   "name": "Tencent",
-   "zh": "腾讯",
-   "aliases": [
-    "腾讯",
-    "Tencent",
-    "騰訊"
-   ],
-   "domain": "tencent.com",
-   "cc": "CN",
-   "ticker": "0700.HK",
    "mentions_7d": 29
   },
   {
@@ -384,20 +384,6 @@
    "mentions_7d": 8
   },
   {
-   "name": "Xiaomi",
-   "zh": "小米",
-   "aliases": [
-    "Xiaomi",
-    "小米",
-    "小米集团",
-    "Xiaomi Corp"
-   ],
-   "domain": "mi.com",
-   "cc": "CN",
-   "ticker": "1810.HK",
-   "mentions_7d": 8
-  },
-  {
    "name": "Mistral",
    "zh": "Mistral AI",
    "aliases": [
@@ -421,6 +407,20 @@
    "cc": "SE",
    "ticker": "SPOT",
    "mentions_7d": 8
+  },
+  {
+   "name": "Xiaomi",
+   "zh": "小米",
+   "aliases": [
+    "Xiaomi",
+    "小米",
+    "小米集团",
+    "Xiaomi Corp"
+   ],
+   "domain": "mi.com",
+   "cc": "CN",
+   "ticker": "1810.HK",
+   "mentions_7d": 7
   },
   {
    "name": "Meizu",
@@ -502,20 +502,6 @@
    "mentions_7d": 6
   },
   {
-   "name": "Hugging Face",
-   "zh": "抱抱脸",
-   "aliases": [
-    "Hugging Face",
-    "HuggingFace",
-    "抱抱脸",
-    "Hugging Face Inc."
-   ],
-   "domain": "huggingface.co",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 5
-  },
-  {
    "name": "JD.com",
    "zh": "京东",
    "aliases": [
@@ -536,6 +522,20 @@
     "Ollama"
    ],
    "domain": "ollama.com",
+   "cc": "US",
+   "ticker": null,
+   "mentions_7d": 4
+  },
+  {
+   "name": "Hugging Face",
+   "zh": "抱抱脸",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "抱抱脸",
+    "Hugging Face Inc."
+   ],
+   "domain": "huggingface.co",
    "cc": "US",
    "ticker": null,
    "mentions_7d": 4
@@ -853,6 +853,21 @@
    "mentions_7d": 3
   },
   {
+   "name": "LG Electronics",
+   "zh": "LG电子",
+   "aliases": [
+    "LG电子",
+    "乐金电子",
+    "LG Electronics",
+    "LG",
+    "LGE"
+   ],
+   "domain": "lg.com",
+   "cc": "KR",
+   "ticker": "066570.KS",
+   "mentions_7d": 3
+  },
+  {
    "name": "Horizon Robotics",
    "zh": "地平线",
    "aliases": [
@@ -1022,19 +1037,6 @@
    "mentions_7d": 2
   },
   {
-   "name": "Cerebras",
-   "zh": "Cerebras",
-   "aliases": [
-    "Cerebras",
-    "Cerebras Systems",
-    "Cerebras Systems Inc."
-   ],
-   "domain": "cerebras.ai",
-   "cc": "US",
-   "ticker": null,
-   "mentions_7d": 2
-  },
-  {
    "name": "Pangram",
    "zh": "Pangram",
    "aliases": [
@@ -1190,6 +1192,19 @@
    ],
    "domain": "alipay.com",
    "cc": "CN",
+   "ticker": null,
+   "mentions_7d": 1
+  },
+  {
+   "name": "Cerebras",
+   "zh": "Cerebras",
+   "aliases": [
+    "Cerebras",
+    "Cerebras Systems",
+    "Cerebras Systems Inc."
+   ],
+   "domain": "cerebras.ai",
+   "cc": "US",
    "ticker": null,
    "mentions_7d": 1
   }

@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01T22:00:49.392Z",
+ "updated_at": "2027-01-02T00:00:26.470Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2287,
+ "count": 2281,
  "items": [
   {
    "id": "02e246413791ed138d21fcf29c3e579aa231c056",
@@ -106,14 +106,6 @@
    "source": "Hacker News",
    "source_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
    "published_at": "2026-12-26T01:55:21.000Z",
-   "score": 8
-  },
-  {
-   "id": "f86fb0db228cf633734b760a13ab27825d9e6f09",
-   "title": "英伟达129亿美元收购 Hugging Face：开发者担心的不是被封禁",
-   "source": "新智元",
-   "source_url": "https://aiera.com.cn/asi-post.html?id=129419",
-   "published_at": "2026-12-26T00:00:54.000Z",
    "score": 8
   },
   {
@@ -1005,12 +997,20 @@
    "score": 7
   },
   {
-   "id": "b2d090c006b1c7da15c19fffb99c68c115e92c19",
-   "title": "英伟达开源 AI 摄制组，称对标 GPT-Ada，但40秒短片至少花费4519美元",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788957",
-   "published_at": "2026-12-25T23:07:39.000Z",
-   "score": 7
+   "id": "72ee512f27d440e0133d3a96a64d3b9fc7f03c40",
+   "title": "纽约州长要求 OpenAI、Google 和 SpaceX 在 72 小时内报告 AI 灾难，但该法多数触发条件要求损害已发生",
+   "source": "Fortune",
+   "source_url": "https://fortune.com/article/hochul-raise-act-ai-safety-72-hours-openai-google-spacex/",
+   "published_at": "2027-01-01T22:37:00.000Z",
+   "score": 6
+  },
+  {
+   "id": "8dcd0101424e2e5828425b92b156d33898960b42",
+   "title": "Anthropic 称部分 Claude 用户数据被“无意”发送给欺诈检测供应商",
+   "source": "Engadget",
+   "source_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+   "published_at": "2027-01-01T22:36:00.000Z",
+   "score": 6
   },
   {
    "id": "51d23a277cd237a07dc680e15b729b508d929124",
@@ -1018,6 +1018,14 @@
    "source": "The Verge",
    "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "published_at": "2027-01-01T21:08:31.000Z",
+   "score": 6
+  },
+  {
+   "id": "16424d3f7c685a39bf9576ddc92df9922b440e90",
+   "title": "仅用 18 KiB C 代码实现不依赖 AI 的语音检测",
+   "source": "Hacker News",
+   "source_url": "https://arxiv.org/abs/2612.49265",
+   "published_at": "2027-01-01T20:54:03.000Z",
    "score": 6
   },
   {
@@ -4053,36 +4061,20 @@
    "score": 6
   },
   {
-   "id": "f674a82a40e8ba0b70cc5fe105c081afc466d3f6",
-   "title": "英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/775.htm",
-   "published_at": "2026-12-25T23:45:18.000Z",
-   "score": 6
+   "id": "18a7fe501873a024e2fe197e980955142f42b43b",
+   "title": "LG 电子在 CES 发布车载 AI 平台 '온스파이어'，与 Nvidia、Qualcomm、Google 合作",
+   "source": "AI Times",
+   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+   "published_at": "2027-01-01T23:35:09.000Z",
+   "score": 5
   },
   {
-   "id": "451751479c33f00db296fa7fcff861987858eb5e",
-   "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，被反对后超八成改口",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/774.htm",
-   "published_at": "2026-12-25T23:40:43.000Z",
-   "score": 6
-  },
-  {
-   "id": "43bbe3d2f1243da842879dcaf8414f6dad60dd55",
-   "title": "大语言模型中的“恶性吸引子状态”",
-   "source": "Hacker News",
-   "source_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "published_at": "2026-12-25T23:17:07.000Z",
-   "score": 6
-  },
-  {
-   "id": "4da703428e00c2a69af03b8935c2bbaf91bb48c9",
-   "title": "马斯克：22万张 GB300 并用，约20天训完3.6T 参数循环 Grok 模型",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/767.htm",
-   "published_at": "2026-12-25T22:59:49.000Z",
-   "score": 6
+   "id": "e3e6f0be973ef9c3c0134737120c8ab8816046cc",
+   "title": "美国初创公司 2026 年融资创纪录达 6185 亿美元，AI 占 80%",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+   "published_at": "2027-01-01T22:29:24.000Z",
+   "score": 5
   },
   {
    "id": "965ea18b42d089f8270a8b920f02dd081e08e7e3",
@@ -8533,12 +8525,12 @@
    "score": 5
   },
   {
-   "id": "502dfa41f4b3605002f9b04026bd1376ac4ee220",
-   "title": "“全球最大最快商用 AI 芯片”寿命存争议，Cerebras 遭投资者集体诉讼",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/776.htm",
-   "published_at": "2026-12-25T23:54:37.000Z",
-   "score": 5
+   "id": "4fa1b8e88221ef0538187f78ca90d838be2247a1",
+   "title": "警惕不断膨胀的 AI 成本：用“四个问题”判断 AI 投资",
+   "source": "ITmedia",
+   "source_url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+   "published_at": "2027-01-01T23:00:00.000Z",
+   "score": 4
   },
   {
    "id": "322a48e3a2a62db9d68c17a30ed06663fe0f1e33",
@@ -8658,6 +8650,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1593710.htm",
    "published_at": "2027-01-01T14:30:06.000Z",
+   "score": 4
+  },
+  {
+   "id": "0cd76b46ab14c5407fd320a6390f010505c63a82",
+   "title": "Ask HN：你们用什么工具避免 AI 锁定？",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51147014",
+   "published_at": "2027-01-01T14:12:19.000Z",
    "score": 4
   },
   {
@@ -13141,36 +13141,20 @@
    "score": 4
   },
   {
-   "id": "a8120882957d17982b4861ed04d0b31dc8673f5a",
-   "title": "2026年，AI“摸鱼式离职”成为一种现象",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "published_at": "2026-12-25T23:25:29.000Z",
-   "score": 4
+   "id": "3e0e455749a32c331617c5d65ca8362ec78051e0",
+   "title": "OpenAI 的 GPT-6.3 Astra 据称仅凭笔的声音就能猜出你在写什么",
+   "source": "TechRadar",
+   "source_url": "https://www.techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen",
+   "published_at": "2027-01-01T23:15:00.000Z",
+   "score": 3
   },
   {
-   "id": "8f8bad195ed565f7a8115c3239f2b3fd691f8829",
-   "title": "OpenAI 额度二次重置最迟北京时间明日8时落地",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/771.htm",
-   "published_at": "2026-12-25T23:24:27.000Z",
-   "score": 4
-  },
-  {
-   "id": "d39a21db73febb6fbcd318da27df2701cf582637",
-   "title": "英国初创公司 Humanoid 的人形机器人将赴德国工厂“打工”，每天工作16小时",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/770.htm",
-   "published_at": "2026-12-25T23:20:57.000Z",
-   "score": 4
-  },
-  {
-   "id": "6dddb1e8376538832badd3a11edf5d1867c40e19",
-   "title": "逐次人工审批成瓶颈？每次都确认 AI 智能体操作的企业 ROI 难以提升",
-   "source": "ITmedia",
-   "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-   "published_at": "2026-12-25T23:00:00.000Z",
-   "score": 4
+   "id": "2f454c65964a8c6e7f84e2361f3f74a1c8328169",
+   "title": "黄仁勋捐出 1.26 亿美元 Nvidia 股票，三分之一去向难以追踪",
+   "source": "The Next Web",
+   "source_url": "https://thenextweb.com/news/jensen-huang-donation-126-million-nvidia-shares-foundation",
+   "published_at": "2027-01-01T22:09:36.000Z",
+   "score": 3
   },
   {
    "id": "e649bd026ba09edc0a124262d0008691d710f1a9",
@@ -16709,30 +16693,6 @@
    "score": 3
   },
   {
-   "id": "62f0d5b9587922bc6acb1b1313c8bdb03f4d8ef5",
-   "title": "美国教授警告：大事都交给 AI 决定，人类恐沦为宠物",
-   "source": "新智元",
-   "source_url": "https://aiera.com.cn/asi-post.html?id=129430",
-   "published_at": "2026-12-26T00:01:20.000Z",
-   "score": 3
-  },
-  {
-   "id": "7ee13bbd95847b8aa9bc346d077e06f07f131ebd",
-   "title": "IT早报 1226：雷军称小米10年内不造摩托车；iPhone 20 Pro 曲面盖板曝光；2026国内十大科技新闻揭晓",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/773.htm",
-   "published_at": "2026-12-25T23:28:10.000Z",
-   "score": 3
-  },
-  {
-   "id": "f0e8b721248e99e8ef1a8f9d6ec288810087386d",
-   "title": "教皇与查尔斯国王在圣诞致辞中警示 AI：人类应是技术发展的标准",
-   "source": "AI Times",
-   "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
-   "published_at": "2026-12-25T22:40:15.000Z",
-   "score": 3
-  },
-  {
    "id": "141e9de5728617016279013be833ab9f92bae6cc",
    "title": "坚持使用社交媒体时，如何重新掌控你的信息流",
    "source": "TechCrunch",
@@ -18058,14 +18018,6 @@
    "source": "36氪",
    "source_url": "https://36kr.com/p/4128351926904585?f=rss",
    "published_at": "2026-12-26T00:56:57.000Z",
-   "score": 2
-  },
-  {
-   "id": "76f29a6eb12ac50f59a73c72bbc06c2d2fdc4eb8",
-   "title": "1885 人报名显示开发者对品牌主办 AI 工作坊的期待（2026）",
-   "source": "Analytics India Magazine",
-   "source_url": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
-   "published_at": "2026-12-25T23:30:00.000Z",
    "score": 2
   },
   {
