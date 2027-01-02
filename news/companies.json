@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T04:00:35.847Z",
+ "updated_at": "2027-01-02T06:00:24.123Z",
  "min_mentions": 3,
  "count": 89,
  "items": [
@@ -12,7 +12,7 @@
    "domain": "anthropic.com",
    "cc": "US",
    "ticker": null,
-   "mentions_7d": 292
+   "mentions_7d": 290
   },
   {
    "name": "OpenAI",
@@ -129,6 +129,20 @@
    "domain": "apple.com",
    "cc": "US",
    "ticker": "AAPL",
+   "mentions_7d": 30
+  },
+  {
+   "name": "NVIDIA",
+   "zh": "英伟达",
+   "aliases": [
+    "英伟达",
+    "NVIDIA",
+    "Nvidia",
+    "NVDA"
+   ],
+   "domain": "nvidia.com",
+   "cc": "US",
+   "ticker": "NVDA",
    "mentions_7d": 29
   },
   {
@@ -145,18 +159,17 @@
    "mentions_7d": 28
   },
   {
-   "name": "NVIDIA",
-   "zh": "英伟达",
+   "name": "Moore Threads",
+   "zh": "摩尔线程",
    "aliases": [
-    "英伟达",
-    "NVIDIA",
-    "Nvidia",
-    "NVDA"
+    "摩尔线程",
+    "Moore Threads",
+    "MTT"
    ],
-   "domain": "nvidia.com",
-   "cc": "US",
-   "ticker": "NVDA",
-   "mentions_7d": 28
+   "domain": "mthreads.com",
+   "cc": "CN",
+   "ticker": "688795.SS",
+   "mentions_7d": 26
   },
   {
    "name": "Ant Group",
@@ -171,20 +184,7 @@
    "domain": "antgroup.com",
    "cc": "CN",
    "ticker": null,
-   "mentions_7d": 26
-  },
-  {
-   "name": "Moore Threads",
-   "zh": "摩尔线程",
-   "aliases": [
-    "摩尔线程",
-    "Moore Threads",
-    "MTT"
-   ],
-   "domain": "mthreads.com",
-   "cc": "CN",
-   "ticker": "688795.SS",
-   "mentions_7d": 26
+   "mentions_7d": 24
   },
   {
    "name": "ByteDance",

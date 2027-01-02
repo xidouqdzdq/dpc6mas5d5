@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T04:00:35.847Z",
+ "updated_at": "2027-01-02T06:00:24.123Z",
  "scale": "0-10，8 分以上值得读",
  "method": "news/METHOD.md",
- "count": 2285,
+ "count": 2289,
  "items": [
   {
    "id": "3bdc7308154021210c708a9e06179e8bdf90076f",
@@ -123,6 +123,14 @@
    "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
    "published_at": "2026-12-27T10:45:24.000Z",
    "score": 8
+  },
+  {
+   "id": "55d525f5f9ce7e9b6ecb503632525a7ad48c3a7b",
+   "title": "B300 的 FP64 算力加速 83 倍，英伟达高精度计算迎来转机",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919218.html?f=rss",
+   "published_at": "2027-01-02T04:25:22.000Z",
+   "score": 7
   },
   {
    "id": "980cad8c05a3511b636941df3833d5059513c985",
@@ -1003,6 +1011,30 @@
    "source_url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
    "published_at": "2026-12-26T08:00:06.000Z",
    "score": 7
+  },
+  {
+   "id": "e95abc515d9f0f37ae9232ab89ca1a4dfe696635",
+   "title": "美国纽约州 AI 安全法正式生效，开发者需公开模型安全架构并定期评估",
+   "source": "36氪",
+   "source_url": "https://36kr.com/newsflashes/4138371430835976?f=rss",
+   "published_at": "2027-01-02T04:37:22.000Z",
+   "score": 6
+  },
+  {
+   "id": "1f0614a05ba509997becafd02d91a23c82cc3fef",
+   "title": "耗时 8 年的研究被 AI 抢先，韦神提前发布 422 页论文",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919217.html?f=rss",
+   "published_at": "2027-01-02T04:24:44.000Z",
+   "score": 6
+  },
+  {
+   "id": "1e1e5b0c35d81fc9860a8a201ac29a91a59f0659",
+   "title": "AI 倒查 100 万篇论文：支持学术打假，也担心学术打假",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919212.html?f=rss",
+   "published_at": "2027-01-02T04:09:21.000Z",
+   "score": 6
   },
   {
    "id": "67ea95994713c1c4ff27342c47742faf06b41add",
@@ -4013,12 +4045,20 @@
    "score": 6
   },
   {
-   "id": "1a1360c1c6dc1c931bfb506f10f05f67b2e8adf8",
-   "title": "YC合伙人：YC正转型为“AI原生软件公司”，创业应做“智能体想要的东西”",
-   "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917181.html?f=rss",
-   "published_at": "2026-12-26T04:09:07.000Z",
-   "score": 6
+   "id": "373c5b297af3f27c69f6f14d1a175444c98329fe",
+   "title": "马斯克与杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/945.htm",
+   "published_at": "2027-01-02T05:49:30.000Z",
+   "score": 5
+  },
+  {
+   "id": "cb2dec939d36f5aa009ddedc7f557164884d8ad3",
+   "title": "投入千亿美元建数据中心仍不够，印度首富阿达尼盯上 AI 模型与算力生意",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/935.htm",
+   "published_at": "2027-01-02T04:40:45.000Z",
+   "score": 5
   },
   {
    "id": "77fdd277e4ab47ea4639d205dffda8f392dca37a",
@@ -4218,6 +4258,14 @@
    "source": "CNA",
    "source_url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
    "published_at": "2027-01-01T14:55:36.000Z",
+   "score": 5
+  },
+  {
+   "id": "64c3c1966d11fa95be5162e35f72d5db49673852",
+   "title": "爱思科技发布 Agnes 3.1 系列大模型，提升 3D 建模、许愿式编程与长程编程能力",
+   "source": "量子位",
+   "source_url": "https://www.qbitai.com/2027/01/520632.html",
+   "published_at": "2027-01-01T14:33:22.000Z",
    "score": 5
   },
   {
@@ -8509,12 +8557,28 @@
    "score": 5
   },
   {
-   "id": "fab764202b519f3d4870be33a66da9b917e6c21f",
-   "title": "他带着三个AI搭档，在一块GPU上让大模型学会自我进化",
+   "id": "1da09e81f75c88f6a860071efc9c414e5886a579",
+   "title": "AI 会让金融风险重新聚集吗？",
    "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917192.html?f=rss",
-   "published_at": "2026-12-26T04:54:37.000Z",
-   "score": 5
+   "source_url": "https://www.huxiu.com/article/4919226.html?f=rss",
+   "published_at": "2027-01-02T05:40:33.000Z",
+   "score": 4
+  },
+  {
+   "id": "13528eaf9af9b49673d97d2440ccec4e9307601e",
+   "title": "代码显示苹果计划为 iOS 版 Apple Music 加入 AI 荐歌与一键生成歌单功能",
+   "source": "IT之家",
+   "source_url": "https://www.ithome.com/1/050/943.htm",
+   "published_at": "2027-01-02T05:23:02.000Z",
+   "score": 4
+  },
+  {
+   "id": "f7f911ffa6b7d3f3fade66f745b8cdb69caaf839",
+   "title": "具身智能 2027：热潮能否延续？",
+   "source": "虎嗅",
+   "source_url": "https://www.huxiu.com/article/4919219.html?f=rss",
+   "published_at": "2027-01-02T04:28:23.000Z",
+   "score": 4
   },
   {
    "id": "dd3554921c95674321dc1b7b17db02b208f4859b",
@@ -9141,14 +9205,6 @@
    "score": 4
   },
   {
-   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
-   "title": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作",
-   "source": "Hacker News",
-   "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-   "published_at": "2026-12-31T15:09:57.000Z",
-   "score": 4
-  },
-  {
    "id": "e67c5ff803ec22d3c0042dcb4457646d7b1486b7",
    "title": "吉利银河 App 中被发现藏有“豆包 AI 生成”水印",
    "source": "IT之家",
@@ -9178,6 +9234,14 @@
    "source": "cnBeta",
    "source_url": "https://www.cnbeta.com.tw/articles/tech/1593572.htm",
    "published_at": "2026-12-31T13:00:17.000Z",
+   "score": 4
+  },
+  {
+   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
+   "title": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "published_at": "2026-12-31T12:33:29.000Z",
    "score": 4
   },
   {
@@ -13149,36 +13213,20 @@
    "score": 4
   },
   {
-   "id": "12f54352f7717f8fb95e71ba6ef10d3264de39f6",
-   "title": "引述 Anthropic 的 Sholto Douglas",
-   "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "published_at": "2026-12-26T05:10:47.000Z",
-   "score": 4
-  },
-  {
-   "id": "16335b04792e064bb8df142fd5eaac3e601af224",
-   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
-   "source": "新智元",
-   "source_url": "https://aiera.com.cn/asi-post.html?id=129575",
-   "published_at": "2026-12-26T04:30:01.000Z",
-   "score": 4
-  },
-  {
-   "id": "6b1e3a9ad21db0305cb0f9a06254db8c0f1e522f",
-   "title": "为了让AI读书，人类正在销毁书籍",
+   "id": "369cec0f10e09066e241d4b107d2b3546d022677",
+   "title": "AI 文案的“顺滑悖论”：越丝滑的策划文案，越难换来有效转化",
    "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917183.html?f=rss",
-   "published_at": "2026-12-26T04:23:19.000Z",
-   "score": 4
+   "source_url": "https://www.huxiu.com/article/4919223.html?f=rss",
+   "published_at": "2027-01-02T05:04:24.000Z",
+   "score": 3
   },
   {
-   "id": "29052a1b3734db7c74087ea85f1090203ae41f89",
-   "title": "Anthropic过河拆桥，AI发展不能靠技术霸权",
+   "id": "f49e1061b92b482e8c22ebc82eccf114873475fb",
+   "title": "有人一年投入 60 万，2026 年你为 AI 花了多少钱？",
    "source": "虎嗅",
-   "source_url": "https://www.huxiu.com/article/4917185.html?f=rss",
-   "published_at": "2026-12-26T04:20:42.000Z",
-   "score": 4
+   "source_url": "https://www.huxiu.com/article/4919209.html?f=rss",
+   "published_at": "2027-01-02T04:06:24.000Z",
+   "score": 3
   },
   {
    "id": "6ab7a2b731fa33262eb8cd7d2b2c6a1363df5b11",
@@ -16701,36 +16749,20 @@
    "score": 3
   },
   {
-   "id": "46cd9fce0e2a50b24de70676db5f43e1841f1e3f",
-   "title": "工信部：推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等增长点",
-   "source": "36氪",
-   "source_url": "https://36kr.com/newsflashes/4128533223515656?f=rss",
-   "published_at": "2026-12-26T05:24:22.000Z",
-   "score": 3
+   "id": "583edbb16947f01a37afe9cf4a84c7f10118d005",
+   "title": "heise+｜《速度赛车手》4K 家庭影院测试：新 AI 如何让色彩焕然一新",
+   "source": "heise",
+   "source_url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
+   "published_at": "2027-01-02T05:02:00.000Z",
+   "score": 2
   },
   {
-   "id": "0ae580bab0bd012e10964ef2163fd120ef42471f",
-   "title": "全球流动性酝酿拐点、盈利增速下台阶、AI 从硬件走向应用：十大券商展望 2027 年 A 股",
-   "source": "华尔街见闻",
-   "source_url": "https://wallstreetcn.com/articles/3788913",
-   "published_at": "2026-12-26T05:21:10.000Z",
-   "score": 3
-  },
-  {
-   "id": "e115fe343a969d0307720a7c7d1d0956d3a9f666",
-   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，登顶开源 Flash 模型榜",
-   "source": "36氪",
-   "source_url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
-   "published_at": "2026-12-26T04:24:19.000Z",
-   "score": 3
-  },
-  {
-   "id": "abcb3093fb232d4af89d6c38cede3beee9d58145",
-   "title": "AI生成的租房广告横行，纽约市长誓言严打租房骗局",
-   "source": "IT之家",
-   "source_url": "https://www.ithome.com/1/047/824.htm",
-   "published_at": "2026-12-26T04:05:51.000Z",
-   "score": 3
+   "id": "2e216d134c62ab1ca9a17736566f769993f311bd",
+   "title": "行业专家：行业经验如何帮你拿到理想的 AI 工作",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "published_at": "2027-01-02T05:01:01.000Z",
+   "score": 2
   },
   {
    "id": "071dd774f25ff6a7fbaa18c482e2e27f5c293a89",
