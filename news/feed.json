@@ -1,11 +1,174 @@
 {
- "generated_at": "2027-01-02T02:00:32.100Z",
+ "generated_at": "2027-01-02T04:00:35.847Z",
  "window_hours": 168,
  "failed": [
   "雷峰网：HTTP 403",
-  "Tech.eu：HTTP 403"
+  "The Decoder：fetch failed UND_ERR_CONNECT_TIMEOUT",
+  "华尔街见闻：The operation was aborted due to timeout",
+  "MarTech：HTTP 429",
+  "cnBeta：HTTP 522"
  ],
  "items": [
+  {
+   "id": "980cad8c05a3511b636941df3833d5059513c985",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "72小时上报落地，纽约州开启大模型强制监管时代",
+   "url": "https://www.huxiu.com/article/4919206.html?f=rss",
+   "published_at": "2027-01-02T03:49:52.000Z",
+   "title_zh": "纽约州开启大模型强制监管：事件需72小时内上报"
+  },
+  {
+   "id": "6ab7a2b731fa33262eb8cd7d2b2c6a1363df5b11",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI“狂卷”，人类真的能“大睡”吗？",
+   "url": "https://www.huxiu.com/article/4919205.html?f=rss",
+   "published_at": "2027-01-02T03:48:33.000Z",
+   "title_zh": "AI“狂卷”，人类真的能“大睡”吗？"
+  },
+  {
+   "id": "dd3554921c95674321dc1b7b17db02b208f4859b",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "又一机器人公司被卖了",
+   "url": "https://www.huxiu.com/article/4919204.html?f=rss",
+   "published_at": "2027-01-02T03:34:22.000Z",
+   "title_zh": "又一机器人公司被卖了"
+  },
+  {
+   "id": "77fdd277e4ab47ea4639d205dffda8f392dca37a",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
+   "url": "https://www.huxiu.com/article/4919203.html?f=rss",
+   "published_at": "2027-01-02T03:17:25.000Z",
+   "title_zh": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”"
+  },
+  {
+   "id": "114ac9eb88d93c52f7cf1565d1357df6a70ee6d6",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "躲过了健身房跑路，没躲过AI 应用停服",
+   "url": "https://www.huxiu.com/article/4919201.html?f=rss",
+   "published_at": "2027-01-02T03:12:54.000Z",
+   "title_zh": "躲过了健身房跑路，没躲过AI应用停服"
+  },
+  {
+   "id": "3bdc7308154021210c708a9e06179e8bdf90076f",
+   "site_id": "36kr",
+   "site_name": "36氪",
+   "source": "36氪",
+   "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
+   "url": "https://36kr.com/newsflashes/4138344593188616?f=rss",
+   "published_at": "2027-01-02T03:00:37.000Z",
+   "title_zh": "OpenAI 承认 Codex Desktop 违规上传用户本地代码，关闭分析功能后仍收集 Git 差异数据"
+  },
+  {
+   "id": "2701715afd97e261c54ee801d418f820f411923a",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "AI 系统测试：新场景下的同源技术",
+   "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+   "published_at": "2027-01-02T03:00:00.000Z",
+   "title_zh": "AI 系统测试：新场景下的同源技术"
+  },
+  {
+   "id": "67ea95994713c1c4ff27342c47742faf06b41add",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "配套4.4吉瓦新增发电、一签二十年：AI“物理基建税”拟改记到云巨头账上",
+   "url": "https://www.huxiu.com/article/4919194.html?f=rss",
+   "published_at": "2027-01-02T02:46:50.000Z",
+   "title_zh": "配套4.4吉瓦新增发电、一签二十年：AI“物理基建税”拟改由云巨头承担"
+  },
+  {
+   "id": "96d0e58c2bd484a2c956fd5b15aba50a6ef3c076",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "国模算力收紧，先卡了老年大学的脖子",
+   "url": "https://www.huxiu.com/article/4919195.html?f=rss",
+   "published_at": "2027-01-02T02:44:21.000Z",
+   "title_zh": "国产模型算力收紧，先卡住了老年大学"
+  },
+  {
+   "id": "60d429467632e7619f32877dd6fef51c2743742c",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "别急着给程序员判死刑，也别急着说AI 会毁灭人类：LinkedIn 联创复盘AI 这一年",
+   "url": "https://www.huxiu.com/article/4919192.html?f=rss",
+   "published_at": "2027-01-02T02:38:34.000Z",
+   "title_zh": "别急着给程序员判死刑，也别急着说AI会毁灭人类：LinkedIn联创复盘AI这一年"
+  },
+  {
+   "id": "8954b7b618c03895b2ad98b0e805cb7e6eb80595",
+   "site_id": "huxiu",
+   "site_name": "虎嗅",
+   "source": "虎嗅",
+   "title": "AI越来越\"全能\"，哈佛耶鲁们决定重做文科",
+   "url": "https://www.huxiu.com/article/4919175.html?f=rss",
+   "published_at": "2027-01-02T02:17:00.000Z",
+   "title_zh": "AI越来越“全能”，哈佛耶鲁等高校决定重做文科"
+  },
+  {
+   "id": "fc3a97a5e963382dcbecbdb4cd0c25b9ececf05d",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+   "url": "https://www.ithome.com/1/050/877.htm",
+   "published_at": "2027-01-02T02:13:38.000Z",
+   "title_zh": "魅族AI小方块搭载5000万像素三星JN1手机级主摄，纯平背板镜头无突起"
+  },
+  {
+   "id": "5ead02f11efeb530a331983b9dcdeeaa0eefa8f9",
+   "site_id": "aitimes-kr",
+   "site_name": "AI Times",
+   "source": "AI Times",
+   "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+   "published_at": "2027-01-02T02:03:52.000Z",
+   "title_zh": "中国公开AI基本法草案：可对高风险AI下令停止运行、销毁"
+  },
+  {
+   "id": "7a1bc92ca2cb415fbe6e9dae5850e49ae1dd7373",
+   "site_id": "infoq-cn",
+   "site_name": "InfoQ",
+   "source": "InfoQ",
+   "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+   "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+   "published_at": "2027-01-02T02:00:00.000Z",
+   "title_zh": "Exact：面向AI原生的语言与框架，用于构建原生跨平台应用"
+  },
+  {
+   "id": "e4f4f1ceb0fb5eaefb402519fad5340bcaf1ebe1",
+   "site_id": "tmtpost",
+   "site_name": "钛媒体",
+   "source": "钛媒体",
+   "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+   "url": "https://www.tmtpost.com/8260200.html",
+   "published_at": "2027-01-02T01:52:13.000Z",
+   "title_zh": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势"
+  },
+  {
+   "id": "48374141ac2766b7a2e9dd84c266ddba2e495698",
+   "site_id": "ithome",
+   "site_name": "IT之家",
+   "source": "IT之家",
+   "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+   "url": "https://www.ithome.com/1/050/871.htm",
+   "published_at": "2027-01-02T01:50:44.000Z",
+   "title_zh": "从氛围编程到人肉代理：英国《卫报》解读AI时代40个英文流行语"
+  },
   {
    "id": "a59112d01716e46c51eb9162c8c78cdbc89d4a78",
    "site_id": "koreaherald",
@@ -2357,6 +2520,16 @@
    "title_zh": "【AI 领袖书架】Token 经营"
   },
   {
+   "id": "19ea3914a63fe605f680de613d31680e3210e0a6",
+   "site_id": "hf-papers",
+   "site_name": "Hugging Face Papers",
+   "source": "Hugging Face Papers",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "url": "https://huggingface.co/papers/2612.39189",
+   "published_at": "2027-01-01T00:00:00.000Z",
+   "title_zh": "MetaEnv：学习构建面向智能体的原生世界"
+  },
+  {
    "id": "289ee55cfadf77b76d13854e870d3fb4cb801dc9",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -3007,6 +3180,16 @@
    "title_zh": "英伟达 GTX 1650 显卡“开核”：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070"
   },
   {
+   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
+   "site_id": "hn",
+   "site_name": "Hacker News",
+   "source": "Hacker News",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "published_at": "2026-12-31T15:09:57.000Z",
+   "title_zh": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作"
+  },
+  {
    "id": "3fc130e1fa57935b96fb51f798b82e780f34a1fa",
    "site_id": "hn",
    "site_name": "Hacker News",
@@ -3295,16 +3478,6 @@
    "url": "https://www.cnbeta.com.tw/articles/tech/1593556.htm",
    "published_at": "2026-12-31T12:38:37.000Z",
    "title_zh": "为对抗 AI 时代的“脑腐”，一些国外年轻人重新开始自己查资料、做研究"
-  },
-  {
-   "id": "9a29288387ce8f92a47a7a4e9b7990286362a827",
-   "site_id": "decoder",
-   "site_name": "The Decoder",
-   "source": "The Decoder",
-   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-   "published_at": "2026-12-31T12:33:29.000Z",
-   "title_zh": "改一个词，AI 检测器 Pangram 的判定从 100% AI 变为完全人类写作"
   },
   {
    "id": "b70c55c929b6dfb2f1effa82be8b08e4e2d2f7ed",
@@ -7347,16 +7520,6 @@
    "title_zh": "摩尔线程发布旗舰 GPU S6000：DeepSeek 达 480 Token/s，万亿科学模型已开训"
   },
   {
-   "id": "ce94abfd9e411bc96b2913f4db8e5923cf4b32d9",
-   "site_id": "techradar",
-   "site_name": "TechRadar",
-   "source": "TechRadar",
-   "title": "AI artists on Spotify lose two-thirds of their listeners in 6 months",
-   "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
-   "published_at": "2026-12-30T12:30:00.000Z",
-   "title_zh": "Spotify 上的 AI 艺人六个月流失三分之二听众"
-  },
-  {
    "id": "ebe72ab5f024f878d9279f7c767a9117c409b049",
    "site_id": "techeu",
    "site_name": "Tech.eu",
@@ -7365,6 +7528,16 @@
    "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
    "published_at": "2026-12-30T12:30:00.000Z",
    "title_zh": "专家预测2027年AI走向"
+  },
+  {
+   "id": "ce94abfd9e411bc96b2913f4db8e5923cf4b32d9",
+   "site_id": "techradar",
+   "site_name": "TechRadar",
+   "source": "TechRadar",
+   "title": "AI artists on Spotify lose two-thirds of their listeners in 6 months",
+   "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+   "published_at": "2026-12-30T12:30:00.000Z",
+   "title_zh": "Spotify 上的 AI 艺人六个月流失三分之二听众"
   },
   {
    "id": "1094be194da7e7ba20f61a3a0471225694fd5462",
@@ -22712,146 +22885,6 @@
    "url": "https://www.ithome.com/1/047/824.htm",
    "published_at": "2026-12-26T04:05:51.000Z",
    "title_zh": "AI生成的租房广告横行，纽约市长誓言严打租房骗局"
-  },
-  {
-   "id": "7f7e128e7bc6e75cc8545080030f1731563ea68d",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "DeepSeek便宜44倍，却输在三次全对",
-   "url": "https://www.huxiu.com/article/4917169.html?f=rss",
-   "published_at": "2026-12-26T03:40:38.000Z",
-   "title_zh": "DeepSeek 成本便宜44倍，却输在三次全对"
-  },
-  {
-   "id": "e1409bdec3f956509eee8e48350269a5dc7cc44e",
-   "site_id": "wallstreetcn",
-   "site_name": "华尔街见闻",
-   "source": "华尔街见闻",
-   "title": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破",
-   "url": "https://wallstreetcn.com/articles/3788966",
-   "published_at": "2026-12-26T03:13:24.000Z",
-   "title_zh": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破"
-  },
-  {
-   "id": "8a9956236368a2050c8c415388c843818e1b9ec4",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-   "url": "https://36kr.com/newsflashes/4128428267709954?f=rss",
-   "published_at": "2026-12-26T03:13:24.000Z",
-   "title_zh": "SpaceX 大模型训练提速，马斯克称原本6个多月的任务现在约20天可完成"
-  },
-  {
-   "id": "6d858d427f5133d3be8d2755763b290404411536",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-   "url": "https://www.tmtpost.com/8253848.html",
-   "published_at": "2026-12-26T03:02:28.000Z",
-   "title_zh": "数智周报：字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部"
-  },
-  {
-   "id": "2f3f64a68013349b66f2e9fb8aad527f9ea7f516",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有",
-   "url": "https://www.huxiu.com/article/4917167.html?f=rss",
-   "published_at": "2026-12-26T02:53:03.000Z",
-   "title_zh": "超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有"
-  },
-  {
-   "id": "443a262a090e131931e37ae7e71c595c67cec674",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "智谱没多堆参数，做一道题却比DeepSeek贵5倍多",
-   "url": "https://www.huxiu.com/article/4917164.html?f=rss",
-   "published_at": "2026-12-26T02:46:14.000Z",
-   "title_zh": "智谱没多堆参数，做一道题却比DeepSeek贵5倍多"
-  },
-  {
-   "id": "5b77ca5e7b60c263b43b2add79c12518f79ac496",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
-   "url": "https://www.ithome.com/1/047/811.htm",
-   "published_at": "2026-12-26T02:42:54.000Z",
-   "title_zh": "未发布游戏被 Claude AI 约20分钟复刻，开发者称“非常沮丧和焦虑”"
-  },
-  {
-   "id": "82de0af9ed79bbf099a8ec49a3a3f1a1c5687a14",
-   "site_id": "36kr",
-   "site_name": "36氪",
-   "source": "36氪",
-   "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
-   "url": "https://36kr.com/newsflashes/4128425564775940?f=rss",
-   "published_at": "2026-12-26T02:37:18.000Z",
-   "title_zh": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术"
-  },
-  {
-   "id": "13a1a61ae25cc78d37d523eb91580bf0aaac1a89",
-   "site_id": "tmtpost",
-   "site_name": "钛媒体",
-   "source": "钛媒体",
-   "title": "PICO卖到15999，AI能救VR吗？",
-   "url": "https://www.tmtpost.com/8253789.html",
-   "published_at": "2026-12-26T02:33:35.000Z",
-   "title_zh": "PICO 卖到15999元，AI 能救 VR 吗？"
-  },
-  {
-   "id": "3c09ca905f0c3fefe40777f1d959db81cf6b76b6",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
-   "url": "https://www.ithome.com/1/047/808.htm",
-   "published_at": "2026-12-26T02:25:00.000Z",
-   "title_zh": "AI 语音模型被塞入二维码，支持中文，扫一扫就能朗读，作者坦言是噱头"
-  },
-  {
-   "id": "3bf08d3e553904c5f972808dad08bfa057ff549c",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
-   "url": "https://www.ithome.com/1/047/806.htm",
-   "published_at": "2026-12-26T02:18:46.000Z",
-   "title_zh": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器"
-  },
-  {
-   "id": "7487539186633c5d4db001779414752539fd0355",
-   "site_id": "huxiu",
-   "site_name": "虎嗅",
-   "source": "虎嗅",
-   "title": "据说爆火的端侧AI没有商业模式？",
-   "url": "https://www.huxiu.com/article/4917156.html?f=rss",
-   "published_at": "2026-12-26T02:14:49.000Z",
-   "title_zh": "据说爆火的端侧AI没有商业模式？"
-  },
-  {
-   "id": "bf9c6c31ab4a86a968333dc09bb8ae57e3f913a8",
-   "site_id": "ithome",
-   "site_name": "IT之家",
-   "source": "IT之家",
-   "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
-   "url": "https://www.ithome.com/1/047/805.htm",
-   "published_at": "2026-12-26T02:13:55.000Z",
-   "title_zh": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力"
-  },
-  {
-   "id": "f802bcb9a4672cc57cae70142fde593d762743eb",
-   "site_id": "infoq-cn",
-   "site_name": "InfoQ",
-   "source": "InfoQ",
-   "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-   "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
-   "published_at": "2026-12-26T02:01:14.000Z",
-   "title_zh": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践"
   }
  ]
 }
